@@ -14,6 +14,10 @@ hero:
     - theme: alt
       text: 사업 전체 한눈에
       link: /guide/사업-한눈에
+    - theme: alt
+      text: 조합 프로그램(시험판)
+      link: https://daehantax.github.io/dojeongbeop/app/
+      target: _self
 features:
   - title: 단계별 14장
     details: 실무, 회계, 조합 세금, 조합원 세금을 따로 떼지 않고 한 흐름으로 읽는다. 장마다 한눈에 요약, 숫자 예시, 체크리스트가 있다.
@@ -31,6 +35,11 @@ features:
     details: 조합 장부의 기본 규칙 10개, 단계별 대표 분개, 진행률 계산, 분담금 연체 관리, 계정과목과 세무 꼬리표를 한곳에 모았다.
     link: /accounting/회계처리-기준
     linkText: 분개 모음 보기
+  - title: 조합 통합관리 프로그램 (시험판)
+    details: 이 책의 회계 기준대로 만든 웹 장부다. 통장 업로드, 전표 결재, 시산표·원장, 결산서, 추가분담금 수납·연체, 더존 내보내기를 한곳에서 한다.
+    link: https://daehantax.github.io/dojeongbeop/app/
+    target: _self
+    linkText: 프로그램 열기
 ---
 
 ## 처음이라면

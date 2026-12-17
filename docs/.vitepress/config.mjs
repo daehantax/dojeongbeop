@@ -32,6 +32,7 @@ export default defineConfig({
       { text: '핵심 쟁점', link: '/issues/핵심-쟁점' },
       { text: '예규·판례', link: '/reference/예규-판례' },
       { text: '검수 결과', link: '/review/검수-결과' },
+      { text: '조합 프로그램(시험판)', link: 'https://daehantax.github.io/dojeongbeop/app/', target: '_self' },
     ],
     sidebar: [
       { text: '시작', items: [
