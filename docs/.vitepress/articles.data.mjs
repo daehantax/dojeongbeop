@@ -1,7 +1,7 @@
 import { createContentLoader } from 'vitepress'
 
 export default createContentLoader(
-  ['practice/*.md', 'tax/*.md', 'accounting/*.md', 'issues/*.md', 'articles/*.md'],
+  ['guide/*.md', 'stages/*.md', 'accounting/*.md', 'issues/*.md', 'reference/*.md', 'articles/*.md'],
   {
     transform(raw) {
       return raw

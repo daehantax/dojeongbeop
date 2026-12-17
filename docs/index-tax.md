@@ -5,7 +5,7 @@ title: 세목별 색인
 <script setup>
 import { withBase } from 'vitepress'
 import { data as pages } from './.vitepress/articles.data.mjs'
-const order = ['법인세', '부가가치세', '취득세', '보유세', '원천세', '양도소득세', '회계', '전반']
+const order = ['법인세', '부가가치세', '취득세', '보유세', '원천세', '양도소득세', '배당소득세', '재건축부담금', '회계', '전반']
 const groups = order
   .map((t) => ({ tax: t, items: pages.filter((p) => p.taxes.includes(t)) }))
   .filter((g) => g.items.length)
