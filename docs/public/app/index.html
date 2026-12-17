@@ -145,7 +145,7 @@ function renderLogin() {
     <button class="btn" id="bUp">처음이면 회원가입</button>
     <p class="foot">가입 후 메일로 온 확인 링크를 누르고 로그인하세요. 확인 링크가 빈 화면으로 열려도 확인은 끝난 것입니다.</p></div>`;
   $('#bIn').onclick = async () => { const { error } = await sb.auth.signInWithPassword({ email: $('#em').value.trim(), password: $('#pw').value }); if (error) toast('로그인 실패: ' + error.message, true); };
-  $('#bUp').onclick = async () => { const { error } = await sb.auth.signUp({ email: $('#em').value.trim(), password: $('#pw').value }); if (error) toast(error.message, true); else toast('확인 메일을 보냈습니다.'); };
+  $('#bUp').onclick = async () => { const { error } = await sb.auth.signUp({ email: $('#em').value.trim(), password: $('#pw').value, options: { emailRedirectTo: location.origin + location.pathname } }); if (error) toast(error.message, true); else toast('확인 메일을 보냈습니다.'); };
 }
 function renderNoUnion() {
   $('#app').innerHTML = `<header><div><h1>조합 통합관리</h1><p class="sub">${esc(S.user.email)}</p></div><div class="who"><button class="btn" id="out">로그아웃</button></div></header>
