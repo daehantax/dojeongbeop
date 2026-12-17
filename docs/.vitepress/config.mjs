@@ -28,6 +28,7 @@ export default defineConfig({
     nav: [
       { text: '이 책 보는 법', link: '/guide/이-책을-보는-법' },
       { text: '단계별 14장', link: '/stages/01-정비구역-지정' },
+      { text: '문답 찾기', link: '/문답-찾기' },
       { text: '핵심 쟁점', link: '/issues/핵심-쟁점' },
       { text: '예규·판례', link: '/reference/예규-판례' },
       { text: '검수 결과', link: '/review/검수-결과' },
@@ -42,6 +43,7 @@ export default defineConfig({
         { text: '회계처리 기준과 분개 모음', link: '/accounting/회계처리-기준' },
       ] },
       { text: '쟁점·자료', items: [
+        { text: '쟁점 문답 찾아보기', link: '/문답-찾기' },
         { text: '단계를 넘나드는 핵심 쟁점', link: '/issues/핵심-쟁점' },
         { text: '예규·판례 모음', link: '/reference/예규-판례' },
         { text: '용어 풀이', link: '/reference/용어-풀이' },
@@ -62,6 +64,31 @@ export default defineConfig({
     search: {
       provider: 'local',
       options: {
+        detailedView: true,
+        miniSearch: {
+          // 한글은 조사가 붙어 띄어쓰기 단위로는 잘 안 찾아진다.
+          // 낱말의 뒷부분도 색인해서 '비례율'로 '최종비례율이'를 찾게 한다.
+          options: {
+            tokenize: (text) => {
+              const words = text.split(/[\s\-.,;:!?'"()\[\]{}<>~·…|/\\=+*#%]+/u).filter(Boolean)
+              const out = []
+              for (const w of words) {
+                out.push(w)
+                if (/[가-힣]/.test(w) && w.length > 2) {
+                  for (let i = 1; i < w.length - 1; i++) out.push(w.slice(i))
+                }
+              }
+              return out
+            },
+          },
+          searchOptions: {
+            tokenize: (text) => text.split(/[\s\-.,;:!?'"()\[\]{}<>~·…|/\\=+*#%]+/u).filter(Boolean),
+            prefix: true,
+            fuzzy: 0.15,
+            combineWith: 'AND',
+            boost: { title: 4, titles: 2, text: 1 },
+          },
+        },
         translations: {
           button: { buttonText: '검색', buttonAriaLabel: '검색' },
           modal: {

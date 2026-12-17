@@ -9,6 +9,9 @@ hero:
       text: 1단계부터 읽기
       link: /stages/01-정비구역-지정
     - theme: alt
+      text: 쟁점 문답 찾아보기
+      link: /문답-찾기
+    - theme: alt
       text: 사업 전체 한눈에
       link: /guide/사업-한눈에
 features:
