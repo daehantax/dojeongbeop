@@ -1,0 +1,280 @@
+/* ============================================================
+   도정법 이북 4판 — 국세청 「주택과 세금」 책자 모양
+   초록 띠 장 표지, 번호 상자 절 제목, 초록 머리 표, 계산사례 상자
+   ============================================================ */
+
+:root {
+  --vp-c-brand-1: #0f7f5c;
+  --vp-c-brand-2: #12936a;
+  --vp-c-brand-3: #18a878;
+  --vp-c-brand-soft: rgba(18, 147, 106, 0.14);
+  --bk-green: #12936a;
+  --bk-green-dark: #0c6b4d;
+  --bk-green-light: #e9f5ef;
+  --bk-green-line: #9fd3bc;
+  --bk-text: #1f2a24;
+  --vp-font-family-base: 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif;
+  --vp-layout-max-width: 1520px;
+}
+
+.dark {
+  --vp-c-brand-1: #4cc79a;
+  --vp-c-brand-2: #3bb68a;
+  --vp-c-brand-3: #2a9e75;
+  --bk-green: #2fa87c;
+  --bk-green-dark: #6fd6ae;
+  --bk-green-light: rgba(47, 168, 124, 0.12);
+  --bk-green-line: rgba(111, 214, 174, 0.35);
+  --bk-text: #e6efe9;
+}
+
+/* ---------- 본문: 크게, 넉넉하게 ---------- */
+.vp-doc {
+  font-size: 18px;
+  line-height: 1.9;
+  letter-spacing: -0.005em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.vp-doc p,
+.vp-doc li { font-size: 18px; line-height: 1.9; }
+.vp-doc li + li { margin-top: 6px; }
+.vp-doc strong { color: var(--bk-text); font-weight: 700; }
+@media (min-width: 960px) {
+  .VPDoc.has-aside .content-container { max-width: 860px !important; }
+  .VPDoc:not(.has-sidebar) .content-container { max-width: 900px !important; }
+}
+
+/* ---------- 장 표지(h1): 육각 배지 + 초록 띠 ---------- */
+.vp-doc h1 {
+  font-size: 30px;
+  line-height: 1.4;
+  font-weight: 800;
+  color: var(--bk-text);
+}
+.vp-doc h1.ch-head {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  margin: 8px 0 32px;
+  background: var(--bk-green);
+  color: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  font-size: 28px;
+  padding: 0 20px 0 0;
+  box-shadow: 0 2px 0 var(--bk-green-dark);
+}
+.vp-doc h1.ch-head .ch-badge {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 112px;
+  margin-right: 20px;
+  padding: 14px 16px;
+  background: var(--bk-green-dark);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  clip-path: polygon(0 0, 88% 0, 100% 50%, 88% 100%, 0 100%);
+}
+.dark .vp-doc h1.ch-head .ch-badge { background: #0c5a41; }
+.vp-doc h1.ch-head .ch-badge b { font-size: 30px; margin: 0 3px; }
+.vp-doc h1.ch-head { align-items: center; }
+.vp-doc h1.ch-head .header-anchor { color: #fff; }
+
+/* ---------- 절 제목(h2): 연초록 띠 + 흰 번호 상자 ---------- */
+.vp-doc h2 {
+  margin: 56px 0 22px;
+  padding: 12px 18px;
+  border-top: 0;
+  background: var(--bk-green-light);
+  border-left: 6px solid var(--bk-green);
+  border-radius: 4px;
+  font-size: 25px;
+  line-height: 1.45;
+  font-weight: 800;
+  color: var(--bk-green-dark);
+}
+.vp-doc h2.sec-head { display: flex; align-items: center; gap: 14px; }
+.vp-doc h2 .sec-num {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: #fff;
+  border: 2px solid var(--bk-green);
+  border-radius: 4px;
+  color: var(--bk-green-dark);
+  font-size: 21px;
+  font-weight: 800;
+}
+.dark .vp-doc h2 .sec-num { background: transparent; }
+
+/* ---------- 소제목(h3): 초록 원 번호 + 밑줄 ---------- */
+.vp-doc h3 {
+  margin: 40px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--bk-green-line);
+  font-size: 21px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--bk-green-dark);
+}
+.vp-doc h3.sub-head { display: flex; align-items: baseline; gap: 10px; }
+.vp-doc h3 .sub-num {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 46px;
+  height: 30px;
+  padding: 0 10px;
+  background: var(--bk-green);
+  color: #fff;
+  border-radius: 15px;
+  font-size: 15px;
+  font-weight: 700;
+  transform: translateY(-2px);
+}
+.vp-doc h3.q-head { display: flex; align-items: baseline; gap: 8px; color: var(--bk-text); }
+.vp-doc h3 .q-badge {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background: var(--bk-green);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 16px;
+  font-weight: 800;
+  transform: translateY(-2px);
+}
+.vp-doc h3 .q-no { flex: none; color: var(--bk-green-dark); font-weight: 700; }
+
+.vp-doc h4 { font-size: 19px; margin-top: 28px; color: var(--bk-text); }
+
+/* ---------- 표: 초록 머리, 흰 글씨 ---------- */
+.vp-doc p.tbl-cap {
+  margin: 28px 0 8px;
+  font-size: 17px;
+  color: var(--bk-green-dark);
+}
+.vp-doc p.tbl-cap strong { color: var(--bk-green-dark); }
+.vp-doc p.sum-cap {
+  margin-top: 44px;
+  padding: 8px 14px;
+  background: var(--bk-green);
+  border-radius: 4px 4px 0 0;
+  display: inline-block;
+}
+.vp-doc p.sum-cap strong { color: #fff; }
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0 24px;
+  font-size: 16.5px;
+  line-height: 1.7;
+  border-top: 2px solid var(--bk-green);
+}
+@media (max-width: 768px) {
+  .vp-doc table { display: block; overflow-x: auto; }
+}
+.vp-doc th {
+  background: var(--bk-green);
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+  border: 1px solid var(--bk-green);
+  padding: 10px 12px;
+}
+.vp-doc td {
+  border: 1px solid var(--bk-green-line);
+  padding: 10px 12px;
+  vertical-align: top;
+}
+.vp-doc tr:nth-child(2n) { background: transparent; }
+.vp-doc tbody tr:nth-child(2n) td { background: var(--bk-green-light); }
+
+/* ---------- 상자들 ---------- */
+.vp-doc .custom-block {
+  font-size: 17px;
+  line-height: 1.85;
+  border-radius: 6px;
+  padding: 16px 20px 12px;
+  margin: 24px 0;
+}
+.vp-doc .custom-block p,
+.vp-doc .custom-block li { font-size: 17px; line-height: 1.85; }
+.vp-doc .custom-block .custom-block-title { font-size: 18px; font-weight: 800; }
+
+/* 계산사례·분개사례: 초록 테두리 + 집 아이콘 제목 */
+.vp-doc .custom-block.info {
+  background: #fff;
+  border: 2px solid var(--bk-green);
+  color: var(--bk-text);
+}
+.dark .vp-doc .custom-block.info { background: rgba(47, 168, 124, 0.06); }
+.vp-doc .custom-block.info .custom-block-title {
+  color: var(--bk-green-dark);
+  border-bottom: 1px dashed var(--bk-green-line);
+  padding-bottom: 6px;
+  margin-bottom: 10px;
+}
+.vp-doc .custom-block.info .custom-block-title::before { content: '🏠 '; }
+
+/* 요건 상자(tip): 초록 탭 제목 + 초록 테두리 */
+.vp-doc .custom-block.tip {
+  background: transparent;
+  border: 2px solid var(--bk-green);
+  padding-top: 0;
+  color: var(--bk-text);
+}
+.vp-doc .custom-block.tip .custom-block-title {
+  display: inline-block;
+  margin: 0 0 10px -20px;
+  padding: 6px 18px;
+  background: var(--bk-green);
+  color: #fff;
+  border-radius: 0 0 6px 0;
+}
+
+/* 주의(warning)·함정(danger): 크게, 왼쪽 굵은 선 */
+.vp-doc .custom-block.warning {
+  border-left: 6px solid #d9a21b;
+  background: rgba(234, 179, 8, 0.1);
+}
+.vp-doc .custom-block.warning .custom-block-title::before { content: '⚠ '; }
+.vp-doc .custom-block.danger {
+  border-left: 6px solid #d64545;
+  background: rgba(214, 69, 69, 0.08);
+}
+
+/* 인용(근거 조문) */
+.vp-doc blockquote {
+  border-left: 4px solid var(--bk-green);
+  background: var(--bk-green-light);
+  padding: 10px 16px;
+  font-size: 17px;
+  color: var(--bk-text);
+}
+.vp-doc blockquote > p { font-size: 17px; color: var(--bk-text); }
+
+/* 코드 블록(분개)도 읽기 좋게 */
+.vp-doc div[class*='language-'] code { font-size: 15.5px; line-height: 1.8; }
+
+/* ---------- 사이드바·목차 글씨도 키움 ---------- */
+.VPSidebarItem .text { font-size: 15.5px; line-height: 1.6; }
+.VPSidebarItem.level-0 > .item .text { font-weight: 700; }
+.VPDocAsideOutline .outline-link { font-size: 14.5px; line-height: 1.6; }
+.VPDocAsideOutline .outline-title { font-size: 15px; }
+.VPNavBarTitle .title { font-size: 18px; font-weight: 800; color: var(--bk-green-dark); }
+
+/* 맨 위 연초록 띠(책자 머리띠) */
+.VPNav .VPNavBar { border-bottom: 4px solid var(--bk-green-light); }
