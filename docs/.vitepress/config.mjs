@@ -1,4 +1,5 @@
 import { defineConfig } from 'vitepress'
+import { bookStyle } from './book-style.mjs'
 
 const stages = [
   ['01-정비구역-지정', '1. 정비구역 지정'],
@@ -23,6 +24,12 @@ export default defineConfig({
   description: '정비사업조합 실무자를 위한 단계별 회계·세무 가이드',
   base: '/dojeongbeop/',
   lastUpdated: true,
+  head: [
+    ['link', { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css' }],
+  ],
+  markdown: {
+    config: (md) => { md.use(bookStyle) },
+  },
   cleanUrls: true,
   themeConfig: {
     nav: [
