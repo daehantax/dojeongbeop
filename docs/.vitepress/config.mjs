@@ -43,7 +43,6 @@ export default defineConfig({
     ],
     sidebar: [
       { text: '시작', items: [
-        { text: '지은이', link: '/guide/저자-소개' },
         { text: '이 책을 보는 법', link: '/guide/이-책을-보는-법' },
         { text: '사업 전체 한눈에', link: '/guide/사업-한눈에' },
       ] },
