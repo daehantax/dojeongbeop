@@ -278,3 +278,15 @@
 
 /* 맨 위 연초록 띠(책자 머리띠) */
 .VPNav .VPNavBar { border-bottom: 4px solid var(--bk-green-light); }
+
+/* 본문 페이지 아래 면책·저작 표시 */
+.doc-notice {
+  margin-top: 48px;
+  padding-top: 16px;
+  border-top: 1px solid var(--vp-c-divider);
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--vp-c-text-2);
+}
+.doc-notice p { margin: 4px 0; }
+.doc-notice .doc-notice-by { font-weight: 600; color: var(--vp-c-text-1); }
