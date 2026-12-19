@@ -130,6 +130,10 @@ table.tb th.c,table.tb td.acc{text-align:center}table.tb td.acc,table.tb th.acc{
 table.tb tr.tot td,table.ledger tr.tot td{font-weight:700;border-top:2px solid var(--ink2)}
 .planhelp{margin-top:18px}.planhelp>summary{display:inline-block;padding:8px 14px;border:1px solid #1e5bb8;border-radius:8px;background:#eef4ff;color:#1e5bb8;font-weight:600;cursor:pointer;list-style:none}.planhelp>summary::-webkit-details-marker{display:none}.planhelp[open]>summary{background:#1e5bb8;color:#fff}.planhelp>div{margin-top:10px;padding:14px 16px;border:1px solid #d9e3f3;border-radius:8px;background:#fafcff;line-height:1.75}
 table input[type=checkbox],.bar input[type=checkbox]{width:18px;height:18px;padding:0;min-height:0;vertical-align:middle}
+b[class^="c-"],b[class*=" c-"],li[class^="c-"],span[class^="c-"]{background:none}
+.side{gap:10px}.side nav button{padding:6px 10px;font-size:14.5px}.side .grp{margin:10px 8px 3px}
+.ledger input:not([type=checkbox]),.ledger select{min-height:32px;padding:4px 8px}
+.sub-nav{position:sticky;top:0;background:var(--bg,#f4f5f7);padding:6px 0;z-index:5}
 </style>
 </head>
 <body>
@@ -383,6 +387,7 @@ async function badge() {
 function go(t) {
   S.tab = t;
   document.querySelectorAll('.side nav button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
+  const cur = document.querySelector('.side nav button[aria-selected=true]'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
   if ($('#ptitle')) { $('#ptitle').textContent = TITLE[t]; $('#pmonth').textContent = S.month.replace('-', '년 ') + '월'; }
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
@@ -1337,7 +1342,7 @@ async function vConsent() {
   const allOk = st.length && st.every(x => x.ok);
   const valid = c => c && c.signed_on && !c.withdrawn_on && c.sign_ok && c.thumb_ok && c.id_copy;
   $('#main').innerHTML = `<ul class="foot" style="margin-top:0"><li>동의서를 한 장씩 넣으면 법정 동의율을 바로 계산합니다. 자필 서명·지장 날인·신분증 사본이 모두 있어야 유효한 동의로 셉니다(도정법 제36조).</li>
-    <li>같은 사람이 여러 물건을 가지면 1명, 공유자는 대표 1명으로 셉니다(시행령 제33조). "같은 사람 표시"와 "공유 묶음" 칸에 같은 글자를 넣습니다.</li>
+    <li>같은 사람이 여러 물건을 가지면 1명, 공유자는 묶어서 1명으로 셉니다(시행령 제33조). 공유자는 묶음 전원의 동의서가 유효해야 동의 1명으로 셉니다. "같은 사람 표시"와 "공유 묶음" 칸에 같은 글자를 넣습니다.</li>
     <li>재건축 조합설립은 동별 과반수(상가 등 복리시설은 전체를 1개 동), 전체 구분소유자 70%, 토지면적 70%입니다(2025. 5. 1. 시행). 재개발은 소유자 4분의 3, 토지면적 2분의 1입니다.</li>
     <li>개발 단계에서는 가짜 명부만 씁니다. 주민번호는 넣지 않습니다.</li></ul>
   <div class="bar"><label class="f">사업 유형<select id="cpt" ${can.admin() ? '' : 'disabled'}><option value="rebuild" ${u?.project_type !== 'redevelop' ? 'selected' : ''}>재건축</option><option value="redevelop" ${u?.project_type === 'redevelop' ? 'selected' : ''}>재개발</option></select></label>
