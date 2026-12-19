@@ -793,6 +793,7 @@ async function vSegment(f, e, repNav, bindNav) {
   <h2>구분 재무상태표</h2>${table(cols, grp(bs), { rowClass: rc })}<p class="foot">칸마다 자산 = 부채 + 자본 ${balOk ? '· 일치' : '· <b>불일치</b>'}</p>
   <h2>구분 운영성과표</h2>${table(cols, [...grp(pl), { name: '당기 순손익', _t: 1, ...net }], { rowClass: rc })}
   <h2>사업비 누계(건설중인자산) 구분</h2>${table(cols, [...wip, { name: '사업비 합계', _t: 1, ...Object.fromEntries(K.map(k => [k, sum(wip, k)])) }], { rowClass: rc, empty: '사업비가 없습니다.' })}
+  ${can.write() ? `<div class="panel" style="margin-top:18px"><b>준공 때 전표 초안</b>${footList(['사업이 끝나갈 때 쓰는 큰 전표 두 장을 장부 숫자로 미리 만들어 줍니다. 결재 대기 전표로 만들어지므로, 전표 화면에서 금액을 고치고 결재받습니다.', '분양수입 인식: 분양 선수금(일반분양·조합원·조합원 상가) 잔액 전부를 분양수입으로 돌립니다.', '분양원가 대체: 사업비 누계 전부를 위 구분대로 일반분양원가와 조합원분양원가로 돌립니다.', '공사 진행에 맞춰 해마다 나눠 인식하는 조합은 금액을 줄여서 씁니다.'])}<div class="bar"><label class="f">전표 날짜<input type="date" id="cdd" value="${e}"></label><button class="btn" id="cdr">분양수입 인식 초안</button><button class="btn" id="cdc">분양원가 대체 초안</button></div></div>` : ''}
   <details class="planhelp" id="seghelp"><summary>📘 설명 보기</summary><div><ul style="margin:0;padding-left:18px">
     <li>조합은 일반분양(수익사업)과 조합원분(수익사업이 아닌 사업)을 나눠 적어야 합니다(법인세법 제113조 제1항).</li>
     <li>전표는 한 번만 씁니다. 이 화면이 꼬리표 "누구 몫"과 비율로 계산해서 나눠 보여 줍니다.</li>
@@ -810,6 +811,7 @@ async function vSegment(f, e, repNav, bindNav) {
   bindNav();
   $('#pr').onclick = () => print();
   $('#segset').ontoggle = ev => { S.segOpen = ev.target.open; };
+  [['#cdr', 'revenue'], ['#cdc', 'cost']].forEach(([id, k]) => { if ($(id)) $(id).onclick = async () => { if (!confirm('결재 대기 전표를 만듭니다. 전표 화면에서 확인하고 결재받습니다.')) return; await call('closing_draft', { p_union: S.U, p_date: $('#cdd').value || e, p_kind: k }); toast('전표 초안을 만들었습니다. 전표 화면에서 확인합니다.'); go('journal'); }; });
   $('#sdl').onclick = () => xlsxDownload(`구분결산서_${e}.xlsx`, { 구분재무상태표: xl(bs), 구분운영성과표: xl(pl), 사업비구분: xl(wip),
     적용비율: rt ? [{ 적용시작일: rt.start_on, 기본기준: rt.basis === 'area' ? '면적' : '분양가액', 일반분양면적: +rt.ga, 조합원면적: +rt.ma, 조합원상가면적: +rt.sa, 일반분양가액: +rt.gm, 조합원가액: +rt.mm, 조합원상가가액: +rt.sm }] : [] });
   const again = () => { S.segOpen = true; vReport(); };
@@ -1874,7 +1876,7 @@ async function vPlan() {
     <ul class="foot"><li>빨강은 저장은 되지만 해소하기 전에는 그 달을 마감할 수 없습니다.</li><li>노랑은 검토를 권하는 것이고, 회색은 법령 확인 전이라 표시만 합니다.</li><li>해소는 재무책임자가 사유(의결 번호·검토 결과)를 적고 합니다. 기록이 남습니다.</li></ul>
     ${r.length ? `<div class="scroll"><table class="ledger"><thead><tr><th>구분</th><th>날짜</th><th>계정·과목</th><th>거래처</th><th class="n">금액</th><th>내용</th><th>처리</th></tr></thead><tbody>
     ${r.map((x, i) => `<tr style="${x.resolved ? 'opacity:.6' : ''}"><td><span class="chip ${LV[x.level][1]}">${LV[x.level][0]}</span></td><td>${x.jdate || ''}</td><td>${esc(x.account || '')}</td><td>${esc(x.partner || '')}</td><td class="n">${fmt(x.amount)}</td><td>${esc(x.message)}${x.resolved ? `<br><span class="chip c-ok">해소</span> <span class="mute">${esc(x.note || '')}</span>` : ''}</td>
-      <td>${T ? (x.resolved ? `<button class="btn xs ur" data-i="${i}">해소 취소</button>` : `<div style="display:flex;gap:4px"><input class="rn" data-i="${i}" placeholder="${x.code === 'BUDGET_OVER' ? '의결 번호' : '사유'}" style="width:140px"><button class="btn xs rs" data-i="${i}">해소</button></div>`) : ''}</td></tr>`).join('')}</tbody></table></div>` : '<div class="panel mute">점검에 걸린 것이 없습니다.</div>'}`;
+      <td>${T ? (x.resolved ? `<button class="btn xs ur" data-i="${i}">해소 취소</button>` : `<div style="display:flex;gap:4px"><input class="rn" data-i="${i}" placeholder="${x.code.startsWith('BUDGET_') ? '의결 번호' : '사유'}" style="width:140px"><button class="btn xs rs" data-i="${i}">해소</button></div>`) : ''}</td></tr>`).join('')}</tbody></table></div>` : '<div class="panel mute">점검에 걸린 것이 없습니다.</div>'}`;
   document.querySelectorAll('.sc').forEach(b => b.onclick = () => { S.chkScope = b.dataset.s; vPlan(); });
   document.querySelectorAll('.rs').forEach(b => b.onclick = async () => { const x = r[b.dataset.i], n = document.querySelector(`.rn[data-i="${b.dataset.i}"]`).value; await call('resolve_check', { p_union: S.U, p_code: x.code, p_ref: x.ref, p_note: n }); toast('해소했습니다.'); vPlan(); });
   document.querySelectorAll('.rn').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') document.querySelector(`.rs[data-i="${i.dataset.i}"]`).click(); });
