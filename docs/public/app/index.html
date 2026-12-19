@@ -8,79 +8,103 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <style>
-:root{color-scheme:light dark;--g:light-dark(#12936a,#2fa87c);--gd:light-dark(#0c6b4d,#6fd6ae);--gl:light-dark(#e9f5ef,rgba(47,168,124,.12));--gline:light-dark(#9fd3bc,rgba(111,214,174,.35));--bg:light-dark(#fff,#111214);--ink:light-dark(#1f2a24,#e6efe9);--mute:light-dark(#737985,#8f949d);--line:light-dark(#e6e7ea,#2a2c31);--soft:light-dark(#f6f6f7,#1a1b1f);--acc:light-dark(#9b2c2c,#e07a6e);--ok:light-dark(#2f6b45,#7cc79a);--warn:light-dark(#9a6b00,#e3b84f);--okbg:light-dark(#eaf4ee,#17261d);--warnbg:light-dark(#fbf4e2,#2a2414);--badbg:light-dark(#f8ecec,#2c1a19)}
+/* 디자인 기준: Xero 은행대사(왼쪽 통장 줄 · 오른쪽 처리 제안 · 줄마다 확인)와
+   더존 위하고·경리나라(왼쪽 메뉴, 촘촘한 표, 키보드 입력)를 섞었다.
+   색: 파랑 = 할 일·제안, 초록 = 끝난 것(확정·결재), 노랑 = 사람이 봐야 할 것. */
+:root{color-scheme:light;
+ --bg:#f5f6f8;--surface:#fff;--ink:#1c2430;--ink2:#3b4554;--mute:#6b7480;--line:#e2e5ea;--line2:#eef0f3;--head:#f3f5f8;
+ --blue:#1f5fbf;--blue2:#174a96;--bluebg:#eaf1fb;--blueline:#bcd0ef;
+ --green:#12936a;--greenbg:#e8f5ef;
+ --amber:#9a6200;--amberbg:#fdf3df;--red:#b42318;--redbg:#fdecea}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 15px/1.55 "Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1240px;margin:0 auto;padding:clamp(20px,3vw,40px) max(3vw,16px)}
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
-h1{font-size:clamp(22px,3vw,30px);font-weight:500;letter-spacing:-.03em;margin:0}
-h2{font-size:17px;font-weight:500;margin:26px 0 8px}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.6 "Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:var(--blue)}
+.wrap{min-height:100vh}
+/* 왼쪽 메뉴 */
+.layout{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
+.side{background:var(--surface);border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:14px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:17px;letter-spacing:-.02em}
+.brand i{width:10px;height:10px;border-radius:3px;background:var(--green);display:inline-block}
+.side select,.side input{width:100%}
+.side .grp{font-size:12px;color:var(--mute);font-weight:600;margin:6px 8px 2px}
+.side nav{display:flex;flex-direction:column;gap:1px}
+.side nav button{all:unset;cursor:pointer;padding:8px 10px;border-radius:6px;font-size:15px;color:var(--ink2);display:flex;justify-content:space-between;align-items:center}
+.side nav button:hover{background:var(--head)}
+.side nav button[aria-selected=true]{background:var(--bluebg);color:var(--blue2);font-weight:700}
+.side nav button b{font-size:12px;font-weight:700;background:var(--blue);color:#fff;border-radius:10px;padding:0 7px;line-height:18px}
+.side .me{margin-top:auto;font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px}
+.side .me a{color:var(--mute)}
+.main{padding:22px clamp(16px,3vw,36px) 48px;max-width:1360px;width:100%}
+.ptitle{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.ptitle h1{font-size:22px;font-weight:800;margin:0;letter-spacing:-.02em}
+.ptitle .sp{flex:1}
+section{display:block}
+h1{font-size:22px;font-weight:800;margin:0}
+h2{font-size:16px;font-weight:700;margin:24px 0 8px;color:var(--ink)}
 h2:first-child{margin-top:0}
-.sub,.foot,.mute{color:var(--mute);font-size:13px}
-.who{font-size:14px;color:var(--mute);text-align:right;display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
-nav{display:flex;gap:2px;border-bottom:1px solid var(--ink);overflow-x:auto}
-nav button{font:400 15px "Pretendard","Malgun Gothic",sans-serif;background:none;border:0;padding:10px 13px;color:var(--mute);cursor:pointer;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
-nav button[aria-selected=true]{color:var(--ink);border-color:var(--ink);font-weight:500}
-section{padding-top:20px}
+.mute,.sub{color:var(--mute);font-size:13px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
 .bar .sp{flex:1}
-.btn{font:400 14px "Pretendard","Malgun Gothic",sans-serif;padding:7px 13px;border-radius:4px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:36px}
-.btn.pri{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.btn.sm{min-height:28px;padding:3px 9px;font-size:13px}
-.btn:disabled{opacity:.4;cursor:default}
-input,select,textarea{font:400 14px "Pretendard","Malgun Gothic",sans-serif;border:1px solid var(--line);border-radius:4px;padding:6px 8px;background:var(--bg);color:var(--ink);min-height:36px}
-td input,td select{min-height:30px;padding:3px 6px;width:100%}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.btn{font:500 14px "Pretendard","Malgun Gothic",sans-serif;padding:7px 14px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;min-height:36px}
+.btn:hover{border-color:#c9ced6}
+.btn.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.pri:hover{background:var(--blue2)}
+.btn.ok{background:var(--surface);border-color:var(--blueline);color:var(--blue2);font-weight:700}
+.btn.ok:hover{background:var(--bluebg)}
+.btn.sm{min-height:28px;padding:3px 10px;font-size:13px}
+.btn:disabled{opacity:.45;cursor:default}
+input,select,textarea{font:400 14px "Pretendard","Malgun Gothic",sans-serif;border:1px solid var(--line);border-radius:6px;padding:6px 9px;background:var(--surface);color:var(--ink);min-height:36px}
+input:focus,select:focus,button:focus-visible,tr:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+td input,td select{min-height:32px;padding:4px 7px;width:100%}
 label.f{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--mute)}
-.scroll{overflow-x:auto;border-top:1px solid var(--line)}
+.scroll{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
 table{width:100%;border-collapse:collapse;font-size:14px}
-th{font-weight:500;color:var(--mute);text-align:left;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:13px}
-td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{background:var(--head);font-weight:600;color:var(--ink2);text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:13px;position:sticky;top:0}
+td{padding:8px 10px;border-bottom:1px solid var(--line2);vertical-align:middle}
+tbody tr:hover td{background:#fafbfc}
 .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-tr.tot td{font-weight:500;border-top:1px solid var(--ink)}
-tr.sec td{background:var(--soft);font-weight:500}
-.chip{display:inline-block;font-size:12px;padding:2px 8px;border-radius:10px;white-space:nowrap;font-weight:500}
-.c-ok{background:var(--okbg);color:var(--ok)}.c-warn{background:var(--warnbg);color:var(--warn)}.c-bad{background:var(--badbg);color:var(--acc)}.c-mute{background:var(--soft);color:var(--mute)}
-.why{display:block;font-size:12px;color:var(--mute)}
-.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:16px;margin-bottom:20px}
-.kpi div{border-top:2px solid var(--ink);padding-top:8px}
+tr.tot td{font-weight:700;border-top:1px solid var(--line);background:var(--head)}
+tr.sec td{background:#f9fafb;font-weight:700;color:var(--ink2)}
+.chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:10px;white-space:nowrap;font-weight:600}
+.c-ok{background:var(--greenbg);color:var(--green)}.c-warn{background:var(--amberbg);color:var(--amber)}.c-bad{background:var(--redbg);color:var(--red)}.c-mute{background:var(--head);color:var(--mute)}.c-blue{background:var(--bluebg);color:var(--blue2)}
+.why{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px;margin-bottom:16px}
+.kpi div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
 .kpi span{font-size:13px;color:var(--mute)}
-.kpi b{display:block;font-size:clamp(19px,2.2vw,24px);font-weight:400;font-variant-numeric:tabular-nums}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:28px}
-.card{border:1px solid var(--line);border-radius:6px;padding:16px}
-.login{max-width:380px;margin:10vh auto;display:flex;flex-direction:column;gap:10px}
+.kpi b{display:block;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:20px}
+.foot{color:var(--mute);font-size:13px;margin:8px 0}
+.login{max-width:380px;margin:12vh auto;display:flex;flex-direction:column;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px}
+.login h1{display:flex;align-items:center;gap:8px}
+.login h1:before{content:"";width:12px;height:12px;border-radius:3px;background:var(--green)}
 .sub-nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
-.sub-nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px;font-size:14px;max-width:90vw;z-index:9}
-.toast.err{background:var(--acc)}
-.jh{border-top:1px solid var(--line);padding:10px 0}
+.sub-nav button[aria-pressed=true]{background:var(--bluebg);border-color:var(--blueline);color:var(--blue2);font-weight:700}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;max-width:90vw;z-index:9;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.toast.err{background:var(--red)}
+.jh{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px}
 .jh .top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .jh table{margin-top:6px;font-size:13px}
-details summary{cursor:pointer}
-
-/* 이북(도정법 회계·세무)과 같은 모양: 초록 띠, 초록 머리 표, Pretendard */
-body{font-weight:400;font-size:16px;line-height:1.7;word-break:keep-all}
-header{background:var(--g);color:#fff;border-radius:6px;padding:16px 20px;align-items:center}
-header h1{color:#fff;font-weight:800}
-header .sub,header .sub a,header .who,header .who b,header .who span{color:rgba(255,255,255,.88)!important}
-header select,header input{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
-header select option{color:#1f2a24}
-header .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-nav{border-bottom:2px solid var(--g)}
-nav button[aria-selected=true]{color:var(--gd);border-color:var(--g);font-weight:700}
-h2{font-weight:800;color:var(--gd);border-left:4px solid var(--g);padding-left:10px}
-.scroll{border-top:2px solid var(--g)}
-th{background:var(--g);color:#fff;font-weight:700;border:1px solid var(--g);font-size:14px}
-td{border-bottom:1px solid var(--gline)}
-tr.tot td{background:var(--gl);border-top:2px solid var(--g);font-weight:700}
-tr.sec td{background:var(--gl);color:var(--gd)}
-.btn.pri{background:var(--g);border-color:var(--g);color:#fff}
-.sub-nav button[aria-pressed=true]{background:var(--g);border-color:var(--g);color:#fff}
-.kpi div{border-top:3px solid var(--g)}
-.card{border-color:var(--gline);background:var(--gl)}
-.foot{background:var(--gl);border-left:3px solid var(--g);padding:8px 12px;border-radius:0 4px 4px 0;color:var(--ink)}
-.login h1{color:var(--gd);font-weight:800}
-details summary{color:var(--gd)}
-@media print{nav,.bar,.who button,.noprint{display:none!important}}
+details summary{cursor:pointer;color:var(--blue)}
+/* 통장 확인 화면(Xero식 두 칸) */
+.rec{display:flex;flex-direction:column;gap:8px}
+.rec .row{display:grid;grid-template-columns:minmax(0,1fr) 1px minmax(0,1.15fr) auto;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:10px 14px}
+.rec .row.need{border-left-color:#e0a106}
+.rec .row:focus{outline:2px solid var(--blue);outline-offset:1px}
+.rec .row.done{opacity:.35;pointer-events:none}
+.rec .sep{background:var(--line);align-self:stretch}
+.rec .l .d{font-size:13px;color:var(--mute)}
+.rec .l .t{font-weight:600;margin:1px 0}
+.rec .l .amt{font-variant-numeric:tabular-nums;font-weight:700;font-size:16px}
+.rec .l .amt.in{color:var(--blue2)}.rec .l .amt.out{color:var(--ink)}
+.rec .r{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}
+.rec .r .why{grid-column:1/-1}
+.rec .head{display:grid;grid-template-columns:minmax(0,1fr) 1px minmax(0,1.15fr) auto;gap:14px;padding:0 18px;font-size:12px;color:var(--mute);font-weight:600}
+.kbd{font:600 11px ui-monospace,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--surface)}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center}.side nav{flex-direction:row;flex-wrap:wrap}.side .grp{display:none}.side .me{margin:0;border:0;padding:0}
+ .rec .row,.rec .head{grid-template-columns:1fr}.rec .sep{display:none}.rec .head{display:none}}
+@media print{.side,.bar,.noprint{display:none!important}.layout{display:block}}
 </style>
 </head>
 <body>
@@ -204,21 +228,31 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const TABS = [['close','월 마감'],['upload','통장 업로드'],['journal','전표'],['books','장부'],['report','결산서'],['levy','추가분담금'],['late','연체'],['export','더존 내보내기'],['setup','설정']];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정']]]];
+const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
-  $('#app').innerHTML = `<header><div><h1>조합 통합관리</h1><p class="sub">시험판 · 실제 조합원 정보는 넣지 마세요 · <a href="../" style="color:inherit">회계·세무 이북 보기</a></p></div>
-   <div class="who"><select id="usel">${S.unions.map(u => `<option value="${u.id}" ${u.id === S.U ? 'selected' : ''}>${esc(u.name)}</option>`).join('')}</select>
-   <span>${esc(S.user.email)} · <b>${ROLE[S.role]}</b></span><input type="month" id="mon" value="${S.month}"><button class="btn sm" id="out">로그아웃</button></div></header>
-  <nav>${TABS.map(([k, l]) => `<button data-t="${k}" aria-selected="${k === S.tab}">${l}</button>`).join('')}</nav><section id="main"></section>`;
-  $('#out').onclick = () => sb.auth.signOut();
+  $('#app').innerHTML = `<div class="layout"><aside class="side">
+    <div class="brand"><i></i>조합 통합관리</div>
+    <select id="usel" aria-label="조합">${S.unions.map(u => `<option value="${u.id}" ${u.id === S.U ? 'selected' : ''}>${esc(u.name)}</option>`).join('')}</select>
+    <input type="month" id="mon" value="${S.month}" aria-label="기준 월">
+    ${MENU.map(([g, l]) => `<div><div class="grp">${g}</div><nav>${l.map(([k, t]) => `<button data-t="${k}" aria-selected="${k === S.tab}">${t}<b hidden id="cnt-${k}"></b></button>`).join('')}</nav></div>`).join('')}
+    <div class="me">${esc(S.user.email)}<br>${ROLE[S.role]} · <a href="#" id="out">로그아웃</a><br><a href="../">회계·세무 이북 보기</a><br><span style="color:var(--amber)">시험판 · 실제 조합원 정보 금지</span></div>
+  </aside><div class="main"><div class="ptitle"><h1 id="ptitle"></h1><span class="sp"></span><span class="mute" id="pmonth"></span></div><section id="main"></section></div></div>`;
+  $('#out').onclick = e => { e.preventDefault(); sb.auth.signOut(); };
   $('#usel').onchange = e => pickUnion(e.target.value);
   $('#mon').onchange = e => { S.month = e.target.value; go(S.tab); };
-  document.querySelectorAll('nav button').forEach(b => b.onclick = () => go(b.dataset.t));
+  document.querySelectorAll('.side nav button').forEach(b => b.onclick = () => go(b.dataset.t));
+  badge();
   go(S.tab);
+}
+async function badge() {
+  const { count } = await sb.from('draft_rows').select('id', { count: 'exact', head: true }).eq('union_id', S.U).is('posted_header', null);
+  const el = $('#cnt-upload'); if (el) { el.hidden = !count; el.textContent = count; }
 }
 function go(t) {
   S.tab = t;
-  document.querySelectorAll('nav button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
+  document.querySelectorAll('.side nav button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
+  if ($('#ptitle')) { $('#ptitle').textContent = TITLE[t]; $('#pmonth').textContent = S.month.replace('-', '년 ') + '월'; }
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup })[t]().catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
@@ -243,31 +277,63 @@ async function vClose() {
 }
 
 /* ===== 2. 통장 업로드 ===== */
+let recFilter = 'all';
 async function vUpload() {
   const banks = await q(sb.from('bank_accounts').select('*').eq('union_id', S.U));
-  const rows = await q(sb.from('draft_rows').select('*').eq('union_id', S.U).is('posted_header', null).order('tx_date'));
-  const cnt = c => rows.filter(r => r.color === c).length;
-  $('#main').innerHTML = `${can.write() ? `<div class="bar">
-    <select id="bk">${banks.length ? banks.map(b => `<option value="${esc(b.account_no)}">${esc(b.account_no)} · ${esc(b.purpose)}</option>`).join('') : '<option value="">통장 먼저 등록(설정 탭)</option>'}</select>
+  const rows = await q(sb.from('draft_rows').select('*').eq('union_id', S.U).is('posted_header', null).order('tx_date').order('id'));
+  const sug = rows.filter(r => r.color === 'green'), need = rows.filter(r => r.color !== 'green');
+  const show = recFilter === 'sug' ? sug : recFilter === 'need' ? need : rows;
+  const W = can.write();
+  $('#main').innerHTML = `${W ? `<div class="panel"><div class="bar" style="margin:0">
+    <select id="bk">${banks.length ? banks.map(b => `<option value="${esc(b.account_no)}">${esc(b.account_no)} · ${esc(b.purpose)}</option>`).join('') : '<option value="">통장 먼저 등록(설정)</option>'}</select>
     <select id="src"><option value="bank">은행 거래내역</option><option value="card">카드</option><option value="hometax">홈택스</option></select>
-    <input type="file" id="fl" accept=".xlsx,.xls,.csv"><button class="btn pri" id="up">올리기</button></div>
-    <p class="foot" style="margin-top:-4px">은행에서 받은 거래내역 엑셀을 그대로 올린다. 같은 파일을 두 번 올려도 중복으로 들어가지 않는다. 추가분담금 입금은 '추가분담금' 탭에서 먼저 확정하면 자동으로 선수금(259)으로 분류된다.</p>` : ''}
-  <div class="bar"><span class="chip c-ok">초록 ${cnt('green')}</span><span class="chip c-warn">노랑 ${cnt('yellow')}</span><span class="chip c-bad">빨강 ${cnt('red')}</span><span class="sp"></span>
-   ${can.write() ? `<button class="btn pri" id="post" ${cnt('green') ? '' : 'disabled'}>초록 줄 전표로 확정</button>` : ''}</div>
-  ${table([{ h: '날짜', k: 'tx_date' }, { h: '내용', f: r => esc(r.description) + (r.flag ? `<span class="why">${esc(r.flag)}</span>` : '') },
-    { h: '입금', k: 'amount_in', n: 1 }, { h: '출금', k: 'amount_out', n: 1 },
-    { h: '계정', f: r => can.write() ? `<select data-id="${r.id}" class="acc">${acctOpts(r.account_code)}</select>` : esc(r.account_code + ' ' + acctName(r.account_code)) },
-    { h: '거래처', f: r => can.write() ? `<select data-id="${r.id}" class="ptn">${partnerOpts(r.partner_id)}</select>` : '' },
-    { h: '상태', f: r => `<span class="chip ${{ green: 'c-ok', yellow: 'c-warn', red: 'c-bad' }[r.color]}">${{ green: '확정 가능', yellow: '확인', red: '문제' }[r.color]}</span>` }], rows, { empty: '전표로 만들 업로드 줄이 없습니다.' })}`;
+    <input type="file" id="fl" accept=".xlsx,.xls,.csv"><button class="btn pri" id="up">거래내역 올리기</button>
+    <span class="mute">은행에서 받은 엑셀을 그대로 올린다. 같은 파일을 두 번 올려도 중복되지 않는다.</span></div></div>` : ''}
+  <div class="bar">
+    <div class="sub-nav" style="margin:0">
+      <button class="btn sm" data-f="all" aria-pressed="${recFilter === 'all'}">전체 ${rows.length}</button>
+      <button class="btn sm" data-f="sug" aria-pressed="${recFilter === 'sug'}">제안 있음 ${sug.length}</button>
+      <button class="btn sm" data-f="need" aria-pressed="${recFilter === 'need'}">계정 필요 ${need.length}</button></div>
+    <span class="sp"></span>
+    <span class="mute"><span class="kbd">↑</span><span class="kbd">↓</span> 이동 · <span class="kbd">Enter</span> 확인</span>
+    ${W ? `<button class="btn pri" id="okAll" ${sug.length ? '' : 'disabled'}>제안 ${sug.length}건 모두 확인</button>` : ''}</div>
+  ${show.length ? `<div class="rec"><div class="head"><span>통장 거래</span><span></span><span>이렇게 처리</span><span></span></div>
+   ${show.map(r => `<div class="row ${r.color === 'green' ? '' : 'need'}" tabindex="0" data-id="${r.id}">
+     <div class="l"><div class="d">${r.tx_date}</div><div class="t">${esc(r.description)}</div>
+       <div class="amt ${r.amount_in > 0 ? 'in' : 'out'}">${r.amount_in > 0 ? '입금 ' + fmt(r.amount_in) : '출금 ' + fmt(r.amount_out)}</div></div>
+     <div class="sep"></div>
+     <div class="r">${W ? `<select class="acc" data-id="${r.id}" aria-label="계정">${acctOpts(r.account_code)}</select><select class="ptn" data-id="${r.id}" aria-label="거래처">${partnerOpts(r.partner_id)}</select>`
+        : `<span>${esc(r.account_code || '')} ${esc(acctName(r.account_code))}</span><span></span>`}
+       <span class="why">${r.color === 'green' ? '<span class="chip c-blue">제안</span> ' : '<span class="chip c-warn">계정 필요</span> '}${esc(r.flag || '')}</span></div>
+     <div>${W ? `<button class="btn ok ok1" data-id="${r.id}" ${r.color === 'green' ? '' : 'disabled'}>확인</button>` : ''}</div></div>`).join('')}</div>`
+    : `<div class="panel mute">${rows.length ? '이 조건에 맞는 줄이 없다.' : '확인할 통장 거래가 없다. 은행 거래내역을 올리면 여기에 한 줄씩 나온다.'}</div>`}
+  <p class="foot">파랑 테두리는 프로그램이 계정을 제안한 줄이고, 노랑은 사람이 계정을 골라야 하는 줄이다. [확인]을 누르면 그 줄이 전표가 되고 조합장 결재를 기다린다. 한 번 고른 거래처는 다음 달부터 같은 계정으로 제안된다. 통장에 없는 거래(미지급, 4대보험 나누기, 카드 사용분)는 전표 화면의 대체전표로 넣는다.</p>`;
+  document.querySelectorAll('.sub-nav button[data-f]').forEach(b => b.onclick = () => { recFilter = b.dataset.f; vUpload(); });
+  const rowEls = [...document.querySelectorAll('.rec .row')];
+  const confirmRows = async ids => { const n = await call('post_rows', { p_ids: ids }); ids.forEach(id => { const el = document.querySelector(`.row[data-id="${id}"]`); if (el) el.classList.add('done'); }); badge(); return n; };
+  document.querySelectorAll('.ok1').forEach(b => b.onclick = async () => {
+    const i = rowEls.findIndex(x => x.dataset.id === b.dataset.id);
+    await confirmRows([b.dataset.id]); const nx = rowEls.slice(i + 1).find(x => !x.classList.contains('done')); if (nx) nx.focus();
+  });
+  rowEls.forEach((el, i) => el.onkeydown = e => {
+    if (e.target !== el) return;
+    if (e.key === 'ArrowDown') { e.preventDefault(); rowEls[Math.min(i + 1, rowEls.length - 1)].focus(); }
+    if (e.key === 'ArrowUp') { e.preventDefault(); rowEls[Math.max(i - 1, 0)].focus(); }
+    if (e.key === 'Enter') { e.preventDefault(); const b = $('.ok1', el); if (b && !b.disabled) b.click(); else $('select.acc', el)?.focus(); }
+  });
+  if (rowEls[0]) rowEls[0].focus({ preventScroll: true });
   document.querySelectorAll('select.acc').forEach(s => s.onchange = async () => {
     const a = S.accounts.find(x => x.code === s.value);
-    await q(sb.from('draft_rows').update({ account_code: s.value || null, budget_code: a?.budget_code || null, tax_tags: a?.tax_tags || {}, color: s.value ? 'green' : 'yellow', flag: s.value ? null : '계정을 정해 주세요' }).eq('id', s.dataset.id));
-    go('upload');
+    await q(sb.from('draft_rows').update({ account_code: s.value || null, budget_code: a?.budget_code || null, tax_tags: a?.tax_tags || {}, color: s.value ? 'green' : 'yellow', flag: s.value ? '직접 고름' : '계정을 정해 주세요' }).eq('id', s.dataset.id));
+    const row = s.closest('.row'); row.classList.toggle('need', !s.value); const b = $('.ok1', row); b.disabled = !s.value;
+    $('.why', row).innerHTML = s.value ? '<span class="chip c-blue">제안</span> 직접 고름' : '<span class="chip c-warn">계정 필요</span>';
+    if (s.value) b.focus();
   });
   document.querySelectorAll('select.ptn').forEach(s => s.onchange = () => q(sb.from('draft_rows').update({ partner_id: s.value || null }).eq('id', s.dataset.id)));
+  if ($('#okAll')) $('#okAll').onclick = async () => { const n = await confirmRows(sug.map(r => r.id)); toast(`${n}건을 전표로 만들었다. 조합장 결재를 받으세요.`); setTimeout(() => go('upload'), 600); };
   if ($('#up')) $('#up').onclick = async () => {
     const f = $('#fl').files[0]; if (!f) return toast('파일을 고르세요', true);
-    if (!$('#bk').value) return toast('설정 탭에서 통장을 먼저 등록하세요', true);
+    if (!$('#bk').value) return toast('설정에서 통장을 먼저 등록하세요', true);
     const { head, rows: data } = await readSheet(f, /거래일|일자|날짜|거래일시/);
     const cD = col(head, /거래일|일자|날짜/), cI = col(head, /입금|맡기신/), cO = col(head, /출금|찾으신/), cB = col(head, /잔액/), cBiz = col(head, /사업자/);
     const cT = head.map((h, i) => /적요|내용|기재|입금자|받는|보낸|메모|거래처/.test(h) ? i : -1).filter(i => i >= 0);
@@ -277,12 +343,7 @@ async function vUpload() {
     const n = await call('import_rows', { p_batch: b.id, p_rows: payload });
     await call('auto_classify', { p_batch: b.id });
     const l = await call('link_levy_rows', { p_batch: b.id });
-    toast(`${payload.length}줄 중 새 줄 ${n}건을 올렸습니다${l ? ` (분담금 연결 ${l}건)` : ''}.`); go('upload');
-  };
-  if ($('#post')) $('#post').onclick = async () => {
-    const ids = [...new Set(rows.filter(r => r.color === 'green').map(r => r.batch_id))]; let n = 0;
-    for (const id of ids) n += await call('post_drafts', { p_batch: id });
-    toast(`전표 ${n}건을 만들었습니다. 조합장 결재를 받으세요.`); go('upload');
+    toast(`${payload.length}줄 중 새 줄 ${n}건을 올렸습니다${l ? ` (분담금 연결 ${l}건)` : ''}.`); recFilter = 'all'; go('upload'); badge();
   };
 }
 
