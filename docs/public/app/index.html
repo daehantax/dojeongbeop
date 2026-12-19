@@ -347,7 +347,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -970,19 +970,21 @@ async function vMulti() {
 async function vSetup() {
   const [banks, mems, buds] = await Promise.all([q(sb.from('bank_accounts').select('*').eq('union_id', S.U)), q(sb.from('memberships').select('*').eq('union_id', S.U)), q(sb.from('budgets').select('*').eq('union_id', S.U).eq('fiscal_year', +S.month.slice(0, 4)).order('budget_code'))]);
   const W = can.write();
-  $('#main').innerHTML = `<div class="grid2">
-  <div><h2>통장</h2>${table([{ h: '계좌번호', k: 'account_no' }, { h: '계정', f: b => `${b.account_code} ${esc(acctName(b.account_code))}` }, { h: '용도', k: 'purpose' }], banks)}
+  $('#main').innerHTML = `<div class="sub-nav" style="position:sticky;top:0;background:var(--bg);z-index:5;padding:6px 0">${[['s-bank', '통장'], ['s-user', '사용자·역할'], ['s-card', '카드'], ['s-calc', '정산 방식'], ['s-ptn', '거래처'], ['s-bud', '예산'], ['s-acct', '계정과목']].map(([k, t]) => `<button class="btn sm" onclick="document.getElementById('${k}').scrollIntoView({behavior:'smooth'})">${t}</button>`).join('')}</div>
+  <p class="foot" style="margin-top:0">조합을 처음 쓸 때 위에서부터 차례로 등록한다. 통장 → 사용자·역할 → 카드 → 거래처 → 예산. 계정과목은 표준이 이미 들어가 있다.</p>
+  <div class="grid2">
+  <div><h2 id="s-bank">통장</h2>${table([{ h: '계좌번호', k: 'account_no' }, { h: '계정', f: b => `${b.account_code} ${esc(acctName(b.account_code))}` }, { h: '용도', k: 'purpose' }], banks)}
    ${W ? `<div class="bar" style="margin-top:8px"><input id="ba" placeholder="계좌번호"><select id="bp"><option>사업비</option><option>운영비</option><option>기타</option></select><select id="bcode"><option value="103">103 보통예금</option><option value="104">104 보통예금(운영비)</option><option value="105">105 정기예금</option></select><button class="btn" id="bad">추가</button></div>` : ''}</div>
-  <div><h2>사용자·역할</h2>${table([{ h: '사용자', f: m => m.user_id === S.user.id ? '나' : esc(m.user_id.slice(0, 8)) + '…' }, { h: '역할', f: m => `<details class="hlp"><summary style="font-size:14px;color:var(--ink)">${ROLE[m.role]}</summary><div>${ROLE_HELP[m.role].join('<br>')}</div></details>` }], mems)}
+  <div><h2 id="s-user">사용자·역할</h2>${table([{ h: '사용자', f: m => m.user_id === S.user.id ? '나' : esc(m.user_id.slice(0, 8)) + '…' }, { h: '역할', f: m => `<details class="hlp"><summary style="font-size:14px;color:var(--ink)">${ROLE[m.role]}</summary><div>${ROLE_HELP[m.role].join('<br>')}</div></details>` }], mems)}
    <details class="hlp" style="margin-top:6px"><summary>역할마다 할 수 있는 일 보기</summary><div>${Object.keys(ROLE).map(roleHelp).join('<br>')}</div></details>
    ${can.admin() ? `<div class="bar" style="margin-top:8px"><input id="me" type="email" placeholder="가입한 이메일"><select id="mr">${Object.entries(ROLE).filter(([k]) => k !== 'tax' || can.tax()).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select><button class="btn" id="mad">역할 주기</button></div><div class="panel" id="mrh" style="padding:10px 12px;font-size:13px;line-height:1.6"></div><p class="foot">상대가 먼저 회원가입해야 한다. 결재는 조합장, 입력은 경리실무자·재무책임자, 마감은 재무책임자가 한다.</p>` : ''}</div></div>
 
-  <h2 style="margin-top:28px">카드</h2>
+  <h2 style="margin-top:28px" id="s-card">카드</h2>
   <div id="cardbox"></div>
-  <h2 style="margin-top:28px">정산 방식</h2>
+  <h2 style="margin-top:28px" id="s-calc">정산 방식</h2>
   <label class="bar" style="gap:8px"><input type="checkbox" id="ssep" ${S.storeSep ? 'checked' : ''} ${can.tax() ? '' : 'disabled'}> 상가 독립정산(상가 조합원과 아파트 조합원이 따로 정산하기로 한 조합)</label>
   <p class="foot">켜면 [예외] 창에 "조합원 상가(독립정산)"가 나온다. 조합원 상가에만 쓴 비용을 따로 모은다. 정관·총회 결의로 정한 조합만 켠다. 재무책임자만 바꾼다.</p>
-  <h2 style="margin-top:28px">거래처 <span class="mute">${S.partners.length}곳</span></h2>
+  <h2 style="margin-top:28px" id="s-ptn">거래처 <span class="mute">${S.partners.length}곳</span></h2>
   <p class="foot">거래처마다 기본 계정을 정해 두면 통장을 올릴 때 그 계정으로 바로 분류된다. 은행·카드사·공공기관은 용도가 여러 가지라 적요를 먼저 본다. 코드를 비우면 더존 관행대로 자동으로 매긴다(일반 00101~, 금융기관 98001~, 카드사 99601~ · 확인 필요).</p>
   ${W ? `<div class="bar"><input type="file" id="pf" accept=".xlsx,.xls,.csv"><button class="btn pri" id="pup">거래처 엑셀 올리기</button><button class="btn" id="ptpl">양식 받기</button></div>
    <div class="bar"><input id="pc" placeholder="코드(비우면 자동)" style="width:140px"><input id="pn" placeholder="거래처명"><input id="pb" placeholder="사업자번호" style="width:140px"><select id="pk">${Object.entries(KIND).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select><select id="pa" style="max-width:240px">${acctOpts()}</select><button class="btn" id="pad">한 곳 추가</button></div>` : ''}
@@ -992,9 +994,9 @@ async function vSetup() {
     { h: '기본 계정', f: p => W ? `<select class="pacc" data-id="${p.id}" style="max-width:260px">${acctOpts(p.default_account)}</select>` : (p.default_account ? `${p.default_account} ${esc(acctName(p.default_account))}` : '') }, { h: '메모', k: 'memo' }], S.partners, { empty: '거래처가 없다. 엑셀로 한꺼번에 올리거나, 통장 업로드 화면에서 거래처를 고르며 쌓아 간다.' })}</details>
 
   <div class="grid2" style="margin-top:28px">
-  <div><h2>${S.month.slice(0, 4)}년 예산</h2>${table([{ h: '예산과목', k: 'budget_code' }, { h: '금액', k: 'amount', n: 1 }, { h: '근거', k: 'basis' }], buds)}
+  <div><h2 id="s-bud">${S.month.slice(0, 4)}년 예산</h2>${table([{ h: '예산과목', k: 'budget_code' }, { h: '금액', k: 'amount', n: 1 }, { h: '근거', k: 'basis' }], buds)}
    ${W ? `<div class="bar" style="margin-top:8px"><select id="bc" style="max-width:320px">${[...new Set(S.accounts.map(a => a.budget_code).filter(Boolean))].sort().map(b => `<option>${esc(b)}</option>`).join('')}</select><input id="bm" placeholder="금액" inputmode="numeric" style="width:140px"><input id="bb" placeholder="총회 의결 근거"><button class="btn" id="bdd">저장</button></div>` : ''}</div>
-  <div><h2>계정과목 <span class="mute">${S.accounts.length}개</span></h2>
+  <div><h2 id="s-acct">계정과목 <span class="mute">${S.accounts.length}개</span></h2>
    <p class="foot">더존식 3자리 코드에 서울시 표준 예산과목(관-항-목)을 붙였다. 사업비는 건설중인자산 하위 계정(169~196)으로 쌓인다.</p>
    <details><summary>펼쳐 보기</summary>${table([{ h: '묶음', k: 'grp' }, { h: '코드', k: 'code' }, { h: '계정', k: 'name' }, { h: '서울 예산과목', k: 'budget_code' }], S.accounts)}</details>
    ${can.tax() ? `<div class="bar" style="margin-top:8px"><select id="ag"><option value="">묶음 선택</option>${[...new Set(S.accounts.map(a => a.grp).filter(Boolean))].map(g => `<option>${esc(g)}</option>`).join('')}</select><input id="acn" placeholder="코드 3자리" style="width:100px" inputmode="numeric"><input id="an" placeholder="계정 이름"><input id="ab" placeholder="예산과목(비우면 묶음 기본)"><button class="btn" id="aad">추가</button></div>
@@ -1004,10 +1006,11 @@ async function vSetup() {
   const re = async () => { await loadMaster(); vSetup(); };
   { const cards = await q(sb.from('cards').select('*').eq('union_id', S.U).order('last4')); const cos = S.partners.filter(p => p.kind === 'card');
     $('#cardbox').innerHTML = table([{ h: '카드 뒤 4자리', k: 'last4' }, { h: '사용자', k: 'holder' }, { h: '종류', f: c => c.kind === 'check' ? '체크카드' : '신용카드' }, { h: '카드사', f: c => esc(S.partners.find(p => p.id === c.partner_id)?.name || '') }, { h: '', f: c => W ? `<button class="btn sm cdel" data-id="${c.id}">삭제</button>` : '' }], cards, { empty: '등록한 카드가 없다.' })
-      + (W ? `<div class="bar" style="margin-top:8px"><input id="c4" placeholder="뒤 4자리" style="width:100px" inputmode="numeric" maxlength="4"><input id="ch" placeholder="사용자(예: 조합장)"><select id="ck"><option value="credit">신용카드</option><option value="check">체크카드</option></select><select id="cco"><option value="">카드사 선택</option>${cos.map(p => `<option value="${p.id}">${esc(p.name)}</option>`).join('')}</select><button class="btn" id="cad">카드 추가</button></div>
-      <p class="foot">카드사는 거래처에 구분 "카드사"로 먼저 등록한다. 신용카드 사용분은 그 카드사 미지급금으로 쌓이고, 결제일 통장 출금으로 갚는다. 체크카드는 사용 즉시 보통예금에서 나간 것으로 잡는다.</p>` : '');
-    if ($('#cad')) $('#cad').onclick = async () => { const l4 = $('#c4').value.replace(/\D/g, ''); if (l4.length !== 4) return toast('카드 뒤 4자리를 넣으세요', true); if ($('#ck').value === 'credit' && !$('#cco').value) return toast('신용카드는 카드사를 고르세요', true);
-      await q(sb.from('cards').insert({ union_id: S.U, last4: l4, holder: $('#ch').value || null, kind: $('#ck').value, partner_id: $('#cco').value || null })); toast('카드를 등록했다.'); re(); };
+      + (W ? `<div class="bar" style="margin-top:8px"><input id="c4" placeholder="뒤 4자리" style="width:100px" inputmode="numeric" maxlength="4"><input id="ch" placeholder="사용자(예: 조합장)"><select id="ck"><option value="credit">신용카드</option><option value="check">체크카드</option></select><input id="cco" list="ccol" placeholder="카드사(예: 신한카드)" style="width:180px"><datalist id="ccol">${cos.map(p => `<option value="${esc(p.name)}">`).join('')}</datalist><button class="btn pri" id="cad">카드 등록</button></div>
+      <p class="foot">카드사 이름을 치면 된다. 처음 보는 카드사는 거래처(구분: 카드사)로 자동 등록된다. 신용카드 사용분은 그 카드사 미지급금으로 쌓이고, 결제일 통장 출금으로 갚는다. 체크카드는 사용 즉시 보통예금에서 나간 것으로 잡는다.</p>` : '');
+    if ($('#cad')) $('#cad').onclick = async () => { const l4 = $('#c4').value.replace(/\D/g, ''); if (l4.length !== 4) return toast('카드 뒤 4자리를 넣으세요', true); const cn = $('#cco').value.trim(); if ($('#ck').value === 'credit' && !cn) return toast('신용카드는 카드사 이름을 넣으세요', true);
+      let pid = null; if (cn) { let p = S.partners.find(x => x.kind === 'card' && x.name === cn); if (!p) { await call('import_partners', { p_union: S.U, p_rows: [{ name: cn, kind: 'card' }] }); await loadMaster(); p = S.partners.find(x => x.kind === 'card' && x.name === cn); } pid = p?.id || null; }
+      await q(sb.from('cards').insert({ union_id: S.U, last4: l4, holder: $('#ch').value || null, kind: $('#ck').value, partner_id: pid })); toast('카드를 등록했다.'); re(); };
     document.querySelectorAll('.cdel').forEach(b => b.onclick = async () => { await q(sb.from('cards').delete().eq('id', b.dataset.id)); re(); }); }
   if ($('#ssep')) $('#ssep').onchange = async e => { await call('set_store_separate', { p_union: S.U, p_on: e.target.checked }); S.storeSep = e.target.checked; toast(S.storeSep ? '상가 독립정산을 켰다.' : '상가 독립정산을 껐다.'); };
   if ($('#bad')) $('#bad').onclick = async () => { await q(sb.from('bank_accounts').insert({ union_id: S.U, account_no: $('#ba').value.trim(), purpose: $('#bp').value, account_code: $('#bcode').value })); re(); };
