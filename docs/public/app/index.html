@@ -73,6 +73,9 @@ tr.sec td{background:#f9fafb;font-weight:700;color:var(--ink2)}
 .pkl>div.on{background:var(--bluebg);color:var(--blue2)}.pkl>div.add{color:var(--blue);font-weight:600}
 .btn.xs{min-height:24px;padding:1px 8px;font-size:12px}.tagt{font-size:12px;color:var(--mute)}
 .seg{display:flex;flex-wrap:wrap;gap:6px}.seg button[aria-pressed=true]{background:var(--bluebg);border-color:var(--blue);color:var(--blue2);font-weight:700}
+.hlp{margin:2px 0 8px;font-size:13px}.hlp summary{cursor:pointer;color:var(--blue);font-size:12px}.hlp>div{background:var(--head);border-radius:6px;padding:10px 12px;margin-top:6px;line-height:1.65;color:var(--ink)}
+.mini{border-collapse:collapse;margin:8px 0;font-size:12px;width:100%}.mini td,.mini th{border:1px solid var(--line);padding:4px 6px;text-align:left;background:#fff}.mini th{background:var(--head)}
+.adv{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:10px}.adv.rv{border-color:var(--amber);background:var(--amberbg)}.advh{display:grid;grid-template-columns:200px 1fr;gap:10px;align-items:center}.advh label{font-weight:600;font-size:14px}
 .qq{margin:14px 0}.qt{font-weight:600;margin-bottom:6px}
 .dlg{position:fixed;inset:0;background:rgba(20,30,50,.35);display:flex;align-items:center;justify-content:center;z-index:50}.dlg>div{background:#fff;border-radius:10px;padding:20px 22px;width:min(560px,94vw);max-height:90vh;overflow:auto;box-shadow:0 10px 40px rgba(0,0,0,.2)}
 .dlg .tg{display:grid;grid-template-columns:150px 1fr;gap:8px 12px;align-items:center;margin:14px 0}.dlg .tg label{font-size:13px;color:var(--mute)}
@@ -268,6 +271,7 @@ async function boot() {
 async function pickUnion(id) {
   const u = S.unions.find(x => x.id === id);
   S.U = u.id; S.role = u.role; S.uname = u.name;
+  S.storeSep = !!(await q(sb.from('unions').select('store_separate').eq('id', S.U)))[0]?.store_separate;
   await loadMaster();
   renderShell();
 }
@@ -364,13 +368,21 @@ async function vClose() {
 /* ===== 2. 통장 업로드 ===== */
 /* ===== 꼬리표 T1~T7 ===== */
 const TAGS = [
-  ['t1', 'T1 귀속', { member: '조합원분', general: '일반분양분', store: '상가', rental: '임대', common: '공통(안분)' }],
-  ['t2', 'T2 원가 성격', { land: '토지', building: '건물', common: '공통', selling: '판매비', period: '기간비용', none: '해당 없음' }],
+  ['t1', 'T1 귀속(지출·수입 대상)', { member: '조합원분(아파트·상가)', member_store: '조합원 상가(독립정산)', general: '일반분양 아파트', store: '일반분양 상가', rental: '임대', common: '모두(공통)' }],
+  ['t2', 'T2 원가 성격', { land: '대지', building: '건물', common: '대지·건물 공통', selling: '분양 판매비', period: '조합 운영비(기간비용)', none: '해당 없음' }],
   ['t3', 'T3 매입세액', { deduct: '공제', nd_land: '불공제(토지)', nd_exempt: '불공제(면세 전용)', common: '공통 안분', review: '검토', na: '대상 아님', out_split: '매출(안분)', out_tax: '매출(과세)' }],
   ['t4', 'T4 진행률 원가', { in: '포함', out: '제외', review: '검토' }],
   ['t5', 'T5 취득세 과표', { building: '건물', land: '토지', out: '제외', review: '검토' }],
   ['t6', 'T6 재건축부담금 개발비', { yes: '인정', no: '불인정', review: '검토' }],
   ['t7', 'T7 원천징수', { none: '없음', wage: '근로소득', biz33: '사업소득 3.3%', other88: '기타소득 8.8%', interest: '이자소득', review: '검토' }]];
+const TAG_HELP = {
+  t1: '누구 몫의 지출·수입인지 정한다. ① 법인세: 조합원분은 수익사업이 아니고, 일반분양 아파트·상가에서 남긴 이익만 과세된다(조특법 제104조의7). 그래서 일반분양분 원가를 따로 계산해야 한다. ② 부가세: 조합원분은 과세 대상이 아니고, 일반분양 85㎡ 이하는 면세, 85㎡ 초과와 상가는 과세다. ③ 취득세: 조합원분 건물은 조합원이, 일반분양분 건물은 조합이 원시취득한다. "모두(공통)"는 결산 때 면적·분양가 비율로 나눈다. "조합원 상가(독립정산)"는 상가를 따로 정산하기로 한 조합만 쓴다.',
+  t2: '사업원가 안에서 어디에 들어간 돈인지 정한다. 대지는 토지 원가, 건물은 공사 원가, 공통은 둘에 걸친 원가(감정평가·설계 등)다. 분양 판매비는 분양광고·분양보증수수료처럼 일반분양에만 드는 비용이다. 조합 운영비는 사무실 임대료·급여·회의비처럼 사업원가(건설중인자산)가 아닌 그해 비용이다. 이 값이 T4·T5의 기본값을 정한다.',
+  t3: '부가세 매입세액을 공제받는지 정한다. 공제: 과세분(상가 등)에만 쓴 것. 불공제(토지): 토지 조성·취득 관련(부가세법 제39조 제1항 제7호). 불공제(면세 전용): 조합원분·85㎡ 이하처럼 면세·비과세에만 쓴 것(같은 항 제5호). 공통 안분: 과세·면세에 함께 쓴 것으로, 과세 공급가액 비율만큼만 공제한다(시행령 제81조). 대상 아님: 계산서·영수증이나 부가세가 없는 거래. 매출 줄은 매출(안분)·매출(과세)로 표시한다.',
+  t4: '일반분양 수익을 공사 진행률로 나눠 인식할 때(법인세법 시행령 제69조), 그 진행률 계산의 원가에 넣는지 정한다. 공사·설계·감리처럼 공사 진행과 같이 늘어나는 원가는 포함, 토지비·철거비·기반시설·조합 운영비는 제외한다. 소송·세무용역처럼 애매하면 검토로 둔다.',
+  t5: '조합이 원시취득하는 일반분양분 건물의 취득세 과세표준에 넣는지 정한다(지방세법 제10조의4·시행령 제18조 등, 범위 확인 필요). 건물: 건축에 직접 든 비용. 토지: 조합이 토지를 취득한 경우의 토지 과표. 제외: 이자·운영비 등. 감정·설계처럼 나눠야 하면 검토로 둔다.',
+  t6: '재건축초과이익 계산 때 빼 주는 개발비용(재건축이익환수법 제11조)으로 인정되는지 정한다. 공사비·설계·감리·부대비용은 대체로 인정, 법인세 등은 불인정이다. 애매하면 검토로 둔다.',
+  t7: '돈을 줄 때 원천징수할 세금 종류다. 근로소득(급여), 사업소득 3.3%(개인 용역), 기타소득 8.8%(감사수당·자문료 등), 이자소득(개인 차입 이자). 원천세 신고와 지급명세서에 연결된다.' };
 function tagCode(t = {}) {
   const a = { land: 'L', building: 'B', common: 'C', selling: 'S', period: 'P' }[t.t2] || 'N';
   const b = { member: 'M', general: 'G', store: 'S', rental: 'R' }[t.t1] || 'C';
@@ -378,11 +390,11 @@ function tagCode(t = {}) {
   return `${a}-${b}-${t.area || 'X'}-${d}`;
 }
 function tagTitle(t = {}) { return TAGS.filter(([k]) => t[k]).map(([k, n, o]) => `${n}: ${o[t[k]] || t[k]}`).join('\n') + (t.manual ? '\n(사람이 고침)' : ''); }
-const WHO = { member: '조합원분', general: '일반분양분', store: '상가', all: '모두' };
-const WHAT = { land: '땅', building: '건물', both: '땅·건물 둘 다', ops: '조합 운영' };
+const WHO = { member: '조합원분(아파트·상가)', member_store: '조합원 상가(독립정산)', general: '일반분양 아파트', store: '일반분양 상가', all: '모두(공통)' };
+const WHAT = { land: '대지', building: '건물', both: '대지·건물 공통', ops: '조합 운영비' };
 const EVID = { tax: '세금계산서', exempt: '계산서(면세)', none: '영수증·없음' };
 function guess(t = {}) {
-  return { who: t.q_who || ({ member: 'member', general: 'general', store: 'store' }[t.t1] || 'all'),
+  return { who: t.q_who || ({ member: 'member', member_store: 'member_store', general: 'general', store: 'store' }[t.t1] || 'all'),
     what: t.q_what || ({ land: 'land', building: 'building', common: 'both', period: 'ops', selling: 'ops' }[t.t2] || null), evid: t.q_evid || null };
 }
 function tagText(t = {}) {
@@ -394,17 +406,20 @@ function tagBtn(t, kind, id, edit) {
   const { txt, rv } = tagText(t || {});
   return `<span class="tagt" ${can.tax() ? `title="${esc(tagTitle(t))}"` : ''}>${esc(txt)}</span>${rv && can.tax() ? ' <span class="chip c-warn">세무사 검토</span>' : ''}${edit ? ` <button class="btn xs" data-tk="${kind}" data-tid="${id}" title="이 거래만 귀속·용도·증빙이 다를 때">예외</button>` : ''}`;
 }
-function tagEditor(kind, id, cur, after, code) {
+const HELP_WHO = `세금마다 과세되는 몫이 달라서다.<br>① <b>법인세</b> — 조합원에게 나눠 주는 분양은 수익사업이 아니다. 일반분양 아파트·상가에서 남긴 이익만 과세된다. 그래서 일반분양분 수입과 원가를 따로 모은다.<br>② <b>부가세</b> — 조합원분은 과세 대상이 아니다. 일반분양 85㎡ 이하는 면세, 85㎡ 초과와 상가는 과세다. 과세분에 쓴 매입세액만 공제된다.<br>③ <b>취득세</b> — 새 건물 중 조합원분은 조합원이, 일반분양분은 조합이 취득세를 낸다.<br>대부분의 지출은 공사비·운영비처럼 "모두(공통)"이다. 결산 때 프로그램이 비율로 나눈다. 한쪽에만 쓴 돈만 바꾼다(예: 상가 인테리어 → 일반분양 상가, 분양광고 → 일반분양 아파트).`;
+const HELP_WHAT = `이 답 하나로 세 가지가 함께 정해진다.<br><table class="mini"><tr><th></th><th>법인세 진행률 원가</th><th>취득세 과표</th><th>부가세 매입세액</th></tr><tr><td>대지</td><td>제외</td><td>토지</td><td>불공제(토지 관련)</td></tr><tr><td>건물</td><td>포함</td><td>건물</td><td>대상에 따라</td></tr><tr><td>대지·건물 공통</td><td>포함</td><td>검토(나눔)</td><td>공통 안분</td></tr><tr><td>조합 운영비</td><td>제외</td><td>제외</td><td>공통 안분</td></tr></table>조합 운영비(사무실 임대료·급여·회의비)는 사업원가가 아니라 그해 비용이다. 부가세는 공통과 같지만 법인세·취득세에서 결과가 달라서 따로 둔다.`;
+function tagEditor(kind, id, cur, after, code, inc) {
   const g = guess(cur || {});
-  const Q = (k, title, opts, v) => `<div class="qq"><div class="qt">${title}</div><div class="seg" data-q="${k}">${Object.entries(opts).map(([o, l]) => `<button type="button" class="btn sm" data-v="${o}" aria-pressed="${v === o}">${l}</button>`).join('')}</div></div>`;
+  const who = Object.fromEntries(Object.entries(WHO).filter(([k]) => k !== 'member_store' || S.storeSep));
+  const Q = (k, title, opts, v, help) => `<div class="qq"><div class="qt">${title}</div>${help ? `<details class="hlp"><summary>왜 나누나요?</summary><div>${help}</div></details>` : ''}<div class="seg" data-q="${k}">${Object.entries(opts).map(([o, l]) => `<button type="button" class="btn sm" data-v="${o}" aria-pressed="${v === o}">${l}</button>`).join('')}</div></div>`;
   const d = document.createElement('div'); d.className = 'dlg';
   d.innerHTML = `<div><h3 style="margin:0 0 4px">이 거래만 다르게</h3><p class="mute" style="margin:0">보통은 고칠 필요가 없다. 계정과 거래처로 이미 정해진다. 다른 것만 눌러 바꾼다. 세금 처리는 프로그램이 정하고, 애매한 것은 세무사가 본다.</p>
-   ${Q('who', '누구 몫의 돈인가요?', WHO, g.who)}${Q('what', '무엇에 쓴 돈인가요?', WHAT, g.what)}${Q('evid', '받은 증빙은?', EVID, g.evid)}
+   ${Q('who', '지출·수입 대상', who, g.who, HELP_WHO)}${inc ? '<p class="mute" style="margin:0">수입 줄이라 대상만 고른다. 부가세(매출 과세·안분)는 대상으로 정해진다.</p>' : Q('what', '어디에 쓴 돈인가요?', WHAT, g.what, HELP_WHAT) + Q('evid', '받은 증빙은?', EVID, g.evid)}
    <div class="panel" style="margin:6px 0 14px;padding:10px 12px"><span class="mute">처리 결과: </span><b id="tgr" style="font-weight:600">${esc(tagText(cur || {}).txt)}</b></div>
-   <div class="bar" style="margin:0">${can.tax() ? '<button class="btn" data-adv>세부 꼬리표(세무사)</button>' : ''}<span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
+   <div class="bar" style="margin:0">${can.tax() ? '<button class="btn" data-adv>검토할 건(세무사)</button>' : ''}<span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
   document.body.append(d);
   const val = k => d.querySelector(`.seg[data-q=${k}] [aria-pressed=true]`)?.dataset.v || null;
-  const preview = async () => { if (!code) return; const t = await call('tags_from_answers', { p_code: code, p_who: val('who'), p_what: val('what'), p_evid: val('evid') });
+  const preview = async () => { if (!code) return; const t = await call('tags_from_answers', { p_code: code, p_who: val('who'), p_what: val('what'), p_evid: val('evid'), p_inc: !!inc });
     const x = tagText(t); $('#tgr', d).textContent = x.txt + (x.rv ? ' · 세무사 검토' : ''); };
   d.querySelectorAll('.seg button').forEach(b => b.onclick = () => { b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b && b.getAttribute('aria-pressed') !== 'true')); preview(); });
   d.querySelector('[data-x]').onclick = () => d.remove();
@@ -417,19 +432,21 @@ function tagEditor(kind, id, cur, after, code) {
 }
 function tagEditorAdv(kind, id, cur, after) {
   const d = document.createElement('div'); d.className = 'dlg';
-  d.innerHTML = `<div><h3 style="margin:0 0 4px">세부 꼬리표(세무사)</h3><p class="mute" style="margin:0">세무 판단을 직접 정한다. 바꾼 기록은 남는다.</p>
-   <div class="tg">${TAGS.map(([k, n, o]) => `<label>${n}</label><select data-k="${k}"><option value="">-</option>${Object.entries(o).map(([v, l]) => `<option value="${v}" ${cur?.[k] === v ? 'selected' : ''}>${l}</option>`).join('')}</select>`).join('')}</div>
-   <div class="bar" style="margin:0"><span class="mute">화면 코드 = 원가성격-귀속-면적-매입세액</span><span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
+  const order = [...TAGS].sort((a, b) => (cur?.[b[0]] === 'review') - (cur?.[a[0]] === 'review'));
+  const nrv = TAGS.filter(([k]) => cur?.[k] === 'review').length;
+  d.innerHTML = `<div style="width:min(680px,94vw)"><h3 style="margin:0 0 4px">검토할 건(세무사)</h3><p class="mute" style="margin:0">${nrv ? `"검토"로 남은 항목 ${nrv}개를 맨 위에 두었다. 결론을 골라 저장한다.` : '검토로 남은 항목이 없다. 필요하면 직접 바꾼다.'} 바꾼 기록은 남는다.</p>
+   ${order.map(([k, n, o]) => `<div class="adv ${cur?.[k] === 'review' ? 'rv' : ''}"><div class="advh"><label for="ad_${k}">${n}</label><select id="ad_${k}" data-k="${k}"><option value="">-</option>${Object.entries(o).map(([v, l]) => `<option value="${v}" ${cur?.[k] === v ? 'selected' : ''}>${l}</option>`).join('')}</select></div><details class="hlp"><summary>무엇을 정하나요?</summary><div>${TAG_HELP[k]}</div></details></div>`).join('')}
+   <div class="bar" style="margin:14px 0 0"><span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
   document.body.append(d);
   d.querySelector('[data-x]').onclick = () => d.remove();
   d.onclick = e => { if (e.target === d) d.remove(); };
   d.querySelector('[data-s]').onclick = async () => {
     const t = {}; d.querySelectorAll('select[data-k]').forEach(s => { if (s.value) t[s.dataset.k] = s.value; });
-    const v = await call('set_tags', { p_kind: kind, p_id: id, p_tags: t }); d.remove(); toast('꼬리표를 고쳤다.'); after && after(v);
+    const v = await call('set_tags', { p_kind: kind, p_id: id, p_tags: t }); d.remove(); toast('저장했다.'); after && after(v);
   };
 }
 function bindTags(root, rows, reload) {
-  root.querySelectorAll('[data-tk]').forEach(b => b.onclick = e => { e.stopPropagation(); const r = rows.find(x => x.id === b.dataset.tid); tagEditor(b.dataset.tk, b.dataset.tid, r?.tax_tags, reload, r?.account_code); });
+  root.querySelectorAll('[data-tk]').forEach(b => b.onclick = e => { e.stopPropagation(); const r = rows.find(x => x.id === b.dataset.tid); tagEditor(b.dataset.tk, b.dataset.tid, r?.tax_tags, reload, r?.account_code, b.dataset.tk === 'draft' ? r?.amount_in > 0 : r?.credit > 0); });
 }
 
 let recFilter = 'all';
@@ -731,6 +748,9 @@ async function vSetup() {
   <div><h2>사용자·역할</h2>${table([{ h: '사용자', f: m => m.user_id === S.user.id ? '나' : esc(m.user_id.slice(0, 8)) + '…' }, { h: '역할', f: m => ROLE[m.role] }], mems)}
    ${can.admin() ? `<div class="bar" style="margin-top:8px"><input id="me" type="email" placeholder="가입한 이메일"><select id="mr">${Object.entries(ROLE).filter(([k]) => k !== 'tax' || can.tax()).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select><button class="btn" id="mad">역할 주기</button></div><p class="foot">상대가 먼저 회원가입해야 한다. 결재는 조합장, 입력은 경리 직원·세무사, 마감은 세무사가 한다.</p>` : ''}</div></div>
 
+  <h2 style="margin-top:28px">정산 방식</h2>
+  <label class="bar" style="gap:8px"><input type="checkbox" id="ssep" ${S.storeSep ? 'checked' : ''} ${can.tax() ? '' : 'disabled'}> 상가 독립정산(상가 조합원과 아파트 조합원이 따로 정산하기로 한 조합)</label>
+  <p class="foot">켜면 [예외] 창에 "조합원 상가(독립정산)"가 나온다. 조합원 상가에만 쓴 비용을 따로 모은다. 정관·총회 결의로 정한 조합만 켠다. 세무사만 바꾼다.</p>
   <h2 style="margin-top:28px">거래처 <span class="mute">${S.partners.length}곳</span></h2>
   <p class="foot">거래처마다 기본 계정을 정해 두면 통장을 올릴 때 그 계정으로 바로 분류된다. 은행·카드사·공공기관은 용도가 여러 가지라 적요를 먼저 본다. 코드를 비우면 더존 관행대로 자동으로 매긴다(일반 00101~, 금융기관 98001~, 카드사 99601~ · 확인 필요).</p>
   ${W ? `<div class="bar"><input type="file" id="pf" accept=".xlsx,.xls,.csv"><button class="btn pri" id="pup">거래처 엑셀 올리기</button><button class="btn" id="ptpl">양식 받기</button></div>
@@ -747,6 +767,7 @@ async function vSetup() {
    ${W ? `<div class="bar" style="margin-top:8px"><input id="ac" placeholder="코드" style="width:80px"><input id="an" placeholder="계정 이름"><select id="ak"><option value="asset">자산</option><option value="liability">부채</option><option value="equity">자본</option><option value="revenue">수익</option><option value="expense">비용</option></select><input id="ab" placeholder="예산과목(선택)"><button class="btn" id="aad">추가</button></div>` : ''}
    ${can.tax() ? `<div class="bar"><button class="btn sm" id="rch">최신 계정표·자동분류 규칙 다시 넣기</button><span class="mute">이미 쓴 계정은 바꾸지 않는다</span></div>` : ''}</div></div>`;
   const re = async () => { await loadMaster(); vSetup(); };
+  if ($('#ssep')) $('#ssep').onchange = async e => { await call('set_store_separate', { p_union: S.U, p_on: e.target.checked }); S.storeSep = e.target.checked; toast(S.storeSep ? '상가 독립정산을 켰다.' : '상가 독립정산을 껐다.'); };
   if ($('#bad')) $('#bad').onclick = async () => { await q(sb.from('bank_accounts').insert({ union_id: S.U, account_no: $('#ba').value.trim(), purpose: $('#bp').value, account_code: $('#bcode').value })); re(); };
   if ($('#mad')) $('#mad').onclick = async () => { await call('add_user_role', { p_union: S.U, p_email: $('#me').value, p_role: $('#mr').value }); toast('역할을 주었습니다.'); re(); };
   if ($('#pad')) $('#pad').onclick = async () => {
