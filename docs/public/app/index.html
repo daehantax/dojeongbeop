@@ -68,6 +68,12 @@ tbody tr:hover td{background:#fafbfc}
 tr.tot td{font-weight:700;border-top:1px solid var(--line);background:var(--head)}
 tr.sec td{background:#f9fafb;font-weight:700;color:var(--ink2)}
 .tag{font:12px/1 ui-monospace,Consolas,monospace;padding:3px 7px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);cursor:pointer}.tag:hover{border-color:var(--blue)}.tag.rv{border-color:var(--amber);color:var(--amber)}
+.pk{width:100%;min-width:0}.pkl{position:absolute;z-index:60;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 8px 24px rgba(20,30,50,.15);max-height:340px;overflow:auto;padding:4px}
+.pkl>div{padding:7px 10px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;font-size:14px}.pkl>div small{color:var(--mute);font-size:12px;white-space:nowrap}
+.pkl>div.on{background:var(--bluebg);color:var(--blue2)}.pkl>div.add{color:var(--blue);font-weight:600}
+.btn.xs{min-height:24px;padding:1px 8px;font-size:12px}.tagt{font-size:12px;color:var(--mute)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button[aria-pressed=true]{background:var(--bluebg);border-color:var(--blue);color:var(--blue2);font-weight:700}
+.qq{margin:14px 0}.qt{font-weight:600;margin-bottom:6px}
 .dlg{position:fixed;inset:0;background:rgba(20,30,50,.35);display:flex;align-items:center;justify-content:center;z-index:50}.dlg>div{background:#fff;border-radius:10px;padding:20px 22px;width:min(560px,94vw);max-height:90vh;overflow:auto;box-shadow:0 10px 40px rgba(0,0,0,.2)}
 .dlg .tg{display:grid;grid-template-columns:150px 1fr;gap:8px 12px;align-items:center;margin:14px 0}.dlg .tg label{font-size:13px;color:var(--mute)}
 .chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:10px;white-space:nowrap;font-weight:600}
@@ -167,8 +173,84 @@ const acctOpts = sel => { const g = {}; S.accounts.forEach(a => (g[a.grp || '기
 const KIND = { business: '사업자', person: '개인', member: '조합원', buyer: '수분양자', public: '공공기관', bank: '금융기관', card: '카드사' };
 const KIND_IN = Object.fromEntries(Object.entries(KIND).map(([k, v]) => [v, k]));
 const WH_IN = { '없음': 'none', '': 'none', '3.3': 'biz3.3', '3.3%': 'biz3.3', '8.8': 'other8.8', '8.8%': 'other8.8', '27.5': 'interest27.5' };
-const loadMaster = async () => { S.accounts = await q(sb.from('accounts').select('*').eq('union_id', S.U).order('sort', { nullsFirst: false }).order('code')); S.partners = await q(sb.from('partners').select('*').eq('union_id', S.U).order('code')); };
+const loadMaster = async () => { S.accounts = await q(sb.from('accounts').select('*').eq('union_id', S.U).order('sort', { nullsFirst: false }).order('code')); S.partners = await q(sb.from('partners').select('*').eq('union_id', S.U).order('code'));
+  S.use = { a: {}, p: {} }; try { (await call('pick_usage', { p_union: S.U })).forEach(x => S.use[x.kind][x.key] = +x.cnt); } catch (e) {} };
 const partnerOpts = sel => `<option value="">거래처 없음</option>` + S.partners.map(p => `<option value="${p.id}" ${p.id === sel ? 'selected' : ''}>${esc(p.code)} ${esc(p.name)}</option>`).join('');
+
+
+/* ===== 쳐서 찾는 칸(계정·거래처) ===== */
+const ALIAS = { '103': '통장 예금', '114': '이주대여 이주비 대여', '134': '가지급', '169': '공사 기성 시공사', '172': '설계', '173': '감리', '174': '철거', '179': '보상', '180': '이주보상 이사비',
+  '181': '이주이자 이주비대출이자', '182': '감정 감평', '183': '정비업체 PM', '185': '세무 회계 기장 결산', '186': '변호사 소송 법무', '191': '등기 채권', '193': '대출이자 PF', '194': 'HUG 보증',
+  '253': '카드대금 미지급', '254': '원천세 4대보험 예수', '257': '가수금 모름', '259': '분담금 조합원', '263': '일반분양 계약금 중도금', '801': '조합장 급여', '802': '직원 급여 월급',
+  '812': '교통 출장', '813': '업무추진 식대', '814': '전화 인터넷', '815': '전기 수도', '819': '임대료 월세 사무실', '821': '4대보험 국민연금 건강보험', '831': '수수료 이체수수료',
+  '834': '이사회 대의원회', '835': '감사', '840': '총회', '901': '예금이자', '904': '연체료' };
+const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+const cho = t => [...t].map(c => { const n = c.charCodeAt(0) - 0xAC00; return n >= 0 && n < 11172 ? CHO[Math.floor(n / 588)] : c; }).join('');
+function pickItems(kind) {
+  return kind === 'a'
+    ? S.accounts.map(a => ({ v: a.code, t: `${a.code} ${a.name}`, sub: a.grp || '', key: `${a.code} ${a.name} ${ALIAS[a.code] || ''}`, n: S.use?.a?.[a.code] || 0 }))
+    : S.partners.map(p => ({ v: p.id, t: `${p.code} ${p.name}`, sub: [KIND[p.kind], p.default_account ? `${p.default_account} ${acctName(p.default_account)}` : ''].filter(Boolean).join(' · '), key: `${p.code} ${p.name} ${p.biz_no || ''}`, n: S.use?.p?.[p.id] || 0 }));
+}
+function pickScore(it, q) {
+  q = q.trim().toLowerCase(); if (!q) return 1;
+  const k = it.key.toLowerCase(); let sc = 0;
+  for (const w of q.split(/\s+/)) {
+    if (k.startsWith(w)) sc += 4; else if (k.includes(' ' + w)) sc += 3; else if (k.includes(w)) sc += 2;
+    else if (/^[ㄱ-ㅎ]+$/.test(w) && cho(k).replace(/\s/g, '').includes(w)) sc += 1; else return 0;
+  }
+  return sc;
+}
+async function addPartner(name) {
+  await call('import_partners', { p_union: S.U, p_rows: [{ name, kind: 'business' }] });
+  await loadMaster(); const p = S.partners.find(x => x.name === name);
+  toast(`'${name}' 거래처를 등록했다. 기본 계정은 설정에서 넣을 수 있다.`); return p?.id;
+}
+const PICK_SEL = { a: 'select.acc,select.la,select.pacc,select#ac,select#pa', p: 'select.ptn,select.lp,select#pt' };
+function enhancePicks(root = document) {
+  for (const [kind, sel] of Object.entries(PICK_SEL)) root.querySelectorAll(sel).forEach(s => { if (!s.dataset.pk) { s.dataset.pk = 1; makePick(s, kind); } });
+}
+function makePick(s, kind) {
+  const inp = document.createElement('input');
+  inp.className = 'pk'; inp.autocomplete = 'off'; inp.spellcheck = false;
+  inp.placeholder = kind === 'a' ? '계정: 코드·이름·초성' : '거래처: 이름·코드·사업자번호';
+  inp.setAttribute('aria-label', s.getAttribute('aria-label') || (kind === 'a' ? '계정' : '거래처'));
+  if (s.style.maxWidth) inp.style.maxWidth = s.style.maxWidth;
+  const cur = () => s.value ? (s.selectedOptions[0]?.textContent || '') : '';
+  const label = () => { inp.value = cur(); };
+  label(); s.style.display = 'none'; s.after(inp); s._sync = label;
+  let list = null, items = [], hi = 0;
+  const close = () => { list?.remove(); list = null; };
+  const choose = async it => {
+    close();
+    if (it.add) { const id = await addPartner(it.add); if (!id) return; s.insertAdjacentHTML('beforeend', `<option value="${id}">${esc(S.partners.find(p => p.id === id).code)} ${esc(it.add)}</option>`); s.value = id; }
+    else s.value = it.v;
+    label(); s.dispatchEvent(new Event('change'));
+  };
+  const render = () => {
+    const q = inp.value === cur() ? '' : inp.value;
+    items = pickItems(kind).map(it => ({ ...it, sc: pickScore(it, q) })).filter(it => it.sc)
+      .sort((a, b) => b.sc - a.sc || b.n - a.n || a.t.localeCompare(b.t)).slice(0, 12);
+    if (kind === 'p' && q.trim() && can.write() && !S.partners.some(p => p.name === q.trim())) items.push({ add: q.trim(), t: `＋ '${q.trim()}' 새 거래처로 추가` });
+    if (s.value && !q) items.push({ v: '', t: kind === 'a' ? '(계정 비우기)' : '(거래처 없음)' });
+    hi = Math.max(0, Math.min(hi, items.length - 1));
+    if (!list) { list = document.createElement('div'); list.className = 'pkl'; document.body.append(list); }
+    const r = inp.getBoundingClientRect();
+    list.style.left = r.left + scrollX + 'px'; list.style.top = r.bottom + scrollY + 3 + 'px'; list.style.minWidth = Math.max(r.width, 300) + 'px';
+    list.innerHTML = items.length ? items.map((it, i) => `<div class="${i === hi ? 'on' : ''} ${it.add ? 'add' : ''}" data-i="${i}"><span>${esc(it.t)}</span>${it.sub ? `<small>${esc(it.sub)}</small>` : ''}</div>`).join('') : '<div class="mute">찾는 것이 없다. 다른 말로 쳐 보세요.</div>';
+    list.querySelectorAll('[data-i]').forEach(d => d.onmousedown = e => { e.preventDefault(); choose(items[+d.dataset.i]); });
+    list.querySelector('.on')?.scrollIntoView({ block: 'nearest' });
+  };
+  inp.onfocus = () => { inp.select(); hi = 0; render(); };
+  inp.oninput = () => { hi = 0; render(); };
+  inp.onblur = () => setTimeout(() => { close(); label(); }, 150);
+  inp.onkeydown = e => {
+    if (e.key === 'ArrowDown') { e.preventDefault(); if (!list) render(); else { hi = Math.min(hi + 1, items.length - 1); render(); } }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); hi = Math.max(hi - 1, 0); render(); }
+    else if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); if (list && items[hi]) choose(items[hi]); }
+    else if (e.key === 'Escape') { close(); label(); }
+  };
+}
+new MutationObserver(() => enhancePicks()).observe(document.body, { childList: true, subtree: true });
 
 /* ===== 시작 ===== */
 sb.auth.onAuthStateChange((_e, session) => { S.user = session?.user || null; boot(); });
@@ -296,13 +378,46 @@ function tagCode(t = {}) {
   return `${a}-${b}-${t.area || 'X'}-${d}`;
 }
 function tagTitle(t = {}) { return TAGS.filter(([k]) => t[k]).map(([k, n, o]) => `${n}: ${o[t[k]] || t[k]}`).join('\n') + (t.manual ? '\n(사람이 고침)' : ''); }
-function tagBtn(t, kind, id, edit) {
-  const rv = Object.values(t || {}).includes('review');
-  return `<button class="tag ${rv ? 'rv' : ''}" ${edit ? `data-tk="${kind}" data-tid="${id}"` : 'disabled'} title="${esc(tagTitle(t))}${edit ? '\n누르면 고친다' : ''}">${tagCode(t)}${rv ? ' 검토' : ''}</button>`;
+const WHO = { member: '조합원분', general: '일반분양분', store: '상가', all: '모두' };
+const WHAT = { land: '땅', building: '건물', both: '땅·건물 둘 다', ops: '조합 운영' };
+const EVID = { tax: '세금계산서', exempt: '계산서(면세)', none: '영수증·없음' };
+function guess(t = {}) {
+  return { who: t.q_who || ({ member: 'member', general: 'general', store: 'store' }[t.t1] || 'all'),
+    what: t.q_what || ({ land: 'land', building: 'building', common: 'both', period: 'ops', selling: 'ops' }[t.t2] || null), evid: t.q_evid || null };
 }
-function tagEditor(kind, id, cur, after) {
+function tagText(t = {}) {
+  const g = guess(t), vat = { deduct: '부가세 공제', nd_land: '부가세 불공제(토지)', nd_exempt: '부가세 불공제(면세분)', common: '부가세 안분', out_split: '매출 안분', out_tax: '매출 과세' }[t.t3];
+  const parts = [WHO[g.who]]; if (g.what) parts.push(WHAT[g.what]); if (g.evid) parts.push(EVID[g.evid]); if (vat) parts.push(vat);
+  return { txt: parts.join(' · '), rv: TAGS.some(([k]) => t[k] === 'review') };
+}
+function tagBtn(t, kind, id, edit) {
+  const { txt, rv } = tagText(t || {});
+  return `<span class="tagt" ${can.tax() ? `title="${esc(tagTitle(t))}"` : ''}>${esc(txt)}</span>${rv && can.tax() ? ' <span class="chip c-warn">세무사 검토</span>' : ''}${edit ? ` <button class="btn xs" data-tk="${kind}" data-tid="${id}" title="이 거래만 귀속·용도·증빙이 다를 때">예외</button>` : ''}`;
+}
+function tagEditor(kind, id, cur, after, code) {
+  const g = guess(cur || {});
+  const Q = (k, title, opts, v) => `<div class="qq"><div class="qt">${title}</div><div class="seg" data-q="${k}">${Object.entries(opts).map(([o, l]) => `<button type="button" class="btn sm" data-v="${o}" aria-pressed="${v === o}">${l}</button>`).join('')}</div></div>`;
   const d = document.createElement('div'); d.className = 'dlg';
-  d.innerHTML = `<div><h3 style="margin:0 0 4px">꼬리표 고치기</h3><p class="mute" style="margin:0">계정을 고르면 기본값이 붙는다. 이 거래만 다르면 여기서 바꾼다. 바꾼 기록은 남는다.</p>
+  d.innerHTML = `<div><h3 style="margin:0 0 4px">이 거래만 다르게</h3><p class="mute" style="margin:0">보통은 고칠 필요가 없다. 계정과 거래처로 이미 정해진다. 다른 것만 눌러 바꾼다. 세금 처리는 프로그램이 정하고, 애매한 것은 세무사가 본다.</p>
+   ${Q('who', '누구 몫의 돈인가요?', WHO, g.who)}${Q('what', '무엇에 쓴 돈인가요?', WHAT, g.what)}${Q('evid', '받은 증빙은?', EVID, g.evid)}
+   <div class="panel" style="margin:6px 0 14px;padding:10px 12px"><span class="mute">처리 결과: </span><b id="tgr" style="font-weight:600">${esc(tagText(cur || {}).txt)}</b></div>
+   <div class="bar" style="margin:0">${can.tax() ? '<button class="btn" data-adv>세부 꼬리표(세무사)</button>' : ''}<span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
+  document.body.append(d);
+  const val = k => d.querySelector(`.seg[data-q=${k}] [aria-pressed=true]`)?.dataset.v || null;
+  const preview = async () => { if (!code) return; const t = await call('tags_from_answers', { p_code: code, p_who: val('who'), p_what: val('what'), p_evid: val('evid') });
+    const x = tagText(t); $('#tgr', d).textContent = x.txt + (x.rv ? ' · 세무사 검토' : ''); };
+  d.querySelectorAll('.seg button').forEach(b => b.onclick = () => { b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b && b.getAttribute('aria-pressed') !== 'true')); preview(); });
+  d.querySelector('[data-x]').onclick = () => d.remove();
+  d.onclick = e => { if (e.target === d) d.remove(); };
+  if (d.querySelector('[data-adv]')) d.querySelector('[data-adv]').onclick = () => { d.remove(); tagEditorAdv(kind, id, cur, after); };
+  d.querySelector('[data-s]').onclick = async () => {
+    const v = await call('answer_tags', { p_kind: kind, p_id: id, p_who: val('who'), p_what: val('what'), p_evid: val('evid') });
+    d.remove(); toast('이 거래만 바꿨다.'); after && after(v);
+  };
+}
+function tagEditorAdv(kind, id, cur, after) {
+  const d = document.createElement('div'); d.className = 'dlg';
+  d.innerHTML = `<div><h3 style="margin:0 0 4px">세부 꼬리표(세무사)</h3><p class="mute" style="margin:0">세무 판단을 직접 정한다. 바꾼 기록은 남는다.</p>
    <div class="tg">${TAGS.map(([k, n, o]) => `<label>${n}</label><select data-k="${k}"><option value="">-</option>${Object.entries(o).map(([v, l]) => `<option value="${v}" ${cur?.[k] === v ? 'selected' : ''}>${l}</option>`).join('')}</select>`).join('')}</div>
    <div class="bar" style="margin:0"><span class="mute">화면 코드 = 원가성격-귀속-면적-매입세액</span><span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
   document.body.append(d);
@@ -314,7 +429,7 @@ function tagEditor(kind, id, cur, after) {
   };
 }
 function bindTags(root, rows, reload) {
-  root.querySelectorAll('[data-tk]').forEach(b => b.onclick = e => { e.stopPropagation(); const r = rows.find(x => x.id === b.dataset.tid); tagEditor(b.dataset.tk, b.dataset.tid, r?.tax_tags, reload); });
+  root.querySelectorAll('[data-tk]').forEach(b => b.onclick = e => { e.stopPropagation(); const r = rows.find(x => x.id === b.dataset.tid); tagEditor(b.dataset.tk, b.dataset.tid, r?.tax_tags, reload, r?.account_code); });
 }
 
 let recFilter = 'all';
@@ -342,12 +457,12 @@ async function vUpload() {
      <div class="l"><div class="d">${r.tx_date}</div><div class="t">${esc(r.description)}</div>
        <div class="amt ${r.amount_in > 0 ? 'in' : 'out'}">${r.amount_in > 0 ? '입금 ' + fmt(r.amount_in) : '출금 ' + fmt(r.amount_out)}</div></div>
      <div class="sep"></div>
-     <div class="r">${W ? `<select class="acc" data-id="${r.id}" aria-label="계정">${acctOpts(r.account_code)}</select><select class="ptn" data-id="${r.id}" aria-label="거래처">${partnerOpts(r.partner_id)}</select>`
+     <div class="r">${W ? `<select class="ptn" data-id="${r.id}" aria-label="거래처">${partnerOpts(r.partner_id)}</select><select class="acc" data-id="${r.id}" aria-label="계정">${acctOpts(r.account_code)}</select>`
         : `<span>${esc(r.account_code || '')} ${esc(acctName(r.account_code))}</span><span></span>`}
        <span class="why">${r.account_code ? tagBtn(r.tax_tags, 'draft', r.id, W) + ' ' : ''}${r.color === 'green' ? '<span class="chip c-blue">제안</span> ' : '<span class="chip c-warn">계정 필요</span> '}${esc(r.flag || '')}</span></div>
      <div>${W ? `<button class="btn ok ok1" data-id="${r.id}" ${r.color === 'green' ? '' : 'disabled'}>확인</button>` : ''}</div></div>`).join('')}</div>`
     : `<div class="panel mute">${rows.length ? '이 조건에 맞는 줄이 없다.' : '확인할 통장 거래가 없다. 은행 거래내역을 올리면 여기에 한 줄씩 나온다.'}</div>`}
-  <p class="foot">파랑 테두리는 프로그램이 계정을 제안한 줄이고, 노랑은 사람이 계정을 골라야 하는 줄이다. [확인]을 누르면 그 줄이 전표가 되고 조합장 결재를 기다린다. 한 번 고른 거래처는 다음 달부터 같은 계정으로 제안된다. 통장에 없는 거래(미지급, 4대보험 나누기, 카드 사용분)는 전표 화면의 대체전표로 넣는다.</p>`;
+  <p class="foot">거래처 칸에 이름·코드·사업자번호를 치면 바로 찾는다. 거래처를 고르면 그 거래처의 계정이 따라온다. 계정 칸은 코드·이름·초성(예: ㅇㅈㅂ)·별칭(예: 이주대여, 감정)으로 찾는다. ↑↓로 고르고 Enter. 귀속·용도·증빙이 평소와 다른 거래만 [예외]를 누른다. 파랑 테두리는 프로그램이 계정을 제안한 줄이고, 노랑은 사람이 계정을 골라야 하는 줄이다. [확인]을 누르면 그 줄이 전표가 되고 조합장 결재를 기다린다. 한 번 고른 거래처는 다음 달부터 같은 계정으로 제안된다. 통장에 없는 거래(미지급, 4대보험 나누기, 카드 사용분)는 전표 화면의 대체전표로 넣는다.</p>`;
   document.querySelectorAll('.sub-nav button[data-f]').forEach(b => b.onclick = () => { recFilter = b.dataset.f; vUpload(); });
   bindTags($('#main'), rows, () => vUpload());
   const rowEls = [...document.querySelectorAll('.rec .row')];
@@ -360,8 +475,9 @@ async function vUpload() {
     if (e.target !== el) return;
     if (e.key === 'ArrowDown') { e.preventDefault(); rowEls[Math.min(i + 1, rowEls.length - 1)].focus(); }
     if (e.key === 'ArrowUp') { e.preventDefault(); rowEls[Math.max(i - 1, 0)].focus(); }
-    if (e.key === 'Enter') { e.preventDefault(); const b = $('.ok1', el); if (b && !b.disabled) b.click(); else $('select.acc', el)?.focus(); }
+    if (e.key === 'Enter') { e.preventDefault(); const b = $('.ok1', el); if (b && !b.disabled) b.click(); else $('.pk', el)?.focus(); }
   });
+  enhancePicks($('#main'));
   if (rowEls[0]) rowEls[0].focus({ preventScroll: true });
   document.querySelectorAll('select.acc').forEach(s => s.onchange = async () => {
     const a = S.accounts.find(x => x.code === s.value);
@@ -372,7 +488,12 @@ async function vUpload() {
     bindTags(row, rows, () => vUpload());
     if (s.value) b.focus();
   });
-  document.querySelectorAll('select.ptn').forEach(s => s.onchange = () => q(sb.from('draft_rows').update({ partner_id: s.value || null }).eq('id', s.dataset.id)));
+  document.querySelectorAll('select.ptn').forEach(s => s.onchange = async () => {
+    await q(sb.from('draft_rows').update({ partner_id: s.value || null }).eq('id', s.dataset.id));
+    const p = S.partners.find(x => x.id === s.value), row = s.closest('.row'), a = $('select.acc', row);
+    if (p?.default_account && a && a.value !== p.default_account) { a.value = p.default_account; a._sync?.(); a.dispatchEvent(new Event('change')); }
+    else if (a && !a.value) a.nextElementSibling?.focus(); else $('.ok1', row)?.focus();
+  });
   if ($('#okAll')) $('#okAll').onclick = async () => { const n = await confirmRows(sug.map(r => r.id)); toast(`${n}건을 전표로 만들었다. 조합장 결재를 받으세요.`); setTimeout(() => go('upload'), 600); };
   if ($('#up')) $('#up').onclick = async () => {
     const f = $('#fl').files[0]; if (!f) return toast('파일을 고르세요', true);
