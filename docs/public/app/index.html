@@ -357,7 +357,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -387,7 +387,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental, sim: vSim })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -1137,6 +1137,66 @@ async function vRental() {
     after: vRental });
   const live = rows.filter(r => !r.end_on || r.end_on >= td);
   $('#rs').innerHTML = `<div class="panel" style="display:flex;gap:26px;flex-wrap:wrap"><div><div class="mute">계약 중</div><b style="font-size:18px">${live.length}건</b></div><div><div class="mute">월 임대료 합계</div><b style="font-size:18px">${fmt(live.reduce((a, r) => a + +r.monthly, 0))}</b></div><div><div class="mute">보증금 합계</div><b style="font-size:18px">${fmt(live.reduce((a, r) => a + +r.deposit, 0))}</b></div><div><div class="mute">과세 월 공급가액</div><b style="font-size:18px">${fmt(live.filter(r => r.taxable).reduce((a, r) => a + +r.monthly, 0))}</b></div></div>`;
+}
+
+/* ===== 사업성 시뮬레이터 (블록 7) ===== */
+const SIM_F = [
+  ['기본', [['members', '조합원 수(명)'], ['prior_asset', '종전자산 평가액 합계(원)']]],
+  ['수입', [['rev_member', '조합원 분양수입(원)', 'p'], ['rev_general', '일반분양 아파트 수입(원)', 'p'], ['rev_store', '상가 분양수입(원)', 'p'], ['rev_other', '임대주택 매각 등 기타 수입(원)']]],
+  ['지출', [['cost_con', '공사비(원)', 'p'], ['cost_other', '기타 사업비(설계·감리·보상·용역·부담금 등, 원)'], ['loan_avg', '차입 평균잔액(원)'], ['loan_rate', '이자율(%)'], ['loan_years', '차입 기간(년)'], ['reserve_pct', '예비비(지출 대비 %)']]]];
+function simCalc(v, gAdj = 0, cAdj = 0) {
+  const n = k => +v[k] || 0;
+  const revG = n('rev_general') * (1 + gAdj / 100), con = n('cost_con') * (1 + cAdj / 100);
+  const rev = n('rev_member') + revG + n('rev_store') + n('rev_other');
+  const fin = n('loan_avg') * n('loan_rate') / 100 * n('loan_years');
+  const base = con + n('cost_other') + fin, reserve = base * n('reserve_pct') / 100, cost = base + reserve;
+  const ratio = n('prior_asset') ? (rev - cost) / n('prior_asset') * 100 : null;
+  const m = n('members') || 1, right = n('prior_asset') * (ratio ?? 0) / 100;
+  return { rev, revG, con, fin, reserve, cost, ratio, right, avgRight: right / m, avgPrice: n('rev_member') / m, avgPay: (n('rev_member') - right) / m };
+}
+async function vSim() {
+  const W = can.write();
+  const scs = await q(sb.from('sim_scenarios').select('*').eq('union_id', S.U).order('updated_at', { ascending: false }));
+  const cur = scs.find(x => x.id === S.simId) || null;
+  const v = S.simV || { ...(cur?.params || {}) };
+  S.simV = v;
+  const r = simCalc(v);
+  const G = [-15, -10, -5, 0, 5, 10], C = [-5, 0, 5, 10, 20];
+  const col = x => x === null ? '' : x >= 100 ? 'c-ok' : x >= 90 ? 'c-warn' : 'c-bad';
+  const pyHelp = k => `<span class="mute" style="font-size:12px">평 <input class="sp1" data-for="${k}" data-a="py" style="width:70px" inputmode="decimal"> × 평당 <input class="sp1" data-for="${k}" data-a="pp" style="width:110px" inputmode="numeric"></span>`;
+  $('#main').innerHTML = footList(['분양가·공사비·사업비를 바꿔 가며 비례율과 조합원 평균 분담금을 미리 봅니다.', '비례율 = (총수입 − 총사업비) ÷ 종전자산 평가액. 권리가액 = 종전자산 × 비례율. 분담금 = 조합원 분양가 − 권리가액입니다.', '[사업비 계획에서 가져오기]를 누르면 최신 차수의 수입·지출·종전자산을 채웁니다. 시나리오는 이름을 붙여 저장합니다.', '추정 도구입니다. 실제 관리처분계획은 감정평가와 확정 분양가로 다시 계산합니다.'])
+    + `<div class="bar"><select id="ssel"><option value="">새 시나리오</option>${scs.map(x => `<option value="${x.id}" ${x.id === S.simId ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select><button class="btn" id="spl">사업비 계획에서 가져오기</button>
+      ${W ? `<input id="snm" placeholder="시나리오 이름" value="${esc(cur?.name || '')}" style="width:180px"><button class="btn pri" id="ssv">저장</button>${cur ? '<button class="btn" id="sdl">삭제</button>' : ''}` : ''}</div>
+    <div style="display:grid;grid-template-columns:minmax(380px,1fr) minmax(320px,1fr);gap:16px;align-items:start">
+    <div class="panel">${SIM_F.map(([g, fs]) => `<h3 style="margin:6px 0">${g}</h3>${fs.map(([k, l, ph]) => `<div style="margin:6px 0"><label class="f" style="display:block">${l}<input class="sv n" data-k="${k}" value="${v[k] ? Number(v[k]).toLocaleString('ko-KR') : ''}" inputmode="decimal" style="width:100%"></label>${ph ? pyHelp(k) : ''}</div>`).join('')}`).join('')}</div>
+    <div><div class="panel"><div class="mute">비례율</div><b class="${col(r.ratio)}" style="font-size:34px">${r.ratio === null ? '-' : r.ratio.toFixed(2) + '%'}</b>
+      <div class="scroll" style="margin-top:10px"><table class="ledger"><tbody>
+      ${[['총수입', r.rev], ['  일반분양 아파트', r.revG], ['공사비', r.con], ['금융비용', r.fin], ['예비비', r.reserve], ['총사업비', r.cost], ['권리가액 합계', r.right], ['조합원 1인 평균 권리가액', r.avgRight], ['조합원 1인 평균 분양가', r.avgPrice], ['조합원 1인 평균 분담금', r.avgPay]].map(([a, b]) => `<tr><td>${a}</td><td class="n"><b class="${a.includes('분담금') && b > 0 ? 'c-bad' : ''}">${fmt(Math.round(b))}</b></td></tr>`).join('')}
+      </tbody></table></div><ul class="foot"><li>분담금이 마이너스면 조합원이 돌려받는(환급) 금액입니다.</li></ul></div>
+    <div class="panel"><b>민감도: 비례율(%)</b><div class="mute" style="font-size:12px">세로 = 일반분양가 변화, 가로 = 공사비 변화</div>
+      <div class="scroll"><table class="ledger"><thead><tr><th>분양가 \\ 공사비</th>${C.map(c => `<th class="n">${c > 0 ? '+' : ''}${c}%</th>`).join('')}</tr></thead><tbody>
+      ${G.map(g => `<tr><td>${g > 0 ? '+' : ''}${g}%</td>${C.map(c => { const x = simCalc(v, g, c).ratio; return `<td class="n"><b class="${col(x)}" style="${g === 0 && c === 0 ? 'text-decoration:underline' : ''}">${x === null ? '-' : x.toFixed(1)}</b></td>`; }).join('')}</tr>`).join('')}
+      </tbody></table></div><ul class="foot"><li>초록 100% 이상, 노랑 90~100%, 빨강 90% 미만입니다.</li></ul></div></div></div>`;
+  const recalc = () => { S.simV = v; vSim(); };
+  document.querySelectorAll('.sv').forEach((i, k, all) => { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (all[k + 1] || all[0]).focus(); } };
+    i.addEventListener('input', () => { const n = toNum(i.value); i.value = n ? n.toLocaleString('ko-KR') : i.value.replace(/[^0-9.]/g, ''); });
+    i.onchange = () => { v[i.dataset.k] = toNum(i.value); recalc(); }; });
+  document.querySelectorAll('.sp1').forEach(i => i.onchange = () => { const k = i.dataset.for, py = toNum(document.querySelector(`.sp1[data-for="${k}"][data-a="py"]`).value), pp = toNum(document.querySelector(`.sp1[data-for="${k}"][data-a="pp"]`).value);
+    if (py && pp) { v[k] = Math.round(py * pp); recalc(); } });
+  $('#ssel').onchange = e => { S.simId = e.target.value || null; S.simV = null; vSim(); };
+  $('#spl').onclick = async () => {
+    const plans = await q(sb.from('budget_plans').select('*').eq('union_id', S.U).order('seq')); const last = plans[plans.length - 1];
+    if (!last) return toast('사업비 계획 차수가 없습니다.');
+    const items = await q(sb.from('budget_plan_items').select('*').eq('plan_id', last.id));
+    const a = c => items.filter(i => c.includes(i.account_code)).reduce((x, i) => x + +i.amount, 0);
+    const spend = items.filter(i => isSpend(S.accounts.find(x => x.code === i.account_code) || {})).reduce((x, i) => x + +i.amount, 0);
+    Object.assign(v, { prior_asset: +last.prior_asset || v.prior_asset, rev_member: a(['403']), rev_general: a(['401']), rev_store: a(['402', '404']), rev_other: a(['405', '406']), cost_con: a(['169', '177']), cost_other: spend - a(['169', '177']) - a(['193', '181']), loan_avg: 0, loan_rate: 0, loan_years: 0 });
+    v.cost_other += a(['193', '181']); toast(`${last.seq}차 사업비 계획에서 가져왔습니다. 금융비용은 기타 사업비에 들어 있습니다.`); recalc(); };
+  if ($('#ssv')) $('#ssv').onclick = async () => { const name = $('#snm').value.trim() || '시나리오 ' + (scs.length + 1);
+    if (cur) await q(sb.from('sim_scenarios').update({ name, params: v, updated_at: new Date().toISOString() }).eq('id', cur.id));
+    else { const [n] = await q(sb.from('sim_scenarios').insert({ union_id: S.U, name, params: v }).select()); S.simId = n?.id; }
+    toast('저장했습니다.'); vSim(); };
+  if ($('#sdl')) $('#sdl').onclick = async () => { await q(sb.from('sim_scenarios').delete().eq('id', cur.id)); S.simId = null; S.simV = null; vSim(); };
 }
 
 /* ===== 동의서 점검 (블록 5) ===== */
