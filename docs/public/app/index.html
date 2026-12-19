@@ -139,13 +139,34 @@ async function pickUnion(id) {
 function renderLogin() {
   $('#app').innerHTML = `<div class="login">
     <h1>조합 통합관리</h1><p class="sub">정비사업조합 회계·분담금 관리 · 시험판 · <a href="../" style="color:inherit">이북 보기</a></p>
-    <input id="em" type="email" placeholder="이메일" autocomplete="username">
-    <input id="pw" type="password" placeholder="비밀번호(8자 이상)" autocomplete="current-password">
+    <label class="f">이메일<input id="em" type="email" placeholder="name@example.com" autocomplete="username"></label>
+    <label class="f">비밀번호 (8자 이상)<input id="pw" type="password" autocomplete="current-password"></label>
     <button class="btn pri" id="bIn">로그인</button>
     <button class="btn" id="bUp">처음이면 회원가입</button>
-    <p class="foot">가입 후 메일로 온 확인 링크를 누르고 로그인하세요. 확인 링크가 빈 화면으로 열려도 확인은 끝난 것입니다.</p></div>`;
-  $('#bIn').onclick = async () => { const { error } = await sb.auth.signInWithPassword({ email: $('#em').value.trim(), password: $('#pw').value }); if (error) toast('로그인 실패: ' + error.message, true); };
-  $('#bUp').onclick = async () => { const { error } = await sb.auth.signUp({ email: $('#em').value.trim(), password: $('#pw').value, options: { emailRedirectTo: location.origin + location.pathname } }); if (error) toast(error.message, true); else toast('확인 메일을 보냈습니다.'); };
+    <p id="msg" role="status" style="min-height:1.5em;margin:4px 0 0;font-size:14px"></p>
+    <p class="foot">가입하면 확인 메일이 갑니다. 메일의 링크를 누른 뒤 이 화면에서 로그인하세요.</p></div>`;
+  const KO = m => /Invalid login credentials/i.test(m) ? '이메일 또는 비밀번호가 틀렸습니다.'
+    : /Email not confirmed/i.test(m) ? '메일 확인이 아직 안 됐습니다. 받은 메일의 링크를 먼저 누르세요.'
+    : /already registered|already been registered/i.test(m) ? '이미 가입된 이메일입니다. 로그인을 누르세요.'
+    : /rate limit|seconds/i.test(m) ? '메일 발송 한도에 걸렸습니다. 잠시 뒤 다시 해 주세요.'
+    : /password/i.test(m) ? '비밀번호를 8자 이상으로 넣어 주세요.'
+    : m;
+  const say = (t, bad) => { const el = $('#msg'); el.textContent = t; el.style.color = bad ? 'var(--acc)' : 'var(--ok)'; };
+  const read = () => {
+    const email = $('#em').value.trim(), pw = $('#pw').value;
+    if (!/^\S+@\S+\.\S+$/.test(email)) { say('이메일을 정확히 넣어 주세요.', true); $('#em').focus(); return null; }
+    if (pw.length < 8) { say('비밀번호를 8자 이상 넣어 주세요.', true); $('#pw').focus(); return null; }
+    return { email, password: pw };
+  };
+  const run = async (btn, fn) => { const v = read(); if (!v) return; btn.disabled = true; say('처리 중…'); try { await fn(v); } finally { btn.disabled = false; } };
+  $('#bIn').onclick = () => run($('#bIn'), async v => { const { error } = await sb.auth.signInWithPassword(v); if (error) say(KO(error.message), true); });
+  $('#bUp').onclick = () => run($('#bUp'), async v => {
+    const { data, error } = await sb.auth.signUp({ ...v, options: { emailRedirectTo: location.origin + location.pathname } });
+    if (error) return say(KO(error.message), true);
+    if (data?.user && !data.session && (data.user.identities || []).length === 0) return say('이미 가입된 이메일입니다. 로그인을 누르세요.', true);
+    say(data.session ? '가입되었습니다.' : `확인 메일을 ${v.email}로 보냈습니다. 메일의 링크를 누른 뒤 로그인하세요.`);
+  });
+  $('#pw').onkeydown = e => { if (e.key === 'Enter') $('#bIn').click(); };
 }
 function renderNoUnion() {
   $('#app').innerHTML = `<header><div><h1>조합 통합관리</h1><p class="sub">${esc(S.user.email)}</p></div><div class="who"><button class="btn" id="out">로그아웃</button></div></header>
