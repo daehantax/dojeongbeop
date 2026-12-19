@@ -1012,6 +1012,7 @@ async function vMulti() {
 
 
 /* ===== 사업비·예산 (블록 3) ===== */
+const isSpend = a => ['사업비', '운영비', '영업외·법인세'].includes(a.grp) && a.code !== '170';
 function judgeRows(plans, total, amt) {
   const first = plans[0], lim = S.ctTiming === 'before' ? 10 : 5;
   const badge = (r, hi, lo, ok, warn, bad) => r === null ? '' : `<span class="${r >= hi ? 'neg' : ''}" style="font-weight:700;${r >= hi ? '' : r >= lo ? 'color:#b7791f' : 'color:#1b7f4b'}">${r.toFixed(2)}%</span><br><span style="font-size:12px;${r >= hi ? 'color:#c0392b' : r >= lo ? 'color:#b7791f' : 'color:#1b7f4b'}">${r >= hi ? bad : r >= lo ? warn : ok}</span>`;
@@ -1044,7 +1045,7 @@ let planView = 'plan';
 const LV = { red: ['빨강', 'c-bad'], yellow: ['노랑', 'c-warn'], grey: ['회색', 'c-mute'] };
 async function vPlan() {
   const W = can.write(), T = can.tax(), Y = +S.month.slice(0, 4);
-  const NAMES = { plan: '사업비 계획', year: `${Y}년 예산`, bva: '예산 대비 실적', inc: '증액 판단', chk: '점검' };
+  const NAMES = { plan: '사업비 계획', fund: '자금수지', year: `${Y}년 예산`, bva: '예산 대비 실적', inc: '증액 판단', legal: '법정 기한', chk: '점검' };
   $('#main').innerHTML = `<div class="sub-nav">${Object.entries(NAMES).map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${planView === k}">${l}</button>`).join('')}</div><div id="pv"></div>`;
   document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { planView = b.dataset.v; vPlan(); });
   const el = $('#pv');
@@ -1055,32 +1056,132 @@ async function vPlan() {
     const plans = await q(sb.from('budget_plans').select('*').eq('union_id', S.U).order('seq'));
     const items = await q(sb.from('budget_plan_items').select('*').eq('union_id', S.U));
     const amt = (pid, code) => +(items.find(i => i.plan_id === pid && i.account_code === code)?.amount || 0);
-    const accs = S.accounts.filter(a => a.grp === '사업비' || a.grp === '운영비' || items.some(i => i.account_code === a.code));
+    const accs = S.accounts.filter(a => isSpend(a) && (a.grp === '사업비' || a.grp === '운영비' || items.some(i => i.account_code === a.code)));
+    const incs = S.accounts.filter(a => a.grp === '수익' && (/^40[1-6]$/.test(a.code) || items.some(i => i.account_code === a.code)));
+    const spendSet = new Set(accs.map(a => a.code)), incSet = new Set(incs.map(a => a.code));
     const last = plans[plans.length - 1], first = plans[0];
-    const total = pid => items.filter(i => i.plan_id === pid).reduce((a, i) => a + +i.amount, 0);
+    const total = pid => items.filter(i => i.plan_id === pid && spendSet.has(i.account_code)).reduce((a, i) => a + +i.amount, 0);
+    const incTotal = pid => items.filter(i => i.plan_id === pid && incSet.has(i.account_code)).reduce((a, i) => a + +i.amount, 0);
+    const ratio = p => +p.prior_asset ? (incTotal(p.id) - total(p.id)) / +p.prior_asset * 100 : null;
+    const accRow = (a, k) => `<tr><td>${esc(a.name)}</td>${plans.map(p => p === last && W ? `<td class="n"><input class="mn pa n" data-k="${k}" data-code="${a.code}" value="${money(amt(p.id, a.code))}" inputmode="numeric" style="width:150px"></td>` : `<td class="n">${amt(p.id, a.code) ? fmt(amt(p.id, a.code)) : ''}</td>`).join('')}${plans.length > 1 ? `<td class="n">${(d => d ? `<span class="${d > 0 && k === 's' ? 'neg' : ''}">${d > 0 ? '+' : ''}${fmt(d)}</span>` : '')(amt(last.id, a.code) - amt(first.id, a.code))}</td>` : ''}</tr>`;
+    const secRow = t => `<tr><td colspan="${plans.length + (plans.length > 1 ? 2 : 1)}" style="background:#f3f6fb;font-weight:700">${t}</td></tr>`;
     el.innerHTML = `<ul class="foot" style="margin-top:0"><li>사업시행계획인가·변경인가·관리처분계획의 정비사업비를 차수별로 넣습니다.</li><li>차수는 지우지 않고 새로 더합니다. 새 차수는 직전 차수 금액을 그대로 가져오고, 바뀐 과목만 고칩니다.</li><li>마지막 차수만 고칠 수 있습니다. 금액 칸에서 Enter를 치면 아래 칸으로 갑니다.</li></ul>
     ${W ? `<div class="panel"><div class="bar" style="margin:0"><select id="pk"><option>사업시행계획인가</option><option>사업시행계획 변경인가</option><option>관리처분계획</option><option>관리처분계획 변경</option></select>
       <label class="f">인가일<input type="date" id="pd"></label><input id="pb" placeholder="근거(인가 번호·고시 번호)" style="width:220px">
-      <input id="ppa" class="mn" placeholder="물가상승분(당초 대비)" style="width:170px" inputmode="numeric"><input id="pca" class="mn" placeholder="손실보상 증가분" style="width:150px" inputmode="numeric">
+      <input id="ppa" class="mn" placeholder="물가상승분(당초 대비)" style="width:170px" inputmode="numeric"><input id="pca" class="mn" placeholder="손실보상 증가분" style="width:150px" inputmode="numeric"><input id="ppr" class="mn" placeholder="종전자산 평가액(비우면 직전)" style="width:200px" inputmode="numeric">
       <button class="btn pri" id="padd">차수 추가</button></div>
       <ul class="foot" style="margin:6px 0 0"><li>물가상승분·손실보상 증가분은 총사업비 10% 판단에서 빼는 금액입니다(당초 차수 대비 누계).</li></ul></div>` : ''}
     ${plans.length ? `<div class="bkbar"><span class="sp"></span><button class="btn" id="pxl">엑셀</button><button class="btn" onclick="window.print()">인쇄·PDF</button></div>
-    <div class="scroll"><table class="ledger"><thead><tr><th>과목</th>${plans.map(p => `<th class="n">${p.seq}차<br><span class="mute" style="font-weight:400">${esc(p.kind)}${p.approved_on ? '<br>' + p.approved_on : ''}</span></th>`).join('')}${plans.length > 1 ? '<th class="n">당초 대비</th>' : ''}</tr></thead><tbody>
-      ${accs.map(a => `<tr><td>${esc(a.name)}</td>${plans.map(p => p === last && W ? `<td class="n"><input class="mn pa n" data-code="${a.code}" value="${money(amt(p.id, a.code))}" inputmode="numeric" style="width:150px"></td>` : `<td class="n">${amt(p.id, a.code) ? fmt(amt(p.id, a.code)) : ''}</td>`).join('')}${plans.length > 1 ? `<td class="n">${(d => d ? `<span class="${d > 0 ? 'neg' : ''}">${d > 0 ? '+' : ''}${fmt(d)}</span>` : '')(amt(last.id, a.code) - amt(first.id, a.code))}</td>` : ''}</tr>`).join('')}
+    <div class="scroll"><table class="ledger"><thead><tr><th>과목</th>${plans.map(p => `<th class="n">${p.seq}차<br><span class="mute" style="font-weight:400">${esc(p.kind)}${p.approved_on ? '<br>' + p.approved_on : ''}</span>${W ? `<br><label style="font-weight:400;font-size:12px;cursor:pointer"><input type="checkbox" class="pver" data-id="${p.id}" ${p.verified ? 'checked' : ''}> 공사비 검증 완료</label>` : (p.verified ? '<br><span style="font-size:12px">공사비 검증 완료</span>' : '')}</th>`).join('')}${plans.length > 1 ? '<th class="n">당초 대비</th>' : ''}</tr></thead><tbody>
+      ${secRow('지출 (정비사업비)')}${accs.map(a => accRow(a, 's')).join('')}
       <tr class="tot"><td>총사업비</td>${plans.map(p => `<td class="n" data-tot="${p.id}">${fmt(total(p.id))}</td>`).join('')}${plans.length > 1 ? `<td class="n">${fmt(total(last.id) - total(first.id))}</td>` : ''}</tr>
+      ${secRow('수입 (분양수입 등)')}${incs.map(a => accRow(a, 'i')).join('')}
+      <tr class="tot"><td>총수입</td>${plans.map(p => `<td class="n" data-inc="${p.id}">${fmt(incTotal(p.id))}</td>`).join('')}${plans.length > 1 ? `<td class="n">${fmt(incTotal(last.id) - incTotal(first.id))}</td>` : ''}</tr>
+      ${secRow('비례율')}
+      <tr><td>종전자산 평가액 (조합원 총액)</td>${plans.map(p => p === last && W ? `<td class="n"><input class="mn n" id="pprior" value="${money(p.prior_asset)}" inputmode="numeric" style="width:150px"></td>` : `<td class="n">${+p.prior_asset ? fmt(+p.prior_asset) : ''}</td>`).join('')}${plans.length > 1 ? '<td></td>' : ''}</tr>
+      <tr><td><b>비례율</b> = (총수입 − 총사업비) ÷ 종전자산</td>${plans.map(p => `<td class="n" data-ratio="${p.id}"><b>${(r => r === null ? '' : r.toFixed(2) + '%')(ratio(p))}</b></td>`).join('')}${plans.length > 1 ? `<td class="n">${ratio(last) !== null && ratio(first) !== null ? (d => `<span class="${d < 0 ? 'neg' : ''}">${d > 0 ? '+' : ''}${d.toFixed(2)}%p</span>`)(ratio(last) - ratio(first)) : ''}</td>` : ''}</tr>
       ${plans.length > 1 ? judgeRows(plans, total, amt) : ''}</tbody></table></div>
-      ${plans.length > 1 ? `<ul class="foot"><li>증가율은 (그 차수 총사업비 − 비교 차수 총사업비 − 물가상승분 − 손실보상 증가분) ÷ 비교 차수 총사업비입니다.</li><li>10% 이상이면 조합원 3분의 2 이상 찬성, 미만이면 과반수 찬성입니다(도정법 제45조 제4항). 8% 이상은 노랑으로 미리 알립니다.</li><li>법은 "정비사업비가 100분의 10 이상 늘어나는 경우"라고만 적고 있어 비교 기준을 당초(최초 인가)로 볼지 직전 인가로 볼지 해석이 갈립니다. 그래서 둘 다 보여 드리고, 판단은 당초 대비를 기준으로 합니다(확인 필요).</li></ul>` : ''}` : '<p class="mute">차수가 없습니다. 위에서 사업시행계획인가 차수부터 넣습니다.</p>'}`;
+      ${plans.length > 1 ? `<ul class="foot"><li>증가율은 (그 차수 총사업비 − 비교 차수 총사업비 − 물가상승분 − 손실보상 증가분) ÷ 비교 차수 총사업비입니다.</li><li>비례율이 100%보다 낮으면 조합원 권리가액이 종전자산 평가액보다 줄어 분담금이 늘어납니다. 수입 차수와 종전자산을 같이 넣어야 계산됩니다.</li><li>10% 이상이면 조합원 3분의 2 이상 찬성, 미만이면 과반수 찬성입니다(도정법 제45조 제4항). 8% 이상은 노랑으로 미리 알립니다.</li><li>법은 "정비사업비가 100분의 10 이상 늘어나는 경우"라고만 적고 있어 비교 기준을 당초(최초 인가)로 볼지 직전 인가로 볼지 해석이 갈립니다. 그래서 둘 다 보여 드리고, 판단은 당초 대비를 기준으로 합니다(확인 필요).</li></ul>` : ''}` : '<p class="mute">차수가 없습니다. 위에서 사업시행계획인가 차수부터 넣습니다.</p>'}`;
     commaInputs(el);
     const ins = [...el.querySelectorAll('input.pa')];
     ins.forEach((i, k) => { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (ins[k + 1] || ins[0]).focus(); (ins[k + 1] || ins[0]).select(); } };
-      i.onchange = async () => { await q(sb.from('budget_plan_items').upsert({ plan_id: last.id, union_id: S.U, account_code: i.dataset.code, amount: toNum(i.value) })); const tt = ins.reduce((a, x) => a + toNum(x.value), 0); const c = el.querySelector(`[data-tot="${last.id}"]`); if (c) c.textContent = fmt(tt); }; });
+      i.onchange = async () => { await q(sb.from('budget_plan_items').upsert({ plan_id: last.id, union_id: S.U, account_code: i.dataset.code, amount: toNum(i.value) })); const sum = k => ins.filter(x => x.dataset.k === k).reduce((a, x) => a + toNum(x.value), 0); const c = el.querySelector(`[data-tot="${last.id}"]`); if (c) c.textContent = fmt(sum('s')); const c2 = el.querySelector(`[data-inc="${last.id}"]`); if (c2) c2.textContent = fmt(sum('i')); }; });
+    if ($('#pprior')) { $('#pprior').onkeydown = e => { if (e.key === 'Enter') e.target.blur(); }; $('#pprior').onchange = async e => { await q(sb.from('budget_plans').update({ prior_asset: toNum(e.target.value) }).eq('id', last.id)); vPlan(); }; }
+    el.querySelectorAll('.pver').forEach(c => c.onchange = async () => { await q(sb.from('budget_plans').update({ verified: c.checked }).eq('id', c.dataset.id)); toast(c.checked ? '공사비 검증 완료 차수로 표시했습니다. 이후 3% 증액을 법정 기한 탭에서 감시합니다.' : '표시를 풀었습니다.'); });
     if ($('#padd')) $('#padd').onclick = async () => {
       const seq = (last?.seq || 0) + 1;
-      const np = await q(sb.from('budget_plans').insert({ union_id: S.U, seq, kind: $('#pk').value, approved_on: $('#pd').value || null, basis: $('#pb').value || null, price_adj: toNum($('#ppa').value), comp_adj: toNum($('#pca').value) }).select().single());
+      const np = await q(sb.from('budget_plans').insert({ union_id: S.U, seq, kind: $('#pk').value, approved_on: $('#pd').value || null, basis: $('#pb').value || null, price_adj: toNum($('#ppa').value), comp_adj: toNum($('#pca').value), prior_asset: toNum($('#ppr').value) || +(last?.prior_asset || 0) }).select().single());
       if (last) { const prev = items.filter(i => i.plan_id === last.id).map(i => ({ plan_id: np.id, union_id: S.U, account_code: i.account_code, amount: i.amount })); if (prev.length) await q(sb.from('budget_plan_items').insert(prev)); }
       toast(`${seq}차를 추가했습니다.${last ? ' 직전 차수 금액을 가져왔습니다.' : ''}`); vPlan(); };
-    if ($('#pxl')) $('#pxl').onclick = () => xlsxDownload(`사업비계획_${S.uname}.xlsx`, { 사업비계획: [...accs.map(a => Object.fromEntries([['과목', a.name], ...plans.map(p => [`${p.seq}차 ${p.kind}`, amt(p.id, a.code)])])), Object.fromEntries([['과목', '총사업비'], ...plans.map(p => [`${p.seq}차 ${p.kind}`, total(p.id)])])] });
+    if ($('#pxl')) $('#pxl').onclick = () => xlsxDownload(`사업비계획_${S.uname}.xlsx`, { 사업비계획: [...accs.map(a => Object.fromEntries([['과목', a.name], ...plans.map(p => [`${p.seq}차 ${p.kind}`, amt(p.id, a.code)])])), Object.fromEntries([['과목', '총사업비'], ...plans.map(p => [`${p.seq}차 ${p.kind}`, total(p.id)])]),
+      ...incs.map(a => Object.fromEntries([['과목', a.name], ...plans.map(p => [`${p.seq}차 ${p.kind}`, amt(p.id, a.code)])])), Object.fromEntries([['과목', '총수입'], ...plans.map(p => [`${p.seq}차 ${p.kind}`, incTotal(p.id)])]),
+      Object.fromEntries([['과목', '종전자산 평가액'], ...plans.map(p => [`${p.seq}차 ${p.kind}`, +p.prior_asset])]), Object.fromEntries([['과목', '비례율(%)'], ...plans.map(p => [`${p.seq}차 ${p.kind}`, ratio(p) === null ? '' : +ratio(p).toFixed(2)])])] });
     el.insertAdjacentHTML('beforeend', PLAN_HELP);
+    return;
+  }
+
+  if (planView === 'fund') {
+    const [, me] = monthRange(S.month);
+    const [fc, yrs, fps, plans] = await Promise.all([call('forecast_total', { p_union: S.U, p_to: me }), call('fund_years', { p_union: S.U }),
+      q(sb.from('fund_plans').select('*').eq('union_id', S.U).order('year').order('created_at')), q(sb.from('budget_plans').select('*').eq('union_id', S.U).order('seq'))]);
+    const acts = Object.fromEntries(await Promise.all(yrs.map(async y => [y.year, await call('fund_actual', { p_union: S.U, p_year: y.year })])));
+    const sum = (arr, f) => arr.reduce((a, x) => a + +f(x), 0);
+    const T = k => sum(fc, x => x[k]);
+    const firstPlan = sum(fc, x => x.plan_first), lastP = plans[plans.length - 1];
+    const excl = lastP ? +lastP.price_adj + +lastP.comp_adj : 0;
+    const exp = T('expected'), rate = firstPlan ? (exp - firstPlan - excl) / firstPlan * 100 : null;
+    const col = rate === null ? 'c-mute' : rate >= 10 ? 'c-bad' : rate >= 8 ? 'c-warn' : 'c-ok';
+    const KIND = { in: '수입', out: '지출', loan: '차입', repay: '상환' };
+    const yearRows = yrs.map(y => {
+      const pl = k => sum(fps.filter(f => f.year === y.year && f.kind === k), f => f.amount), ac = k => sum((acts[y.year] || []).filter(a => a.kind === k), a => a.amount);
+      return { y: y.year, open: +y.open_cash, close: +y.close_cash, p: { in: pl('in'), out: pl('out'), loan: pl('loan'), repay: pl('repay') }, a: { in: ac('in'), out: ac('out'), loan: ac('loan'), repay: ac('repay') } };
+    });
+    let run = yearRows.length ? yearRows[0].open : 0;
+    yearRows.forEach(r => { const hasPlan = r.p.in + r.p.out + r.p.loan + r.p.repay !== 0; r.pclose = hasPlan ? run + r.p.in + r.p.loan - r.p.out - r.p.repay : null; run = r.pclose !== null ? r.pclose : r.close; });
+    const pa = (p, a) => `<td class="n">${p ? fmt(p) : '<span class="mute">-</span>'}</td><td class="n">${a ? fmt(a) : ''}</td>`;
+    el.innerHTML = `<h3 style="margin:4px 0 6px">1. 예상 총사업비 (지금까지 쓴 돈 + 앞으로 쓸 돈)</h3>
+    <ul class="foot" style="margin-top:0"><li>누계 집행은 ${me}까지 장부의 지출 누계입니다. ${S.showDraft ? '결재 대기 전표도 포함했습니다.' : '결재된 전표만 넣었습니다.'}</li><li>잔여 예정은 비워 두면 "최신 계획 − 누계 집행"으로 자동 계산합니다. 계약 변경 등으로 더 들 돈을 알면 직접 고칩니다.</li><li>예상 총사업비가 당초보다 10% 넘게 늘 것 같으면, 인가를 바꾸기 전에 미리 빨간불이 켜집니다.</li></ul>
+    <div class="panel" style="display:flex;gap:28px;flex-wrap:wrap;align-items:center"><div><div class="mute">당초 계획</div><b style="font-size:20px">${fmt(firstPlan)}</b></div><div><div class="mute">누계 집행</div><b style="font-size:20px">${fmt(T('actual'))}</b></div><div><div class="mute">잔여 예정</div><b style="font-size:20px">${fmt(T('remaining'))}</b></div><div><div class="mute">예상 총사업비</div><b style="font-size:20px">${fmt(exp)}</b></div>
+      <div><div class="mute">당초 대비 (물가·손실보상 ${fmt(excl)} 뺀 뒤)</div><b class="${col}" style="font-size:26px">${rate === null ? '-' : rate.toFixed(2) + '%'}</b> <span class="${col}">${rate === null ? '사업비 계획 차수가 필요합니다' : rate >= 10 ? '10% 이상 · 변경 총회 3분의 2 찬성 준비' : rate >= 8 ? '10% 근접 · 지출 관리 필요' : '10% 미만'}</span></div></div>
+    <div class="scroll"><table class="ledger"><thead><tr><th>과목</th><th class="n">당초 계획</th><th class="n">최신 계획</th><th class="n">누계 집행</th><th class="n">집행률</th><th class="n">잔여 예정</th><th class="n">예상</th><th class="n">최신 계획 대비</th></tr></thead><tbody>
+      ${fc.map(x => { const d = +x.expected - +x.plan_last, r = +x.plan_last ? +x.actual / +x.plan_last * 100 : null; return `<tr><td>${esc(x.name)}</td><td class="n">${+x.plan_first ? fmt(+x.plan_first) : ''}</td><td class="n">${+x.plan_last ? fmt(+x.plan_last) : ''}</td><td class="n">${+x.actual ? fmt(+x.actual) : ''}</td><td class="n">${r === null ? '' : r.toFixed(1) + '%'}</td>
+        <td class="n">${W ? `<input class="mn n fr" data-code="${x.code}" value="${x.manual ? money(x.remaining) : ''}" placeholder="${money(x.remaining) || '0'}" inputmode="numeric" style="width:140px">` : fmt(+x.remaining)}</td><td class="n">${fmt(+x.expected)}</td><td class="n">${d ? `<span class="${d > 0 ? 'neg' : ''}">${d > 0 ? '+' : ''}${fmt(d)}</span>` : ''}</td></tr>`; }).join('')}
+      <tr class="tot"><td>합계</td><td class="n">${fmt(firstPlan)}</td><td class="n">${fmt(T('plan_last'))}</td><td class="n">${fmt(T('actual'))}</td><td class="n">${T('plan_last') ? (T('actual') / T('plan_last') * 100).toFixed(1) + '%' : ''}</td><td class="n">${fmt(T('remaining'))}</td><td class="n">${fmt(exp)}</td><td class="n">${fmt(exp - T('plan_last'))}</td></tr></tbody></table></div>
+
+    <h3 style="margin:22px 0 6px">2. 연도별 자금 계획과 실적</h3>
+    <ul class="foot" style="margin-top:0"><li>계획은 아래에서 연도별로 수입·지출·차입·상환을 넣습니다(예: 2027년 수입 "조합원 분담금 1차" 300억).</li><li>실적은 통장(현금·예금) 입출금을 상대 계정으로 나눈 것입니다. 차입금 계정(260~267)은 차입·상환으로 따로 봅니다.</li><li>계획 기말 잔액이 마이너스인 해는 빨강입니다. 그해에 차입이나 분담금 시기를 조정해야 합니다.</li></ul>
+    <div class="scroll"><table class="ledger"><thead><tr><th rowspan="2">연도</th><th class="n" rowspan="2">기초 잔액</th><th class="n" colspan="2">수입</th><th class="n" colspan="2">지출</th><th class="n" colspan="2">차입</th><th class="n" colspan="2">상환</th><th class="n" colspan="2">기말 잔액</th></tr>
+      <tr>${'<th class="n">계획</th><th class="n">실적</th>'.repeat(5)}</tr></thead><tbody>
+      ${yearRows.map(r => `<tr><td>${r.y}</td><td class="n">${fmt(r.open)}</td>${pa(r.p.in, r.a.in)}${pa(r.p.out, r.a.out)}${pa(r.p.loan, r.a.loan)}${pa(r.p.repay, r.a.repay)}<td class="n">${r.pclose === null ? '<span class="mute">-</span>' : `<b class="${r.pclose < 0 ? 'neg' : ''}">${fmt(r.pclose)}</b>`}</td><td class="n">${fmt(r.close)}</td></tr>`).join('') || `<tr><td colspan="12" class="mute">장부나 자금 계획이 있는 해가 없습니다.</td></tr>`}
+      </tbody></table></div>
+    ${W ? `<div class="panel"><div class="bar" style="margin:0"><input id="fy" type="number" value="${Y}" style="width:90px"><select id="fk"><option value="in">수입</option><option value="out">지출</option><option value="loan">차입</option><option value="repay">상환</option></select>
+      <input id="fl" placeholder="항목(예: 조합원 분담금 1차, 공사비 기성)" style="width:280px"><input id="fa" class="mn" placeholder="금액" inputmode="numeric" style="width:160px"><button class="btn pri" id="fadd">계획 추가</button></div></div>` : ''}
+    ${fps.length ? `<div class="scroll"><table class="ledger"><thead><tr><th>연도</th><th>구분</th><th>항목</th><th class="n">금액</th>${W ? '<th></th>' : ''}</tr></thead><tbody>
+      ${fps.map(f => `<tr><td>${f.year}</td><td>${KIND[f.kind]}</td><td>${esc(f.label)}</td><td class="n">${fmt(+f.amount)}</td>${W ? `<td><button class="btn sm fdel" data-id="${f.id}">삭제</button></td>` : ''}</tr>`).join('')}</tbody></table></div>` : ''}
+    <div class="bkbar"><span class="sp"></span><button class="btn" id="fxl">엑셀</button><button class="btn" onclick="window.print()">인쇄·PDF</button></div>`;
+    commaInputs(el);
+    const frs = [...el.querySelectorAll('input.fr')];
+    frs.forEach((i, k) => { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (frs[k + 1] || frs[0]).focus(); } };
+      i.onchange = async () => { if (i.value.trim() === '') await q(sb.from('plan_forecast').delete().eq('union_id', S.U).eq('account_code', i.dataset.code));
+        else await q(sb.from('plan_forecast').upsert({ union_id: S.U, account_code: i.dataset.code, remaining: toNum(i.value), updated_at: new Date().toISOString() })); vPlan(); }; });
+    if ($('#fadd')) $('#fadd').onclick = async () => { if (!$('#fl').value.trim() || !toNum($('#fa').value)) return toast('항목과 금액을 넣습니다.');
+      await q(sb.from('fund_plans').insert({ union_id: S.U, year: +$('#fy').value, kind: $('#fk').value, label: $('#fl').value.trim(), amount: toNum($('#fa').value) })); vPlan(); };
+    el.querySelectorAll('.fdel').forEach(b => b.onclick = async () => { await q(sb.from('fund_plans').delete().eq('id', b.dataset.id)); vPlan(); });
+    $('#fxl').onclick = () => xlsxDownload(`자금수지_${S.uname}.xlsx`, {
+      예상총사업비: fc.map(x => ({ 과목: x.name, 당초계획: +x.plan_first, 최신계획: +x.plan_last, 누계집행: +x.actual, 잔여예정: +x.remaining, 예상: +x.expected })),
+      연도별자금: yearRows.map(r => ({ 연도: r.y, 기초잔액: r.open, 수입계획: r.p.in, 수입실적: r.a.in, 지출계획: r.p.out, 지출실적: r.a.out, 차입계획: r.p.loan, 차입실적: r.a.loan, 상환계획: r.p.repay, 상환실적: r.a.repay, 계획기말: r.pclose ?? '', 실제기말: r.close })),
+      자금계획: fps.map(f => ({ 연도: f.year, 구분: KIND[f.kind], 항목: f.label, 금액: +f.amount })) });
+    return;
+  }
+
+  if (planView === 'legal') {
+    const td = today();
+    const [rows, done, [u]] = await Promise.all([call('legal_deadlines', { p_union: S.U, p_today: td }), q(sb.from('legal_done').select('*').eq('union_id', S.U)), q(sb.from('unions').select('handover_date,est_date,completion_date').eq('id', S.U))]);
+    const isDone = r => r.status === 'done' || done.some(d => d.code === r.code && d.ref === r.ref);
+    const days = d => Math.round((new Date(d) - new Date(td)) / 864e5);
+    const st = r => { if (isDone(r)) return ['c-ok', '처리 완료']; if (r.status === 'na') return ['c-mute', '대상 아님']; if (r.status === 'info') return ['c-mute', '참고'];
+      if (r.status === 'red') return ['c-bad', '조치 필요']; if (!r.due) return ['c-warn', '확인']; const n = days(r.due);
+      return n < 0 ? ['c-bad', `${-n}일 지남`] : n <= 30 ? ['c-warn', `${n}일 남음`] : ['c-ok', `${n}일 남음`]; };
+    const order = r => isDone(r) ? 3 : r.status === 'na' || r.status === 'info' ? 2 : st(r)[0] === 'c-bad' ? 0 : 1;
+    rows.sort((a, b) => order(a) - order(b) || (a.due || '9').localeCompare(b.due || '9'));
+    el.innerHTML = `<ul class="foot" style="margin-top:0"><li>법령·표준정관이 정한 기한을 한곳에 모았습니다. 오늘(${td}) 기준입니다.</li><li>회계감사는 사업 시작부터의 지출 누계(사업비·운영비, 토지 제외)로 판단합니다. 조합은 감사인을 직접 고를 수 없고 시장·군수등에게 요청합니다.</li><li>마친 일은 [완료]를 누릅니다. 빨강은 기한이 지났거나 조치가 필요한 일입니다.</li></ul>
+    <div class="panel"><div class="bar" style="margin:0;gap:12px"><b>기준일</b><label class="f">추진위 → 조합 인계일<input type="date" id="ldh" value="${u?.handover_date || ''}"></label><label class="f">조합설립인가일<input type="date" id="lde" value="${u?.est_date || ''}"></label><label class="f">준공인가 신청일(예정)<input type="date" id="ldc" value="${u?.completion_date || ''}"></label>${W ? '<button class="btn" id="ldsave">저장</button>' : ''}</div>
+      <ul class="foot" style="margin:6px 0 0"><li>사업시행계획인가 고시일은 사업비 계획의 "사업시행계획인가" 차수 인가일을 씁니다.</li></ul></div>
+    <div class="scroll"><table class="ledger"><thead><tr><th>구분</th><th>할 일</th><th class="n">기한</th><th>상태</th><th>내용</th><th>근거</th>${W ? '<th></th>' : ''}</tr></thead><tbody>
+      ${rows.map(r => { const [c, t] = st(r); const can = W && r.status !== 'na' && r.status !== 'info' && r.status !== 'done'; return `<tr><td>${esc(r.cat)}</td><td>${esc(r.item)}</td><td class="n">${r.due || ''}</td><td style="white-space:nowrap"><b class="${c}">${t}</b></td><td style="max-width:420px;white-space:normal">${esc(r.detail || '')}</td><td class="mute" style="white-space:normal">${esc(r.basis || '')}</td>${W ? `<td>${can ? `<button class="btn sm lmk" data-c="${r.code}" data-r="${esc(r.ref)}" data-d="${isDone(r) ? 0 : 1}">${isDone(r) ? '완료 취소' : '완료'}</button>` : ''}</td>` : ''}</tr>`; }).join('')}
+    </tbody></table></div>
+    <div class="panel"><b>월별 정보공개 파일</b><div class="bar" style="margin:6px 0 0"><input type="month" id="lmm" value="${(d => d.toISOString().slice(0, 7))(new Date(new Date(td).getFullYear(), new Date(td).getMonth() - 1, 15))}"><button class="btn pri" id="lmx">공개용 엑셀 만들기</button></div>
+      <ul class="foot" style="margin:6px 0 0"><li>그달의 통장별 자금입출금 세부내역, 금전출납부, 업무추진비 사용내역을 시트로 나눠 만듭니다.</li><li>매월 15일 전에 전월분을 정보몽땅에 올립니다. ${S.showDraft ? '' : '결재된 전표만 들어갑니다.'}</li></ul></div>`;
+    if ($('#ldsave')) $('#ldsave').onclick = async () => { await call('set_union_dates', { p_union: S.U, p_handover: $('#ldh').value || null, p_est: $('#lde').value || null, p_completion: $('#ldc').value || null }); toast('기준일을 저장했습니다.'); vPlan(); };
+    el.querySelectorAll('.lmk').forEach(b => b.onclick = async () => { await call('mark_legal', { p_union: S.U, p_code: b.dataset.c, p_ref: b.dataset.r, p_done: b.dataset.d === '1' }); vPlan(); });
+    $('#lmx').onclick = async () => { const m = $('#lmm').value; if (!m) return; const [f, t] = monthRange(m);
+      const cash = S.accounts.filter(a => a.code >= '101' && a.code <= '105');
+      const led = await Promise.all(cash.map(async a => [a, (await call('account_ledger', { p_union: S.U, p_code: a.code, p_from: f, p_to: t })).filter(x => x.jdate)]));
+      const ent = (await call('account_ledger', { p_union: S.U, p_code: '813', p_from: f, p_to: t })).filter(x => x.jdate);
+      const all = led.flatMap(([a, r]) => r.map(x => ({ 날짜: x.jdate, 계좌: a.name, 적요: x.memo || '', 거래처: x.partner || '', 입금: +x.debit || 0, 출금: +x.credit || 0 }))).sort((a, b) => a.날짜.localeCompare(b.날짜));
+      xlsxDownload(`월별공개_${S.uname}_${m}.xlsx`, { 자금입출금세부내역: led.flatMap(([a, r]) => r.map(x => ({ 계좌: a.name, 날짜: x.jdate, 적요: x.memo || '', 거래처: x.partner || '', 입금: +x.debit || 0, 출금: +x.credit || 0, 잔액: +x.balance }))),
+        금전출납부: all, 업무추진비: ent.map(x => ({ 날짜: x.jdate, 적요: x.memo || '', 거래처: x.partner || '', 금액: (+x.debit || 0) - (+x.credit || 0) })) });
+      toast(`${m} 공개용 엑셀을 만들었습니다.`); };
     return;
   }
 
