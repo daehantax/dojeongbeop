@@ -598,7 +598,7 @@ async function vJournal() {
       const d = h.journal_lines.reduce((a, l) => a + Number(l.debit), 0), c = h.journal_lines.reduce((a, l) => a + Number(l.credit), 0);
       return `<div class="jh src-${h.source}" data-h="${h.id}"><div class="top"><b style="font-weight:500">${h.jdate}</b><span>${esc(h.memo)}</span>
       <span class="chip ${h.status === 'approved' ? 'c-ok' : h.status === 'draft' ? 'c-warn' : 'c-mute'}">${{ approved: '결재', draft: '결재 대기', cancelled: '취소' }[h.status]}</span>
-      ${d !== c ? '<span class="chip c-bad">차대 불일치</span>' : ''}<span class="srcchip ${h.source}">${{ upload: '통장', manual: '대체', reverse: '취소전표', card: '카드', invoice: '세금계산서', vatsplit: '부가세 나누기', vatalloc: '불공제 대체', opening: '기초 인수' }[h.source] || h.source}</span><span class="sp" style="flex:1"></span>
+      ${d !== c ? '<span class="chip c-bad">차대 불일치</span>' : ''}<span class="srcchip ${h.source}">${{ upload: '통장', manual: '대체', reverse: '취소전표', card: '카드', invoice: '세금계산서', vatsplit: '부가세 나누기', vatalloc: '불공제 대체', opening: '기초 인수', opening_manual: '기초 금액(직접)' }[h.source] || h.source}</span><span class="sp" style="flex:1"></span>
       ${can.approve() && h.status === 'draft' ? `<button class="btn sm ap" data-id="${h.id}">결재</button>` : ''}
       ${can.write() && h.status === 'draft' ? `<button class="btn sm del" data-id="${h.id}">삭제</button>` : ''}
       ${can.write() && h.status === 'approved' && h.source !== 'reverse' ? `<button class="btn sm rv" data-id="${h.id}">취소 전표</button>` : ''}
@@ -1216,14 +1216,14 @@ async function vStage() {
   const next = { prep: ['committee', 'union'], committee: ['union'], union: ['liquidation'], liquidation: [] }[last?.kind] || ['prep', 'committee', 'union'];
   const sel = S.stageSel && stages.find(x => x.id === S.stageSel) ? S.stageSel : stages.filter(x => x.opening_header && hs[x.opening_header]?.status === 'draft').pop()?.id;
   $('#main').innerHTML = footList(['사업은 준비위원회 → 추진위원회 → 조합 → 청산 순서로 갑니다. 단계가 바뀌면 장부를 끊고, 앞 단계의 끝 잔액을 새 단계의 기초 금액으로 넘겨옵니다.',
-    '[기초 금액 넘겨오기]를 누르면 새 단계 시작일에 "기초 인수" 전표(결재 대기)가 생깁니다. 승계하지 않는 금액은 아래에서 고친 뒤, 전표 화면에서 결재합니다. 결재 전에는 몇 번이든 다시 만들 수 있습니다.',
+    '단계가 바뀌는 날에는 "기초 금액 전표" 한 장으로 넘어갑니다. [넘겨오기]는 앞 단계 장부의 끝 잔액(거래처별)을 가져오고, [직접 넣기]는 앞 장부 없이 잔액만 넣습니다(프로그램을 중간에 도입한 조합, 준비위 장부가 없는 경우).', '가져온 뒤 승계하지 않는 줄은 아래에서 줄이거나 지웁니다. 전표 화면에서 결재하기 전에는 몇 번이든 고치거나 다시 만들 수 있습니다.', '앞 단계에서 비용으로 쓴 돈(운영비·총회비 등)의 누계는 결손금이 아니라 사업원가(앞 단계 승계 사업비)로 가져옵니다. 조합에서 청산으로 넘어갈 때는 같은 법인이라 이월잉여금(결손금)으로 그대로 이월합니다.', '단계는 필요한 것만 넣습니다. 조합 단계부터 시작해도 되고, 준비위는 건너뛰어도 됩니다.',
     '시산표·재무상태표·원장·자금수지표는 그 단계 시작일부터만 셉니다. 사업비 누계·회계감사 기준·진행률 같은 사업 전체 숫자는 모든 단계를 이어서 셉니다.',
     '기수는 단계 안에서 1월 1일~12월 31일입니다. 첫 기는 단계 시작일(조합은 설립등기일)부터, 마지막 기는 단계가 끝나는 날(해산등기일)까지입니다.',
     '준비위원회는 법정 단체가 아니어서, 추진위원회가 주민총회 추인 등으로 승계하는 금액만 넘겨옵니다. 추진위원회의 권리·의무는 조합이 포괄승계합니다(도정법 제34조). 해산등기 다음 날부터가 청산 단계입니다.'])
-    + `<h3 style="margin:8px 0 6px">단계</h3>` + (stages.length ? `<div class="scroll"><table class="ledger"><thead><tr><th>순서</th><th>단계</th><th>시작일</th><th>끝</th><th>근거</th><th>기초 인수 전표</th><th>상태</th><th></th></tr></thead><tbody>
-    ${stages.map(x => { const h = hs[x.opening_header]; return `<tr><td>${x.seq}</td><td><b>${SKIND[x.kind]}</b></td><td>${x.start_on}</td><td>${x.end_on || '<span class="mute">진행 중</span>'}</td><td>${esc(x.basis || '')}</td>
-      <td>${x.seq === 1 ? '<span class="mute">첫 단계</span>' : h ? (h.status === 'approved' ? '<b class="c-ok">결재됨</b>' : `<b class="c-warn">결재 대기</b> <button class="btn sm sopen" data-id="${x.id}">고치기</button>`) : '<b class="c-bad">아직 없음</b>'}
-        ${x.seq > 1 && W && (!h || h.status !== 'approved') ? `<button class="btn sm scarry" data-id="${x.id}">${h ? '다시 넘겨오기' : '기초 금액 넘겨오기'}</button>` : ''}</td>
+    + `<h3 style="margin:8px 0 6px">단계</h3>` + (stages.length ? `<div class="scroll"><table class="ledger"><thead><tr><th>순서</th><th>단계</th><th>시작일</th><th>끝</th><th>근거 · 사업자(고유)번호 · 대표자</th><th>기초 금액 전표</th><th>상태</th><th></th></tr></thead><tbody>
+    ${stages.map(x => { const h = hs[x.opening_header]; return `<tr><td>${x.seq}</td><td><b>${SKIND[x.kind]}</b></td><td>${x.start_on}</td><td>${x.end_on || '<span class="mute">진행 중</span>'}</td><td style="white-space:normal">${esc([x.basis, x.biz_no, x.rep_name].filter(Boolean).join(' · '))}${W ? ` <button class="btn sm sinfo" data-id="${x.id}">고치기</button>` : ''}</td>
+      <td>${h ? (h.status === 'approved' ? '<b class="c-ok">결재됨</b>' : `<b class="c-warn">결재 대기</b> <button class="btn sm sopen" data-id="${x.id}">고치기</button>`) : x.seq === 1 ? '<span class="mute">없음(새로 시작)</span>' : '<b class="c-bad">아직 없음</b>'}
+        ${W && (!h || h.status !== 'approved') ? `${x.seq > 1 ? `<button class="btn sm scarry" data-id="${x.id}">${h ? '다시 넘겨오기' : '넘겨오기'}</button>` : ''} <button class="btn sm sman" data-id="${x.id}">직접 넣기</button>` : ''}</td>
       <td>${x.closed ? '<b class="c-mute">닫힘</b>' : x.end_on ? '<span class="c-warn">끝났지만 열려 있음</span>' : '<span class="c-ok">진행 중</span>'}</td>
       <td>${T && x.end_on ? `<button class="btn sm scl" data-id="${x.id}" data-c="${x.closed ? 0 : 1}">${x.closed ? '다시 열기' : '닫기'}</button>` : ''}${T && x === last ? ` <button class="btn sm srm" data-id="${x.id}">지우기</button>` : ''}</td></tr>`; }).join('')}</tbody></table></div>`
       : '<p class="mute">아직 단계가 없습니다. 단계를 넣지 않으면 지금처럼 하나의 장부(1월 1일~12월 31일)로 씁니다. 장부를 처음 쓰기 시작한 단계부터 넣습니다.</p>')
@@ -1233,18 +1233,27 @@ async function vStage() {
     + `<h3 style="margin:18px 0 6px">기수</h3>` + table([{ h: '기수', k: 'label' }, { h: '시작', k: 'p_from' }, { h: '끝', f: x => x.p_to === 'infinity' ? '' : x.p_to }, { h: '', f: x => `<button class="btn sm pgo" data-m="${(x.p_to === 'infinity' || x.p_to > today() ? today() : x.p_to).slice(0, 7)}">이 기수 결산서</button>` }], periods, { empty: '단계를 넣으면 기수가 나옵니다.' });
   if ($('#sadd')) $('#sadd').onclick = async () => { if (!$('#sd').value) return toast('시작일을 넣습니다.'); await call('stage_add', { p_union: S.U, p_kind: $('#sk').value, p_start: $('#sd').value, p_basis: $('#sb').value || null }); toast('단계를 추가했습니다.'); vStage(); };
   $('#main').querySelectorAll('.scarry').forEach(b => b.onclick = async () => { await call('stage_carry', { p_stage: b.dataset.id }); S.stageSel = b.dataset.id; toast('기초 인수 전표를 만들었습니다. 아래에서 확인하고 고칩니다.'); vStage(); });
+  $('#main').querySelectorAll('.sman').forEach(b => b.onclick = async () => { const x = stages.find(y => y.id === b.dataset.id); if (x.opening_header && !confirm('지금 있는 결재 대기 기초 금액 전표를 지우고 빈 전표로 새로 시작합니다.')) return; await call('stage_open_manual', { p_stage: b.dataset.id }); S.stageSel = b.dataset.id; toast('빈 기초 금액 전표를 만들었습니다. 아래에서 줄을 넣거나 엑셀로 올립니다.'); vStage(); });
+  $('#main').querySelectorAll('.sinfo').forEach(b => b.onclick = async () => { const x = stages.find(y => y.id === b.dataset.id);
+    const basis = prompt('근거(승인·등기·해산등기 등)', x.basis || ''); if (basis === null) return; const biz = prompt('사업자등록번호 또는 고유번호', x.biz_no || ''); if (biz === null) return; const repn = prompt('대표자(위원장·조합장·청산인)', x.rep_name || ''); if (repn === null) return;
+    await call('stage_set_info', { p_stage: x.id, p_basis: basis, p_biz: biz, p_rep: repn }); vStage(); });
   $('#main').querySelectorAll('.sopen').forEach(b => b.onclick = () => { S.stageSel = b.dataset.id; vStage(); });
   $('#main').querySelectorAll('.scl').forEach(b => b.onclick = async () => { await call('stage_close', { p_stage: b.dataset.id, p_closed: b.dataset.c === '1' }); vStage(); });
   $('#main').querySelectorAll('.srm').forEach(b => b.onclick = async () => { if (!confirm('마지막 단계를 지웁니다. 결재 전 기초 인수 전표도 함께 지워집니다.')) return; await call('stage_remove', { p_stage: b.dataset.id }); vStage(); });
   $('#main').querySelectorAll('.pgo').forEach(b => b.onclick = () => { S.month = b.dataset.m; if ($('#mon')) $('#mon').value = S.month; go('report'); });
   const st = stages.find(x => x.id === sel), h = st && hs[st.opening_header];
   if (st && h && h.status === 'draft') {
-    $('#sop').innerHTML = `<h3 style="margin:18px 0 6px">기초 인수 전표 고치기 — ${SKIND[st.kind]} (${st.start_on})</h3>` + footList(['앞 단계의 끝 잔액입니다. 승계하지 않는 금액은 줄이거나 줄을 지웁니다. 차변 합계와 대변 합계가 같아야 결재됩니다.', '이월잉여금(결손금)은 앞 단계에서 비용으로 쓴 돈의 누계입니다. 승계를 줄이면 그만큼 차입금 등 상대 계정도 함께 줄입니다.']) + '<div id="sol"></div><div id="sos"></div>';
+    $('#sop').innerHTML = `<h3 style="margin:18px 0 6px">기초 금액 전표 고치기 — ${SKIND[st.kind]} (${st.start_on})</h3>` + footList(['시작일 기준 잔액입니다. 승계하지 않는 금액은 줄이거나 줄을 지웁니다. 차변 합계와 대변 합계가 같아야 결재됩니다.', '"앞 단계 승계 사업비"는 앞 단계에서 비용으로 쓴 돈의 누계입니다. 승계를 줄이면 그만큼 차입금 등 상대 계정도 함께 줄입니다.', '엑셀로 올릴 때 열 이름은 계정(코드나 이름), 차변, 대변, 적요입니다. 올리면 아래 줄에 더해집니다.']) + (W ? '<div class="bar"><label class="btn">엑셀로 줄 올리기<input type="file" id="soup" accept=".xlsx,.xls,.csv" hidden></label><button class="btn" id="sotpl">양식</button></div>' : '') + '<div id="sol"></div><div id="sos"></div>';
     const aopt = Object.fromEntries(S.accounts.filter(a => ['asset', 'liability', 'equity'].includes(a.kind)).map(a => [a.code, a.name]));
     const rows = await crud($('#sol'), { table: 'journal_lines', match: { header_id: h.id }, order: ['line_no'], addLabel: '줄 추가', defaults: rs => ({ header_id: h.id, line_no: Math.max(0, ...rs.map(r => r.line_no)) + 1, account_code: '375', memo: '기초 인수(직접 넣음)' }),
       cols: [{ k: 'account_code', h: '계정', t: 'sel', opts: aopt, w: 220 }, { k: 'debit', h: '차변', t: 'num', w: 160 }, { k: 'credit', h: '대변', t: 'num', w: 160 }, { k: 'memo', h: '적요', w: 280 }], after: () => { S.stageSel = st.id; vStage(); } });
     const d = rows.reduce((a, r) => a + +r.debit, 0), c = rows.reduce((a, r) => a + +r.credit, 0);
     $('#sos').innerHTML = `<div class="panel">차변 합계 <b>${fmt(d)}</b> · 대변 합계 <b>${fmt(c)}</b> · ${d === c ? '<b class="c-ok">일치합니다. 전표 화면에서 결재받습니다.</b>' : `<b class="c-bad">차이 ${fmt(Math.abs(d - c))} — 맞춰야 결재됩니다.</b>`} <button class="btn sm" id="sgoj">전표 화면으로</button></div>`;
+    if ($('#sotpl')) $('#sotpl').onclick = () => xlsxDownload('기초금액_양식.xlsx', { 기초금액: [{ 계정: '103', 차변: 500000000, 대변: 0, 적요: '보통예금 잔액' }, { 계정: '공사비(건축시설)', 차변: 2000000000, 대변: 0, 적요: '기성 누계' }, { 계정: '265', 차변: 0, 대변: 2500000000, 적요: '시공자 대여금' }] });
+    if ($('#soup')) $('#soup').onchange = async e => { try { const { head, rows: rs } = await readSheet(e.target.files[0], /계정/);
+        const ci = { a: col(head, /계정/), d: col(head, /차변/), c: col(head, /대변/), m: col(head, /적요/) }; let ln = Math.max(0, ...rows.map(r => r.line_no)), bad = 0;
+        const data = rs.map(r => { const k = String(r[ci.a]).trim(), a = S.accounts.find(x => x.code === k || x.name === k); if (!a) { bad++; return null; } return { header_id: h.id, union_id: S.U, line_no: ++ln, account_code: a.code, debit: toNum(r[ci.d]), credit: toNum(r[ci.c]), memo: ci.m >= 0 ? String(r[ci.m] || '') : '기초 금액' }; }).filter(Boolean);
+        if (data.length) await q(sb.from('journal_lines').insert(data)); toast(`${data.length}줄을 올렸습니다.${bad ? ` 계정을 못 찾은 ${bad}줄은 건너뛰었습니다.` : ''}`); S.stageSel = st.id; vStage(); } catch (err) { toast(err.message); } };
     $('#sgoj').onclick = () => { S.month = st.start_on.slice(0, 7); if ($('#mon')) $('#mon').value = S.month; go('journal'); };
   }
 }
@@ -1440,6 +1449,7 @@ const TPARAMS = [
   ['apt_bldg_pct', '분양가 중 건물분 비율(%)', '토지분은 면세이므로 건물분만 과세합니다. 감정가액 등 기준 비율입니다.'],
   ['sale_rate_pct', '일반분양 분양률(%)', '진행기준 수익은 계약된 분양분에만 인식합니다.'],
   ['progress_total_cost', '총예정원가(원, 비우면 사업비 계획)', '진행률 분모입니다. 비우면 최신 사업비 계획에서 T4 "포함" 과목을 더합니다.'],
+  ['prior_opex', '프로그램 도입 전 운영비 누계(원)', '기초 금액을 직접 넣고 시작한 조합만 씁니다. 장부에 없는 과거 운영비를 회계감사 기준 누계(3.5억·7억·14억)에 더합니다. 과거 사업비(공사비 등)는 기초 금액 전표의 자산 잔액으로 들어갑니다.'],
   ['acq_rate_pct', '취득세 세율 합계(%)', '원시취득 2.8% + 농특세 0.2% + 지방교육세 0.16% = 3.16%가 기본값입니다.']];
 async function vTax() {
   const W = can.write(), T = can.tax(), Y = +S.month.slice(0, 4), [ms, me] = monthRange(S.month);
