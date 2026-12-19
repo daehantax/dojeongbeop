@@ -356,7 +356,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['plan', '사업비·예산'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -386,7 +386,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -1010,6 +1010,81 @@ async function vMulti() {
   document.querySelectorAll('.mo').forEach(b => b.onclick = async () => { await pickUnion(b.dataset.id); go('close'); });
 }
 
+
+/* ===== 세무 엔진 (블록 4) ===== */
+let taxView = 'vat';
+const TPARAMS = [
+  ['vat_taxable_pct', '공통매입세액 과세 비율(%)', '공통으로 쓴 비용(설계·감정평가 등)의 매입세액 중 공제받는 비율입니다. 공급가액이 정해지기 전에는 예정사용면적 비율로 나누고, 확정되면 정산합니다(부가세법 시행령 제81조).'],
+  ['general_pct', '일반분양 비율(%)', '법인세·취득세에서 일반분양분 몫을 나누는 비율입니다. 보통 일반분양 면적(또는 가액) ÷ 전체입니다.'],
+  ['apt_over85_pct', '일반분양 아파트 중 85㎡ 초과 비율(%)', '국민주택규모(85㎡) 이하는 부가세 면세, 초과분만 과세입니다. 분양가액 기준 비율을 넣습니다.'],
+  ['apt_bldg_pct', '분양가 중 건물분 비율(%)', '토지분은 면세이므로 건물분만 과세합니다. 감정가액 등 기준 비율입니다.'],
+  ['sale_rate_pct', '일반분양 분양률(%)', '진행기준 수익은 계약된 분양분에만 인식합니다.'],
+  ['progress_total_cost', '총예정원가(원, 비우면 사업비 계획)', '진행률 분모입니다. 비우면 최신 사업비 계획에서 T4 "포함" 과목을 더합니다.'],
+  ['acq_rate_pct', '취득세 세율 합계(%)', '원시취득 2.8% + 농특세 0.2% + 지방교육세 0.16% = 3.16%가 기본값입니다.']];
+async function vTax() {
+  const W = can.write(), T = can.tax(), Y = +S.month.slice(0, 4), [ms, me] = monthRange(S.month);
+  const NAMES = { vat: '부가세 안분', wh: '원천세', corp: '법인세(진행률)', inv: '세금계산서 발급', acq: '취득세', param: '설정값' };
+  $('#main').innerHTML = `<div class="sub-nav">${Object.entries(NAMES).map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${taxView === k}">${l}</button>`).join('')}</div><div id="tv"></div>`;
+  document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { taxView = b.dataset.v; vTax(); });
+  const el = $('#tv'), q3 = Math.floor((+S.month.slice(5) - 1) / 3), qf = `${Y}-${String(q3 * 3 + 1).padStart(2, '0')}-01`, qt = monthRange(`${Y}-${String(q3 * 3 + 3).padStart(2, '0')}`)[1];
+  const foot = a => `<ul class="foot" style="margin-top:0">${a.map(x => `<li>${x}</li>`).join('')}</ul>`;
+  const kv = (r, xl) => `<div class="scroll"><table class="ledger"><tbody>${r.map(x => `<tr><td>${esc(x.item)}</td><td class="n"><b>${/%/.test(x.item) ? (+x.amount).toFixed(2) : fmt(+x.amount)}</b></td><td class="mute" style="white-space:normal">${esc(x.note || '')}</td></tr>`).join('')}</tbody></table></div>`;
+
+  if (taxView === 'vat') {
+    const f = S.taxFrom || qf, t = S.taxTo || qt;
+    const r = await call('vat_allocation', { p_union: S.U, p_from: f, p_to: t });
+    const sum = (b, k) => r.filter(x => !b || x.bucket === b).reduce((a, x) => a + +x[k], 0);
+    const BK = { deduct: '공제', nondeduct: '불공제', common: '공통 안분', review: '검토 필요' };
+    el.innerHTML = foot(['매입세액(부가세대급금 135)이 있는 전표마다, 원가 줄의 꼬리표 T3로 공제·불공제·공통을 나눕니다.', `공통분은 설정값의 과세 비율(${(await call('tparam', { p_union: S.U, p_key: 'vat_taxable_pct', p_default: 0 }))}%)만큼 공제하고 나머지는 불공제합니다.`, '불공제분은 원가(건설중인자산 등)로 옮기는 대체전표를 만들어 결재받습니다. 신고는 더존에서 합니다.', '"검토 필요"가 남아 있으면 대체전표를 만들 수 없습니다.'])
+      + `<div class="bar"><label class="f">기간<input type="date" id="tf" value="${f}"></label><label class="f">~<input type="date" id="tt" value="${t}"></label>${W ? '<button class="btn pri" id="tpost">불공제분 대체전표 만들기</button>' : ''}</div>
+      <div class="panel" style="display:flex;gap:26px;flex-wrap:wrap">${['deduct', 'common', 'nondeduct', 'review'].map(b => `<div><div class="mute">${BK[b]}</div><b style="font-size:18px">${fmt(sum(b, 'vat'))}</b></div>`).join('')}<div><div class="mute">공제 합계</div><b style="font-size:18px" class="c-ok">${fmt(sum(null, 'deductible'))}</b></div><div><div class="mute">불공제 합계</div><b style="font-size:18px" class="c-bad">${fmt(sum(null, 'nondeductible'))}</b></div></div>`
+      + table([{ h: '구분', f: x => `<b class="${x.bucket === 'review' ? 'c-bad' : ''}">${BK[x.bucket]}</b>` }, { h: '날짜', k: 'jdate' }, { h: '계정', k: 'account_name' }, { h: '거래처', k: 'partner' }, { h: '적요', k: 'memo' }, { h: '원가', k: 'cost', n: 1 }, { h: '매입세액', k: 'vat', n: 1 }, { h: '공제', k: 'deductible', n: 1 }, { h: '불공제', k: 'nondeductible', n: 1 }], r, { empty: '이 기간 매입세액이 있는 전표가 없습니다.' });
+    const re = () => { S.taxFrom = $('#tf').value; S.taxTo = $('#tt').value; vTax(); };
+    $('#tf').onchange = re; $('#tt').onchange = re;
+    if ($('#tpost')) $('#tpost').onclick = async () => { await call('vat_alloc_post', { p_union: S.U, p_from: f, p_to: t }); toast('불공제분 대체전표를 만들었습니다. 전표 화면에서 결재를 받습니다.'); vTax(); };
+    return;
+  }
+  if (taxView === 'wh') {
+    const r = await call('withholding_list', { p_union: S.U, p_month: ms });
+    const bad = r.filter(x => x.diff !== null && Math.abs(+x.diff) >= 10);
+    el.innerHTML = foot([`${S.month.replace('-', '년 ')}월에 지급한 돈 중 원천징수 대상입니다. 신고·납부 기한은 다음 달 10일입니다.`, '대상은 꼬리표 T7 또는 거래처의 원천징수 설정으로 찾습니다. 예수금(254)으로 뗀 금액과 계산한 세액이 다르면 빨강입니다.', '신고서는 더존(또는 홈택스)에서 작성합니다. 아래 엑셀은 신고 자료 정리용입니다.'])
+      + (bad.length ? `<div class="panel" style="border-color:#e3b3ad"><b class="c-bad">뗀 세액이 계산과 다른 지급이 ${bad.length}건 있습니다.</b></div>` : '')
+      + table([{ h: '지급일', k: 'jdate' }, { h: '받는 사람', k: 'partner' }, { h: '소득 구분', k: 'kind' }, { h: '계정', k: 'account_name' }, { h: '지급액', k: 'gross', n: 1 }, { h: '세율', f: x => x.rate === null ? '' : x.rate + '%' }, { h: '소득세', k: 'income_tax', n: 1 }, { h: '지방소득세', k: 'local_tax', n: 1 }, { h: '뗀 금액(예수금)', k: 'withheld', n: 1 }, { h: '차이', f: x => x.diff === null ? '' : `<b class="${Math.abs(+x.diff) >= 10 ? 'c-bad' : 'c-ok'}">${fmt(+x.diff)}</b>`, n: 1 }, { h: '기한', k: 'due' }, { h: '설명', f: x => `<span class="mute" style="white-space:normal">${esc(x.note)}</span>` }], r, { empty: '이달 원천징수 대상 지급이 없습니다.' });
+    return;
+  }
+  if (taxView === 'corp') {
+    const yr = S.taxYear || Y;
+    const r = await call('progress_tax', { p_union: S.U, p_year: yr });
+    el.innerHTML = foot(['조합원분은 비수익사업이고, 일반분양분(아파트·상가)에서 남긴 이익만 법인세 대상입니다.', '일반분양 수익은 공사 진행률로 나눠 인식합니다(법인세법 시행령 제69조). 진행률 = 누적 발생원가 ÷ 총예정원가(T4 "포함" 과목).', '세무조정·이월결손금·중간예납은 반영하지 않은 추정입니다. 결산 전에 재무책임자가 검토합니다.'])
+      + `<div class="bar"><label class="f">사업연도<input type="number" id="ty" value="${yr}" style="width:100px"></label></div>` + kv(r);
+    $('#ty').onchange = e => { S.taxYear = +e.target.value; vTax(); };
+    return;
+  }
+  if (taxView === 'inv') {
+    const f = S.invFrom || ms, t = S.invTo || me;
+    const r = await call('invoices_to_issue', { p_union: S.U, p_from: f, p_to: t });
+    el.innerHTML = foot(['일반분양 상가 분양대금, 조합원 상가 분담금, 85㎡ 초과 일반분양 아파트의 건물분은 부가세 과세라 세금계산서를 발급합니다.', '계약금·중도금처럼 나눠 받으면 받기로 한 때가 공급시기입니다. 월합계로 발급하면 다음 달 10일까지입니다.', '이미 발급한 매출 세금계산서(세금계산서 화면에 올린 것)와 사업자번호·공급가액이 맞으면 "발급함"으로 표시합니다.', '아래 엑셀은 홈택스 일괄발급용 정리 자료입니다(양식 열 순서는 확인 필요).'])
+      + `<div class="bar"><label class="f">기간<input type="date" id="if" value="${f}"></label><label class="f">~<input type="date" id="it" value="${t}"></label><span class="sp"></span><button class="btn" id="ixl">일괄발급용 엑셀</button></div>`
+      + table([{ h: '받은 날', k: 'jdate' }, { h: '공급받는 자', k: 'partner' }, { h: '사업자·주민번호', f: x => x.biz_no ? esc(x.biz_no) : '<span class="c-bad">없음</span>' }, { h: '계정', k: 'account_name' }, { h: '받은 금액', k: 'received', n: 1 }, { h: '구분', k: 'kind' }, { h: '공급가액', k: 'supply', n: 1 }, { h: '세액', k: 'vat', n: 1 }, { h: '발급', f: x => x.issued ? '<b class="c-ok">발급함</b>' : '<b class="c-warn">발급할 것</b>' }, { h: '설명', f: x => `<span class="mute" style="white-space:normal">${esc(x.note)}</span>` }], r, { empty: '이 기간 세금계산서를 발급할 수입이 없습니다.' });
+    const re = () => { S.invFrom = $('#if').value; S.invTo = $('#it').value; vTax(); };
+    $('#if').onchange = re; $('#it').onchange = re;
+    $('#ixl').onclick = () => xlsxDownload(`세금계산서_발급목록_${S.uname}_${f}_${t}.xlsx`, { 발급목록: r.filter(x => !x.issued && +x.supply > 0).map(x => ({ 작성일자: x.jdate.replace(/-/g, ''), 공급받는자등록번호: (x.biz_no || '').replace(/-/g, ''), 상호: x.partner || '', 공급가액: +x.supply, 세액: +x.vat, 품목: x.account_name, 비고: x.kind })) });
+    return;
+  }
+  if (taxView === 'acq') {
+    const r = await call('acquisition_tax', { p_union: S.U });
+    el.innerHTML = foot(['재건축조합이 새 건물을 지으면 원시취득입니다. 조합원 몫 건축물은 조합원이 취득한 것으로 보고(지방세법 제7조 제8항), 조합은 일반분양분을 취득합니다.', '과세표준은 건축에 든 비용(꼬리표 T5 "건물") 중 일반분양 몫입니다. "검토" 금액은 재무책임자가 넣을지 정합니다.', '사용승인일(준공)부터 60일 이내에 신고·납부합니다. 토지(체비지·보류지) 취득분은 따로 확인합니다.']) + kv(r);
+    return;
+  }
+  // 설정값
+  const ps = await q(sb.from('tax_params').select('*').eq('union_id', S.U));
+  const val = k => ps.find(p => p.key === k)?.value;
+  el.innerHTML = foot(['세무 계산에 쓰는 비율입니다. 재무책임자만 고칠 수 있습니다.', '값을 바꾸면 부가세 안분·법인세·세금계산서·취득세 계산에 바로 반영됩니다.'])
+    + `<div class="scroll"><table class="ledger"><thead><tr><th>항목</th><th class="n">값</th><th>설명</th></tr></thead><tbody>${TPARAMS.map(([k, n, d]) => `<tr><td>${n}</td><td class="n">${T ? `<input class="tp n" data-k="${k}" value="${val(k) ?? ''}" style="width:150px" inputmode="decimal">` : esc(val(k) ?? '')}</td><td class="mute" style="white-space:normal">${d}</td></tr>`).join('')}</tbody></table></div>`;
+  el.querySelectorAll('.tp').forEach((i, k, all) => { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (all[k + 1] || all[0]).focus(); } };
+    i.onchange = async () => { if (i.value.trim() === '') await q(sb.from('tax_params').delete().eq('union_id', S.U).eq('key', i.dataset.k));
+      else await q(sb.from('tax_params').upsert({ union_id: S.U, key: i.dataset.k, value: toNum(i.value), updated_at: new Date().toISOString() })); toast('저장했습니다.'); }; });
+}
 
 /* ===== 사업비·예산 (블록 3) ===== */
 const isSpend = a => ['사업비', '운영비', '영업외·법인세'].includes(a.grp) && a.code !== '170';
