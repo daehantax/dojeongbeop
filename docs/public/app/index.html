@@ -120,7 +120,12 @@ details summary{cursor:pointer;color:var(--blue)}
 .kbd{font:600 11px ui-monospace,monospace;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 5px;background:var(--surface)}
 @media(max-width:860px){.layout{grid-template-columns:1fr}.side{position:static;height:auto;flex-direction:row;flex-wrap:wrap;align-items:center}.side nav{flex-direction:row;flex-wrap:wrap}.side .grp{display:none}.side .me{margin:0;border:0;padding:0}
  .rec .row,.rec .head{grid-template-columns:1fr}.rec .sep{display:none}.rec .head{display:none}}
-@media print{.side,.bar,.noprint{display:none!important}.layout{display:block}}
+@media print{body,.main,.layout{background:#fff!important}.side,.bar,.noprint,.xbtn,.toast,.ptitle{display:none!important}.layout{display:block}.main{padding:0}.printhead{display:flex!important}table{font-size:11px}.scroll{overflow:visible;border:0}}
+.printhead{display:none;justify-content:space-between;margin:0 0 8px;font-size:14px}
+.bkbar{display:flex;gap:8px;align-items:center;margin:4px 0 12px}.bkbar .sp{flex:1}.bkbar #bksel:empty{display:none}.bkbar #bksel{width:min(420px,100%)}
+table.tb,table.ledger{border-collapse:collapse}table.tb th,table.tb td,table.ledger th,table.ledger td{border-left:1px solid var(--line2)}table.tb th:first-child,table.tb td:first-child,table.ledger th:first-child,table.ledger td:first-child{border-left:0}
+table.tb th.c,table.tb td.acc{text-align:center}table.tb td.acc,table.tb th.acc{background:#f7f9fc;min-width:220px;border-left:1px solid var(--line);border-right:1px solid var(--line);font-weight:500}table.tb thead tr:first-child th{border-bottom:1px solid var(--line)}
+table.tb tr.tot td,table.ledger tr.tot td{font-weight:700;border-top:2px solid var(--ink2)}
 </style>
 </head>
 <body>
@@ -228,7 +233,7 @@ async function addPartner(name) {
   await loadMaster(); const p = S.partners.find(x => x.name === name);
   toast(`'${name}' 거래처를 등록했습니다. 기본 계정은 설정에서 넣을 수 있습니다.`); return p?.id;
 }
-const PICK_SEL = { a: 'select.acc,select.cacc,select.iacc,select.la,select.pacc,select#ac,select#pa', p: 'select.ptn,select.lp,select#pt' };
+const PICK_SEL = { a: 'select.acc,select.cacc,select.iacc,select.la,select.pacc,select#ac,select#pa,select#bac', p: 'select.ptn,select.lp,select#pt,select#bpt' };
 function enhancePicks(root = document) {
   for (const [kind, sel] of Object.entries(PICK_SEL)) root.querySelectorAll(sel).forEach(s => { if (!s.dataset.pk) { s.dataset.pk = 1; makePick(s, kind); } });
 }
@@ -277,7 +282,7 @@ function makePick(s, kind) {
 }
 function addTableXlsx() {
   document.querySelectorAll('#main .scroll').forEach(sc => {
-    if (sc.dataset.x || !sc.querySelector('table') || sc.querySelector('input,select,button') || sc.closest('#form,.jh') || document.querySelector('#main #dl')) return;
+    if (sc.dataset.x || !sc.querySelector('table') || sc.querySelector('input,select,button') || sc.closest('#form,.jh') || document.querySelector('#main #dl') || document.querySelector('#main #bxl')) return;
     sc.dataset.x = 1; const b = document.createElement('button'); b.className = 'btn sm xbtn'; b.textContent = '엑셀';
     b.onclick = () => { const wb = XLSX.utils.table_to_book(sc.querySelector('table'), { sheet: (TITLE[S.tab] || '표').slice(0, 30) }); XLSX.writeFile(wb, `${TITLE[S.tab] || '표'}_${S.uname}_${S.month}.xlsx`); };
     sc.before(b);
@@ -660,30 +665,53 @@ function journalForm() {
 let bookView = 'tb';
 async function vBooks() {
   const [s, e] = monthRange(S.month); const y0 = S.month.slice(0, 4) + '-01-01';
-  $('#main').innerHTML = `<div class="sub-nav">${[['tb', '합계잔액시산표'], ['acct', '계정별원장'], ['ptn', '거래처원장'], ['pbal', '거래처별 잔액']].map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${bookView === k}">${l}</button>`).join('')}
-   <span class="sp" style="flex:1"></span><label class="f">시작<input type="date" id="bf" value="${y0}"></label><label class="f">끝<input type="date" id="bt" value="${e}"></label></div><div id="bk"></div>`;
-  document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { bookView = b.dataset.v; vBooks(); });
+  const NAMES = { tb: '합계잔액시산표', acct: '계정별원장', ptn: '거래처원장', pbal: '거래처별 잔액' };
+  $('#main').innerHTML = `<div class="sub-nav noprint">${Object.entries(NAMES).map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${bookView === k}">${l}</button>`).join('')}
+   <span class="sp" style="flex:1"></span><label class="f">시작<input type="date" id="bf" value="${y0}"></label><label class="f">끝<input type="date" id="bt" value="${e}"></label></div>
+   <div class="bkbar noprint"><div id="bksel"></div><span class="sp"></span><button class="btn" id="bxl">엑셀</button><button class="btn" id="bpr">인쇄·PDF</button></div>
+   <div class="printhead"><b id="bph"></b><span id="bpd"></span></div><div id="bk"></div>`;
+  document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { bookView = b.dataset.v; go('books'); });
   const F = () => $('#bf').value, T = () => $('#bt').value;
+  let xl = () => {};
+  $('#bxl').onclick = () => xl();
+  $('#bpr').onclick = () => window.print();
+  const head = sub => { $('#bph').textContent = `${S.uname} · ${NAMES[bookView]}${sub ? ' · ' + sub : ''}`; $('#bpd').textContent = `${F()} ~ ${T()}${S.showDraft ? ' · 가결산(결재 대기 포함)' : ''}`; };
+  const grid = (cols, rows, empty) => rows.length ? `<div class="scroll"><table class="ledger"><thead><tr>${cols.map(c => `<th class="${c.n ? 'n' : ''}">${c.h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr class="${r._t ? 'tot' : ''}">${cols.map(c => `<td class="${c.n ? 'n' : ''}${c.c ? ' c' : ''}">${c.f ? c.f(r) : c.n ? (r[c.k] === null || r[c.k] === undefined || r[c.k] === '' || (c.z && !+r[c.k]) ? '' : fmt(r[c.k])) : esc(r[c.k] ?? '')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : `<p class="mute">${empty}</p>`;
   const run = async () => {
     const el = $('#bk');
     if (bookView === 'tb') {
+      $('#bksel').innerHTML = ''; head('');
       const r = await call('trial_balance', { p_union: S.U, p_from: F(), p_to: T(), p_closing: true });
-      const tot = k => r.reduce((a, x) => a + Number(x[k]), 0);
-      el.innerHTML = table([{ h: '차변 잔액', k: 'debit_balance', n: 1 }, { h: '차변 합계', k: 'debit_total', n: 1 }, { h: '계정', f: x => `${x.code} ${esc(x.name)}` }, { h: '대변 합계', k: 'credit_total', n: 1 }, { h: '대변 잔액', k: 'credit_balance', n: 1 }],
-        [...r, { code: '', name: '합계', debit_balance: tot('debit_balance'), debit_total: tot('debit_total'), credit_total: tot('credit_total'), credit_balance: tot('credit_balance'), _t: 1 }], { rowClass: x => x._t ? 'tot' : '' })
-        + `<div class="bar" style="margin-top:10px"><span class="sp"></span><button class="btn" id="dl">엑셀</button></div>`;
-      $('#dl').onclick = () => xlsxDownload(`시산표_${T()}.xlsx`, { 시산표: r.map(x => ({ 계정코드: x.code, 계정: x.name, 차변잔액: +x.debit_balance, 차변합계: +x.debit_total, 대변합계: +x.credit_total, 대변잔액: +x.credit_balance })) });
+      const tot = k => r.reduce((a, x) => a + Number(x[k]), 0), z = v => +v ? fmt(v) : '';
+      el.innerHTML = r.length ? `<div class="scroll"><table class="tb"><thead><tr><th colspan="2" class="c">차 변</th><th rowspan="2" class="c acc">계 정 과 목</th><th colspan="2" class="c">대 변</th></tr>
+        <tr><th class="n">잔 액</th><th class="n">합 계</th><th class="n">합 계</th><th class="n">잔 액</th></tr></thead><tbody>
+        ${r.map(x => `<tr><td class="n">${z(x.debit_balance)}</td><td class="n">${z(x.debit_total)}</td><td class="acc"><span class="mute">${x.code}</span> ${esc(x.name)}</td><td class="n">${z(x.credit_total)}</td><td class="n">${z(x.credit_balance)}</td></tr>`).join('')}
+        <tr class="tot"><td class="n">${fmt(tot('debit_balance'))}</td><td class="n">${fmt(tot('debit_total'))}</td><td class="acc">합 계</td><td class="n">${fmt(tot('credit_total'))}</td><td class="n">${fmt(tot('credit_balance'))}</td></tr></tbody></table></div>`
+        : '<p class="mute">이 기간 장부가 없습니다. 결재 대기 전표를 보려면 위의 [결재 대기 전표 포함]을 켭니다.</p>';
+      xl = () => xlsxDownload(`시산표_${S.uname}_${T()}.xlsx`, { 시산표: [...r.map(x => ({ 차변잔액: +x.debit_balance, 차변합계: +x.debit_total, 계정코드: x.code, 계정과목: x.name, 대변합계: +x.credit_total, 대변잔액: +x.credit_balance })),
+        { 차변잔액: tot('debit_balance'), 차변합계: tot('debit_total'), 계정코드: '', 계정과목: '합계', 대변합계: tot('credit_total'), 대변잔액: tot('credit_balance') }] });
     } else if (bookView === 'acct') {
-      el.innerHTML = `<div class="bar"><select id="ac">${acctOpts('103')}</select><button class="btn" id="dl">엑셀</button></div><div id="out"></div>`;
-      const show = async () => { const r = await call('account_ledger', { p_union: S.U, p_code: $('#ac').value, p_from: F(), p_to: T() }); $('#out').innerHTML = table([{ h: '날짜', k: 'jdate' }, { h: '적요', k: 'memo' }, { h: '거래처', k: 'partner' }, { h: '차변', k: 'debit', n: 1 }, { h: '대변', k: 'credit', n: 1 }, { h: '잔액', k: 'balance', n: 1 }], r); $('#dl').onclick = () => xlsxDownload(`계정별원장_${$('#ac').value}.xlsx`, { 원장: r.map(x => ({ 날짜: x.jdate || '', 적요: x.memo, 거래처: x.partner || '', 차변: +x.debit || 0, 대변: +x.credit || 0, 잔액: +x.balance })) }); };
-      $('#ac').onchange = show; show();
+      $('#bksel').innerHTML = `<select id="bac">${acctOpts(S.bookAcct || '103')}</select>`;
+      const show = async () => { S.bookAcct = $('#bac').value; const nm = `${$('#bac').value} ${acctName($('#bac').value)}`; head(nm);
+        const r = await call('account_ledger', { p_union: S.U, p_code: $('#bac').value, p_from: F(), p_to: T() });
+        el.innerHTML = grid([{ h: '날짜', k: 'jdate' }, { h: '적요', k: 'memo' }, { h: '거래처', k: 'partner' }, { h: '차변', k: 'debit', n: 1, z: 1 }, { h: '대변', k: 'credit', n: 1, z: 1 }, { h: '잔액', k: 'balance', n: 1 }], r, '이 계정의 거래가 없습니다.');
+        xl = () => xlsxDownload(`계정별원장_${nm}_${T()}.xlsx`, { 원장: r.map(x => ({ 날짜: x.jdate || '', 적요: x.memo, 거래처: x.partner || '', 차변: +x.debit || 0, 대변: +x.credit || 0, 잔액: +x.balance })) }); };
+      $('#bac').onchange = show; show();
     } else if (bookView === 'ptn') {
-      el.innerHTML = `<div class="bar"><select id="pt">${partnerOpts()}</select></div><div id="out"></div>`;
-      $('#pt').onchange = async () => { if (!$('#pt').value) return; const r = await call('partner_ledger', { p_union: S.U, p_partner: $('#pt').value, p_from: F(), p_to: T() }); $('#out').innerHTML = table([{ h: '날짜', k: 'jdate' }, { h: '계정', k: 'account' }, { h: '적요', k: 'memo' }, { h: '차변', k: 'debit', n: 1 }, { h: '대변', k: 'credit', n: 1 }, { h: '잔액(대-차)', k: 'balance', n: 1 }], r); };
+      $('#bksel').innerHTML = `<select id="bpt">${partnerOpts(S.bookPtn)}</select>`;
+      const show = async () => { S.bookPtn = $('#bpt').value; if (!S.bookPtn) { head(''); el.innerHTML = '<p class="mute">위 칸에서 거래처를 고릅니다. 이름·코드·사업자번호로 찾을 수 있습니다.</p>'; xl = () => toast('거래처를 먼저 고릅니다.', true); return; }
+        const nm = (S.partners.find(p => p.id === S.bookPtn) || {}).name || ''; head(nm);
+        const r = await call('partner_ledger', { p_union: S.U, p_partner: S.bookPtn, p_from: F(), p_to: T() });
+        el.innerHTML = grid([{ h: '날짜', k: 'jdate' }, { h: '계정', k: 'account' }, { h: '적요', k: 'memo' }, { h: '차변', k: 'debit', n: 1, z: 1 }, { h: '대변', k: 'credit', n: 1, z: 1 }, { h: '잔액(대-차)', k: 'balance', n: 1 }], r, '이 거래처의 거래가 없습니다.');
+        xl = () => xlsxDownload(`거래처원장_${nm}_${T()}.xlsx`, { 거래처원장: r.map(x => ({ 날짜: x.jdate || '', 계정: x.account || '', 적요: x.memo || '', 차변: +x.debit || 0, 대변: +x.credit || 0, 잔액: +x.balance })) }); };
+      $('#bpt').onchange = show; show();
     } else {
-      el.innerHTML = `<div class="bar"><select id="ac">${acctOpts('253')}</select></div><div id="out"></div>`;
-      const show = async () => { const r = await call('partner_balances', { p_union: S.U, p_code: $('#ac').value, p_to: T() }); $('#out').innerHTML = table([{ h: '거래처', k: 'partner' }, { h: '차변 합계', k: 'debit_total', n: 1 }, { h: '대변 합계', k: 'credit_total', n: 1 }, { h: '잔액(대-차)', k: 'balance', n: 1 }], r); };
-      $('#ac').onchange = show; show();
+      $('#bksel').innerHTML = `<select id="bac">${acctOpts(S.bookBal || '253')}</select>`;
+      const show = async () => { S.bookBal = $('#bac').value; const nm = `${$('#bac').value} ${acctName($('#bac').value)}`; head(nm);
+        const r = await call('partner_balances', { p_union: S.U, p_code: $('#bac').value, p_to: T() });
+        el.innerHTML = grid([{ h: '거래처', k: 'partner' }, { h: '차변 합계', k: 'debit_total', n: 1 }, { h: '대변 합계', k: 'credit_total', n: 1 }, { h: '잔액(대-차)', k: 'balance', n: 1 }], r, '이 계정에 거래처별 잔액이 없습니다.');
+        xl = () => xlsxDownload(`거래처별잔액_${nm}_${T()}.xlsx`, { 거래처별잔액: r.map(x => ({ 거래처: x.partner || '', 차변합계: +x.debit_total, 대변합계: +x.credit_total, 잔액: +x.balance })) }); };
+      $('#bac').onchange = show; show();
     }
   };
   $('#bf').onchange = run; $('#bt').onchange = run; run();
