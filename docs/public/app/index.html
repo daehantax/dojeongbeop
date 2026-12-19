@@ -404,7 +404,7 @@ function tagText(t = {}) {
 }
 function tagBtn(t, kind, id, edit) {
   const { txt, rv } = tagText(t || {});
-  return `<span class="tagt" ${can.tax() ? `title="${esc(tagTitle(t))}"` : ''}>${esc(txt)}</span>${rv && can.tax() ? ' <span class="chip c-warn">세무사 검토</span>' : ''}${edit ? ` <button class="btn xs" data-tk="${kind}" data-tid="${id}" title="이 거래만 귀속·용도·증빙이 다를 때">예외</button>` : ''}`;
+  return `<span class="tagt" title="${esc(tagTitle(t))}">${esc(txt)}</span>${rv ? ' <span class="chip c-warn">검토할 건</span>' : ''}${edit ? ` <button class="btn xs" data-tk="${kind}" data-tid="${id}" title="이 거래만 귀속·용도·증빙이 다를 때">예외</button>` : ''}`;
 }
 const HELP_WHO = `세금마다 과세되는 몫이 달라서다.<br>① <b>법인세</b> — 조합원에게 나눠 주는 분양은 수익사업이 아니다. 일반분양 아파트·상가에서 남긴 이익만 과세된다. 그래서 일반분양분 수입과 원가를 따로 모은다.<br>② <b>부가세</b> — 조합원분은 과세 대상이 아니다. 일반분양 85㎡ 이하는 면세, 85㎡ 초과와 상가는 과세다. 과세분에 쓴 매입세액만 공제된다.<br>③ <b>취득세</b> — 새 건물 중 조합원분은 조합원이, 일반분양분은 조합이 취득세를 낸다.<br>대부분의 지출은 공사비·운영비처럼 "모두(공통)"이다. 결산 때 프로그램이 비율로 나눈다. 한쪽에만 쓴 돈만 바꾼다(예: 상가 인테리어 → 일반분양 상가, 분양광고 → 일반분양 아파트).`;
 const HELP_WHAT = `이 답 하나로 세 가지가 함께 정해진다.<br><table class="mini"><tr><th></th><th>법인세 진행률 원가</th><th>취득세 과표</th><th>부가세 매입세액</th></tr><tr><td>대지</td><td>제외</td><td>토지</td><td>불공제(토지 관련)</td></tr><tr><td>건물</td><td>포함</td><td>건물</td><td>대상에 따라</td></tr><tr><td>대지·건물 공통</td><td>포함</td><td>검토(나눔)</td><td>공통 안분</td></tr><tr><td>조합 운영비</td><td>제외</td><td>제외</td><td>공통 안분</td></tr></table>조합 운영비(사무실 임대료·급여·회의비)는 사업원가가 아니라 그해 비용이다. 부가세는 공통과 같지만 법인세·취득세에서 결과가 달라서 따로 둔다.`;
@@ -416,7 +416,7 @@ function tagEditor(kind, id, cur, after, code, inc) {
   d.innerHTML = `<div><h3 style="margin:0 0 4px">이 거래만 다르게</h3><p class="mute" style="margin:0">보통은 고칠 필요가 없다. 계정과 거래처로 이미 정해진다. 다른 것만 눌러 바꾼다. 세금 처리는 프로그램이 정하고, 애매한 것은 세무사가 본다.</p>
    ${Q('who', '지출·수입 대상', who, g.who, HELP_WHO)}${inc ? '<p class="mute" style="margin:0">수입 줄이라 대상만 고른다. 부가세(매출 과세·안분)는 대상으로 정해진다.</p>' : Q('what', '어디에 쓴 돈인가요?', WHAT, g.what, HELP_WHAT) + Q('evid', '받은 증빙은?', EVID, g.evid)}
    <div class="panel" style="margin:6px 0 14px;padding:10px 12px"><span class="mute">처리 결과: </span><b id="tgr" style="font-weight:600">${esc(tagText(cur || {}).txt)}</b></div>
-   <div class="bar" style="margin:0">${can.tax() ? '<button class="btn" data-adv>검토할 건(세무사)</button>' : ''}<span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
+   <div class="bar" style="margin:0"><button class="btn" data-adv>${can.tax() ? '검토할 건(세무사)' : '검토할 건 보기'}</button><span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
   document.body.append(d);
   const val = k => d.querySelector(`.seg[data-q=${k}] [aria-pressed=true]`)?.dataset.v || null;
   const preview = async () => { if (!code) return; const t = await call('tags_from_answers', { p_code: code, p_who: val('who'), p_what: val('what'), p_evid: val('evid'), p_inc: !!inc });
@@ -424,7 +424,7 @@ function tagEditor(kind, id, cur, after, code, inc) {
   d.querySelectorAll('.seg button').forEach(b => b.onclick = () => { b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b && b.getAttribute('aria-pressed') !== 'true')); preview(); });
   d.querySelector('[data-x]').onclick = () => d.remove();
   d.onclick = e => { if (e.target === d) d.remove(); };
-  if (d.querySelector('[data-adv]')) d.querySelector('[data-adv]').onclick = () => { d.remove(); tagEditorAdv(kind, id, cur, after); };
+  d.querySelector('[data-adv]').onclick = () => { d.remove(); tagEditorAdv(kind, id, cur, after); };
   d.querySelector('[data-s]').onclick = async () => {
     const v = await call('answer_tags', { p_kind: kind, p_id: id, p_who: val('who'), p_what: val('what'), p_evid: val('evid') });
     d.remove(); toast('이 거래만 바꿨다.'); after && after(v);
@@ -433,14 +433,14 @@ function tagEditor(kind, id, cur, after, code, inc) {
 function tagEditorAdv(kind, id, cur, after) {
   const d = document.createElement('div'); d.className = 'dlg';
   const order = [...TAGS].sort((a, b) => (cur?.[b[0]] === 'review') - (cur?.[a[0]] === 'review'));
-  const nrv = TAGS.filter(([k]) => cur?.[k] === 'review').length;
-  d.innerHTML = `<div style="width:min(680px,94vw)"><h3 style="margin:0 0 4px">검토할 건(세무사)</h3><p class="mute" style="margin:0">${nrv ? `"검토"로 남은 항목 ${nrv}개를 맨 위에 두었다. 결론을 골라 저장한다.` : '검토로 남은 항목이 없다. 필요하면 직접 바꾼다.'} 바꾼 기록은 남는다.</p>
-   ${order.map(([k, n, o]) => `<div class="adv ${cur?.[k] === 'review' ? 'rv' : ''}"><div class="advh"><label for="ad_${k}">${n}</label><select id="ad_${k}" data-k="${k}"><option value="">-</option>${Object.entries(o).map(([v, l]) => `<option value="${v}" ${cur?.[k] === v ? 'selected' : ''}>${l}</option>`).join('')}</select></div><details class="hlp"><summary>무엇을 정하나요?</summary><div>${TAG_HELP[k]}</div></details></div>`).join('')}
-   <div class="bar" style="margin:14px 0 0"><span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
+  const nrv = TAGS.filter(([k]) => cur?.[k] === 'review').length, T = can.tax();
+  d.innerHTML = `<div style="width:min(680px,94vw)"><h3 style="margin:0 0 4px">검토할 건(세무사)</h3><p class="mute" style="margin:0">${nrv ? `"검토"로 남은 항목 ${nrv}개를 맨 위에 두었다.` : '검토로 남은 항목이 없다.'} ${T ? '결론을 골라 저장한다. 바꾼 기록은 남는다.' : '보기만 할 수 있다. 결론은 세무사가 정한다. 다르다고 생각되면 세무사에게 알린다.'}</p>
+   ${order.map(([k, n, o]) => `<div class="adv ${cur?.[k] === 'review' ? 'rv' : ''}"><div class="advh"><label for="ad_${k}">${n}</label><select id="ad_${k}" data-k="${k}" ${T ? '' : 'disabled'}><option value="">-</option>${Object.entries(o).map(([v, l]) => `<option value="${v}" ${cur?.[k] === v ? 'selected' : ''}>${l}</option>`).join('')}</select></div><details class="hlp"><summary>무엇을 정하나요?</summary><div>${TAG_HELP[k]}</div></details></div>`).join('')}
+   <div class="bar" style="margin:14px 0 0"><span class="sp"></span><button class="btn" data-x>닫기</button>${T ? '<button class="btn pri" data-s>저장</button>' : ''}</div></div>`;
   document.body.append(d);
   d.querySelector('[data-x]').onclick = () => d.remove();
   d.onclick = e => { if (e.target === d) d.remove(); };
-  d.querySelector('[data-s]').onclick = async () => {
+  if (T) d.querySelector('[data-s]').onclick = async () => {
     const t = {}; d.querySelectorAll('select[data-k]').forEach(s => { if (s.value) t[s.dataset.k] = s.value; });
     const v = await call('set_tags', { p_kind: kind, p_id: id, p_tags: t }); d.remove(); toast('저장했다.'); after && after(v);
   };
