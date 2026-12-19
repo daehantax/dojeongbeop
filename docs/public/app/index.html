@@ -129,6 +129,7 @@ table.tb,table.ledger{border-collapse:collapse}table.tb th,table.tb td,table.led
 table.tb th.c,table.tb td.acc{text-align:center}table.tb td.acc,table.tb th.acc{min-width:220px}table.tb thead tr:first-child th{border-bottom:1px solid var(--line)}
 table.tb tr.tot td,table.ledger tr.tot td{font-weight:700;border-top:2px solid var(--ink2)}
 .planhelp{margin-top:18px}.planhelp>summary{display:inline-block;padding:8px 14px;border:1px solid #1e5bb8;border-radius:8px;background:#eef4ff;color:#1e5bb8;font-weight:600;cursor:pointer;list-style:none}.planhelp>summary::-webkit-details-marker{display:none}.planhelp[open]>summary{background:#1e5bb8;color:#fff}.planhelp>div{margin-top:10px;padding:14px 16px;border:1px solid #d9e3f3;border-radius:8px;background:#fafcff;line-height:1.75}
+table input[type=checkbox],.bar input[type=checkbox]{width:18px;height:18px;padding:0;min-height:0;vertical-align:middle}
 </style>
 </head>
 <body>
@@ -356,7 +357,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -386,7 +387,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -1010,6 +1011,62 @@ async function vMulti() {
   document.querySelectorAll('.mo').forEach(b => b.onclick = async () => { await pickUnion(b.dataset.id); go('close'); });
 }
 
+
+/* ===== 동의서 점검 (블록 5) ===== */
+const CKIND = { committee: '추진위원회 구성', est: '조합설립', est_change: '조합설립 변경' };
+async function vConsent() {
+  const W = can.write(), K = S.cKind || 'est';
+  const [[u], st, iss, owners, cs] = await Promise.all([q(sb.from('unions').select('project_type').eq('id', S.U)), call('consent_status', { p_union: S.U, p_kind: K }), call('consent_issues', { p_union: S.U, p_kind: K }),
+    q(sb.from('consent_owners').select('*').eq('union_id', S.U).order('dong').order('ho')), q(sb.from('consents').select('*').eq('union_id', S.U).eq('kind', K))]);
+  const cmap = Object.fromEntries(cs.map(c => [c.owner_id, c]));
+  const fd = S.cDong ?? '', fq = (S.cFind || '').trim();
+  const dongs = [...new Set(owners.map(o => o.dong))];
+  const list = owners.filter(o => (!fd || o.dong === fd) && (!fq || (o.owner_name + o.ho + (o.owner_key || '')).includes(fq)));
+  const allOk = st.length && st.every(x => x.ok);
+  const valid = c => c && c.signed_on && !c.withdrawn_on && c.sign_ok && c.thumb_ok && c.id_copy;
+  $('#main').innerHTML = `<ul class="foot" style="margin-top:0"><li>동의서를 한 장씩 넣으면 법정 동의율을 바로 계산합니다. 자필 서명·지장 날인·신분증 사본이 모두 있어야 유효한 동의로 셉니다(도정법 제36조).</li>
+    <li>같은 사람이 여러 물건을 가지면 1명, 공유자는 대표 1명으로 셉니다(시행령 제33조). "같은 사람 표시"와 "공유 묶음" 칸에 같은 글자를 넣습니다.</li>
+    <li>재건축 조합설립은 동별 과반수(상가 등 복리시설은 전체를 1개 동), 전체 구분소유자 70%, 토지면적 70%입니다(2025. 5. 1. 시행). 재개발은 소유자 4분의 3, 토지면적 2분의 1입니다.</li>
+    <li>개발 단계에서는 가짜 명부만 씁니다. 주민번호는 넣지 않습니다.</li></ul>
+  <div class="bar"><label class="f">사업 유형<select id="cpt" ${can.admin() ? '' : 'disabled'}><option value="rebuild" ${u?.project_type !== 'redevelop' ? 'selected' : ''}>재건축</option><option value="redevelop" ${u?.project_type === 'redevelop' ? 'selected' : ''}>재개발</option></select></label>
+    <label class="f">동의 종류<select id="ckd">${Object.entries(CKIND).map(([k, v]) => `<option value="${k}" ${k === K ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div>
+  <div class="panel" style="border-color:${allOk ? '#9fd3b5' : '#e3b3ad'}"><b class="${allOk ? 'c-ok' : 'c-bad'}" style="font-size:18px">${allOk ? '법정 동의율을 모두 채웠습니다.' : '아직 채우지 못한 요건이 있습니다.'}</b></div>
+  ${table([{ h: '요건', k: 'scope' }, { h: '전체', f: x => /면적/.test(x.scope) ? fmt(Math.round(+x.total)) + '㎡' : fmt(+x.total) + '명', n: 1 }, { h: '동의', f: x => /면적/.test(x.scope) ? fmt(Math.round(+x.agreed)) + '㎡' : fmt(+x.agreed) + '명', n: 1 },
+    { h: '동의율', f: x => x.ratio === null ? '' : `<b class="${x.ok ? 'c-ok' : 'c-bad'}">${(+x.ratio).toFixed(2)}%</b>`, n: 1 }, { h: '기준', f: x => (+x.need_pct).toFixed(x.need_pct % 1 ? 2 : 0) + '%' + (x.need_pct == 50 && !/면적/.test(x.scope) ? ' 초과' : ' 이상'), n: 1 },
+    { h: '더 받아야 할', f: x => x.ok ? '<span class="c-ok">충족</span>' : `<b class="c-bad">${/면적/.test(x.scope) ? fmt(Math.ceil(+x.need_more)) + '㎡' : fmt(+x.need_more) + '명'}</b>`, n: 1 }, { h: '설명', f: x => `<span class="mute" style="white-space:normal">${esc(x.note || '')}</span>` }], st, { empty: '명부가 없습니다. 아래에서 소유자 명부를 올립니다.' })}
+  ${iss.length ? `<h3 style="margin:18px 0 6px">동의서 하자 ${iss.length}건</h3>` + table([{ h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '소유자', k: 'owner_name' }, { h: '하자', f: x => `<b class="${x.level === 'red' ? 'c-bad' : x.level === 'yellow' ? 'c-warn' : 'c-mute'}">${esc(x.issue)}</b>` }], iss) : ''}
+  <h3 style="margin:18px 0 6px">소유자 명부와 동의서 (${CKIND[K]})</h3>
+  <div class="bar"><select id="cdf"><option value="">전체 동</option>${dongs.map(d => `<option ${d === fd ? 'selected' : ''}>${esc(d)}</option>`).join('')}</select><input id="cfq" placeholder="이름·호수 찾기" value="${esc(fq)}" style="width:180px"><span class="mute">${list.length}건</span><span class="sp"></span>
+    ${W ? '<label class="btn">명부 엑셀 올리기<input type="file" id="cup" accept=".xlsx,.xls,.csv" hidden></label><button class="btn" id="ctpl">명부 양식</button>' : ''}<button class="btn" id="cxl">엑셀</button></div>
+  ${W ? `<div class="panel"><div class="bar" style="margin:0"><input id="nd" placeholder="동(상가는 상가)" style="width:110px"><input id="nh" placeholder="호" style="width:80px"><input id="nn" placeholder="소유자" style="width:120px"><input id="nk" placeholder="같은 사람 표시" style="width:120px"><input id="ng" placeholder="공유 묶음" style="width:100px"><input id="na" placeholder="토지면적㎡" style="width:110px" inputmode="decimal"><label><input type="checkbox" id="nw"> 상가</label><label><input type="checkbox" id="nx"> 단지 밖</label><button class="btn pri" id="nadd">소유자 추가</button></div></div>` : ''}
+  <div class="scroll"><table class="ledger"><thead><tr><th>동</th><th>호</th><th>소유자</th><th>같은 사람</th><th>공유 묶음</th><th class="n">토지면적㎡</th><th>동의일</th><th>자필 서명</th><th>지장 날인</th><th>신분증 사본</th><th>철회일</th><th>유효</th></tr></thead><tbody>
+    ${list.map(o => { const c = cmap[o.id] || {}; const dis = W ? '' : 'disabled'; return `<tr data-o="${o.id}"><td>${esc(o.dong)}${o.is_welfare && o.dong !== '상가' ? ' <span class="mute">상가</span>' : ''}${o.in_complex ? '' : ' <span class="mute">단지 밖</span>'}</td><td>${esc(o.ho)}</td><td>${esc(o.owner_name)}</td><td>${esc(o.owner_key || '')}</td><td>${esc(o.co_group || '')}</td><td class="n">${fmt(+o.land_area)}</td>
+      <td><input type="date" class="cv" data-f="signed_on" value="${c.signed_on || ''}" ${dis}></td>${['sign_ok', 'thumb_ok', 'id_copy'].map(f => `<td style="text-align:center"><input type="checkbox" class="cv" data-f="${f}" ${c[f] ? 'checked' : ''} ${dis}></td>`).join('')}
+      <td><input type="date" class="cv" data-f="withdrawn_on" value="${c.withdrawn_on || ''}" ${dis}></td><td>${valid(c) ? '<b class="c-ok">유효</b>' : c.signed_on || c.withdrawn_on ? '<b class="c-bad">무효</b>' : '<span class="mute">미동의</span>'}</td></tr>`; }).join('')}
+  </tbody></table></div>`;
+  $('#ckd').onchange = e => { S.cKind = e.target.value; vConsent(); };
+  $('#cpt').onchange = async e => { await call('set_project_type', { p_union: S.U, p_v: e.target.value }); vConsent(); };
+  $('#cdf').onchange = e => { S.cDong = e.target.value; vConsent(); };
+  $('#cfq').onchange = e => { S.cFind = e.target.value; vConsent(); };
+  document.querySelectorAll('.cv').forEach(i => i.onchange = async () => {
+    const tr = i.closest('tr'), oid = tr.dataset.o, cur = cmap[oid] || {};
+    const row = { union_id: S.U, owner_id: oid, kind: K, signed_on: cur.signed_on || null, sign_ok: !!cur.sign_ok, thumb_ok: !!cur.thumb_ok, id_copy: !!cur.id_copy, withdrawn_on: cur.withdrawn_on || null, updated_at: new Date().toISOString() };
+    row[i.dataset.f] = i.type === 'checkbox' ? i.checked : (i.value || null);
+    if (i.dataset.f === 'signed_on' && i.value && !cur.signed_on) { row.sign_ok = row.thumb_ok = row.id_copy = true; }
+    await q(sb.from('consents').upsert(row)); vConsent(); });
+  const ownerRow = (d, h, n, k, g, a, w, x) => ({ union_id: S.U, dong: String(d || '').trim(), ho: String(h || '').trim(), owner_name: String(n || '').trim(), owner_key: String(k || '').trim() || null, co_group: String(g || '').trim() || null, land_area: toNum(a), is_welfare: !!w, in_complex: !x });
+  if ($('#nadd')) $('#nadd').onclick = async () => { if (!$('#nn').value.trim()) return toast('소유자 이름을 넣습니다.');
+    await q(sb.from('consent_owners').insert(ownerRow($('#nd').value || ($('#nw').checked ? '상가' : ''), $('#nh').value, $('#nn').value, $('#nk').value, $('#ng').value, $('#na').value, $('#nw').checked, $('#nx').checked))); vConsent(); };
+  if ($('#ctpl')) $('#ctpl').onclick = () => xlsxDownload('소유자명부_양식.xlsx', { 명부: [{ 동: '101', 호: '101', 소유자: '가상소유자1', 같은사람: '', 공유묶음: '', 토지면적: 42.5, 상가: '', 단지밖: '' }, { 동: '상가', 호: '105', 소유자: '가상소유자2', 같은사람: '', 공유묶음: 'A', 토지면적: 18, 상가: 'Y', 단지밖: '' }] });
+  if ($('#cup')) $('#cup').onchange = async e => { try { const { head, rows } = await readSheet(e.target.files[0], /소유자/);
+      const c = re => col(head, re), ci = { d: c(/^동/), h: c(/^호/), n: c(/소유자/), k: c(/같은/), g: c(/공유/), a: c(/면적/), w: c(/상가/), x: c(/단지밖/) };
+      const yes = v => /^(y|예|o|1|true)$/i.test(String(v).trim());
+      const data = rows.map(r => ownerRow(r[ci.d], r[ci.h], r[ci.n], ci.k >= 0 ? r[ci.k] : '', ci.g >= 0 ? r[ci.g] : '', ci.a >= 0 ? r[ci.a] : 0, ci.w >= 0 && yes(r[ci.w]), ci.x >= 0 && yes(r[ci.x]))).filter(r => r.owner_name);
+      await q(sb.from('consent_owners').insert(data)); toast(`${data.length}명을 올렸습니다.`); vConsent(); } catch (err) { toast(err.message); } };
+  $('#cxl').onclick = () => xlsxDownload(`동의서점검_${CKIND[K]}_${S.uname}.xlsx`, { 동의율: st.map(x => ({ 요건: x.scope, 전체: +x.total, 동의: +x.agreed, 동의율: +x.ratio, 기준: +x.need_pct, 충족: x.ok ? '예' : '아니오', 더받을: +x.need_more })),
+    명부: owners.map(o => { const c = cmap[o.id] || {}; return { 동: o.dong, 호: o.ho, 소유자: o.owner_name, 같은사람: o.owner_key || '', 공유묶음: o.co_group || '', 토지면적: +o.land_area, 동의일: c.signed_on || '', 자필서명: c.sign_ok ? 'O' : '', 지장날인: c.thumb_ok ? 'O' : '', 신분증: c.id_copy ? 'O' : '', 철회일: c.withdrawn_on || '', 유효: valid(c) ? '유효' : '' }; }),
+    하자: iss.map(x => ({ 동: x.dong, 호: x.ho, 소유자: x.owner_name, 하자: x.issue })) });
+}
 
 /* ===== 세무 엔진 (블록 4) ===== */
 let taxView = 'vat';
