@@ -80,6 +80,7 @@ tr.sec td{background:#f9fafb;font-weight:700;color:var(--ink2)}
 .mini{border-collapse:collapse;margin:8px 0;font-size:12px;width:100%}.mini td,.mini th{border:1px solid var(--line);padding:4px 6px;text-align:left;background:#fff}.mini th{background:var(--head)}
 .adv{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:10px}.adv.rv{border-color:var(--amber);background:var(--amberbg)}.advh{display:grid;grid-template-columns:200px 1fr;gap:10px;align-items:center}.advh label{font-weight:600;font-size:14px}
 .rec .r .purbox{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:6px}.purs{grid-column:1/-1;display:none;flex-wrap:wrap;gap:4px}.rec .row:focus .purs,.rec .row:focus-within .purs{display:flex}.pchip{font-size:12px;padding:2px 8px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink2);cursor:pointer}.pchip:hover{border-color:var(--blue);color:var(--blue2)}
+.neg{color:var(--red)}
 .qq{margin:14px 0}.qt{font-weight:600;margin-bottom:6px}
 .dlg{position:fixed;inset:0;background:rgba(20,30,50,.35);display:flex;align-items:center;justify-content:center;z-index:50}.dlg>div{background:#fff;border-radius:10px;padding:20px 22px;width:min(560px,94vw);max-height:90vh;overflow:auto;box-shadow:0 10px 40px rgba(0,0,0,.2)}
 .dlg .tg{display:grid;grid-template-columns:150px 1fr;gap:8px 12px;align-items:center;margin:14px 0}.dlg .tg label{font-size:13px;color:var(--mute)}
@@ -307,7 +308,7 @@ async function boot() {
 async function pickUnion(id) {
   const u = S.unions.find(x => x.id === id);
   S.U = u.id; S.role = u.role; S.uname = u.name;
-  { const uf = (await q(sb.from('unions').select('store_separate, require_purpose').eq('id', S.U)))[0] || {}; S.storeSep = !!uf.store_separate; S.reqPurpose = !!uf.require_purpose; }
+  { const uf = (await q(sb.from('unions').select('store_separate, require_purpose, contractor_timing').eq('id', S.U)))[0] || {}; S.storeSep = !!uf.store_separate; S.reqPurpose = !!uf.require_purpose; S.ctTiming = uf.contractor_timing || 'after'; }
   S.showDraft = !!(await q(sb.from('user_flags').select('show_draft')))[0]?.show_draft;
   await loadMaster();
   renderShell();
@@ -354,7 +355,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['plan', '사업비·예산'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -384,7 +385,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -1006,6 +1007,108 @@ async function vMulti() {
   ${table([{ h: '조합', k: 'name' }, { h: '통장 미확인', f: x => n(+x.bank_left) }, { h: '카드 미확인', f: x => n(+x.card_left) }, { h: '결재 대기', f: x => n(+x.unapproved) }, { h: '검토할 건', f: x => n(+x.review) }, { h: '짝 안 맞은 계산서', f: x => n(+x.inv_left) },
     { h: '마감', f: x => x.locked ? '<span class="chip c-ok">마감</span>' : '<span class="chip c-mute">열림</span>' }, { h: '', f: x => `<button class="btn sm mo" data-id="${x.union_id}">열기</button>` }], r, { empty: '재무책임자로 맡은 조합이 없습니다.' })}`;
   document.querySelectorAll('.mo').forEach(b => b.onclick = async () => { await pickUnion(b.dataset.id); go('close'); });
+}
+
+
+/* ===== 사업비·예산 (블록 3) ===== */
+let planView = 'plan';
+const LV = { red: ['빨강', 'c-bad'], yellow: ['노랑', 'c-warn'], grey: ['회색', 'c-mute'] };
+async function vPlan() {
+  const W = can.write(), T = can.tax(), Y = +S.month.slice(0, 4);
+  const NAMES = { plan: '사업비 계획', year: `${Y}년 예산`, bva: '예산 대비 실적', inc: '증액 판단', chk: '점검' };
+  $('#main').innerHTML = `<div class="sub-nav">${Object.entries(NAMES).map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${planView === k}">${l}</button>`).join('')}</div><div id="pv"></div>`;
+  document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { planView = b.dataset.v; vPlan(); });
+  const el = $('#pv');
+  const money = v => { const n = toNum(v); return n ? n.toLocaleString('ko-KR') : ''; };
+  const commaInputs = root => root.querySelectorAll('input.mn').forEach(i => { i.addEventListener('input', () => { i.value = money(i.value); }); });
+
+  if (planView === 'plan') {
+    const plans = await q(sb.from('budget_plans').select('*').eq('union_id', S.U).order('seq'));
+    const items = await q(sb.from('budget_plan_items').select('*').eq('union_id', S.U));
+    const amt = (pid, code) => +(items.find(i => i.plan_id === pid && i.account_code === code)?.amount || 0);
+    const accs = S.accounts.filter(a => a.grp === '사업비' || a.grp === '운영비' || items.some(i => i.account_code === a.code));
+    const last = plans[plans.length - 1], first = plans[0];
+    const total = pid => items.filter(i => i.plan_id === pid).reduce((a, i) => a + +i.amount, 0);
+    el.innerHTML = `<ul class="foot" style="margin-top:0"><li>사업시행계획인가·변경인가·관리처분계획의 정비사업비를 차수별로 넣습니다.</li><li>차수는 지우지 않고 새로 더합니다. 새 차수는 직전 차수 금액을 그대로 가져오고, 바뀐 과목만 고칩니다.</li><li>마지막 차수만 고칠 수 있습니다. 금액 칸에서 Enter를 치면 아래 칸으로 갑니다.</li></ul>
+    ${W ? `<div class="panel"><div class="bar" style="margin:0"><select id="pk"><option>사업시행계획인가</option><option>사업시행계획 변경인가</option><option>관리처분계획</option><option>관리처분계획 변경</option></select>
+      <label class="f">인가일<input type="date" id="pd"></label><input id="pb" placeholder="근거(인가 번호·고시 번호)" style="width:220px">
+      <input id="ppa" class="mn" placeholder="물가상승분(당초 대비)" style="width:170px" inputmode="numeric"><input id="pca" class="mn" placeholder="손실보상 증가분" style="width:150px" inputmode="numeric">
+      <button class="btn pri" id="padd">차수 추가</button></div>
+      <ul class="foot" style="margin:6px 0 0"><li>물가상승분·손실보상 증가분은 총사업비 10% 판단에서 빼는 금액입니다(당초 차수 대비 누계).</li></ul></div>` : ''}
+    ${plans.length ? `<div class="bkbar"><span class="sp"></span><button class="btn" id="pxl">엑셀</button><button class="btn" onclick="window.print()">인쇄·PDF</button></div>
+    <div class="scroll"><table class="ledger"><thead><tr><th>과목</th>${plans.map(p => `<th class="n">${p.seq}차<br><span class="mute" style="font-weight:400">${esc(p.kind)}${p.approved_on ? '<br>' + p.approved_on : ''}</span></th>`).join('')}${plans.length > 1 ? '<th class="n">당초 대비</th>' : ''}</tr></thead><tbody>
+      ${accs.map(a => `<tr><td>${esc(a.name)}</td>${plans.map(p => p === last && W ? `<td class="n"><input class="mn pa n" data-code="${a.code}" value="${money(amt(p.id, a.code))}" inputmode="numeric" style="width:150px"></td>` : `<td class="n">${amt(p.id, a.code) ? fmt(amt(p.id, a.code)) : ''}</td>`).join('')}${plans.length > 1 ? `<td class="n">${(d => d ? `<span class="${d > 0 ? 'neg' : ''}">${d > 0 ? '+' : ''}${fmt(d)}</span>` : '')(amt(last.id, a.code) - amt(first.id, a.code))}</td>` : ''}</tr>`).join('')}
+      <tr class="tot"><td>총사업비</td>${plans.map(p => `<td class="n" data-tot="${p.id}">${fmt(total(p.id))}</td>`).join('')}${plans.length > 1 ? `<td class="n">${fmt(total(last.id) - total(first.id))}</td>` : ''}</tr></tbody></table></div>` : '<p class="mute">차수가 없습니다. 위에서 사업시행계획인가 차수부터 넣습니다.</p>'}`;
+    commaInputs(el);
+    const ins = [...el.querySelectorAll('input.pa')];
+    ins.forEach((i, k) => { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (ins[k + 1] || ins[0]).focus(); (ins[k + 1] || ins[0]).select(); } };
+      i.onchange = async () => { await q(sb.from('budget_plan_items').upsert({ plan_id: last.id, union_id: S.U, account_code: i.dataset.code, amount: toNum(i.value) })); const tt = ins.reduce((a, x) => a + toNum(x.value), 0); const c = el.querySelector(`[data-tot="${last.id}"]`); if (c) c.textContent = fmt(tt); }; });
+    if ($('#padd')) $('#padd').onclick = async () => {
+      const seq = (last?.seq || 0) + 1;
+      const np = await q(sb.from('budget_plans').insert({ union_id: S.U, seq, kind: $('#pk').value, approved_on: $('#pd').value || null, basis: $('#pb').value || null, price_adj: toNum($('#ppa').value), comp_adj: toNum($('#pca').value) }).select().single());
+      if (last) { const prev = items.filter(i => i.plan_id === last.id).map(i => ({ plan_id: np.id, union_id: S.U, account_code: i.account_code, amount: i.amount })); if (prev.length) await q(sb.from('budget_plan_items').insert(prev)); }
+      toast(`${seq}차를 추가했습니다.${last ? ' 직전 차수 금액을 가져왔습니다.' : ''}`); vPlan(); };
+    if ($('#pxl')) $('#pxl').onclick = () => xlsxDownload(`사업비계획_${S.uname}.xlsx`, { 사업비계획: [...accs.map(a => Object.fromEntries([['과목', a.name], ...plans.map(p => [`${p.seq}차 ${p.kind}`, amt(p.id, a.code)])])), Object.fromEntries([['과목', '총사업비'], ...plans.map(p => [`${p.seq}차 ${p.kind}`, total(p.id)])])] });
+    return;
+  }
+
+  if (planView === 'year') {
+    const buds = await q(sb.from('budgets').select('*').eq('union_id', S.U).eq('fiscal_year', Y));
+    const codes = [...new Set(S.accounts.map(a => a.budget_code).filter(Boolean))].sort((a, b) => (a.includes('수입') ? 0 : 1) - (b.includes('수입') ? 0 : 1) || a.localeCompare(b));
+    const b = c => buds.find(x => x.budget_code === c) || {};
+    const parts = c => { const p = c.split('-'); return [p[0] || '', p[1] || '', p.slice(2).join('-')]; };
+    el.innerHTML = `<ul class="foot" style="margin-top:0"><li>정기총회에서 의결한 ${Y}년 예산을 서울 표준 예산과목(관-항-목)별로 넣습니다.</li><li>의결 번호를 함께 적습니다. 추경·전용도 같은 칸에 금액을 고치고 의결 번호를 바꿉니다.</li><li>예산이 없거나 넘는 지출은 '점검'에 빨강으로 올라오고, 의결 번호로 해소해야 마감됩니다.</li></ul>
+    <div class="bkbar"><span class="sp"></span><span class="mute" id="ysum"></span><button class="btn" onclick="window.print()">인쇄·PDF</button></div>
+    <div class="scroll"><table class="ledger"><thead><tr><th>관</th><th>항</th><th>목</th><th class="n">예산액</th><th>구분</th><th>의결 번호</th></tr></thead><tbody>
+    ${codes.map(c => { const [g, h, m] = parts(c), r = b(c); return `<tr><td>${esc(g)}</td><td>${esc(h)}</td><td>${esc(m)}</td>
+      <td class="n">${W ? `<input class="mn ya n" data-c="${esc(c)}" value="${money(r.amount)}" inputmode="numeric" style="width:150px">` : fmt(r.amount || 0)}</td>
+      <td>${W ? `<select class="yk" data-c="${esc(c)}">${['본예산', '추경', '전용', '준예산'].map(k => `<option ${r.kind === k ? 'selected' : ''}>${k}</option>`).join('')}</select>` : esc(r.kind || '')}</td>
+      <td>${W ? `<input class="yr" data-c="${esc(c)}" value="${esc(r.resolution_no || '')}" placeholder="예: 2026 정기총회 제3호" style="width:180px">` : esc(r.resolution_no || '')}</td></tr>`; }).join('')}</tbody></table></div>`;
+    commaInputs(el);
+    const sum = () => { const ins = [...el.querySelectorAll('input.ya')]; const exp = ins.filter(i => !i.dataset.c.includes('수입')).reduce((a, i) => a + toNum(i.value), 0), inc = ins.filter(i => i.dataset.c.includes('수입')).reduce((a, i) => a + toNum(i.value), 0); $('#ysum').textContent = `수입 예산 ${fmt(inc)} · 지출 예산 ${fmt(exp)}`; };
+    sum();
+    const save = async c => { await q(sb.from('budgets').upsert({ union_id: S.U, fiscal_year: Y, budget_code: c, amount: toNum(el.querySelector(`input.ya[data-c="${c}"]`).value), kind: el.querySelector(`select.yk[data-c="${c}"]`).value, resolution_no: el.querySelector(`input.yr[data-c="${c}"]`).value || null })); sum(); };
+    const ins = [...el.querySelectorAll('input.ya, input.yr')];
+    ins.forEach((i, k) => { i.onchange = () => save(i.dataset.c); i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const nx = ins[k + 1]; if (nx) { nx.focus(); nx.select(); } } }; });
+    el.querySelectorAll('select.yk').forEach(s2 => s2.onchange = () => save(s2.dataset.c));
+    return;
+  }
+
+  if (planView === 'bva') {
+    const r = await call('budget_vs_actual', { p_union: S.U, p_year: Y, p_from: `${Y}-01-01`, p_to: monthRange(S.month)[1] });
+    el.innerHTML = `<ul class="foot" style="margin-top:0"><li>${Y}년 1월 1일부터 ${monthRange(S.month)[1]}까지의 집행입니다. ${S.showDraft ? '결재 대기 전표도 포함합니다(가결산).' : '결재된 전표만 반영합니다.'}</li><li>막대가 빨갛게 바뀐 과목은 예산을 넘었습니다.</li></ul>
+    ${table([{ h: '예산과목', k: 'budget_code' }, { h: '예산', k: 'budget', n: 1 }, { h: '집행', k: 'actual', n: 1 }, { h: '잔액', f: x => `<span class="${x.remain < 0 ? 'neg' : ''}">${fmt(x.remain)}</span>`, n: 1 },
+      { h: '집행률', f: x => { const p = x.rate === null ? (x.actual > 0 ? 100 : 0) : +x.rate; return `<div style="display:flex;align-items:center;gap:8px"><div style="flex:1;background:var(--line2);height:8px;border-radius:4px;min-width:90px"><div style="width:${Math.min(p, 100)}%;height:8px;border-radius:4px;background:${p > 100 || (x.rate === null && x.actual > 0) ? 'var(--red)' : p > 90 ? 'var(--amber)' : 'var(--blue)'}"></div></div><span style="width:52px;text-align:right">${x.rate === null ? (x.actual > 0 ? '예산 없음' : '') : x.rate + '%'}</span></div>`; } }], r, { empty: '예산과 집행이 없습니다.' })}`;
+    return;
+  }
+
+  if (planView === 'inc') {
+    const [r] = await call('plan_increase', { p_union: S.U });
+    const box = (title, rate, lim, body) => { const c = rate === null || rate === undefined ? 'c-mute' : rate >= lim ? 'c-bad' : rate >= lim * 0.8 ? 'c-warn' : 'c-ok';
+      return `<div class="panel" style="flex:1;min-width:300px"><h3 style="margin:0 0 6px">${title}</h3><div style="font-size:28px;font-weight:700">${rate === null || rate === undefined ? '-' : rate + '%'} <span class="chip ${c}" style="font-size:13px;vertical-align:middle">기준 ${lim}%</span></div>${body}</div>`; };
+    el.innerHTML = !r ? '<p class="mute">사업비 계획 차수가 2개 이상 있어야 계산합니다.</p>' : `<div style="display:flex;gap:16px;flex-wrap:wrap">
+      ${box('총사업비 증가율', r.rate, 10, `<ul class="foot"><li>당초(${r.first_seq}차) ${fmt(r.first_total)} → 최신(${r.last_seq}차) ${fmt(r.last_total)}</li><li>물가상승분·손실보상 증가분 ${fmt(r.excl)}을 뺀 증가율입니다.</li><li>10% 이상 늘면 조합원 3분의 2 이상 찬성이 필요합니다(도정법·정관 확인).</li></ul>`)}
+      ${box('공사비 증가율(공사비 검증)', r.con_rate, +r.con_limit, `<ul class="foot"><li>당초 ${fmt(r.first_con)} → 최신 ${fmt(r.last_con)} (공사비·추가공사비)</li><li>시공자를 사업시행계획인가 ${S.ctTiming === 'before' ? '전' : '후'}에 뽑았으면 ${r.con_limit}% 이상 늘 때 공사비 검증 대상입니다(확인 필요).</li></ul>
+        ${T ? `<label class="bar" style="gap:6px;margin:6px 0 0">시공자 선정 시점 <select id="ctt"><option value="after" ${S.ctTiming === 'after' ? 'selected' : ''}>사업시행계획인가 후(5%)</option><option value="before" ${S.ctTiming === 'before' ? 'selected' : ''}>인가 전(10%)</option></select></label>` : ''}`)}</div>`;
+    if ($('#ctt')) $('#ctt').onchange = async e => { await call('set_contractor_timing', { p_union: S.U, p_v: e.target.value }); S.ctTiming = e.target.value; vPlan(); };
+    return;
+  }
+
+  // 점검
+  const [ms, me] = monthRange(S.month);
+  const scope = S.chkScope || 'month', [f, t] = scope === 'year' ? [`${Y}-01-01`, me] : [ms, me];
+  const r = await call('audit_checks', { p_union: S.U, p_from: f, p_to: t });
+  const open = r.filter(x => !x.resolved);
+  el.innerHTML = `<div class="bar"><div class="sub-nav" style="margin:0"><button class="btn sm sc" data-s="month" aria-pressed="${scope === 'month'}">${S.month} 한 달</button><button class="btn sm sc" data-s="year" aria-pressed="${scope === 'year'}">${Y}년 누계</button></div>
+    <span class="sp"></span><span class="chip c-bad">빨강 ${open.filter(x => x.level === 'red').length}</span><span class="chip c-warn">노랑 ${open.filter(x => x.level === 'yellow').length}</span><span class="chip c-mute">회색 ${open.filter(x => x.level === 'grey').length}</span></div>
+    <ul class="foot"><li>빨강은 저장은 되지만 해소하기 전에는 그 달을 마감할 수 없습니다.</li><li>노랑은 검토를 권하는 것이고, 회색은 법령 확인 전이라 표시만 합니다.</li><li>해소는 재무책임자가 사유(의결 번호·검토 결과)를 적고 합니다. 기록이 남습니다.</li></ul>
+    ${r.length ? `<div class="scroll"><table class="ledger"><thead><tr><th>구분</th><th>날짜</th><th>계정·과목</th><th>거래처</th><th class="n">금액</th><th>내용</th><th>처리</th></tr></thead><tbody>
+    ${r.map((x, i) => `<tr style="${x.resolved ? 'opacity:.6' : ''}"><td><span class="chip ${LV[x.level][1]}">${LV[x.level][0]}</span></td><td>${x.jdate || ''}</td><td>${esc(x.account || '')}</td><td>${esc(x.partner || '')}</td><td class="n">${fmt(x.amount)}</td><td>${esc(x.message)}${x.resolved ? `<br><span class="chip c-ok">해소</span> <span class="mute">${esc(x.note || '')}</span>` : ''}</td>
+      <td>${T ? (x.resolved ? `<button class="btn xs ur" data-i="${i}">해소 취소</button>` : `<div style="display:flex;gap:4px"><input class="rn" data-i="${i}" placeholder="${x.code === 'BUDGET_OVER' ? '의결 번호' : '사유'}" style="width:140px"><button class="btn xs rs" data-i="${i}">해소</button></div>`) : ''}</td></tr>`).join('')}</tbody></table></div>` : '<div class="panel mute">점검에 걸린 것이 없습니다.</div>'}`;
+  document.querySelectorAll('.sc').forEach(b => b.onclick = () => { S.chkScope = b.dataset.s; vPlan(); });
+  document.querySelectorAll('.rs').forEach(b => b.onclick = async () => { const x = r[b.dataset.i], n = document.querySelector(`.rn[data-i="${b.dataset.i}"]`).value; await call('resolve_check', { p_union: S.U, p_code: x.code, p_ref: x.ref, p_note: n }); toast('해소했습니다.'); vPlan(); });
+  document.querySelectorAll('.rn').forEach(i => i.onkeydown = e => { if (e.key === 'Enter') document.querySelector(`.rs[data-i="${i.dataset.i}"]`).click(); });
+  document.querySelectorAll('.ur').forEach(b => b.onclick = async () => { const x = r[b.dataset.i]; await call('unresolve_check', { p_union: S.U, p_code: x.code, p_ref: x.ref }); toast('해소를 취소했습니다.'); vPlan(); });
 }
 
 /* ===== 9. 설정 ===== */
