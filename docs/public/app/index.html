@@ -733,6 +733,9 @@ async function vBooks() {
 async function vReport() {
   const y = S.month.slice(0, 4), [, e] = monthRange(S.month);
   const [pr] = await call('period_range', { p_union: S.U, p_date: e }); const f = pr?.p_from || `${y}-01-01`; S.periodLabel = pr?.label || '';
+  const repNav = `<div class="sub-nav">${[['all', '전체 결산서'], ['seg', '구분경리(일반분양·조합원)']].map(([k, l]) => `<button class="btn sm" data-rv="${k}" aria-pressed="${(S.repView || 'all') === k}">${l}</button>`).join('')}</div>`;
+  const bindNav = () => $('#main').querySelectorAll('[data-rv]').forEach(b => b.onclick = () => { S.repView = b.dataset.rv; vReport(); });
+  if (S.repView === 'seg') return vSegment(f, e, repNav, bindNav);
   const [bs, is, cf, ss, bva] = await Promise.all([
     call('balance_sheet', { p_union: S.U, p_to: e }), call('income_statement', { p_union: S.U, p_from: f, p_to: e }),
     call('cash_flow', { p_union: S.U, p_from: f, p_to: e }), call('supporting_schedule', { p_union: S.U, p_to: e }),
@@ -743,12 +746,13 @@ async function vReport() {
   const net = is.reduce((a, r) => a + (r.section === '1.수익' ? 1 : -1) * Number(r.amount), 0);
   const rc = r => r._s ? 'sec' : r._t ? 'tot' : '';
   const cols = [{ h: '계정', f: r => esc(r.name) }, { h: '금액', f: r => r._s ? '' : fmt(r.amount), n: 1 }];
-  $('#main').innerHTML = `<div class="bar"><span class="mute">${S.periodLabel ? '<b>' + esc(S.periodLabel) + '</b> · ' : ''}${f} ~ ${e} 기준 · ${S.showDraft ? '결재 대기 포함(가결산)' : '결재된 전표만 반영'} · ${S.periodLabel ? '기수는 관리 > 단계·기수에서 정합니다' : '회계연도는 1월 시작으로 가정(단계·기수를 넣으면 단계별로 끊습니다)'}</span><span class="sp"></span><button class="btn" id="pr">인쇄</button><button class="btn pri" id="dl">결산서 엑셀</button></div>
+  $('#main').innerHTML = `${repNav}<div class="bar"><span class="mute">${S.periodLabel ? '<b>' + esc(S.periodLabel) + '</b> · ' : ''}${f} ~ ${e} 기준 · ${S.showDraft ? '결재 대기 포함(가결산)' : '결재된 전표만 반영'} · ${S.periodLabel ? '기수는 관리 > 단계·기수에서 정합니다' : '회계연도는 1월 시작으로 가정(단계·기수를 넣으면 단계별로 끊습니다)'}</span><span class="sp"></span><button class="btn" id="pr">인쇄</button><button class="btn pri" id="dl">결산서 엑셀</button></div>
   <div class="grid2"><div><h2>재무상태표</h2>${table(cols, grp(bs), { rowClass: rc })}<p class="foot">자산 ${fmt(A('1.자산'))} = 부채 ${fmt(A('2.부채'))} + 자본 ${fmt(A('3.자본'))} ${A('1.자산') === A('2.부채') + A('3.자본') ? '· 일치' : '· <b>불일치</b>'}</p></div>
   <div><h2>운영성과표</h2>${table(cols, [...grp(is), { name: '당기 순손익', amount: net, _t: 1 }], { rowClass: rc })}</div>
   <div><h2>자금수지표</h2>${table([{ h: '구분', f: r => esc(r.section.slice(2)) }, { h: '예산과목·계정', k: 'name' }, { h: '금액', k: 'amount', n: 1 }], cf)}<ul class="foot"><li>현금·예금 계정이 움직인 전표의 상대 계정 기준입니다.</li><li>미지급금 지급은 원래 비용 과목으로 다시 나누지 않습니다.</li></ul></div>
   <div><h2>예산 대비 실적</h2>${table([{ h: '예산과목', k: 'budget_code' }, { h: '예산', k: 'budget', n: 1 }, { h: '실적', k: 'actual', n: 1 }, { h: '잔액', f: r => `<span style="color:${r.remain < 0 ? 'var(--acc)' : ''}">${fmt(r.remain)}</span>`, n: 1 }, { h: '집행률', f: r => r.rate == null ? '' : r.rate + '%', n: 1 }], bva, { empty: '설정 탭에서 예산을 넣으세요.' })}<p class="foot">예산을 넘긴 과목(잔액 음수)은 총회 의결 사항인지 확인합니다(도시정비법 제45조 제1항, 정관).</p></div></div>
   <h2>부속명세서 — 자산·부채 계정별 거래처 잔액</h2>${table([{ h: '계정', f: r => esc(r.account) }, { h: '거래처', k: 'partner' }, { h: '사업자번호', k: 'biz_no' }, { h: '잔액', k: 'amount', n: 1 }], ss)}`;
+  bindNav();
   $('#pr').onclick = () => print();
   $('#dl').onclick = () => xlsxDownload(`결산서_${e}.xlsx`, {
     재무상태표: bs.map(r => ({ 구분: r.section.slice(2), 계정: r.name, 금액: +r.amount })),
@@ -756,6 +760,61 @@ async function vReport() {
     자금수지표: cf.map(r => ({ 구분: r.section.slice(2), 과목: r.name, 금액: +r.amount })),
     예산대비실적: bva.map(r => ({ 예산과목: r.budget_code, 예산: +r.budget, 실적: +r.actual, 잔액: +r.remain, 집행률: r.rate })),
     부속명세서: ss.map(r => ({ 계정: r.account, 거래처: r.partner, 사업자번호: r.biz_no || '', 잔액: +r.amount })) });
+}
+
+/* ===== 구분경리: 일반분양(수익사업) / 조합원분 세 칸 결산서 ===== */
+const SEGCLS = { general: '일반분양(수익사업)', member: '조합원', member_store: '조합원 상가', common: '공통(수익사업에 포함)', split: '꼬리표·비율로 나눔' };
+const segDef = (c, k) => ['revenue', 'expense'].includes(k) || (k === 'asset' && c >= '169' && c <= '197') ? 'split' : ['114', '118', '259', '264', '269', '331'].includes(c) ? 'member' : c === '268' ? 'member_store' : c === '263' ? 'general' : 'common';
+async function vSegment(f, e, repNav, bindNav) {
+  const T = can.tax();
+  const [bs, pl, tu, rts, accts] = await Promise.all([call('segment_bs', { p_union: S.U, p_to: e }), call('segment_pl', { p_union: S.U, p_from: f, p_to: e }),
+    call('segment_trueup', { p_union: S.U, p_to: e }), call('seg_ratio', { p_union: S.U, p_to: e }), q(sb.from('accounts').select('code,name,kind,seg_class,seg_basis').eq('union_id', S.U).order('code'))]);
+  const rt = rts[0], K = ['total', 'general', 'member', 'member_store', 'unalloc'];
+  const hasUn = [...bs, ...pl].some(r => +r.unalloc !== 0), sep = S.storeSep;
+  const sum = (rows, k) => rows.reduce((a, r) => a + Number(r[k]), 0);
+  const grp = rows => { const out = []; [...new Set(rows.map(r => r.section))].forEach(sec => { const rs = rows.filter(r => r.section === sec); out.push({ name: sec.slice(2), _s: 1 }, ...rs, { name: sec.slice(2) + ' 합계', _t: 1, ...Object.fromEntries(K.map(k => [k, sum(rs, k)])) }); }); return out; };
+  const num = k => ({ h: { total: '합계', general: '일반분양(수익사업)', member: sep ? '조합원 아파트' : '조합원분', member_store: '조합원 상가', unalloc: '공통(비율 없음)' }[k], f: r => r._s ? '' : fmt(r[k]), n: 1 });
+  const cols = [{ h: '계정', f: r => esc(r.name) }, num('total'), num('general'), num('member'), ...(sep ? [num('member_store')] : []), ...(hasUn ? [num('unalloc')] : [])];
+  const rc = r => r._s ? 'sec' : r._t ? 'tot' : '';
+  const net = Object.fromEntries(K.map(k => [k, pl.reduce((a, r) => a + (r.section === '1.수익' ? 1 : -1) * Number(r[k]), 0)]));
+  const wip = bs.filter(r => r.cls === 'split' && r.section === '1.자산');
+  const pct = (a, b) => b > 0 ? (a * 100 / b).toFixed(2) + '%' : '-';
+  const share = !rt ? '' : (() => { const A = +rt.ga + +rt.ma + +rt.sa, M = +rt.gm + +rt.mm + +rt.sm; const line = (n, g, m, s, t) => t > 0 ? `<li>${n}: 일반분양 ${pct(+g, t)} · ${sep ? '조합원 아파트' : '조합원'} ${pct(+m, t)}${sep ? ' · 조합원 상가 ' + pct(+s, t) : ''}${(rt.basis === 'area') === (n === '면적 기준') ? ' <b class="c-ok">기본 기준</b>' : ''}</li>` : ''; return line('면적 기준', rt.ga, rt.ma, rt.sa, A) + line('분양가액 기준', rt.gm, rt.mm, rt.sm, M); })();
+  const ok = s => { const A = k => sum(bs.filter(r => r.section === s), k); return A; };
+  const balOk = K.every(k => ok('1.자산')(k) === ok('2.부채')(k) + ok('3.자본')(k));
+  const xl = rows => rows.map(r => ({ 구분: r.section.slice(2), 계정: r.name, 합계: +r.total, '일반분양(수익사업)': +r.general, [sep ? '조합원 아파트' : '조합원분']: +r.member, ...(sep ? { '조합원 상가': +r.member_store } : {}), ...(hasUn ? { '공통(비율 없음)': +r.unalloc } : {}) }));
+  $('#main').innerHTML = `${repNav}<div class="bar"><span class="mute">${S.periodLabel ? '<b>' + esc(S.periodLabel) + '</b> · ' : ''}${f} ~ ${e} 기준 · ${S.showDraft ? '결재 대기 포함(가결산)' : '결재된 전표만 반영'}</span><span class="sp"></span><button class="btn" id="pr">인쇄</button><button class="btn pri" id="sdl">구분 결산서 엑셀</button></div>
+  ${rt ? `<ul class="foot" style="margin-top:0"><li>적용 비율: <b>${rt.start_on}</b>부터 쓰는 비율입니다.</li>${share}</ul>` : `<p class="card" style="border-color:var(--acc)"><b class="c-bad">안분 비율이 없습니다.</b> 공통 금액은 "공통(비율 없음)" 칸에 그대로 둡니다. 관리처분인가 뒤에 아래 [비율·계정 구분 설정]에서 넣습니다.</p>`}
+  ${tu.length ? `<div class="card" style="border-color:#e0b100"><b class="c-warn">올해 비율이 바뀌었습니다(${tu[0].prev_start} → ${tu[0].cur_start}).</b><ul class="foot"><li>전기 말까지 누적 손익 중 일반분양 몫: 옛 비율 ${fmt(tu[0].general_before)} → 새 비율 ${fmt(tu[0].general_after)}</li><li>차이 <b>${fmt(tu[0].diff)}</b>은 이전 연도분 정산 참고 금액입니다.</li><li>비율이 최종 확정된 사업연도의 법인세 신고 때 이전 연도분을 정산합니다(국세청 회신). 세무조정은 사무소에서 확인합니다.</li><li>사업비 누계(건설중인자산)는 새 비율로 이미 다시 나눴습니다.</li></ul></div>` : ''}
+  <h2>구분 재무상태표</h2>${table(cols, grp(bs), { rowClass: rc })}<p class="foot">칸마다 자산 = 부채 + 자본 ${balOk ? '· 일치' : '· <b>불일치</b>'}</p>
+  <h2>구분 운영성과표</h2>${table(cols, [...grp(pl), { name: '당기 순손익', _t: 1, ...net }], { rowClass: rc })}
+  <h2>사업비 누계(건설중인자산) 구분</h2>${table(cols, [...wip, { name: '사업비 합계', _t: 1, ...Object.fromEntries(K.map(k => [k, sum(wip, k)])) }], { rowClass: rc, empty: '사업비가 없습니다.' })}
+  <details class="planhelp" id="seghelp"><summary>📘 설명 보기</summary><div><ul style="margin:0;padding-left:18px">
+    <li>조합은 일반분양(수익사업)과 조합원분(수익사업이 아닌 사업)을 나눠 적어야 합니다(법인세법 제113조 제1항).</li>
+    <li>전표는 한 번만 씁니다. 이 화면이 꼬리표 "누구 몫"과 비율로 계산해서 나눠 보여 줍니다.</li>
+    <li>꼬리표가 일반분양·조합원으로 정해진 금액은 그대로 그 칸에 갑니다.</li>
+    <li>꼬리표가 "모두(공통)"인 수익·비용·사업비는 비율로 나눕니다(시행규칙 제76조 제6항).</li>
+    <li>예금·차입금처럼 두 사업에 공통인 자산·부채는 나누지 않고 일반분양 칸에 넣습니다(시행규칙 제76조 제1항).</li>
+    <li>일반분양 칸의 자본은 "자산 - 부채"로 계산한 금액입니다(시행규칙 제76조 제2항).</li>
+    <li>비율은 기준일 현재의 것을 누계 전체에 씁니다. 비율이 바뀌면 사업비 누계도 새 비율로 다시 나눕니다.</li>
+    <li>조합원이 출자한 토지 중 일반분양분을 시가로 옮기는 처리(시행규칙 제76조 제3항)는 자동으로 하지 않습니다. 전표로 넣습니다(확인 필요).</li>
+    <li>조합원이 자기 지분을 넘겨 받는 분담금은 수익사업 수입으로 본 사례가 있습니다. 해당하면 꼬리표를 "일반분양"으로 고칩니다(확인 필요).</li></ul></div></details>
+  <details class="planhelp" id="segset" ${S.segOpen ? 'open' : ''}><summary>⚙ 비율·계정 구분 설정</summary><div>
+    <h3 style="margin:0 0 6px">1. 안분 비율</h3>${footList(['관리처분인가 때 처음 넣습니다. 변경인가로 바뀌면 줄을 더합니다(옛 줄은 지우지 않습니다).', '면적은 ㎡, 분양가액은 원으로 넣습니다. 일반분양에는 일반분양 아파트·상가·임대(매각)를 모두 더합니다.', '기본 기준은 면적입니다. 분양가액으로 바꿀 수 있습니다. 해마다 같은 기준을 씁니다.', '조합원 상가 칸은 상가 독립정산을 켠 조합만 따로 계산합니다. 끄면 조합원분에 합칩니다.', '재무책임자만 고칩니다.'])}<div id="sgr"></div>
+    <h3 style="margin:18px 0 6px">2. 계정별 구분</h3>${footList(['비워 두면 기본값을 씁니다. 조합 사정이 다르면 재무책임자가 고칩니다.', '"안분 기준"은 그 계정만 다른 기준으로 나눌 때 고릅니다(예: 운영비만 분양가액).'])}
+    <div class="scroll" style="max-height:420px"><table class="ledger"><thead><tr><th>계정</th><th>구분</th><th>안분 기준</th></tr></thead><tbody>${accts.map(a => `<tr data-c="${a.code}"><td>${esc(a.name)}</td><td><select class="sgc" ${T ? '' : 'disabled'} style="min-width:220px"><option value="">기본값: ${SEGCLS[segDef(a.code, a.kind)]}</option>${Object.entries(SEGCLS).map(([k, l]) => `<option value="${k}" ${a.seg_class === k ? 'selected' : ''}>${l}</option>`).join('')}</select></td><td><select class="sgb" ${T ? '' : 'disabled'}><option value="">조합 기본 기준</option><option value="area" ${a.seg_basis === 'area' ? 'selected' : ''}>면적</option><option value="amount" ${a.seg_basis === 'amount' ? 'selected' : ''}>분양가액</option></select></td></tr>`).join('')}</tbody></table></div></div></details>`;
+  bindNav();
+  $('#pr').onclick = () => print();
+  $('#segset').ontoggle = ev => { S.segOpen = ev.target.open; };
+  $('#sdl').onclick = () => xlsxDownload(`구분결산서_${e}.xlsx`, { 구분재무상태표: xl(bs), 구분운영성과표: xl(pl), 사업비구분: xl(wip),
+    적용비율: rt ? [{ 적용시작일: rt.start_on, 기본기준: rt.basis === 'area' ? '면적' : '분양가액', 일반분양면적: +rt.ga, 조합원면적: +rt.ma, 조합원상가면적: +rt.sa, 일반분양가액: +rt.gm, 조합원가액: +rt.mm, 조합원상가가액: +rt.sm }] : [] });
+  const again = () => { S.segOpen = true; vReport(); };
+  await crud($('#sgr'), { table: 'segment_ratios', order: ['start_on'], canEdit: T, addLabel: '비율 줄 추가', defaults: rs => ({ start_on: rs.some(r => r.start_on === today()) ? e : today() }), after: again, empty: '아직 비율이 없습니다.',
+    cols: [{ k: 'start_on', h: '적용 시작일', t: 'date' }, { k: 'basis', h: '기본 기준', t: 'sel', opts: { area: '면적', amount: '분양가액' }, w: 100 },
+      { k: 'area_general', h: '일반분양 면적', t: 'num' }, { k: 'area_member', h: '조합원 면적', t: 'num' }, { k: 'area_member_store', h: '조합원 상가 면적', t: 'num' },
+      { k: 'amt_general', h: '일반분양 가액', t: 'num', w: 150 }, { k: 'amt_member', h: '조합원 가액', t: 'num', w: 150 }, { k: 'amt_member_store', h: '조합원 상가 가액', t: 'num', w: 150 }, { k: 'note', h: '근거(인가일 등)', w: 180 }] });
+  const saveAcct = (cls, key) => $('#main').querySelectorAll(cls).forEach(x => x.onchange = async () => { await q(sb.from('accounts').update({ [key]: x.value || null }).eq('union_id', S.U).eq('code', x.closest('tr').dataset.c)); toast('저장했습니다.'); again(); });
+  saveAcct('.sgc', 'seg_class'); saveAcct('.sgb', 'seg_basis');
 }
 
 /* ===== 6. 추가분담금 ===== */
@@ -1021,7 +1080,7 @@ async function vMulti() {
 
 /* ===== 공통: 바로 고치는 표 ===== */
 async function crud(el, cfg) {
-  const W = can.write(), pk = cfg.pk || 'id';
+  const W = cfg.canEdit ?? can.write(), pk = cfg.pk || 'id';
   let qy = sb.from(cfg.table).select('*').eq('union_id', S.U);
   Object.entries(cfg.match || {}).forEach(([k, v]) => { qy = qy.eq(k, v); });
   (cfg.order || []).forEach(o => { qy = qy.order(o); });
@@ -1510,7 +1569,9 @@ async function vTax() {
   const ps = await q(sb.from('tax_params').select('*').eq('union_id', S.U));
   const val = k => ps.find(p => p.key === k)?.value;
   el.innerHTML = foot(['세무 계산에 쓰는 비율입니다. 재무책임자만 고칠 수 있습니다.', '값을 바꾸면 부가세 안분·법인세·세금계산서·취득세 계산에 바로 반영됩니다.'])
-    + `<div class="scroll"><table class="ledger"><thead><tr><th>항목</th><th class="n">값</th><th>설명</th></tr></thead><tbody>${TPARAMS.map(([k, n, d]) => `<tr><td>${n}</td><td class="n">${T ? `<input class="tp n" data-k="${k}" value="${val(k) ?? ''}" style="width:150px" inputmode="decimal">` : esc(val(k) ?? '')}</td><td class="mute" style="white-space:normal">${d}</td></tr>`).join('')}</tbody></table></div>`;
+    + `<div class="scroll"><table class="ledger"><thead><tr><th>항목</th><th class="n">값</th><th>설명</th></tr></thead><tbody>${TPARAMS.map(([k, n, d]) => `<tr><td>${n}</td><td class="n">${T ? `<input class="tp n" data-k="${k}" value="${val(k) ?? ''}" style="width:150px" inputmode="decimal">` : esc(val(k) ?? '')}</td><td class="mute" style="white-space:normal">${d}</td></tr>`).join('')}</tbody></table></div>` + (T ? `<div class="bar" style="margin-top:10px"><button class="btn" id="segpct">구분경리 비율로 "일반분양 비율" 채우기</button><span class="mute">결산서 > 구분경리에 넣은 비율(기본 기준)을 가져옵니다.</span></div>` : '');
+  if ($('#segpct')) $('#segpct').onclick = async () => { const v = await call('seg_general_pct', { p_union: S.U, p_to: monthRange(S.month)[1] }); if (v == null) return toast('구분경리 비율이 아직 없습니다. 결산서 > 구분경리에서 먼저 넣습니다.', true);
+    await q(sb.from('tax_params').upsert({ union_id: S.U, key: 'general_pct', value: v, updated_at: new Date().toISOString() })); toast(`일반분양 비율을 ${v}%로 넣었습니다.`); vTax(); };
   el.querySelectorAll('.tp').forEach((i, k, all) => { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (all[k + 1] || all[0]).focus(); } };
     i.onchange = async () => { if (i.value.trim() === '') await q(sb.from('tax_params').delete().eq('union_id', S.U).eq('key', i.dataset.k));
       else await q(sb.from('tax_params').upsert({ union_id: S.U, key: i.dataset.k, value: toNum(i.value), updated_at: new Date().toISOString() })); toast('저장했습니다.'); }; });
