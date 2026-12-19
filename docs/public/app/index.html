@@ -135,12 +135,12 @@ const today = () => new Date(Date.now() + 9*3600e3).toISOString().slice(0,10);
 const ROLE_HELP = {
   tax: ['모든 기능', '통장 올리기·전표 입력·거래처 등록', '월 마감(잠금)', '검토할 건 결론 정하기(결재 후 꼬리표 수정 포함)', '계정과목 추가·표준 계정표 최신으로 맞추기', '정산 방식(상가 독립정산) 설정', '모든 역할 주기'],
   staff: ['통장 올리기·자동분류 확인', '전표(대체) 입력', '거래처·예산 등록', '추가분담금 입금 확인·연체 조회', '검토할 건은 보기만', '결재·마감·계정 추가는 못 함'],
-  chair: ['전표 결재(결재된 전표는 고칠 수 없다)', '장부·결산서·분담금 보기', '역할 주기(최고재무책임자 역할은 못 줌)', '입력·마감은 못 함'],
+  chair: ['전표 결재(결재된 전표는 고칠 수 없다)', '장부·결산서·분담금 보기', '역할 주기(재무책임자 역할은 못 줌)', '입력·마감은 못 함'],
   auditor: ['장부·결산서·전표 보기만(감사 열람)', '입력·결재·마감은 못 함'],
   delegate: ['지금은 볼 수 있는 화면이 없다', '3단계에서 총회·대의원회 자료 열람을 넣는다'],
   member: ['지금은 볼 수 있는 화면이 없다', '3단계에서 본인 분담금·연체 조회를 넣는다'] };
 const roleHelp = k => `<b>${ROLE[k]}</b> — ${ROLE_HELP[k].join(' · ')}`;
-const ROLE = {chair:'조합장', staff:'경리 직원', auditor:'감사', delegate:'대의원', member:'조합원', tax:'최고재무책임자'};
+const ROLE = {chair:'조합장', staff:'경리실무자', auditor:'감사', delegate:'대의원', member:'조합원', tax:'재무책임자'};
 function toast(msg, err) { const t = document.createElement('div'); t.className = 'toast' + (err ? ' err' : ''); t.textContent = msg; document.body.append(t); setTimeout(() => t.remove(), err ? 5000 : 2500); }
 async function call(fn, args) { const { data, error } = await sb.rpc(fn, args); if (error) { toast(error.message, true); throw error; } return data; }
 async function q(p) { const { data, error } = await p; if (error) { toast(error.message, true); throw error; } return data; }
@@ -319,7 +319,7 @@ function renderLogin() {
 function renderNoUnion() {
   $('#app').innerHTML = `<header><div><h1>조합 통합관리</h1><p class="sub">${esc(S.user.email)}</p></div><div class="who"><button class="btn" id="out">로그아웃</button></div></header>
   <div class="card" style="max-width:520px"><h2>연결된 조합이 없습니다</h2>
-  <p class="mute">세무사무소라면 조합을 새로 만드세요. 만든 사람은 '최고재무책임자' 역할을 받습니다. 조합 직원·조합장이라면 세무사무소에 이 이메일을 알려 주고 역할을 받으세요.</p>
+  <p class="mute">세무사무소라면 조합을 새로 만드세요. 만든 사람은 '재무책임자' 역할을 받습니다. 조합 직원·조합장이라면 세무사무소에 이 이메일을 알려 주고 역할을 받으세요.</p>
   <div class="bar"><input id="un" placeholder="예: ○○아파트 재건축정비사업조합" style="flex:1"><select id="ur"><option value="seoul">서울</option><option value="gyeonggi">경기</option><option value="etc">그 밖</option></select><button class="btn pri" id="mk">조합 만들기</button></div></div>`;
   $('#out').onclick = () => sb.auth.signOut();
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
@@ -368,7 +368,7 @@ async function vClose() {
   const ready = st.filter(r => r.item !== '마감 여부').every(r => r.ok);
   $('#main').innerHTML = `<div class="kpi"><div><span>월말 예금·현금</span><b>${fmt(cash)}</b></div><div><span>이달 수익</span><b>${fmt(inc)}</b></div><div><span>이달 비용</span><b>${fmt(exp)}</b></div><div><span>상태</span><b>${locked ? '마감됨' : '진행 중'}</b></div></div>
   ${table([{ h: '점검 항목', k: 'item' }, { h: '건수', k: 'cnt', n: 1 }, { h: '상태', f: r => r.item === '마감 여부' ? (r.ok ? '<span class="chip c-ok">마감</span>' : '<span class="chip c-mute">미마감</span>') : r.item.includes('증빙') ? (r.cnt > 0 ? '<span class="chip c-warn">확인</span>' : '<span class="chip c-ok">완료</span>') : (r.ok ? '<span class="chip c-ok">완료</span>' : '<span class="chip c-bad">남음</span>') }], st)}
-  <p class="foot">마감하면 이달 전표는 잠긴다. 고칠 일이 생기면 다음 달에 바로잡는 전표를 넣는다. 마감은 최고재무책임자만 할 수 있다.</p>
+  <p class="foot">마감하면 이달 전표는 잠긴다. 고칠 일이 생기면 다음 달에 바로잡는 전표를 넣는다. 마감은 재무책임자만 할 수 있다.</p>
   <div class="bar"><span class="sp"></span><button class="btn pri" id="lk" ${locked || !ready || !can.tax() ? 'disabled' : ''}>${S.month.slice(5)}월 마감</button></div>`;
   $('#lk').onclick = async () => { if (!confirm(`${S.month} 마감합니다. 마감 뒤에는 이달 전표를 고칠 수 없습니다.`)) return; await call('lock_month', { p_union: S.U, p_month: s }); toast('마감했습니다.'); go('close'); };
 }
@@ -421,14 +421,14 @@ function tagEditor(kind, id, cur, after, code, inc) {
   const who = Object.fromEntries(Object.entries(WHO).filter(([k]) => k !== 'member_store' || S.storeSep));
   const Q = (k, title, opts, v, help) => `<div class="qq"><div class="qt">${title}</div>${help ? `<details class="hlp"><summary>왜 나누나요?</summary><div>${help}</div></details>` : ''}<div class="seg" data-q="${k}">${Object.entries(opts).map(([o, l]) => `<button type="button" class="btn sm" data-v="${o}" aria-pressed="${v === o}">${l}</button>`).join('')}</div></div>`;
   const d = document.createElement('div'); d.className = 'dlg';
-  d.innerHTML = `<div><h3 style="margin:0 0 4px">이 거래만 다르게</h3><p class="mute" style="margin:0">보통은 고칠 필요가 없다. 계정과 거래처로 이미 정해진다. 다른 것만 눌러 바꾼다. 세금 처리는 프로그램이 정하고, 애매한 것은 최고재무책임자가 본다.</p>
+  d.innerHTML = `<div><h3 style="margin:0 0 4px">이 거래만 다르게</h3><p class="mute" style="margin:0">보통은 고칠 필요가 없다. 계정과 거래처로 이미 정해진다. 다른 것만 눌러 바꾼다. 세금 처리는 프로그램이 정하고, 애매한 것은 재무책임자가 본다.</p>
    ${Q('who', '지출·수입 대상', who, g.who, HELP_WHO)}${inc ? '<p class="mute" style="margin:0">수입 줄이라 대상만 고른다. 부가세(매출 과세·안분)는 대상으로 정해진다.</p>' : Q('what', '어디에 쓴 돈인가요?', WHAT, g.what, HELP_WHAT) + Q('evid', '받은 증빙은?', EVID, g.evid)}
    <div class="panel" style="margin:6px 0 14px;padding:10px 12px"><span class="mute">처리 결과: </span><b id="tgr" style="font-weight:600">${esc(tagText(cur || {}).txt)}</b></div>
-   <div class="bar" style="margin:0"><button class="btn" data-adv>${can.tax() ? '검토할 건(최고재무책임자)' : '검토할 건 보기'}</button><span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
+   <div class="bar" style="margin:0"><button class="btn" data-adv>${can.tax() ? '검토할 건(재무책임자)' : '검토할 건 보기'}</button><span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
   document.body.append(d);
   const val = k => d.querySelector(`.seg[data-q=${k}] [aria-pressed=true]`)?.dataset.v || null;
   const preview = async () => { if (!code) return; const t = await call('tags_from_answers', { p_code: code, p_who: val('who'), p_what: val('what'), p_evid: val('evid'), p_inc: !!inc });
-    const x = tagText(t); $('#tgr', d).textContent = x.txt + (x.rv ? ' · 최고재무책임자 검토' : ''); };
+    const x = tagText(t); $('#tgr', d).textContent = x.txt + (x.rv ? ' · 재무책임자 검토' : ''); };
   d.querySelectorAll('.seg button').forEach(b => b.onclick = () => { b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b && b.getAttribute('aria-pressed') !== 'true')); preview(); });
   d.querySelector('[data-x]').onclick = () => d.remove();
   d.onclick = e => { if (e.target === d) d.remove(); };
@@ -442,7 +442,7 @@ function tagEditorAdv(kind, id, cur, after) {
   const d = document.createElement('div'); d.className = 'dlg';
   const order = [...TAGS].sort((a, b) => (cur?.[b[0]] === 'review') - (cur?.[a[0]] === 'review'));
   const nrv = TAGS.filter(([k]) => cur?.[k] === 'review').length, T = can.tax();
-  d.innerHTML = `<div style="width:min(680px,94vw)"><h3 style="margin:0 0 4px">검토할 건(최고재무책임자)</h3><p class="mute" style="margin:0">${nrv ? `"검토"로 남은 항목 ${nrv}개를 맨 위에 두었다.` : '검토로 남은 항목이 없다.'} ${T ? '결론을 골라 저장한다. 바꾼 기록은 남는다.' : '보기만 할 수 있다. 결론은 최고재무책임자가 정한다. 다르다고 생각되면 최고재무책임자에게 알린다.'}</p>
+  d.innerHTML = `<div style="width:min(680px,94vw)"><h3 style="margin:0 0 4px">검토할 건(재무책임자)</h3><p class="mute" style="margin:0">${nrv ? `"검토"로 남은 항목 ${nrv}개를 맨 위에 두었다.` : '검토로 남은 항목이 없다.'} ${T ? '결론을 골라 저장한다. 바꾼 기록은 남는다.' : '보기만 할 수 있다. 결론은 재무책임자가 정한다. 다르다고 생각되면 재무책임자에게 알린다.'}</p>
    ${order.map(([k, n, o]) => `<div class="adv ${cur?.[k] === 'review' ? 'rv' : ''}"><div class="advh"><label for="ad_${k}">${n}</label><select id="ad_${k}" data-k="${k}" ${T ? '' : 'disabled'}><option value="">-</option>${Object.entries(o).map(([v, l]) => `<option value="${v}" ${cur?.[k] === v ? 'selected' : ''}>${l}</option>`).join('')}</select></div><details class="hlp"><summary>무엇을 정하나요?</summary><div>${TAG_HELP[k]}</div></details></div>`).join('')}
    <div class="bar" style="margin:14px 0 0"><span class="sp"></span><button class="btn" data-x>닫기</button>${T ? '<button class="btn pri" data-s>저장</button>' : ''}</div></div>`;
   document.body.append(d);
@@ -755,11 +755,11 @@ async function vSetup() {
    ${W ? `<div class="bar" style="margin-top:8px"><input id="ba" placeholder="계좌번호"><select id="bp"><option>사업비</option><option>운영비</option><option>기타</option></select><select id="bcode"><option value="103">103 보통예금</option><option value="104">104 보통예금(운영비)</option><option value="105">105 정기예금</option></select><button class="btn" id="bad">추가</button></div>` : ''}</div>
   <div><h2>사용자·역할</h2>${table([{ h: '사용자', f: m => m.user_id === S.user.id ? '나' : esc(m.user_id.slice(0, 8)) + '…' }, { h: '역할', f: m => `<details class="hlp"><summary style="font-size:14px;color:var(--ink)">${ROLE[m.role]}</summary><div>${ROLE_HELP[m.role].join('<br>')}</div></details>` }], mems)}
    <details class="hlp" style="margin-top:6px"><summary>역할마다 할 수 있는 일 보기</summary><div>${Object.keys(ROLE).map(roleHelp).join('<br>')}</div></details>
-   ${can.admin() ? `<div class="bar" style="margin-top:8px"><input id="me" type="email" placeholder="가입한 이메일"><select id="mr">${Object.entries(ROLE).filter(([k]) => k !== 'tax' || can.tax()).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select><button class="btn" id="mad">역할 주기</button></div><div class="panel" id="mrh" style="padding:10px 12px;font-size:13px;line-height:1.6"></div><p class="foot">상대가 먼저 회원가입해야 한다. 결재는 조합장, 입력은 경리 직원·최고재무책임자, 마감은 최고재무책임자가 한다.</p>` : ''}</div></div>
+   ${can.admin() ? `<div class="bar" style="margin-top:8px"><input id="me" type="email" placeholder="가입한 이메일"><select id="mr">${Object.entries(ROLE).filter(([k]) => k !== 'tax' || can.tax()).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select><button class="btn" id="mad">역할 주기</button></div><div class="panel" id="mrh" style="padding:10px 12px;font-size:13px;line-height:1.6"></div><p class="foot">상대가 먼저 회원가입해야 한다. 결재는 조합장, 입력은 경리실무자·재무책임자, 마감은 재무책임자가 한다.</p>` : ''}</div></div>
 
   <h2 style="margin-top:28px">정산 방식</h2>
   <label class="bar" style="gap:8px"><input type="checkbox" id="ssep" ${S.storeSep ? 'checked' : ''} ${can.tax() ? '' : 'disabled'}> 상가 독립정산(상가 조합원과 아파트 조합원이 따로 정산하기로 한 조합)</label>
-  <p class="foot">켜면 [예외] 창에 "조합원 상가(독립정산)"가 나온다. 조합원 상가에만 쓴 비용을 따로 모은다. 정관·총회 결의로 정한 조합만 켠다. 최고재무책임자만 바꾼다.</p>
+  <p class="foot">켜면 [예외] 창에 "조합원 상가(독립정산)"가 나온다. 조합원 상가에만 쓴 비용을 따로 모은다. 정관·총회 결의로 정한 조합만 켠다. 재무책임자만 바꾼다.</p>
   <h2 style="margin-top:28px">거래처 <span class="mute">${S.partners.length}곳</span></h2>
   <p class="foot">거래처마다 기본 계정을 정해 두면 통장을 올릴 때 그 계정으로 바로 분류된다. 은행·카드사·공공기관은 용도가 여러 가지라 적요를 먼저 본다. 코드를 비우면 더존 관행대로 자동으로 매긴다(일반 00101~, 금융기관 98001~, 카드사 99601~ · 확인 필요).</p>
   ${W ? `<div class="bar"><input type="file" id="pf" accept=".xlsx,.xls,.csv"><button class="btn pri" id="pup">거래처 엑셀 올리기</button><button class="btn" id="ptpl">양식 받기</button></div>
@@ -776,7 +776,7 @@ async function vSetup() {
    <p class="foot">더존식 3자리 코드에 서울시 표준 예산과목(관-항-목)을 붙였다. 사업비는 건설중인자산 하위 계정(169~196)으로 쌓인다.</p>
    <details><summary>펼쳐 보기</summary>${table([{ h: '묶음', k: 'grp' }, { h: '코드', k: 'code' }, { h: '계정', k: 'name' }, { h: '서울 예산과목', k: 'budget_code' }], S.accounts)}</details>
    ${can.tax() ? `<div class="bar" style="margin-top:8px"><select id="ag"><option value="">묶음 선택</option>${[...new Set(S.accounts.map(a => a.grp).filter(Boolean))].map(g => `<option>${esc(g)}</option>`).join('')}</select><input id="acn" placeholder="코드 3자리" style="width:100px" inputmode="numeric"><input id="an" placeholder="계정 이름"><input id="ab" placeholder="예산과목(비우면 묶음 기본)"><button class="btn" id="aad">추가</button></div>
-   <p class="foot">계정 추가는 최고재무책임자만 한다. 묶음을 먼저 고른다. 코드는 그 묶음의 번호대(예: 사업비 100번대)에서 비어 있는 3자리를 쓴다. 꼬리표·예산과목은 같은 묶음의 가장 가까운 계정에서 가져온다. 이미 쓴 계정은 지울 수 없다.</p>` : ''}
+   <p class="foot">계정 추가는 재무책임자만 한다. 묶음을 먼저 고른다. 코드는 그 묶음의 번호대(예: 사업비 100번대)에서 비어 있는 3자리를 쓴다. 꼬리표·예산과목은 같은 묶음의 가장 가까운 계정에서 가져온다. 이미 쓴 계정은 지울 수 없다.</p>` : ''}
    <div class="bar" style="margin-top:8px"><button class="btn sm" id="cdl">계정표·자동분류 규칙 엑셀 내려받기</button>${can.tax() ? `<button class="btn sm" id="rch">표준 계정표·규칙을 최신으로 맞추기</button>` : ''}</div>
    <p class="foot">조합을 만들 때 표준 계정표와 적요 자동분류 규칙이 이미 들어가 있다. "최신으로 맞추기"는 표준이 바뀌었을 때만 누른다. 아직 안 쓴 계정과 기본 규칙만 새로 맞추고, 이미 쓴 계정과 거래처에서 배운 규칙은 그대로 둔다. 내려받기는 계정표·자동분류 규칙·거래처에서 배운 규칙 세 장으로 나간다.</p></div></div>`;
   const re = async () => { await loadMaster(); vSetup(); };
