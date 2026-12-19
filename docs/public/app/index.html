@@ -357,7 +357,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -387,7 +387,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental, sim: vSim })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -1197,6 +1197,104 @@ async function vSim() {
     else { const [n] = await q(sb.from('sim_scenarios').insert({ union_id: S.U, name, params: v }).select()); S.simId = n?.id; }
     toast('저장했습니다.'); vSim(); };
   if ($('#sdl')) $('#sdl').onclick = async () => { await q(sb.from('sim_scenarios').delete().eq('id', cur.id)); S.simId = null; S.simV = null; vSim(); };
+}
+
+/* ===== 재건축부담금·청산 (블록 8) ===== */
+let rbView = 'levy';
+function rlPer(x) { const M = 1e6; if (x <= 80 * M) return 0; if (x <= 130 * M) return (x - 80 * M) * .1; if (x <= 180 * M) return 5 * M + (x - 130 * M) * .2;
+  if (x <= 230 * M) return 15 * M + (x - 180 * M) * .3; if (x <= 280 * M) return 30 * M + (x - 230 * M) * .4; return 50 * M + (x - 280 * M) * .5; }
+const RL_HOLD = [[6, 10], [7, 20], [8, 30], [9, 40], [10, 50], [15, 60], [20, 70]];
+async function vRebuild() {
+  const T = can.tax(), W = can.write();
+  const NAMES = { levy: '재건축부담금', settle: '청산금', close: '해산·청산 일정' };
+  $('#main').innerHTML = `<div class="sub-nav">${Object.entries(NAMES).map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${rbView === k}">${l}</button>`).join('')}</div><div id="rb"></div>`;
+  document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { rbView = b.dataset.v; vRebuild(); });
+  const el = $('#rb');
+  const ps = await q(sb.from('tax_params').select('*').eq('union_id', S.U));
+  const P = k => +(ps.find(x => x.key === k)?.value || 0);
+  const saveP = async (k, v) => { await q(sb.from('tax_params').upsert({ union_id: S.U, key: k, value: v, updated_at: new Date().toISOString() })); };
+
+  if (rbView === 'levy') {
+    const dc = await call('rebuild_devcost', { p_union: S.U });
+    const D = k => +(dc.find(x => x.kind === k)?.amount || 0);
+    const incReview = !!P('rl_inc_review');
+    const dev = D('yes') + (incReview ? D('review') : 0) + P('rl_dev_extra');
+    const m = P('rl_members') || 0, excess = P('rl_end') - P('rl_start') - P('rl_normal') - dev;
+    const per = m ? excess / m : 0, lv = rlPer(per);
+    const F = [['rl_members', '조합원 수(부과 대상, 명)'], ['rl_start', '개시시점 주택가액 합계(조합설립인가일 기준, 원)'], ['rl_end', '종료시점 주택가액 합계(준공인가일 기준, 원)'], ['rl_normal', '정상주택가격상승분 합계(원)'], ['rl_dev_extra', '장부 밖 개발비용 추가(앞으로 쓸 공사비 등, 원)']];
+    el.innerHTML = footList(['재건축초과이익 = 종료시점 주택가액 − 개시시점 주택가액 − 정상주택가격상승분 − 개발비용입니다(재건축이익환수법).', '2024. 3. 27. 시행 개정법: 조합원 1인당 평균 8천만원 이하는 면제, 초과분은 5천만원 구간마다 10·20·30·40·50%입니다. 개시시점은 조합설립인가일입니다.', '개발비용은 장부에서 꼬리표 T6 "인정"인 금액을 자동으로 더합니다. "검토" 금액은 넣을지 고릅니다.', '1세대 1주택 장기보유자는 6년 10% ~ 20년 70%까지 감면합니다(보유 기간 기준은 확인 필요). 추정 도구이며 실제 부과는 국토부·구청 산정에 따릅니다.'])
+      + `<div style="display:grid;grid-template-columns:minmax(360px,1fr) minmax(320px,1fr);gap:16px;align-items:start"><div class="panel">${F.map(([k, l]) => `<label class="f" style="display:block;margin:6px 0">${l}<input class="rlp n" data-k="${k}" value="${P(k) ? P(k).toLocaleString('ko-KR') : ''}" style="width:100%" ${T ? '' : 'disabled'} inputmode="numeric"></label>`).join('')}
+        <div style="margin-top:10px"><b>개발비용(장부)</b><table class="ledger"><tbody><tr><td>T6 인정</td><td class="n">${fmt(D('yes'))}</td></tr><tr><td><label><input type="checkbox" id="rlr" ${incReview ? 'checked' : ''} ${T ? '' : 'disabled'}> T6 검토도 넣기</label></td><td class="n">${fmt(D('review'))}</td></tr><tr><td>T6 불인정(제외)</td><td class="n mute">${fmt(D('no'))}</td></tr></tbody></table></div></div>
+      <div><div class="panel"><table class="ledger"><tbody>${[['개발비용 합계', dev], ['초과이익 합계', excess], ['조합원 1인당 평균 초과이익', per], ['1인당 부담금(감면 전)', lv], ['조합 전체 부담금(감면 전)', lv * m]].map(([a, b]) => `<tr><td>${a}</td><td class="n"><b class="${/부담금/.test(a) && b > 0 ? 'c-bad' : ''}">${fmt(Math.round(b))}</b></td></tr>`).join('')}</tbody></table>
+        <ul class="foot">${per <= 8e7 ? '<li class="c-ok">1인당 평균 초과이익이 8천만원 이하라 면제 구간입니다.</li>' : `<li>적용 구간: ${per <= 13e7 ? '10%' : per <= 18e7 ? '20%' : per <= 23e7 ? '30%' : per <= 28e7 ? '40%' : '50%'}</li>`}</ul></div>
+      <div class="panel"><b>장기보유 감면 후 1인당 부담금</b>${table([{ h: '보유 기간', f: x => x[0] + '년 이상' }, { h: '감면율', f: x => x[1] + '%' }, { h: '1인당 부담금', f: x => fmt(Math.round(lv * (1 - x[1] / 100))), n: 1 }], RL_HOLD)}</div></div></div>`;
+    document.querySelectorAll('.rlp').forEach((i, k, all) => { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (all[k + 1] || all[0]).focus(); } };
+      i.addEventListener('input', () => { const n = toNum(i.value); i.value = n ? n.toLocaleString('ko-KR') : ''; });
+      i.onchange = async () => { await saveP(i.dataset.k, toNum(i.value)); vRebuild(); }; });
+    if ($('#rlr')) $('#rlr').onchange = async e => { await saveP('rl_inc_review', e.target.checked ? 1 : 0); vRebuild(); };
+    return;
+  }
+  if (rbView === 'settle') {
+    const [units, st] = await Promise.all([q(sb.from('units').select('id,dong,ho,members(name)').eq('union_id', S.U).eq('active', true).order('dong').order('ho')), q(sb.from('settlements').select('*').eq('union_id', S.U))]);
+    const sm = Object.fromEntries(st.map(x => [x.unit_id, x])), ratio = P('settle_ratio');
+    const rows = units.map(u => { const x = sm[u.id] || {}; const right = Math.round((+x.prior_value || 0) * ratio / 100), diff = (+x.price || 0) - right; return { u, x, right, diff, left: Math.abs(diff) - (+x.done_amount || 0) }; });
+    const tot = k => rows.reduce((a, r) => a + r[k], 0);
+    const cell = (u, k, v) => W ? `<input class="stv n" data-u="${u}" data-k="${k}" value="${+v ? Number(v).toLocaleString('ko-KR') : ''}" style="width:140px" inputmode="numeric">` : fmt(+v);
+    el.innerHTML = footList(['이전고시 뒤 조합원별로 분양받은 가격과 권리가액(종전자산 × 비례율)의 차이를 청산합니다(도정법 제89조).', '청산금이 플러스면 조합원에게 받고(징수), 마이너스면 조합원에게 줍니다(지급). 분할 징수·지급은 총회 의결 사항입니다.', '비례율은 관리처분계획(변경)의 확정 비례율을 넣습니다. 재무책임자만 고칠 수 있습니다.'])
+      + `<div class="bar"><label class="f">확정 비례율(%)<input id="sr" value="${ratio || ''}" style="width:120px" ${T ? '' : 'disabled'} inputmode="decimal"></label><span class="sp"></span>${W ? '<label class="btn">엑셀 올리기<input type="file" id="sup" accept=".xlsx,.xls,.csv" hidden></label>' : ''}<button class="btn" id="sxl">엑셀</button></div>
+      <div class="panel" style="display:flex;gap:26px;flex-wrap:wrap"><div><div class="mute">징수할 청산금</div><b style="font-size:18px">${fmt(rows.filter(r => r.diff > 0).reduce((a, r) => a + r.diff, 0))}</b></div><div><div class="mute">지급할 청산금</div><b style="font-size:18px">${fmt(-rows.filter(r => r.diff < 0).reduce((a, r) => a + r.diff, 0))}</b></div><div><div class="mute">남은 처리 금액</div><b style="font-size:18px" class="c-warn">${fmt(tot('left'))}</b></div></div>
+      <div class="scroll"><table class="ledger"><thead><tr><th>동</th><th>호</th><th>조합원</th><th class="n">종전자산 평가액</th><th class="n">권리가액</th><th class="n">분양가</th><th class="n">청산금</th><th>구분</th><th class="n">처리한 금액</th><th class="n">남은 금액</th></tr></thead><tbody>
+      ${rows.slice(0, 500).map(r => `<tr><td>${esc(r.u.dong)}</td><td>${esc(r.u.ho)}</td><td>${esc(r.u.members?.name || '')}</td><td class="n">${cell(r.u.id, 'prior_value', r.x.prior_value)}</td><td class="n">${fmt(r.right)}</td><td class="n">${cell(r.u.id, 'price', r.x.price)}</td><td class="n"><b>${fmt(Math.abs(r.diff))}</b></td><td>${r.diff > 0 ? '<b class="c-bad">징수</b>' : r.diff < 0 ? '<b class="c-ok">지급</b>' : ''}</td><td class="n">${cell(r.u.id, 'done_amount', r.x.done_amount)}</td><td class="n">${fmt(r.left)}</td></tr>`).join('') || '<tr><td colspan="10" class="mute">권리(동·호) 자료가 없습니다.</td></tr>'}</tbody></table></div>`;
+    if ($('#sr')) $('#sr').onchange = async e => { await saveP('settle_ratio', toNum(e.target.value)); vRebuild(); };
+    const ins = [...document.querySelectorAll('.stv')];
+    ins.forEach((i, k) => { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (ins[k + 1] || ins[0]).focus(); } };
+      i.addEventListener('input', () => { const n = toNum(i.value); i.value = n ? n.toLocaleString('ko-KR') : ''; });
+      i.onchange = async () => { await q(sb.from('settlements').upsert({ ...(sm[i.dataset.u] || {}), unit_id: i.dataset.u, union_id: S.U, [i.dataset.k]: toNum(i.value) })); vRebuild(); }; });
+    if ($('#sup')) $('#sup').onchange = async e => { try { const { head, rows: rs } = await readSheet(e.target.files[0], /종전|분양가/);
+        const c = re => col(head, re), ci = { d: c(/^동/), h: c(/^호/), p: c(/종전/), s: c(/분양가/) };
+        const key = Object.fromEntries(units.map(u => [u.dong + '-' + u.ho, u.id]));
+        const data = rs.map(r => ({ id: key[String(r[ci.d]).trim() + '-' + String(r[ci.h]).trim()], p: toNum(r[ci.p]), s: toNum(r[ci.s]) })).filter(x => x.id).map(x => ({ ...(sm[x.id] || {}), unit_id: x.id, union_id: S.U, prior_value: x.p, price: x.s }));
+        await q(sb.from('settlements').upsert(data)); toast(`${data.length}건을 올렸습니다. 동·호가 맞지 않은 줄은 건너뛰었습니다.`); vRebuild(); } catch (err) { toast(err.message); } };
+    $('#sxl').onclick = () => xlsxDownload(`청산금_${S.uname}.xlsx`, { 청산금: rows.map(r => ({ 동: r.u.dong, 호: r.u.ho, 조합원: r.u.members?.name || '', 종전자산평가액: +r.x.prior_value || 0, 비례율: ratio, 권리가액: r.right, 분양가: +r.x.price || 0, 청산금: r.diff, 구분: r.diff > 0 ? '징수' : r.diff < 0 ? '지급' : '', 처리액: +r.x.done_amount || 0, 남은금액: r.left })) });
+    return;
+  }
+  // 해산·청산 일정
+  const [[u], done] = await Promise.all([q(sb.from('unions').select('transfer_notice_date').eq('id', S.U)), q(sb.from('legal_done').select('*').eq('union_id', S.U).like('code', 'CLR_%'))]);
+  const t0 = u?.transfer_notice_date, add = (d, m) => { if (!d) return ''; const x = new Date(d); x.setMonth(x.getMonth() + m); return x.toISOString().slice(0, 10); };
+  const STEPS = [['CLR_1', '소유권 보존등기(신축 건축물)', t0 ? '이전고시 후 지체 없이' : '', '도정법 제88조'], ['CLR_2', '청산금 징수·지급(분할은 총회 의결)', t0 ? '이전고시 후' : '', '도정법 제89조·제90조(소멸시효 5년)'],
+    ['CLR_3', '해산 총회', add(t0, 12), '이전고시일부터 1년 이내(도정법 제86조의2, 확인 필요)'], ['CLR_4', '청산인 선임·해산 등기', '해산일부터 2주 이내', '민법 제85조 준용'],
+    ['CLR_5', '채권신고 최고 공고(2개월 이상, 3회 이상)', '', '민법 제88조 준용'], ['CLR_6', '해산·청산 법인세(청산소득) 신고', '잔여재산가액 확정일이 속하는 달 말일부터 3개월 이내', '법인세법 제84조'],
+    ['CLR_7', '잔여재산 분배·청산 종결 등기·구청 신고', '', '정관·민법'], ['CLR_8', '관계 서류 시장·군수 인계', '청산 종결 후', '도정법 제125조(확인 필요)']];
+  const isD = c => done.some(d => d.code === c);
+  el.innerHTML = footList(['준공·이전고시 뒤 조합 해산과 청산까지의 순서입니다. 이전고시일을 넣으면 기한을 계산합니다.', '마친 일은 [완료]를 누릅니다. 해산 뒤에도 장부·세무 신고(청산소득 법인세)가 남습니다.'])
+    + `<div class="bar"><label class="f">이전고시일<input type="date" id="tnd" value="${t0 || ''}" ${W ? '' : 'disabled'}></label></div>`
+    + table([{ h: '순서', f: (x, i) => '' }, { h: '할 일', f: x => esc(x[1]) }, { h: '기한', f: x => esc(x[2]) }, { h: '근거', f: x => `<span class="mute">${esc(x[3])}</span>` }, { h: '상태', f: x => isD(x[0]) ? '<b class="c-ok">완료</b>' : '<span class="mute">남음</span>' }, { h: '', f: x => W ? `<button class="btn sm cdn" data-c="${x[0]}" data-d="${isD(x[0]) ? 0 : 1}">${isD(x[0]) ? '완료 취소' : '완료'}</button>` : '' }], STEPS);
+  el.querySelectorAll('tbody tr').forEach((tr, i) => { tr.firstElementChild.textContent = i + 1; });
+  if ($('#tnd')) $('#tnd').onchange = async e => { await q(sb.from('unions').update({ transfer_notice_date: e.target.value || null }).eq('id', S.U)); vRebuild(); };
+  el.querySelectorAll('.cdn').forEach(b => b.onclick = async () => { await call('mark_legal', { p_union: S.U, p_code: b.dataset.c, p_ref: 'x', p_done: b.dataset.d === '1' }); vRebuild(); });
+}
+
+/* ===== 공개 자료 (블록 8) ===== */
+async function vDisclose() {
+  const Y = +S.month.slice(0, 4);
+  $('#main').innerHTML = footList(['정비사업 정보몽땅·조합 홈페이지에 공개할 회계 자료를 한 번에 엑셀로 만듭니다(도정법 제124조).', '결산 공개(대의원회 의결 후 15일 이내), 월별 자금입출금(다음 달 15일까지)에 씁니다. 월별 파일은 사업비·예산 > 법정 기한 탭에서도 만듭니다.', '개인정보(주민번호·연락처)는 들어가지 않습니다. 개인 거래처 이름은 공개 전에 가릴지 확인합니다.'])
+    + `<div class="panel"><div class="bar" style="margin:0"><label class="f">회계연도<input type="number" id="dy" value="${Y}" style="width:100px"></label><label class="f">기준 월(그해 말일까지면 12)<input type="number" id="dm" value="${+S.month.slice(5)}" min="1" max="12" style="width:80px"></label><label><input type="checkbox" id="dmask" checked> 개인 거래처 이름 가리기</label><button class="btn pri" id="dgo">공개용 엑셀 만들기</button></div></div>
+    <ul class="foot"><li>시트: 재무상태표, 운영성과표, 자금수지표, 예산 대비 실적, 사업비 계획(차수별), 월별 자금입출금(기준 월).</li></ul>`;
+  $('#dgo').onclick = async () => {
+    const y = +$('#dy').value, mm = String(+$('#dm').value).padStart(2, '0'), f = `${y}-01-01`, e = monthRange(`${y}-${mm}`)[1], [mf] = monthRange(`${y}-${mm}`);
+    const [bs, is, cf, bva, plans, items] = await Promise.all([call('balance_sheet', { p_union: S.U, p_to: e }), call('income_statement', { p_union: S.U, p_from: f, p_to: e }), call('cash_flow', { p_union: S.U, p_from: f, p_to: e }),
+      call('budget_vs_actual', { p_union: S.U, p_year: y, p_from: f, p_to: e }), q(sb.from('budget_plans').select('*').eq('union_id', S.U).order('seq')), q(sb.from('budget_plan_items').select('*').eq('union_id', S.U))]);
+    const mask = $('#dmask').checked, persons = new Set(S.partners.filter(p => p.kind === 'person' || p.kind === 'member').map(p => p.name));
+    const nm = n => mask && n && persons.has(n) ? n[0] + '○○' : (n || '');
+    const cash = S.accounts.filter(a => a.code >= '101' && a.code <= '105');
+    const led = await Promise.all(cash.map(async a => [a, (await call('account_ledger', { p_union: S.U, p_code: a.code, p_from: mf, p_to: e })).filter(x => x.jdate)]));
+    const an = c => S.accounts.find(a => a.code === c)?.name || c;
+    xlsxDownload(`공개자료_${S.uname}_${y}-${mm}.xlsx`, {
+      재무상태표: bs.map(x => ({ 구분: x.section, 계정: x.name, 금액: +x.amount })), 운영성과표: is.map(x => ({ 구분: x.section, 계정: x.name, 금액: +x.amount })),
+      자금수지표: cf.map(x => ({ 구분: x.section, 과목: x.name, 금액: +x.amount })), 예산대비실적: bva.map(x => ({ 예산과목: x.budget_code, 예산: +x.budget, 집행: +x.actual, 잔액: +x.budget - +x.actual })),
+      사업비계획: [...new Set(items.map(i => i.account_code))].map(c => Object.fromEntries([['과목', an(c)], ...plans.map(p => [`${p.seq}차 ${p.kind}`, +(items.find(i => i.plan_id === p.id && i.account_code === c)?.amount || 0)])])),
+      월별자금입출금: led.flatMap(([a, r]) => r.map(x => ({ 계좌: a.name, 날짜: x.jdate, 적요: x.memo || '', 거래처: nm(x.partner), 입금: +x.debit || 0, 출금: +x.credit || 0, 잔액: +x.balance }))) });
+    toast('공개용 엑셀을 만들었습니다.'); };
 }
 
 /* ===== 동의서 점검 (블록 5) ===== */
