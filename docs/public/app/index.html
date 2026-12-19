@@ -216,7 +216,7 @@ async function addPartner(name) {
   await loadMaster(); const p = S.partners.find(x => x.name === name);
   toast(`'${name}' 거래처를 등록했다. 기본 계정은 설정에서 넣을 수 있다.`); return p?.id;
 }
-const PICK_SEL = { a: 'select.acc,select.la,select.pacc,select#ac,select#pa', p: 'select.ptn,select.lp,select#pt' };
+const PICK_SEL = { a: 'select.acc,select.cacc,select.iacc,select.la,select.pacc,select#ac,select#pa', p: 'select.ptn,select.lp,select#pt' };
 function enhancePicks(root = document) {
   for (const [kind, sel] of Object.entries(PICK_SEL)) root.querySelectorAll(sel).forEach(s => { if (!s.dataset.pk) { s.dataset.pk = 1; makePick(s, kind); } });
 }
@@ -325,14 +325,14 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['관리', [['setup', '설정'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
     <div class="brand"><i></i>조합 통합관리</div>
     <select id="usel" aria-label="조합">${S.unions.map(u => `<option value="${u.id}" ${u.id === S.U ? 'selected' : ''}>${esc(u.name)}</option>`).join('')}</select>
     <input type="month" id="mon" value="${S.month}" aria-label="기준 월">
-    ${MENU.map(([g, l]) => `<div><div class="grp">${g}</div><nav>${l.map(([k, t]) => `<button data-t="${k}" aria-selected="${k === S.tab}">${t}<b hidden id="cnt-${k}"></b></button>`).join('')}</nav></div>`).join('')}
+    ${MENU.map(([g, l]) => `<div><div class="grp">${g}</div><nav>${l.filter(([k]) => k !== 'multi' || S.unions.some(u => u.role === 'tax')).map(([k, t]) => `<button data-t="${k}" aria-selected="${k === S.tab}">${t}<b hidden id="cnt-${k}"></b></button>`).join('')}</nav></div>`).join('')}
     <div class="me">${esc(S.user.email)}<br>${ROLE[S.role]} · <a href="#" id="out">로그아웃</a><br><a href="../">회계·세무 이북 보기</a><br><span style="color:var(--amber)">시험판 · 실제 조합원 정보 금지</span></div>
   </aside><div class="main"><div class="ptitle"><h1 id="ptitle"></h1><span class="sp"></span><span class="mute" id="pmonth"></span></div><section id="main"></section></div></div>`;
   $('#out').onclick = e => { e.preventDefault(); sb.auth.signOut(); };
@@ -343,15 +343,17 @@ function renderShell() {
   go(S.tab);
 }
 async function badge() {
-  const { count } = await sb.from('draft_rows').select('id', { count: 'exact', head: true }).eq('union_id', S.U).is('posted_header', null);
-  const el = $('#cnt-upload'); if (el) { el.hidden = !count; el.textContent = count; }
+  for (const [src, k] of [['bank', 'upload'], ['card', 'card']]) {
+    const { count } = await sb.from('draft_rows').select('id', { count: 'exact', head: true }).eq('union_id', S.U).eq('source', src).is('posted_header', null);
+    const el = $('#cnt-' + k); if (el) { el.hidden = !count; el.textContent = count; }
+  }
 }
 function go(t) {
   S.tab = t;
   document.querySelectorAll('.side nav button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
   if ($('#ptitle')) { $('#ptitle').textContent = TITLE[t]; $('#pmonth').textContent = S.month.replace('-', '년 ') + '월'; }
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup })[t]().catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti })[t]().catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -378,7 +380,7 @@ async function vClose() {
 const TAGS = [
   ['t1', 'T1 귀속(지출·수입 대상)', { member: '조합원분(아파트·상가)', member_store: '조합원 상가(독립정산)', general: '일반분양 아파트', store: '일반분양 상가', rental: '임대', common: '모두(공통)' }],
   ['t2', 'T2 원가 성격', { land: '대지', building: '건물', common: '대지·건물 공통', selling: '분양 판매비', period: '조합 운영비(기간비용)', none: '해당 없음' }],
-  ['t3', 'T3 매입세액', { deduct: '공제', nd_land: '불공제(토지)', nd_exempt: '불공제(면세 전용)', common: '공통 안분', review: '검토', na: '대상 아님', out_split: '매출(안분)', out_tax: '매출(과세)' }],
+  ['t3', 'T3 매입세액', { deduct: '공제', nd_land: '불공제(토지)', nd_exempt: '불공제(면세 전용)', nd_ent: '불공제(업무추진비·접대)', common: '공통 안분', review: '검토', na: '대상 아님', out_split: '매출(안분)', out_tax: '매출(과세)' }],
   ['t4', 'T4 진행률 원가', { in: '포함', out: '제외', review: '검토' }],
   ['t5', 'T5 취득세 과표', { building: '건물', land: '토지', out: '제외', review: '검토' }],
   ['t6', 'T6 재건축부담금 개발비', { yes: '인정', no: '불인정', review: '검토' }],
@@ -406,7 +408,7 @@ function guess(t = {}) {
     what: t.q_what || ({ land: 'land', building: 'building', common: 'both', period: 'ops', selling: 'ops' }[t.t2] || null), evid: t.q_evid || null };
 }
 function tagText(t = {}) {
-  const g = guess(t), vat = { deduct: '부가세 공제', nd_land: '부가세 불공제(토지)', nd_exempt: '부가세 불공제(면세분)', common: '부가세 안분', out_split: '매출 안분', out_tax: '매출 과세' }[t.t3];
+  const g = guess(t), vat = { deduct: '부가세 공제', nd_land: '부가세 불공제(토지)', nd_exempt: '부가세 불공제(면세분)', nd_ent: '부가세 불공제(업무추진비)', common: '부가세 안분', out_split: '매출 안분', out_tax: '매출 과세' }[t.t3];
   const parts = [WHO[g.who]]; if (g.what) parts.push(WHAT[g.what]); if (g.evid) parts.push(EVID[g.evid]); if (vat) parts.push(vat);
   return { txt: parts.join(' · '), rv: TAGS.some(([k]) => t[k] === 'review') };
 }
@@ -460,13 +462,13 @@ function bindTags(root, rows, reload) {
 let recFilter = 'all';
 async function vUpload() {
   const banks = await q(sb.from('bank_accounts').select('*').eq('union_id', S.U));
-  const rows = await q(sb.from('draft_rows').select('*').eq('union_id', S.U).is('posted_header', null).order('tx_date').order('id'));
+  const rows = await q(sb.from('draft_rows').select('*').eq('union_id', S.U).eq('source', 'bank').is('posted_header', null).order('tx_date').order('id'));
   const sug = rows.filter(r => r.color === 'green'), need = rows.filter(r => r.color !== 'green');
   const show = recFilter === 'sug' ? sug : recFilter === 'need' ? need : rows;
   const W = can.write();
   $('#main').innerHTML = `${W ? `<div class="panel"><div class="bar" style="margin:0">
     <select id="bk">${banks.length ? banks.map(b => `<option value="${esc(b.account_no)}">${esc(b.account_no)} · ${esc(b.purpose)}</option>`).join('') : '<option value="">통장 먼저 등록(설정)</option>'}</select>
-    <select id="src"><option value="bank">은행 거래내역</option><option value="card">카드</option><option value="hometax">홈택스</option></select>
+    <input type="hidden" id="src" value="bank">
     <input type="file" id="fl" accept=".xlsx,.xls,.csv"><button class="btn pri" id="up">거래내역 올리기</button>
     <span class="mute">은행에서 받은 엑셀을 그대로 올린다. 같은 파일을 두 번 올려도 중복되지 않는다.</span></div></div>` : ''}
   <div class="bar">
@@ -487,7 +489,7 @@ async function vUpload() {
        <span class="why">${r.account_code ? tagBtn(r.tax_tags, 'draft', r.id, W) + ' ' : ''}${r.color === 'green' ? '<span class="chip c-blue">제안</span> ' : '<span class="chip c-warn">계정 필요</span> '}${esc(r.flag || '')}</span></div>
      <div>${W ? `<button class="btn ok ok1" data-id="${r.id}" ${r.color === 'green' ? '' : 'disabled'}>확인</button>` : ''}</div></div>`).join('')}</div>`
     : `<div class="panel mute">${rows.length ? '이 조건에 맞는 줄이 없다.' : '확인할 통장 거래가 없다. 은행 거래내역을 올리면 여기에 한 줄씩 나온다.'}</div>`}
-  <p class="foot">거래처 칸에 이름·코드·사업자번호를 치면 바로 찾는다. 거래처를 고르면 그 거래처의 계정이 따라온다. 계정 칸은 코드·이름·초성(예: ㅇㅈㅂ)·별칭(예: 이주대여, 감정)으로 찾는다. ↑↓로 고르고 Enter. 귀속·용도·증빙이 평소와 다른 거래만 [예외]를 누른다. 파랑 테두리는 프로그램이 계정을 제안한 줄이고, 노랑은 사람이 계정을 골라야 하는 줄이다. [확인]을 누르면 그 줄이 전표가 되고 조합장 결재를 기다린다. 한 번 고른 거래처는 다음 달부터 같은 계정으로 제안된다. 통장에 없는 거래(미지급, 4대보험 나누기, 카드 사용분)는 전표 화면의 대체전표로 넣는다.</p>`;
+  <p class="foot">거래처 칸에 이름·코드·사업자번호를 치면 바로 찾는다. 거래처를 고르면 그 거래처의 계정이 따라온다. 계정 칸은 코드·이름·초성(예: ㅇㅈㅂ)·별칭(예: 이주대여, 감정)으로 찾는다. ↑↓로 고르고 Enter. 귀속·용도·증빙이 평소와 다른 거래만 [예외]를 누른다. 파랑 테두리는 프로그램이 계정을 제안한 줄이고, 노랑은 사람이 계정을 골라야 하는 줄이다. [확인]을 누르면 그 줄이 전표가 되고 조합장 결재를 기다린다. 한 번 고른 거래처는 다음 달부터 같은 계정으로 제안된다. 카드 사용분은 '카드 확인', 세금계산서는 '세금계산서' 화면에서 넣는다. 체크카드로 나간 통장 출금은 카드 내역과 자동으로 짝지어 두 번 잡지 않는다. 그 밖에 통장에 없는 거래(미지급, 4대보험 나누기)는 전표 화면의 대체전표로 넣는다.</p>`;
   document.querySelectorAll('.sub-nav button[data-f]').forEach(b => b.onclick = () => { recFilter = b.dataset.f; vUpload(); });
   bindTags($('#main'), rows, () => vUpload());
   const rowEls = [...document.querySelectorAll('.rec .row')];
@@ -538,7 +540,7 @@ async function vUpload() {
     const b = await q(sb.from('import_batches').insert({ union_id: S.U, source: $('#src').value, bank_account_no: $('#bk').value, file_name: f.name }).select().single());
     const n = await call('import_rows', { p_batch: b.id, p_rows: payload });
     await call('auto_classify', { p_batch: b.id });
-    const l = await call('link_levy_rows', { p_batch: b.id });
+    const l = await call('link_levy_rows', { p_batch: b.id }); await call('link_check_card', { p_batch: b.id });
     toast(`${payload.length}줄 중 새 줄 ${n}건을 올렸습니다${l ? ` (분담금 연결 ${l}건)` : ''}.`); recFilter = 'all'; go('upload'); badge();
   };
 }
@@ -751,6 +753,152 @@ async function vExport() {
   $('#pv').onclick = async () => { const r = await get(); $('#xv').innerHTML = table([{ h: '월', k: 'mm' }, { h: '일', k: 'dd' }, { h: '번호', k: 'no' }, { h: '구분', k: 'gubun' }, { h: '계정코드', k: 'acct_code' }, { h: '계정과목', k: 'acct_name' }, { h: '거래처코드', k: 'partner_code' }, { h: '거래처명', k: 'partner_name' }, { h: '적요', k: 'memo' }, { h: '차변', k: 'debit', n: 1 }, { h: '대변', k: 'credit', n: 1 }], r); };
   $('#dl').onclick = async () => { const r = await get(); xlsxDownload(`더존_일반전표_${$('#xf').value}_${$('#xt').value}.xlsx`, { 일반전표: r.map(x => ({ 월: x.mm, 일: x.dd, 번호: x.no, 구분: x.gubun, 계정코드: x.acct_code, 계정과목: x.acct_name, 거래처코드: x.partner_code || '', 거래처명: x.partner_name || '', 사업자번호: x.biz_no || '', 적요: x.memo, 차변: +x.debit, 대변: +x.credit })) }); };
   $('#pv').click();
+  $('#main').insertAdjacentHTML('beforeend', `<h2 style="margin-top:28px">더존 매입매출전표</h2><div class="bar"><button class="btn" id="spv">미리보기</button><button class="btn pri" id="sdl">더존 매입매출 엑셀</button></div>
+   <p class="foot">세금계산서·계산서(세금계산서 화면에 올린 것)와 매입세액을 공제받는 카드 사용분이 나간다. 유형: 51 과세매입, 53 면세매입, 57 카드과세매입, 11 과세매출, 13 면세매출(더존 관행, 사무소 양식으로 확인 필요). 기간은 위 시작·끝 날짜를 쓴다.</p><div id="sv"></div>`);
+  const sget = () => call('douzone_sales_export', { p_union: S.U, p_from: $('#xf').value, p_to: $('#xt').value });
+  const scol = [{ h: '월', k: 'mm' }, { h: '일', k: 'dd' }, { h: '유형', k: 'vat_type' }, { h: '품목', k: 'item' }, { h: '공급가액', k: 'supply', n: 1 }, { h: '부가세', k: 'vat', n: 1 }, { h: '합계', k: 'total', n: 1 }, { h: '거래처코드', k: 'partner_code' }, { h: '거래처명', k: 'partner_name' }, { h: '사업자번호', k: 'biz_no' }, { h: '전자', k: 'e_invoice' }, { h: '승인번호·비고', k: 'approval_no' }];
+  $('#spv').onclick = async () => { $('#sv').innerHTML = table(scol, await sget(), { empty: '이 기간 매입매출 자료가 없다.' }); };
+  $('#sdl').onclick = async () => { const r = await sget(); xlsxDownload(`더존_매입매출_${$('#xf').value}_${$('#xt').value}.xlsx`, { 매입매출: r.map(x => Object.fromEntries(scol.map(c => [c.h, c.n ? +x[c.k] : (x[c.k] ?? '')]))) }); };
+}
+
+
+/* ===== 카드 확인 ===== */
+async function vCard() {
+  const [cards, rows, sum] = await Promise.all([
+    q(sb.from('cards').select('*').eq('union_id', S.U).order('last4')),
+    q(sb.from('draft_rows').select('*').eq('union_id', S.U).eq('source', 'card').is('posted_header', null).order('tx_date').order('tx_time')),
+    call('card_summary', { p_union: S.U, p_month: S.month + '-01' })]);
+  const W = can.write(), cardOf = l4 => cards.find(c => c.last4 === l4);
+  const NEED = ['813', '834'];
+  $('#main').innerHTML = `${W ? `<div class="panel"><div class="bar" style="margin:0"><input type="file" id="cf" accept=".xlsx,.xls,.csv"><button class="btn pri" id="cup">카드 사용내역 올리기</button>
+    <span class="mute">홈택스 '신용카드 매입내역' 엑셀을 권한다(공제 여부가 같이 나온다). 카드사 엑셀도 된다. 같은 파일을 두 번 올려도 중복되지 않는다.</span></div>
+    ${cards.length ? '' : '<p class="foot" style="color:var(--amber)">설정에서 카드(뒤 4자리·사용자·신용/체크·카드사)를 먼저 등록한다. 등록하지 않은 카드는 신용카드로 본다.</p>'}</div>` : ''}
+  <h2>카드사별 이번 달</h2>${table([{ h: '카드사', k: 'card_co' }, { h: '이번 달 사용', k: 'used', n: 1 }, { h: '이번 달 결제', k: 'paid', n: 1 }, { h: '월말 미지급', f: r => `<span class="${r.balance < 0 ? 'neg' : ''}">${fmt(r.balance)}</span>`, n: 1 }], sum, { empty: '카드사 거래처가 없다. 설정 > 거래처에서 구분을 "카드사"로 등록한다.' })}
+  <div class="bar" style="margin-top:18px"><span class="mute">확인할 카드 사용 ${rows.length}건</span><span class="sp"></span><span class="mute"><span class="kbd">↑</span><span class="kbd">↓</span> 이동 · <span class="kbd">Enter</span> 확인</span>
+    <button class="btn" id="cpub">조합원 공개용 엑셀(이번 달)</button>${W ? `<button class="btn pri" id="cokAll">제안 모두 확인</button>` : ''}</div>
+  ${rows.length ? `<div class="rec"><div class="head"><span>카드 사용</span><span></span><span>이렇게 처리</span><span></span></div>
+   ${rows.map(r => { const c = cardOf(r.card_last4); return `<div class="row ${r.color === 'green' ? '' : 'need'}" tabindex="0" data-id="${r.id}">
+     <div class="l"><div class="d">${r.tx_date} ${esc(r.tx_time || '')} · 카드 ${esc(r.card_last4 || '?')}${c ? ` ${esc(c.holder || '')}·${c.kind === 'check' ? '체크' : '신용'}` : ''}</div>
+       <div class="t">${esc(r.merchant || r.description)} <span class="mute">${esc(r.biz_type || '')}</span></div>
+       <div class="amt ${r.amount_in > 0 ? 'in' : 'out'}">${r.amount_in > 0 ? '취소 ' + fmt(r.amount_in) : fmt(r.amount_out)}${r.vat ? ` <span class="mute" style="font-size:12px">(부가세 ${fmt(r.vat)}${r.deduct_hint ? ' · ' + esc(r.deduct_hint) : ''})</span>` : ''}</div></div>
+     <div class="sep"></div>
+     <div class="r">${W ? `<select class="cacc" data-id="${r.id}" aria-label="계정">${acctOpts(r.account_code)}</select><input class="pur" data-id="${r.id}" placeholder="${NEED.includes(r.account_code) ? '사용 목적·참석자(필수)' : '사용 목적(선택)'}" value="${esc(r.purpose || '')}">`
+        : `<span>${esc(r.account_code || '')} ${esc(acctName(r.account_code))}</span><span>${esc(r.purpose || '')}</span>`}
+       <span class="why">${r.account_code ? tagBtn(r.tax_tags, 'draft', r.id, W) + ' ' : ''}${r.warn ? r.warn.split(' · ').map(w => `<span class="chip c-bad">${esc(w)}</span>`).join(' ') + ' ' : ''}${r.color === 'green' ? '<span class="chip c-blue">제안</span> ' : '<span class="chip c-warn">계정 필요</span> '}${esc(r.flag || '')}</span></div>
+     <div>${W ? `<button class="btn ok ok1" data-id="${r.id}" ${r.color === 'green' ? '' : 'disabled'}>확인</button>` : ''}</div></div>`; }).join('')}</div>`
+    : `<div class="panel mute">확인할 카드 사용이 없다. 카드 사용내역 엑셀을 올리면 한 줄씩 나온다.</div>`}
+  <p class="foot">카드는 쓴 날에 비용으로 잡고(대변: 카드사 미지급금), 결제일 통장 출금은 미지급금을 갚는 한 줄로 끝난다. 체크카드는 바로 보통예금에서 나간 것으로 잡는다. 업무추진비(813)·회의비(834)는 사용 목적과 참석자를 적어야 확인된다. 빨간 표시(주말·심야·주의 업종·같은 날 여러 건)는 감사가 자주 묻는 것이다. 확인 전에 사유를 목적 칸에 적어 둔다. 부가세는 공제 가능한 것만 부가세대급금으로 나눈다(간이·면세 가맹점, 업무추진비는 불공제).</p>`;
+  bindTags($('#main'), rows, () => vCard());
+  const rowEls = [...document.querySelectorAll('.rec .row')];
+  const savePur = async inp => { const r = rows.find(x => x.id === inp.dataset.id); if (r && r.purpose !== inp.value) { r.purpose = inp.value; await q(sb.from('draft_rows').update({ purpose: inp.value || null }).eq('id', inp.dataset.id)); } };
+  document.querySelectorAll('input.pur').forEach(i => { i.onchange = () => savePur(i); i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); savePur(i).then(() => $('.ok1', i.closest('.row'))?.focus()); } if (e.key === 'Escape') i.closest('.row').focus(); }; });
+  const confirmRows = async ids => { for (const i of document.querySelectorAll('input.pur')) await savePur(i); const n = await call('post_rows', { p_ids: ids }); ids.forEach(id => document.querySelector(`.row[data-id="${id}"]`)?.classList.add('done')); badge(); return n; };
+  document.querySelectorAll('.ok1').forEach(b => b.onclick = async () => {
+    const i = rowEls.findIndex(x => x.dataset.id === b.dataset.id);
+    await confirmRows([b.dataset.id]); const nx = rowEls.slice(i + 1).find(x => !x.classList.contains('done')); if (nx) nx.focus();
+  });
+  rowEls.forEach(el => {
+    el.onkeydown = e => {
+      const t = e.target; if (t.matches('input,select,textarea')) return;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); const live = rowEls.filter(x => !x.classList.contains('done') || x === el); const j = live.indexOf(el); const nx = live[e.key === 'ArrowDown' ? Math.min(j + 1, live.length - 1) : Math.max(j - 1, 0)]; nx.focus(); nx.scrollIntoView({ block: 'nearest' }); }
+      if (e.key === 'Enter' && t === el) { e.preventDefault(); const b = $('.ok1', el); if (b && !b.disabled) b.click(); else $('.pk', el)?.focus(); }
+    };
+    el.onmousedown = e => { if (!e.target.closest('input,select,button,.pk,details')) setTimeout(() => el.focus(), 0); };
+  });
+  enhancePicks($('#main'));
+  if (rowEls[0]) rowEls[0].focus({ preventScroll: true });
+  document.querySelectorAll('select.cacc').forEach(s => s.onchange = async () => {
+    const a = S.accounts.find(x => x.code === s.value), r = rows.find(x => x.id === s.dataset.id);
+    let t = a?.tax_tags || {}; if (r && (!r.vat || /불공제|간이|면세/.test(r.deduct_hint || '')) && ['deduct', 'common'].includes(t.t3)) t = { ...t, t3: 'na' };
+    await q(sb.from('draft_rows').update({ account_code: s.value || null, budget_code: a?.budget_code || null, tax_tags: t, color: s.value ? 'green' : 'yellow', flag: s.value ? '직접 고름' : '계정을 정해 주세요' }).eq('id', s.dataset.id));
+    if (r) { r.account_code = s.value; r.tax_tags = t; }
+    const row = s.closest('.row'); row.classList.toggle('need', !s.value); const b = $('.ok1', row); b.disabled = !s.value;
+    const pu = $('input.pur', row); if (pu) pu.placeholder = NEED.includes(s.value) ? '사용 목적·참석자(필수)' : '사용 목적(선택)';
+    if (NEED.includes(s.value) && pu && !pu.value) pu.focus(); else b.focus();
+  });
+  if ($('#cokAll')) $('#cokAll').onclick = async () => { const ids = rows.filter(r => r.color === 'green' && !(NEED.includes(r.account_code) && !r.purpose)).map(r => r.id); if (!ids.length) return toast('확인할 제안이 없다. 업무추진비·회의비는 목적을 먼저 적는다.', true); const n = await confirmRows(ids); toast(`${n}건을 전표로 만들었다.`); vCard(); };
+  $('#cpub').onclick = async () => {
+    const [s, e] = monthRange(S.month);
+    const hs = await q(sb.from('journal_headers').select('jdate, memo, status, journal_lines(account_code, debit, credit, memo)').eq('union_id', S.U).eq('source', 'card').gte('jdate', s).lte('jdate', e).order('jdate'));
+    xlsxDownload(`카드사용내역_공개용_${S.month}.xlsx`, { 카드사용내역: hs.filter(h => h.status !== 'cancelled').map(h => { const ex = h.journal_lines.find(l => !['135', '253', '103'].includes(l.account_code)) || {}; const amt = h.journal_lines.filter(l => ['253', '103'].includes(l.account_code)).reduce((a, l) => a + (+l.credit - +l.debit), 0);
+      return { 일자: h.jdate, 내용: h.memo, 계정: `${ex.account_code || ''} ${acctName(ex.account_code)}`, 금액: amt }; }) });
+  };
+  if ($('#cup')) $('#cup').onclick = async () => {
+    const f = $('#cf').files[0]; if (!f) return toast('파일을 고르세요', true);
+    const { head, rows: data } = await readSheet(f, /승인일|이용일|거래일|사용일|매출일/);
+    const c = re => col(head, re);
+    const cD = c(/승인일자|이용일자|거래일자|사용일자|매출일자|승인일|이용일|거래일/), cT = c(/시간|시각/), cC = c(/카드번호|카드/), cM = c(/가맹점명|가맹점|이용처|사용처/),
+      cB = c(/사업자/), cY = c(/업종/), cTot = c(/합계|이용금액|승인금액|결제금액|금액/), cS = c(/공급가액/), cV = c(/부가세|세액/), cDe = c(/공제/), cN = c(/승인번호/), cX = c(/취소|상태/);
+    if (cD < 0 || cM < 0 || cTot < 0) return toast('날짜·가맹점·금액 열을 찾지 못했습니다. 열 이름: ' + head.join(', '), true);
+    const payload = data.map(r => { let amt = toNum(r[cTot]); if (cX >= 0 && /취소/.test(String(r[cX]))) amt = -Math.abs(amt);
+      const tm = cT >= 0 ? String(r[cT]).match(/(\d{1,2}):?(\d{2})/) : null;
+      return { date: toDate(r[cD]), time: tm ? tm[1].padStart(2, '0') + ':' + tm[2] : null, card: cC >= 0 ? (String(r[cC]).match(/(\d{4})\D*$/) || [])[1] || null : null,
+        merchant: String(r[cM]).trim(), biz_no: cB >= 0 ? String(r[cB]).replace(/\D/g, '') : null, biz_type: cY >= 0 ? String(r[cY]).trim() : null, amount: amt,
+        supply: cS >= 0 ? toNum(r[cS]) : null, vat: cV >= 0 ? toNum(r[cV]) : null, deduct: cDe >= 0 ? String(r[cDe]).trim() : null, approval: cN >= 0 ? String(r[cN]) : null }; })
+      .filter(r => r.date && r.amount && r.merchant);
+    const b = await q(sb.from('import_batches').insert({ union_id: S.U, source: 'card', file_name: f.name }).select().single());
+    const n = await call('import_card_rows', { p_batch: b.id, p_rows: payload });
+    await call('classify_card', { p_batch: b.id });
+    toast(`${payload.length}줄 중 새 줄 ${n}건을 올렸다.`); vCard(); badge();
+  };
+}
+
+/* ===== 세금계산서 ===== */
+let invView = 'all';
+async function vInvoice() {
+  const [s, e] = monthRange(S.month);
+  const W = can.write();
+  const invs = await q(sb.from('tax_invoices').select('*').eq('union_id', S.U).gte('issue_date', s).lte('issue_date', e).order('issue_date'));
+  const ST = { matched: ['짝 맞음', 'c-ok'], booked: ['장부에 넣음', 'c-ok'], nobook: ['장부에 없음', 'c-warn'], nopartner: ['거래처 없음', 'c-bad'], new: ['새로 올림', 'c-mute'] };
+  const cnt = k => invs.filter(i => k === 'all' || (k === 'ok' ? ['matched', 'booked'].includes(i.status) : i.status === k)).length;
+  $('#main').innerHTML = `${W ? `<div class="panel"><div class="bar" style="margin:0"><select id="idir"><option value="buy">매입</option><option value="sell">매출</option></select><select id="ikind"><option value="tax">세금계산서</option><option value="exempt">계산서(면세)</option></select>
+    <input type="file" id="if" accept=".xlsx,.xls,.csv"><button class="btn pri" id="iup">홈택스 엑셀 올리기</button><button class="btn" id="imt">다시 짝짓기</button></div>
+    <p class="foot" style="margin:6px 0 0">홈택스 > 전자세금계산서 > 목록조회에서 받은 엑셀을 그대로 올린다. 같은 승인번호는 두 번 들어가지 않는다.</p></div>` : ''}
+  <div class="bar"><div class="sub-nav" style="margin:0">
+    ${[['all', '전체'], ['ok', '짝 맞음'], ['nobook', '장부에 없음'], ['nopartner', '거래처 없음']].map(([k, t]) => `<button class="btn sm" data-v="${k}" aria-pressed="${invView === k}">${t} ${cnt(k)}</button>`).join('')}
+    <button class="btn sm" data-v="noinv" aria-pressed="${invView === 'noinv'}">계산서 없는 지출</button></div></div>
+  <div id="iv"></div>
+  <p class="foot">짝짓기는 사업자번호가 같은 거래처, 같은 금액(합계 또는 공급가액), 발행일 앞 45일~뒤 75일 안의 장부 줄을 찾는다. 기성처럼 돈을 먼저 주고 계산서를 나중에 받아도 짝이 맞는다. "장부에 없음"은 아직 돈이 안 나간 것이다. 계정을 고르고 [장부에 넣기]를 누르면 미지급 전표(결재 대기)가 생긴다. "계산서 없는 지출"은 사업자에게 돈이 나갔는데 계산서가 없는 줄이다. 받을 계산서를 챙기거나, 계산서가 필요 없는 거래인지 확인한다.</p>`;
+  document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { invView = b.dataset.v; vInvoice(); });
+  if (invView === 'noinv') {
+    const r = await call('lines_without_invoice', { p_union: S.U, p_from: s, p_to: e });
+    $('#iv').innerHTML = table([{ h: '일자', k: 'jdate' }, { h: '거래처', k: 'partner' }, { h: '사업자번호', k: 'biz_no' }, { h: '계정', k: 'account' }, { h: '금액', k: 'amount', n: 1 }, { h: '적요', k: 'memo' }], r, { empty: '계산서 없는 지출이 없다.' });
+  } else {
+    const list = invs.filter(i => invView === 'all' || (invView === 'ok' ? ['matched', 'booked'].includes(i.status) : i.status === invView));
+    $('#iv').innerHTML = table([{ h: '작성일', k: 'issue_date' }, { h: '구분', f: i => (i.direction === 'buy' ? '매입' : '매출') + ' ' + (i.kind === 'tax' ? '세금' : '면세') }, { h: '거래처', f: i => `${esc(i.name || '')}<br><span class="mute">${esc(i.biz_no || '')}</span>` }, { h: '품목', k: 'item' },
+      { h: '공급가액', k: 'supply', n: 1 }, { h: '세액', k: 'vat', n: 1 }, { h: '합계', k: 'total', n: 1 }, { h: '상태', f: i => `<span class="chip ${ST[i.status][1]}">${ST[i.status][0]}</span>` },
+      { h: '처리', f: i => !W ? '' : i.status === 'nobook' ? `<div class="bar" style="margin:0;flex-wrap:nowrap"><select class="iacc" data-id="${i.id}" style="max-width:220px">${acctOpts(S.partners.find(p => p.id === i.partner_id)?.default_account)}</select><button class="btn sm ibk" data-id="${i.id}">장부에 넣기</button></div>`
+          : i.status === 'nopartner' ? `<button class="btn sm iptn" data-id="${i.id}">거래처 등록</button>` : '' }], list, { empty: '이 달 세금계산서가 없다. 홈택스 엑셀을 올린다.' });
+    document.querySelectorAll('.ibk').forEach(b => b.onclick = async () => { const a = document.querySelector(`select.iacc[data-id="${b.dataset.id}"]`).value; if (!a) return toast('계정을 고르세요', true); await call('invoice_to_journal', { p_invoice: b.dataset.id, p_account: a }); toast('미지급 전표를 만들었다(결재 대기).'); vInvoice(); });
+    document.querySelectorAll('.iptn').forEach(b => b.onclick = async () => { const i = invs.find(x => x.id === b.dataset.id); await call('import_partners', { p_union: S.U, p_rows: [{ name: i.name, biz_no: i.biz_no, kind: 'business' }] }); await loadMaster(); await call('match_invoices', { p_union: S.U }); toast(`'${i.name}' 거래처를 등록하고 다시 짝지었다.`); vInvoice(); });
+    enhancePicks($('#iv'));
+  }
+  if ($('#imt')) $('#imt').onclick = async () => { const n = await call('match_invoices', { p_union: S.U }); toast(`${n}건을 새로 짝지었다.`); vInvoice(); };
+  if ($('#iup')) $('#iup').onclick = async () => {
+    const f = $('#if').files[0]; if (!f) return toast('파일을 고르세요', true);
+    const dir = $('#idir').value;
+    const { head, rows: data } = await readSheet(f, /작성일자|승인번호/);
+    const c = re => col(head, re);
+    const cD = c(/작성일자|작성일/), cN = c(/승인번호/), cS = c(/^공급가액$|공급가액/), cV = c(/^세액$|세액/), cT = c(/합계금액|합계/), cI = c(/품목명/);
+    const cB = c(dir === 'buy' ? /공급자사업자등록번호|공급자등록번호/ : /공급받는자사업자등록번호|공급받는자등록번호/);
+    const cNm = cB >= 0 ? head.findIndex((h, i) => i > cB && /상호/.test(h)) : c(/상호/);
+    if (cD < 0 || cN < 0 || cS < 0) return toast('작성일자·승인번호·공급가액 열을 찾지 못했습니다. 열 이름: ' + head.join(', '), true);
+    const payload = data.map(r => ({ date: toDate(r[cD]), no: String(r[cN]).trim(), biz_no: cB >= 0 ? String(r[cB]) : '', name: cNm >= 0 ? String(r[cNm]).trim() : '', item: cI >= 0 ? String(r[cI]).trim() : '',
+      supply: toNum(r[cS]), vat: cV >= 0 ? toNum(r[cV]) : 0, total: cT >= 0 ? toNum(r[cT]) : null })).filter(r => r.date && r.no);
+    const n = await call('import_invoices', { p_union: S.U, p_dir: dir, p_kind: $('#ikind').value, p_rows: payload });
+    const m = await call('match_invoices', { p_union: S.U });
+    toast(`${payload.length}건 중 새로 ${n}건을 올리고 ${m}건을 장부와 짝지었다.`); vInvoice();
+  };
+}
+
+/* ===== 여러 조합 현황 ===== */
+async function vMulti() {
+  const r = await call('my_union_status', { p_month: S.month + '-01' });
+  const n = v => v ? `<b style="color:var(--amber)">${v}</b>` : '<span class="mute">0</span>';
+  $('#main').innerHTML = `<p class="foot" style="margin-top:0">내가 재무책임자로 맡은 조합 ${r.length}곳의 ${S.month.replace('-', '년 ')}월 남은 일이다. 숫자가 있는 칸부터 처리한다. [열기]를 누르면 그 조합의 월 마감 화면으로 간다.</p>
+  ${table([{ h: '조합', k: 'name' }, { h: '통장 미확인', f: x => n(+x.bank_left) }, { h: '카드 미확인', f: x => n(+x.card_left) }, { h: '결재 대기', f: x => n(+x.unapproved) }, { h: '검토할 건', f: x => n(+x.review) }, { h: '짝 안 맞은 계산서', f: x => n(+x.inv_left) },
+    { h: '마감', f: x => x.locked ? '<span class="chip c-ok">마감</span>' : '<span class="chip c-mute">열림</span>' }, { h: '', f: x => `<button class="btn sm mo" data-id="${x.union_id}">열기</button>` }], r, { empty: '재무책임자로 맡은 조합이 없다.' })}`;
+  document.querySelectorAll('.mo').forEach(b => b.onclick = async () => { await pickUnion(b.dataset.id); go('close'); });
 }
 
 /* ===== 9. 설정 ===== */
@@ -764,6 +912,8 @@ async function vSetup() {
    <details class="hlp" style="margin-top:6px"><summary>역할마다 할 수 있는 일 보기</summary><div>${Object.keys(ROLE).map(roleHelp).join('<br>')}</div></details>
    ${can.admin() ? `<div class="bar" style="margin-top:8px"><input id="me" type="email" placeholder="가입한 이메일"><select id="mr">${Object.entries(ROLE).filter(([k]) => k !== 'tax' || can.tax()).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select><button class="btn" id="mad">역할 주기</button></div><div class="panel" id="mrh" style="padding:10px 12px;font-size:13px;line-height:1.6"></div><p class="foot">상대가 먼저 회원가입해야 한다. 결재는 조합장, 입력은 경리실무자·재무책임자, 마감은 재무책임자가 한다.</p>` : ''}</div></div>
 
+  <h2 style="margin-top:28px">카드</h2>
+  <div id="cardbox"></div>
   <h2 style="margin-top:28px">정산 방식</h2>
   <label class="bar" style="gap:8px"><input type="checkbox" id="ssep" ${S.storeSep ? 'checked' : ''} ${can.tax() ? '' : 'disabled'}> 상가 독립정산(상가 조합원과 아파트 조합원이 따로 정산하기로 한 조합)</label>
   <p class="foot">켜면 [예외] 창에 "조합원 상가(독립정산)"가 나온다. 조합원 상가에만 쓴 비용을 따로 모은다. 정관·총회 결의로 정한 조합만 켠다. 재무책임자만 바꾼다.</p>
@@ -787,6 +937,13 @@ async function vSetup() {
    <div class="bar" style="margin-top:8px"><button class="btn sm" id="cdl">계정표·자동분류 규칙 엑셀 내려받기</button>${can.tax() ? `<button class="btn sm" id="rch">표준 계정표·규칙을 최신으로 맞추기</button>` : ''}</div>
    <p class="foot">조합을 만들 때 표준 계정표와 적요 자동분류 규칙이 이미 들어가 있다. "최신으로 맞추기"는 표준이 바뀌었을 때만 누른다. 아직 안 쓴 계정과 기본 규칙만 새로 맞추고, 이미 쓴 계정과 거래처에서 배운 규칙은 그대로 둔다. 내려받기는 계정표·자동분류 규칙·거래처에서 배운 규칙 세 장으로 나간다.</p></div></div>`;
   const re = async () => { await loadMaster(); vSetup(); };
+  { const cards = await q(sb.from('cards').select('*').eq('union_id', S.U).order('last4')); const cos = S.partners.filter(p => p.kind === 'card');
+    $('#cardbox').innerHTML = table([{ h: '카드 뒤 4자리', k: 'last4' }, { h: '사용자', k: 'holder' }, { h: '종류', f: c => c.kind === 'check' ? '체크카드' : '신용카드' }, { h: '카드사', f: c => esc(S.partners.find(p => p.id === c.partner_id)?.name || '') }, { h: '', f: c => W ? `<button class="btn sm cdel" data-id="${c.id}">삭제</button>` : '' }], cards, { empty: '등록한 카드가 없다.' })
+      + (W ? `<div class="bar" style="margin-top:8px"><input id="c4" placeholder="뒤 4자리" style="width:100px" inputmode="numeric" maxlength="4"><input id="ch" placeholder="사용자(예: 조합장)"><select id="ck"><option value="credit">신용카드</option><option value="check">체크카드</option></select><select id="cco"><option value="">카드사 선택</option>${cos.map(p => `<option value="${p.id}">${esc(p.name)}</option>`).join('')}</select><button class="btn" id="cad">카드 추가</button></div>
+      <p class="foot">카드사는 거래처에 구분 "카드사"로 먼저 등록한다. 신용카드 사용분은 그 카드사 미지급금으로 쌓이고, 결제일 통장 출금으로 갚는다. 체크카드는 사용 즉시 보통예금에서 나간 것으로 잡는다.</p>` : '');
+    if ($('#cad')) $('#cad').onclick = async () => { const l4 = $('#c4').value.replace(/\D/g, ''); if (l4.length !== 4) return toast('카드 뒤 4자리를 넣으세요', true); if ($('#ck').value === 'credit' && !$('#cco').value) return toast('신용카드는 카드사를 고르세요', true);
+      await q(sb.from('cards').insert({ union_id: S.U, last4: l4, holder: $('#ch').value || null, kind: $('#ck').value, partner_id: $('#cco').value || null })); toast('카드를 등록했다.'); re(); };
+    document.querySelectorAll('.cdel').forEach(b => b.onclick = async () => { await q(sb.from('cards').delete().eq('id', b.dataset.id)); re(); }); }
   if ($('#ssep')) $('#ssep').onchange = async e => { await call('set_store_separate', { p_union: S.U, p_on: e.target.checked }); S.storeSep = e.target.checked; toast(S.storeSep ? '상가 독립정산을 켰다.' : '상가 독립정산을 껐다.'); };
   if ($('#bad')) $('#bad').onclick = async () => { await q(sb.from('bank_accounts').insert({ union_id: S.U, account_no: $('#ba').value.trim(), purpose: $('#bp').value, account_code: $('#bcode').value })); re(); };
   if ($('#pfind')) $('#pfind').oninput = e => { const w = e.target.value.trim().toLowerCase().replace(/-/g, ''); $('#pfold').querySelectorAll('tbody tr').forEach(tr => tr.style.display = !w || tr.textContent.toLowerCase().replace(/-/g, '').includes(w) ? '' : 'none'); };
