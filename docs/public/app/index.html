@@ -357,7 +357,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -387,7 +387,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -809,7 +809,7 @@ async function levyRoster() {
   const units = await q(sb.from('units').select('id, dong, ho, active, members(name, rrn_front), virtual_accounts(account_no, bank, closed_on)').eq('union_id', S.U).order('dong').order('ho'));
   $('#lv').innerHTML = `${can.write() || S.role === 'chair' ? `<div class="bar"><input type="file" id="rf" accept=".xlsx,.csv"><button class="btn pri" id="ru">명부 엑셀 올리기</button><span class="mute">열: 동, 호, 이름, 생년월일(6자리), 가상계좌, 은행</span></div>
   <ul class="foot" style="margin-top:-4px"><li>주민번호 뒷자리는 올리지 않습니다.</li><li>시험판에는 가짜 명부만 씁니다.</li><li>1+1 분양처럼 한 사람이 여러 동·호수를 가지면 줄을 나눠 적습니다.</li></ul>` : ''}
-  ${table([{ h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '이름', f: u => esc(u.members?.name) }, { h: '생년월일', f: u => esc(u.members?.rrn_front) }, { h: '가상계좌', f: u => u.virtual_accounts.filter(v => !v.closed_on).map(v => `${esc(v.bank || '')} ${esc(v.account_no)}`).join('') }, { h: '상태', f: u => u.active ? '' : '<span class="chip c-mute">승계 전</span>' }], units, { empty: '동·호수가 없습니다.' })}`;
+  ${table([{ h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '이름', f: u => esc(u.members?.name) }, { h: '생년월일', f: u => esc(u.members?.rrn_front) }, { h: '가상계좌', f: u => (u.virtual_accounts || []).filter(v => !v.closed_on).map(v => `${esc(v.bank || '')} ${esc(v.account_no)}`).join('') }, { h: '상태', f: u => u.active ? '' : '<span class="chip c-mute">승계 전</span>' }], units, { empty: '동·호수가 없습니다.' })}`;
   if (!$('#ru')) return;
   $('#ru').onclick = async () => {
     const { head, rows } = await readSheet($('#rf').files[0], /동/);
@@ -1197,6 +1197,33 @@ async function vSim() {
     else { const [n] = await q(sb.from('sim_scenarios').insert({ union_id: S.U, name, params: v }).select()); S.simId = n?.id; }
     toast('저장했습니다.'); vSim(); };
   if ($('#sdl')) $('#sdl').onclick = async () => { await q(sb.from('sim_scenarios').delete().eq('id', cur.id)); S.simId = null; S.simV = null; vSim(); };
+}
+
+/* ===== 조합 개설 마법사 (블록 9) ===== */
+async function vWizard() {
+  const T = S.unions.some(u => u.role === 'tax');
+  const st = await call('setup_status', { p_union: S.U });
+  const done = st.filter(x => x.done).length, pct = st.length ? Math.round(done * 100 / st.length) : 0;
+  const roleTxt = d => String(d || '').replace(/\b(chair|staff|auditor|delegate|member|tax)\b/g, m => ROLE[m]).replace(/\bseoul\b/, '서울').replace(/\bgyeonggi\b/, '경기').replace(/\betc\b/, '그 밖');
+  const VIEW = { 6: ['plan', 'legal'], 8: ['plan', 'plan'], 9: ['plan', 'year'], 10: ['tax', 'param'] };
+  $('#main').innerHTML = footList(['새 조합을 만들고, 장부를 쓰기 전에 갖출 것을 차례로 점검합니다.', '아래 순서대로 채우면 통장 내역 자동분류·세무 계산·법정 기한 알림이 제대로 작동합니다.', '개발·시험 단계에서는 가짜 명부만 씁니다. 실제 주민번호와 조합원 명부는 넣지 않습니다.'])
+    + `<h3 style="margin:6px 0">${esc(S.uname)} 준비 상태 <span class="mute">${done}/${st.length}</span></h3>
+    <div style="background:#e9eef5;border-radius:6px;height:12px;overflow:hidden;margin:6px 0 12px"><div style="width:${pct}%;height:100%;background:${pct === 100 ? '#1b7f4b' : '#1e5bb8'}"></div></div>
+    ${table([{ h: '순서', f: x => x.ord }, { h: '할 일', k: 'step' }, { h: '상태', f: x => x.done ? '<b class="c-ok">완료</b>' : x.ord === 4 ? '<span class="c-mute">선택</span>' : '<b class="c-warn">남음</b>' }, { h: '현재', f: x => esc(roleTxt(x.detail)) }, { h: '', f: x => `<button class="btn sm wgo" data-t="${x.tab}" data-o="${x.ord}">바로 가기</button>` }], st)}
+    ${T ? `<h3 style="margin:22px 0 6px">새 조합 만들기</h3><div class="panel">
+      <div class="bar" style="margin:0;flex-wrap:wrap"><label class="f">조합 이름<input id="wn" placeholder="예: ○○아파트 재건축정비사업조합" style="width:300px"></label>
+        <label class="f">지역<select id="wr"><option value="seoul">서울</option><option value="gyeonggi">경기</option><option value="etc">그 밖</option></select></label>
+        <label class="f">사업 유형<select id="wt"><option value="rebuild">재건축</option><option value="redevelop">재개발</option></select></label>
+        <label class="f">조합설립인가일<input type="date" id="we"></label>
+        <label class="f">시공자 선정 시점<select id="wc"><option value="after">사업시행계획인가 후</option><option value="before">사업시행계획인가 전</option></select></label>
+        <label style="align-self:end"><input type="checkbox" id="ws"> 투기과열지구</label></div>
+      <ul class="foot" style="margin:8px 0 0"><li>만들면 표준 계정표(재건축·재개발용), 자동분류 규칙, 카드 규칙, 꼬리표 기본값이 들어갑니다. 만든 사람은 재무책임자가 됩니다.</li></ul>
+      <div class="bar" style="margin:10px 0 0"><button class="btn pri" id="wgo">조합 만들기</button></div></div>` : ''}`;
+  document.querySelectorAll('.wgo').forEach(b => b.onclick = () => { const v = VIEW[+b.dataset.o]; if (v) { if (v[0] === 'plan') planView = v[1]; if (v[0] === 'tax') taxView = v[1]; } go(b.dataset.t); });
+  if ($('#wgo')) $('#wgo').onclick = async () => { const name = $('#wn').value.trim(); if (!name) return toast('조합 이름을 넣습니다.');
+    const id = await call('create_union', { p_name: name, p_region: $('#wr').value });
+    await call('init_union', { p_union: id, p_type: $('#wt').value, p_spec: $('#ws').checked, p_est: $('#we').value || null, p_ct: $('#wc').value });
+    toast('조합을 만들었습니다. 준비 상태를 차례로 채웁니다.'); S.U = id; S.tab = 'wizard'; await boot(); };
 }
 
 /* ===== 재건축부담금·청산 (블록 8) ===== */
