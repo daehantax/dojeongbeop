@@ -3,7 +3,7 @@
 사용: python engine/build_index.py [--dist docs/.vitepress/dist]
   --dist 를 주면 빌드된 화면에서 실제 제목 앵커(#...)를 읽어 정확한 링크를 만듭니다.
 결과: supabase/functions/ask/book_index.json
-조각마다 track(재건축·재개발·주택조합·공통)을 붙입니다. docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, 그 밖 = 공통.
+조각마다 track(재건축·재개발·주택조합·리모델링·공통)을 붙입니다. docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, docs/remodel = 리모델링, 그 밖 = 공통.
 """
 import argparse, html, json, os, re, unicodedata
 
@@ -24,6 +24,7 @@ def track_of(rel):
     if rel.startswith("docs/stages/"): return "재건축"
     if rel.startswith("docs/redev/"): return "재개발"
     if rel.startswith("docs/housing/"): return "주택조합"
+    if rel.startswith("docs/remodel/"): return "리모델링"
     return "공통"
 
 def plain(md):

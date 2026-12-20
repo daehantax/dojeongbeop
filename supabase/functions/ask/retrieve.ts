@@ -11,16 +11,20 @@ export interface Chunk {
   line: number;
   text: string;
   check_box: boolean;
-  track?: Track; // 재건축·재개발·주택조합·공통(책 쪽 위치로 정함)
+  track?: Track; // 재건축·재개발·주택조합·리모델링·공통(책 쪽 위치로 정함)
   refs: Record<string, { status: string; verified_number: string; verified_date: string; note: string }>;
 }
 
-export type Track = "재건축" | "재개발" | "주택조합" | "공통";
+export type Track = "재건축" | "재개발" | "주택조합" | "리모델링" | "공통";
 
 // 질문 글에서 사업 유형을 짐작합니다. 둘 다 나오거나 둘 다 없으면 정하지 않습니다.
+// 리모델링 말이 나오고 재건축·재개발·지역/직장주택조합을 직접 쓰지 않았으면 리모델링으로 봅니다("리모델링주택조합"도 리모델링).
 // 주택조합(주택법) 말이 나오고 "재건축·재개발"을 직접 쓰지 않았으면 주택조합으로 봅니다(매도청구는 주택법에도 있음).
 export function detectTrack(q: string): Track | "" {
-  const h = /주택조합|지역주택|지주택|직장주택|리모델링|업무대행|가입비|조합원 ?모집|모집 ?신고|사업계획승인|주택법/.test(q);
+  const r = /리모델링|수직증축|증축형|세대수 ?증가형|권리변동계획|안전성 ?검토|입주자대표회의/.test(q);
+  if (r && !/재건축|재개발|지역주택|지주택|직장주택/.test(q)) return "리모델링";
+  if (r && /재건축|재개발/.test(q)) return ""; // "리모델링과 재건축 비교"처럼 둘을 견주는 질문은 정하지 않음
+  const h = /주택조합|지역주택|지주택|직장주택|업무대행|가입비|조합원 ?모집|모집 ?신고|사업계획승인|주택법/.test(q);
   if (h && !/재건축|재개발/.test(q)) return "주택조합";
   const a = /재개발|세입자|주거이전비|영업손실|수용재결|공공재개발|정비기반시설|임대주택 인수/.test(q);
   const b = /재건축(?!부담금)|매도청구|재건축부담금|재초환/.test(q);
@@ -90,7 +94,7 @@ export class Index {
     this.avg = total / Math.max(1, this.docs.length);
   }
 
-  // track: 고른 사업 유형(재건축·재개발·주택조합). 비우면 질문 글에서 짐작합니다.
+  // track: 고른 사업 유형(재건축·재개발·주택조합·리모델링). 비우면 질문 글에서 짐작합니다.
   // 고른 유형과 다른 트랙의 조각은 점수를 낮춰(0.6배) 뒤로 보냅니다. 공통 조각은 그대로입니다.
   search(query: string, k = 8, track: Track | "" = ""): Hit[] {
     const want = track || detectTrack(query);

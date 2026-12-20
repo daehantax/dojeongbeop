@@ -65,7 +65,7 @@ const housing: [string, "" | "주택조합", string[]][] = [
   ["주택조합 탈퇴 환급금 세금", "", ["housing/13-"]],
   ["설립인가 3년 사업계획승인 해산 총회", "", ["housing/14-", "housing/07-", "housing/04-"]],
   ["업무대행비 매입세액 공제", "", ["housing/05-", "housing/03-"]],
-  ["리모델링주택조합 증축 취득세", "", ["housing/15-"]],
+  ["리모델링주택조합 증축 취득세", "", ["housing/15-", "remodel/12-", "remodel/16-"]], // 리모델링 트랙이 생긴 뒤에는 리모델링 장도 맞는 답
 ];
 let hok = 0;
 for (const [q, t, files] of housing) {
@@ -77,6 +77,30 @@ for (const [q, t, files] of housing) {
 }
 console.log(`\n주택조합 질문 상위 5개 안에 맞는 조각: ${hok}/${housing.length}`);
 if (detectTrack("지역주택조합 매도청구") !== "주택조합" || detectTrack("재건축 매도청구") !== "재건축") throw new Error("detectTrack 주택조합 실패");
+// 리모델링 질문: [질문, 고른 사업 유형, 맞는 파일 일부 목록]
+const remodel: [string, "" | "리모델링", string[]][] = [
+  ["리모델링 허가 동의율 75% 70% 각 동 50%", "", ["remodel/07-", "remodel/03-"]],
+  ["수직증축 안전성 검토 전문기관", "", ["remodel/06-"]],
+  ["리모델링 증축분 개수분 취득세 세율 과세표준", "", ["remodel/12-"]],
+  ["리모델링 조합원 지위 조합원입주권 해당 여부", "", ["remodel/09-", "remodel/11-", "remodel/16-", "remodel/01-"]],
+  ["대체주택 비과세 특례 리모델링", "", ["remodel/09-", "remodel/16-"]],
+  ["권리변동계획 분담금 배분 감정평가", "", ["remodel/07-"]],
+  ["리모델링 공사 중 재산세 주택분", "", ["remodel/11-", "remodel/09-"]],
+  ["리모델링 용역 부가세 면세 85㎡ 130%", "", ["remodel/05-", "remodel/10-", "remodel/11-"]],
+  ["리모델링 매도청구 주택 취득세 중과 예외", "", ["remodel/08-"]],
+  ["입주자대표회의 리모델링 전원 동의", "", ["remodel/15-"]],
+];
+let mok = 0;
+for (const [q, t, files] of remodel) {
+  const hits = index.search(q, 6, t);
+  const good = hits.slice(0, 5).some((h) => files.some((f) => h.chunk.file.includes(f)));
+  if (good) mok++;
+  console.log(`${good ? "OK " : "--  "} [${t || "짐작:" + (detectTrack(q) || "없음")}] ${q}`);
+  for (const h of hits.slice(0, 3)) console.log(`      ${h.score.toFixed(1)}  ${h.chunk.file.replace("docs/", "").slice(0, 26)} | ${h.chunk.section.slice(0, 40)}`);
+}
+console.log(`\n리모델링 질문 상위 5개 안에 맞는 조각: ${mok}/${remodel.length}`);
+if (detectTrack("리모델링주택조합 증축 취득세") !== "리모델링" || detectTrack("지역주택조합 리모델링") !== "주택조합" || detectTrack("리모델링과 재건축 비교") !== "") throw new Error("detectTrack 리모델링 실패");
+if (mok < remodel.length - 1) { console.error("리모델링 찾기 품질이 기준(9/10)보다 낮음"); process.exit(1); }
 if (detectTrack("재건축부담금 감경") !== "재건축" || detectTrack("세입자 주거이전비") !== "재개발" || detectTrack("청산금 양도시기") !== "") throw new Error("detectTrack 실패");
 
 // 기본 동작
