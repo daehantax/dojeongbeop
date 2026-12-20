@@ -1,10 +1,10 @@
 """본문에서 법령 조문·예규·심판례·판례 인용을 뽑아 데이터로 만든다.
-사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json]
-트랙: docs/stages = 재건축, docs/redev = 재개발, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
+사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [트랙 대조 json ...(재개발 redev-cases.json, 도시개발 urban-cases.json)]
+트랙: docs/stages = 재건축, docs/redev = 재개발, docs/urban = 도시개발, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
 """
 import os, re, sys, json, collections, datetime
 repo, fboxes, fcases, out = sys.argv[1:5]
-fredev = sys.argv[5] if len(sys.argv) > 5 else None
+fextra = sys.argv[5:]  # 트랙별 대조 결과 파일(있으면 순서대로 잇는다)
 CHECKED = '2026-12-20'
 
 # 1) 법령 이름: 본문에 쓰인 줄임말 -> 정식 이름(국가법령정보센터 법령명)
@@ -41,6 +41,11 @@ LAWS = {
  '지방세특례제한법 시행령': ['지방세특례제한법 시행령','지특법 시행령'],
  '개발이익 환수에 관한 법률': ['개발이익환수법'],
  '도시개발법': ['도시개발법'],
+ '도시개발법 시행령': ['도시개발법 시행령'],
+ '도시개발법 시행규칙': ['도시개발법 시행규칙'],
+ '개발이익 환수에 관한 법률 시행령': ['개발이익환수법 시행령','개발이익 환수에 관한 법률 시행령'],
+ '학교용지 확보 등에 관한 특례법': ['학교용지 확보 등에 관한 특례법','학교용지법','학교용지특례법'],
+ '대도시권 광역교통 관리에 관한 특별법': ['대도시권 광역교통 관리에 관한 특별법','대도시권광역교통법','광역교통법'],
 }
 alias = sorted(((a, k) for k, v in LAWS.items() for a in v), key=lambda t: -len(t[0]))
 ALIAS_RE = '|'.join(re.escape(a) for a, _ in alias)
@@ -57,6 +62,7 @@ CASE_PATS = [
  ('예규', re.compile(r'((?:서면|사전|기준)-\d{4}-\d{3,5}|재조세-\d+)')),
  ('예규', re.compile(r'(서면\d팀-\d{2,5}|서면법규과-\d+|[가-힣]{2,8}(?:세제과|세과|관리과|과|팀)-\d{2,5}|부가46015-\d+|서이46012-\d+|서삼-\d+|법규부가\d{4}-\d+|심사[가-힣]*\d{4}-\d{4})')),
  ('해석례', re.compile(r'(법제처\s?\d{2}-\d{4})')),
+ ('감사원', re.compile(r'(감심\d{4}-\d+)')),
  ('해석례', re.compile(r'(지방세특례제도과-\d+)')),
  ('지방세 해석', re.compile(r'(서울세제-\d+)')),
  ('통칙', re.compile(r'(기본통칙\s?\d+-\d+…\d+|집행기준\s?\d+-\d+-\d+)')),
@@ -66,6 +72,7 @@ def norm(s): return re.sub(r'\s+', '', s).replace('서울고등법원','서울�
 def track_of(rel):
     if rel.startswith('docs/stages/'): return '재건축'
     if rel.startswith('docs/redev/'): return '재개발'
+    if rel.startswith('docs/urban/'): return '도시개발'
     return '공통'
 
 def front(txt):
@@ -109,11 +116,11 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
                 if any(a <= m.start() < b for a, b in spans): continue
                 before = line[:m.start()]
                 laws_before = [amap[x.group(1)] for x in LAW_ART.finditer(before)] or [amap[x.group(0)] for x in re.finditer(ALIAS_RE, before)]
-                base = laws_before[-1] if laws_before else (sec_law or '도시 및 주거환경정비법')
+                base = laws_before[-1] if laws_before else (sec_law or ('도시개발법' if rel.startswith('docs/urban/') else '도시 및 주거환경정비법'))
                 inferred = 'line' if laws_before else ('section' if sec_law else 'default')
                 tail = before[-8:]
                 mo = re.search(r'([가-힣]+\s?[가-힣]*(?:기준|규칙|규정|정관|조례|고시|지침|세칙|운영규정|별표\s?\d*))\s*$', before[-25:])
-                if mo and not laws_before:
+                if mo and not laws_before and not re.search(r'시행(?:규칙|령)$', mo.group(1).strip()):
                     other = mo.group(1).strip()
                     art = f"제{m.group(1)}조" + (f"의{m.group(2)}" if m.group(2) else '')
                     o = dict(occ); o['law_inferred'] = 'other'
@@ -159,14 +166,15 @@ for c in cites.values():
         if hits:
             x=hits[0]; c['verification']={'status': '상자 대조에서 확인: '+x['status'], 'box_id': x['id'], 'note': x['finding'][:300], 'checked': CHECKED,
                'sources':[s.get('url') for s in x.get('sources',[]) if s.get('opened') and s.get('url','').startswith('http')][:3]}
-# 재개발 대조 결과는 1단계 결과가 없는(미대조) 인용에만 잇는다
-if fredev:
-    rv = {norm(x['number']): x for x in json.load(open(fredev, encoding='utf-8'))}
+# 트랙(재개발·도시개발) 대조 결과는 1단계 결과가 없는(미대조) 인용에만 잇는다
+for fx in fextra:
+    label = '도시개발' if 'urban' in os.path.basename(fx) else '재개발'
+    rv = {norm(x['number']): x for x in json.load(open(fx, encoding='utf-8'))}
     for c in cites.values():
-        x = rv.get(c['key'])
+        x = rv.get(c['key']) or rv.get(c['key'].replace('대법원', ''))
         if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
             c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
-                                 'checked': x.get('checked', CHECKED), 'from': '재개발 대조 ' + ', '.join(x.get('from',[]))}
+                                 'checked': x.get('checked', CHECKED), 'from': label + ' 대조 ' + ', '.join(x.get('from',[]))}
 # 확인 필요 상자 판정
 boxes_by_file = collections.defaultdict(list)
 for x in B:

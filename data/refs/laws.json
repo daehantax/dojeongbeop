@@ -72,6 +72,7 @@
    "제79조",
    "제81조",
    "제83조",
+   "제85조",
    "제86조",
    "제86조의2",
    "제87조",
@@ -132,7 +133,14 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/12-환지처분-등기.md",
+   "docs/urban/참고B-입체환지.md"
   ]
  },
  {
@@ -148,6 +156,7 @@
    "제27조",
    "제30조",
    "제33조",
+   "제35조",
    "제36조",
    "제39조",
    "제42조",
@@ -159,6 +168,7 @@
    "제68조",
    "제81조",
    "제82조",
+   "제85조의5",
    "제88조",
    "제102조",
    "제103조의2",
@@ -183,7 +193,23 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/13-청산금-재건축부담금.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/10-공사기간-조합운영.md"
+  ]
+ },
+ {
+  "name": "도시 및 주거환경정비법 시행규칙",
+  "aliases": [
+   "도정법 시행규칙",
+   "도시정비법 시행규칙"
+  ],
+  "articles_cited": [
+   "제7조"
+  ],
+  "pages": [
+   "docs/stages/02-추진위원회.md"
   ]
  },
  {
@@ -193,17 +219,22 @@
    "법인법"
   ],
   "articles_cited": [
+   "제2조",
    "제4조",
    "제6조",
    "제8조",
    "제29조",
    "제55조",
+   "제55조의2",
    "제60조",
    "제62조",
    "제73조",
+   "제76조",
+   "제77조",
    "제109조",
    "제110조",
-   "제111조"
+   "제111조",
+   "제113조"
   ],
   "pages": [
    "docs/articles/038-조합의-법인격.md",
@@ -217,7 +248,15 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md"
   ]
  },
  {
@@ -227,12 +266,17 @@
    "법인령"
   ],
   "articles_cited": [
+   "제2조",
+   "제42조",
    "제43조",
+   "제46조",
+   "제68조",
    "제69조",
    "제72조",
    "제74조",
    "제89조",
-   "제124조"
+   "제124조",
+   "제156조"
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
@@ -240,7 +284,17 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/10-공사기간-조합운영.md",
-   "docs/stages/12-이전고시.md"
+   "docs/stages/12-이전고시.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/index.md",
+   "docs/urban/참고A-수용-혼용방식.md"
   ]
  },
  {
@@ -251,6 +305,7 @@
   ],
   "articles_cited": [
    "제34조",
+   "제75조",
    "제76조"
   ],
   "pages": [
@@ -259,7 +314,10 @@
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/09-일반분양.md"
+   "docs/stages/09-일반분양.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/11-공사완료-준공검사.md"
   ]
  },
  {
@@ -272,13 +330,18 @@
    "제17조",
    "제21조",
    "제45조",
+   "제77조",
    "제88조",
    "제89조",
    "제95조",
    "제104조",
+   "제104조의3",
    "제105조",
    "제127조",
    "제129조",
+   "제152조의4",
+   "제152조의5",
+   "제162조",
    "제164조"
   ],
   "pages": [
@@ -302,7 +365,21 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/12-환지처분-등기.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md",
+   "docs/urban/참고A-수용-혼용방식.md",
+   "docs/urban/참고B-입체환지.md"
   ]
  },
  {
@@ -313,15 +390,23 @@
   ],
   "articles_cited": [
    "제3조",
+   "제30조",
+   "제31조",
    "제34조",
+   "제43조",
    "제45조",
    "제46조",
+   "제48조",
+   "제49조",
    "제51조",
    "제64조",
    "제72조",
    "제74조",
+   "제77조",
    "제89조",
    "제124조",
+   "제152조",
+   "제152조의4",
    "제154조",
    "제155조",
    "제156조의2",
@@ -333,7 +418,10 @@
    "제167조의4",
    "제167조의10",
    "제167조의11",
-   "제168조"
+   "제168조",
+   "제168조의6",
+   "제168조의8",
+   "제168조의14"
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
@@ -359,7 +447,38 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/12-환지처분-등기.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md",
+   "docs/urban/참고A-수용-혼용방식.md",
+   "docs/urban/참고B-입체환지.md"
+  ]
+ },
+ {
+  "name": "소득세법 시행규칙",
+  "aliases": [
+   "소득세법 시행규칙"
+  ],
+  "articles_cited": [
+   "제27조",
+   "제29조",
+   "제77조"
+  ],
+  "pages": [
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/08-환지예정지-지정.md"
   ]
  },
  {
@@ -373,11 +492,17 @@
    "제2조",
    "제8조",
    "제10조",
+   "제16조",
    "제26조",
+   "제27조",
    "제29조",
    "제39조",
+   "제40조",
+   "제46조",
+   "제47조",
    "제49조",
-   "제82조"
+   "제82조",
+   "제104조의7"
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
@@ -393,7 +518,21 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md",
+   "docs/urban/참고A-수용-혼용방식.md",
+   "docs/urban/참고B-입체환지.md"
   ]
  },
  {
@@ -404,10 +543,12 @@
    "부가령"
   ],
   "articles_cited": [
+   "제10조",
    "제11조",
    "제14조",
    "제28조",
    "제64조",
+   "제80조",
    "제81조",
    "제82조"
   ],
@@ -423,7 +564,17 @@
    "docs/stages/09-일반분양.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
-   "docs/stages/12-이전고시.md"
+   "docs/stages/12-이전고시.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/참고A-수용-혼용방식.md",
+   "docs/urban/참고B-입체환지.md"
   ]
  },
  {
@@ -433,12 +584,14 @@
    "부가세법 시행규칙"
   ],
   "articles_cited": [
-   "제18조"
+   "제18조",
+   "제29조"
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/stages/08-이주-철거-착공.md",
-   "docs/stages/09-일반분양.md"
+   "docs/stages/09-일반분양.md",
+   "docs/urban/01-도시개발구역-지정.md"
   ]
  },
  {
@@ -448,10 +601,20 @@
    "조특법"
   ],
   "articles_cited": [
+   "제11조",
+   "제14조",
+   "제27조",
+   "제31조",
    "제38조",
+   "제40조",
+   "제42조",
+   "제50조",
+   "제51조",
+   "제69조",
    "제73조",
    "제74조",
    "제77조",
+   "제77조의2",
    "제104조의7",
    "제106조",
    "제133조"
@@ -481,7 +644,22 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md",
+   "docs/urban/참고A-수용-혼용방식.md",
+   "docs/urban/참고B-입체환지.md"
   ]
  },
  {
@@ -492,8 +670,12 @@
    "조특령"
   ],
   "articles_cited": [
+   "제35조",
+   "제65조",
+   "제66조",
    "제82조",
-   "제104조의4"
+   "제104조의4",
+   "제104조의7"
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
@@ -504,7 +686,18 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/13-청산금-재건축부담금.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/참고A-수용-혼용방식.md"
   ]
  },
  {
@@ -520,6 +713,9 @@
    "제13조",
    "제13조의2",
    "제20조",
+   "제36조",
+   "제46조",
+   "제47조",
    "제86조의2",
    "제87조",
    "제103조의2",
@@ -538,7 +734,21 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/12-환지처분-등기.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md",
+   "docs/urban/참고B-입체환지.md"
   ]
  },
  {
@@ -548,12 +758,16 @@
   ],
   "articles_cited": [
    "제3조의2",
+   "제17조",
    "제18조",
    "제18조의4",
    "제20조",
    "제28조의2",
+   "제32조",
+   "제35조",
    "제102조",
    "제103조의2",
+   "제107조",
    "제166조"
   ],
   "pages": [
@@ -565,7 +779,18 @@
    "docs/stages/09-일반분양.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
-   "docs/stages/12-이전고시.md"
+   "docs/stages/12-이전고시.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/12-환지처분-등기.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/참고A-수용-혼용방식.md"
   ]
  },
  {
@@ -575,8 +800,13 @@
    "지특법"
   ],
   "articles_cited": [
+   "제7조",
+   "제11조",
+   "제17조",
+   "제29조",
    "제73조의2",
-   "제74조"
+   "제74조",
+   "제177조의2"
   ],
   "pages": [
    "docs/redev/05-사업시행계획인가.md",
@@ -584,7 +814,14 @@
    "docs/redev/12-이전고시.md",
    "docs/redev/index.md",
    "docs/stages/11-준공-입주.md",
-   "docs/stages/12-이전고시.md"
+   "docs/stages/12-이전고시.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/12-환지처분-등기.md",
+   "docs/urban/13-청산금.md"
   ]
  },
  {
@@ -620,7 +857,9 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md"
   ]
  },
  {
@@ -677,10 +916,12 @@
   ],
   "articles_cited": [
    "제4조의2",
-   "제21조"
+   "제21조",
+   "제50조"
   ],
   "pages": [
-   "docs/stages/01-정비구역-지정.md"
+   "docs/stages/01-정비구역-지정.md",
+   "docs/urban/08-환지예정지-지정.md"
   ]
  },
  {
@@ -689,6 +930,10 @@
    "민법"
   ],
   "articles_cited": [
+   "제15조",
+   "제32조",
+   "제35조",
+   "제36조",
    "제49조",
    "제52조",
    "제56조",
@@ -696,13 +941,21 @@
    "제60조",
    "제62조",
    "제66조",
+   "제77조",
+   "제78조",
+   "제80조",
    "제81조",
+   "제82조",
    "제83조",
    "제84조",
+   "제85조",
+   "제86조",
    "제87조",
    "제88조",
    "제89조",
    "제90조",
+   "제94조",
+   "제97조",
    "제111조",
    "제113조",
    "제487조"
@@ -712,7 +965,11 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/14-해산-청산.md"
   ]
  },
  {
@@ -750,11 +1007,14 @@
   ],
   "articles_cited": [
    "제15조",
+   "제32조의3",
+   "제54조",
    "제57조"
   ],
   "pages": [
    "docs/redev/01-정비구역-지정.md",
-   "docs/stages/09-일반분양.md"
+   "docs/stages/09-일반분양.md",
+   "docs/urban/참고B-입체환지.md"
   ]
  },
  {
@@ -763,10 +1023,16 @@
    "건축법"
   ],
   "articles_cited": [
-   "제11조"
+   "제11조",
+   "제27조",
+   "제31조",
+   "제62조",
+   "제80조"
   ],
   "pages": [
-   "docs/stages/09-일반분양.md"
+   "docs/stages/09-일반분양.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/13-청산금.md"
   ]
  },
  {
@@ -807,7 +1073,11 @@
    "토지보상법"
   ],
   "articles_cited": [
+   "제22조",
+   "제24조",
    "제30조",
+   "제43조",
+   "제63조",
    "제65조",
    "제78조"
   ],
@@ -816,7 +1086,8 @@
    "docs/redev/13-청산금-현금청산.md",
    "docs/redev/index.md",
    "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/13-청산금-재건축부담금.md",
+   "docs/urban/참고A-수용-혼용방식.md"
   ]
  },
  {
@@ -836,6 +1107,293 @@
    "docs/redev/02-추진위원회.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/index.md"
+  ]
+ },
+ {
+  "name": "지방세특례제한법 시행령",
+  "aliases": [
+   "지방세특례제한법 시행령",
+   "지특법 시행령"
+  ],
+  "articles_cited": [
+   "제18조의4"
+  ],
+  "pages": [
+   "docs/urban/04-실시계획-인가.md"
+  ]
+ },
+ {
+  "name": "개발이익 환수에 관한 법률",
+  "aliases": [
+   "개발이익환수법"
+  ],
+  "articles_cited": [
+   "제5조",
+   "제6조",
+   "제8조",
+   "제9조",
+   "제13조",
+   "제14조",
+   "제16조",
+   "제18조",
+   "제40조",
+   "제42조",
+   "제51조",
+   "제66조",
+   "제77조"
+  ],
+  "pages": [
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md",
+   "docs/urban/참고A-수용-혼용방식.md"
+  ]
+ },
+ {
+  "name": "도시개발법",
+  "aliases": [
+   "도시개발법"
+  ],
+  "articles_cited": [
+   "제2조",
+   "제3조",
+   "제4조",
+   "제5조",
+   "제6조",
+   "제7조",
+   "제8조",
+   "제9조",
+   "제10조",
+   "제11조",
+   "제13조",
+   "제14조",
+   "제15조",
+   "제16조",
+   "제17조",
+   "제18조",
+   "제19조",
+   "제21조",
+   "제22조",
+   "제23조",
+   "제24조",
+   "제25조의2",
+   "제26조",
+   "제27조",
+   "제27조의2",
+   "제28조",
+   "제29조",
+   "제30조",
+   "제31조",
+   "제32조",
+   "제32조의2",
+   "제32조의3",
+   "제33조",
+   "제34조",
+   "제35조",
+   "제36조",
+   "제36조의2",
+   "제37조",
+   "제40조",
+   "제41조",
+   "제42조",
+   "제43조",
+   "제44조",
+   "제45조",
+   "제46조",
+   "제47조",
+   "제48조",
+   "제49조",
+   "제50조",
+   "제51조",
+   "제57조",
+   "제62조의3",
+   "제65조",
+   "제66조",
+   "제72조",
+   "제74조",
+   "제77조",
+   "제85조",
+   "제104조의7",
+   "제198조"
+  ],
+  "pages": [
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/12-환지처분-등기.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md",
+   "docs/urban/참고A-수용-혼용방식.md",
+   "docs/urban/참고B-입체환지.md"
+  ]
+ },
+ {
+  "name": "도시개발법 시행령",
+  "aliases": [
+   "도시개발법 시행령"
+  ],
+  "articles_cited": [
+   "제4조",
+   "제5조",
+   "제6조",
+   "제16조",
+   "제18조의4",
+   "제20조",
+   "제29조",
+   "제30조",
+   "제31조",
+   "제32조",
+   "제33조",
+   "제34조",
+   "제35조",
+   "제36조",
+   "제43조",
+   "제46조",
+   "제50조",
+   "제55조의2",
+   "제57조",
+   "제59조",
+   "제62조",
+   "제62조의2",
+   "제62조의3",
+   "제65조",
+   "제68조",
+   "제69조",
+   "제80조",
+   "제85조의5",
+   "제102조",
+   "제168조의6"
+  ],
+  "pages": [
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/08-환지예정지-지정.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/12-환지처분-등기.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/index.md",
+   "docs/urban/참고A-수용-혼용방식.md",
+   "docs/urban/참고B-입체환지.md"
+  ]
+ },
+ {
+  "name": "도시개발법 시행규칙",
+  "aliases": [
+   "도시개발법 시행규칙"
+  ],
+  "articles_cited": [
+   "제12조",
+   "제27조",
+   "제27조의2",
+   "제28조",
+   "제29조",
+   "제34조"
+  ],
+  "pages": [
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/06-종전토지-평가-환지설계.md",
+   "docs/urban/07-환지계획-인가.md",
+   "docs/urban/09-체비지-매각-보류지.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/13-청산금.md",
+   "docs/urban/index.md",
+   "docs/urban/참고B-입체환지.md"
+  ]
+ },
+ {
+  "name": "개발이익 환수에 관한 법률 시행령",
+  "aliases": [
+   "개발이익환수법 시행령",
+   "개발이익 환수에 관한 법률 시행령"
+  ],
+  "articles_cited": [
+   "제4조",
+   "제5조",
+   "제31조",
+   "제65조"
+  ],
+  "pages": [
+   "docs/urban/02-조합설립-준비.md",
+   "docs/urban/03-조합설립인가.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/11-공사완료-준공검사.md",
+   "docs/urban/14-해산-청산.md"
+  ]
+ },
+ {
+  "name": "학교용지 확보 등에 관한 특례법",
+  "aliases": [
+   "학교용지 확보 등에 관한 특례법",
+   "학교용지법",
+   "학교용지특례법"
+  ],
+  "articles_cited": [
+   "제5조"
+  ],
+  "pages": [
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/10-공사기간-조합운영.md"
+  ]
+ },
+ {
+  "name": "대도시권 광역교통 관리에 관한 특별법",
+  "aliases": [
+   "대도시권 광역교통 관리에 관한 특별법",
+   "대도시권광역교통법",
+   "광역교통법"
+  ],
+  "articles_cited": [
+   "제11조",
+   "제22조",
+   "제23조",
+   "제24조",
+   "제25조의2",
+   "제26조",
+   "제27조",
+   "제35조",
+   "제36조",
+   "제43조",
+   "제55조의2",
+   "제57조",
+   "제80조",
+   "제81조",
+   "제102조"
+  ],
+  "pages": [
+   "docs/urban/01-도시개발구역-지정.md",
+   "docs/urban/04-실시계획-인가.md",
+   "docs/urban/05-시공자-선정-자금조달.md",
+   "docs/urban/10-공사기간-조합운영.md",
+   "docs/urban/14-해산-청산.md",
+   "docs/urban/참고A-수용-혼용방식.md"
   ]
  }
 ]
