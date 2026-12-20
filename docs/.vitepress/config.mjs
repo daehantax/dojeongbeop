@@ -35,6 +35,24 @@ const redevStages = [
   ['14-해산-청산', '14. 해산·청산'],
 ]
 
+const housingStages = [
+  ['01-사업구상-모집주체', '1. 사업 구상·모집주체'],
+  ['02-조합원-모집신고', '2. 조합원 모집 신고'],
+  ['03-가입-가입비', '3. 가입·가입비'],
+  ['04-조합설립인가', '4. 조합설립인가'],
+  ['05-업무대행-자금관리', '5. 업무대행·자금관리'],
+  ['06-토지확보-매도청구', '6. 토지 확보·매도청구'],
+  ['07-사업계획승인', '7. 사업계획승인'],
+  ['08-시공자-계약-착공', '8. 시공자 계약·착공'],
+  ['09-분담금-중도금', '9. 분담금·중도금'],
+  ['10-일반분양', '10. 일반분양'],
+  ['11-공사기간-조합운영', '11. 공사 기간 조합 운영'],
+  ['12-사용검사-입주', '12. 사용검사·입주'],
+  ['13-탈퇴-제명-분쟁', '13. 탈퇴·제명·분쟁'],
+  ['14-해산-청산', '14. 해산·청산'],
+  ['15-리모델링주택조합', '부록. 리모델링주택조합'],
+]
+
 export default defineConfig({
   lang: 'ko-KR',
   title: '도정법 회계·세무',
@@ -53,6 +71,7 @@ export default defineConfig({
       { text: '이 책 보는 법', link: '/guide/이-책을-보는-법' },
       { text: '단계별 14장', link: '/stages/01-정비구역-지정' },
       { text: '재개발 트랙(초안)', link: '/redev/' },
+      { text: '주택조합 트랙(초안)', link: '/housing/' },
       { text: '문답 찾기', link: '/문답-찾기' },
       { text: '핵심 쟁점', link: '/issues/핵심-쟁점' },
       { text: '예규·판례', link: '/reference/예규-판례' },
@@ -68,6 +87,10 @@ export default defineConfig({
       { text: '재개발 트랙(초안)', collapsed: true, items: [
         { text: '재개발 트랙 보는 법', link: '/redev/' },
         ...redevStages.map(([f, t]) => ({ text: t, link: `/redev/${f}` })),
+      ] },
+      { text: '주택조합 트랙(초안)', collapsed: true, items: [
+        { text: '주택조합 트랙 보는 법', link: '/housing/' },
+        ...housingStages.map(([f, t]) => ({ text: t, link: `/housing/${f}` })),
       ] },
       { text: '회계', items: [
         { text: '회계처리 기준과 분개 모음', link: '/accounting/회계처리-기준' },
