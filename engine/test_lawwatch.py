@@ -46,7 +46,7 @@ class T(unittest.TestCase):
             c = lawwatch.Client(offline_dir=FIX)
             r, path = lawwatch.run("20261214", "20261220", c, d)
             names = sorted(l["law"] for l in r["laws"])
-            self.assertEqual(names, ["도시 및 주거환경정비법", "소득세법"])  # 관계없는 법은 빠짐
+            self.assertEqual(names, ["도시 및 주거환경정비법", "도시개발법", "소득세법"])  # 관계없는 법은 빠짐
             dj = [l for l in r["laws"] if l["law"] == "도시 및 주거환경정비법"][0]
             self.assertEqual([a["article"] for a in dj["articles"]], ["제72조"])  # 2019년에 바뀐 제29조의2는 빠짐
             self.assertTrue(dj["articles"][0]["places"])  # 영향받는 쪽이 붙음
@@ -137,6 +137,20 @@ class T(unittest.TestCase):
         names = {l["name"] for l in laws}
         for n in ("주택임대차보호법", "상가건물 임대차보호법", "집합건물의 소유 및 관리에 관한 법률"):
             self.assertIn(n, names)
+
+    def test_offline_urban(self):
+        # 도시개발 트랙: 도시개발법 제42조 개정은 도시개발 장 줄로 이어지고, 체비지 검색어로 찾은 새 해석은 후보에 오름
+        with tempfile.TemporaryDirectory() as d:
+            c = lawwatch.Client(offline_dir=FIX)
+            r, path = lawwatch.run("20261214", "20261220", c, d)
+            ud = [l for l in r["laws"] if l["law"] == "도시개발법"][0]
+            self.assertEqual([a["article"] for a in ud["articles"]], ["제42조"])
+            self.assertTrue(any("docs/urban/" in str(p) for p in ud["articles"][0]["places"]))
+            nums = [x["number"] for x in r["rulings"]]
+            self.assertIn("서면-2099-법규법인-0003", nums)
+            self.assertNotIn("서면-2017-법인-1216", nums)  # 도시개발 장에 이미 있음
+            ids = [p["id"] for p in r["pending"]]
+            self.assertIn("2026-지특법-제74조-체비지", ids)
 
     def test_no_key_online_stops(self):
         c = lawwatch.Client(oc=None)
