@@ -87,6 +87,27 @@ class T(unittest.TestCase):
         self.assertIn("주택법", names)
         self.assertIn("주택법 시행령", names)
 
+    def test_offline_remodel_keyword(self):
+        # 리모델링 트랙 검색어(수직증축)로 찾은 새 해석은 후보에 오르고, 리모델링 장에 이미 있는 번호는 빠짐
+        with tempfile.TemporaryDirectory() as d:
+            c = lawwatch.Client(offline_dir=FIX)
+            r, path = lawwatch.run("20261214", "20261220", c, d)
+            nums = [x["number"] for x in r["rulings"]]
+            self.assertIn("서면-2099-법규부가-0004", nums)
+            self.assertNotIn("서면-2018-법령해석부가-2990", nums)
+            hit = [x for x in r["rulings"] if x["number"] == "서면-2099-법규부가-0004"][0]
+            self.assertIn("수직증축", hit["keywords"])
+            ids = [p["id"] for p in r["pending"]]
+            self.assertIn("주택법시행령-리모델링허가동의율-리모델링트랙", ids)
+            self.assertIn("주택법-임대동토지분할안", ids)
+
+    def test_remodel_laws_watched(self):
+        # 리모델링 장이 인용하는 임대차 법령·집합건물법도 지켜볼 법령 목록에 들어 있음
+        laws = json.load(open(os.path.join(lawwatch.ROOT, "data", "refs", "laws.json"), encoding="utf-8"))
+        names = {l["name"] for l in laws}
+        for n in ("주택임대차보호법", "상가건물 임대차보호법", "집합건물의 소유 및 관리에 관한 법률"):
+            self.assertIn(n, names)
+
     def test_no_key_online_stops(self):
         c = lawwatch.Client(oc=None)
         with self.assertRaises(SystemExit):
