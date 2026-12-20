@@ -1,12 +1,13 @@
 """본문에서 법령 조문·예규·심판례·판례 인용을 뽑아 데이터로 만든다.
-사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json] [주택조합 대조 housing-cases.json]
-트랙: docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
-주택조합 쪽 '제N조'에 법령명이 없으면 도정법이 아니라 주택법으로 본다.
+사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json] [주택조합 대조 housing-cases.json] [리모델링 대조 remodel-cases.json]
+트랙: docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, docs/remodel = 리모델링, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
+주택조합·리모델링 쪽 '제N조'에 법령명이 없으면 도정법이 아니라 주택법으로 본다.
 """
 import os, re, sys, json, collections, datetime
 repo, fboxes, fcases, out = sys.argv[1:5]
 fredev = sys.argv[5] if len(sys.argv) > 5 else None
 fhousing = sys.argv[6] if len(sys.argv) > 6 else None
+fremodel = sys.argv[7] if len(sys.argv) > 7 else None
 CHECKED = '2026-12-20'
 
 # 1) 법령 이름: 본문에 쓰인 줄임말 -> 정식 이름(국가법령정보센터 법령명)
@@ -45,6 +46,9 @@ LAWS = {
  '지방세특례제한법 시행령': ['지방세특례제한법 시행령','지특법 시행령'],
  '개발이익 환수에 관한 법률': ['개발이익환수법'],
  '도시개발법': ['도시개발법'],
+ '주택임대차보호법': ['주택임대차보호법','주임법'],
+ '상가건물 임대차보호법': ['상가건물 임대차보호법','상가임대차법','상임법'],
+ '집합건물의 소유 및 관리에 관한 법률': ['집합건물의 소유 및 관리에 관한 법률','집합건물법'],
 }
 alias = sorted(((a, k) for k, v in LAWS.items() for a in v), key=lambda t: -len(t[0]))
 ALIAS_RE = '|'.join(re.escape(a) for a, _ in alias)
@@ -57,6 +61,7 @@ CASE_PATS = [
  ('판례', re.compile(r'(대법원|서울고등법원|서울고법|부산고법|부산고등법원|서울행정법원|서울행법|부산지방법원|부산지법|수원지방법원|서울중앙지방법원|서울중앙지법|의정부지방법원)\s*(\d{4}[가-힣]{1,3}\d{2,7})')),
  ('판례', re.compile(r'(?<![가-힣0-9])(\d{4}(?:두|다|도|누|구합|나|가합|카단|재두)\d{2,7})')),
  ('심판례', re.compile(r'((?:조심|국심)\s?\d{4}[가-힣]{1,2}\d{1,5})')),
+ ('심판례', re.compile(r'(행심\s?\d{4}-\d{2,4})')),
  ('예규', re.compile(r'((?:서면|사전|기준|질의)-\d{4}-[가-힣]+-\d{3,5})')),
  ('예규', re.compile(r'((?:서면|사전|기준)-\d{4}-\d{3,5}|재조세-\d+)')),
  ('예규', re.compile(r'(서면\d팀-\d{2,5}|서면법규과-\d+|[가-힣]{2,8}(?:세제과|세과|관리과|과|팀)-\d{2,5}|부가46015-\d+|서이46012-\d+|서삼-\d+|법규부가\d{4}-\d+|심사[가-힣]*\d{4}-\d{4})')),
@@ -71,6 +76,7 @@ def track_of(rel):
     if rel.startswith('docs/stages/'): return '재건축'
     if rel.startswith('docs/redev/'): return '재개발'
     if rel.startswith('docs/housing/'): return '주택조합'
+    if rel.startswith('docs/remodel/'): return '리모델링'
     return '공통'
 
 def front(txt):
@@ -94,7 +100,7 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
         txt = open(p, encoding='utf-8').read(); fm = front(txt)
         pages.append({'file': rel, 'title': fm.get('title',''), 'stage': fm.get('stage',''), 'order': fm.get('order',''), 'track': track_of(rel)})
         h2 = h3 = ''; inbox = False; sec_law = None
-        default_law = '주택법' if rel.startswith('docs/housing/') else '도시 및 주거환경정비법'
+        default_law = '주택법' if rel.startswith(('docs/housing/', 'docs/remodel/')) else '도시 및 주거환경정비법'
         fm_end = txt.find('\n---\n', 4) + 5 if txt.startswith('---') else 0
         fm_lines = txt[:fm_end].count('\n')
         for i, line in enumerate(txt.split('\n'), 1):
@@ -181,6 +187,14 @@ if fhousing:
         if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
             c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
                                  'checked': x.get('checked', CHECKED), 'from': '주택조합 대조 ' + ', '.join(x.get('from',[]))}
+# 리모델링 대조 결과도 미대조 인용에만 잇는다
+if fremodel:
+    rv = {norm(x['number']): x for x in json.load(open(fremodel, encoding='utf-8'))}
+    for c in cites.values():
+        x = rv.get(c['key'])
+        if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
+            c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
+                                 'checked': x.get('checked', CHECKED), 'from': '리모델링 대조 ' + ', '.join(x.get('from',[]))}
 # 확인 필요 상자 판정
 boxes_by_file = collections.defaultdict(list)
 for x in B:
