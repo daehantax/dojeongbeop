@@ -106,6 +106,11 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/guide/사업-한눈에.md",
    "docs/guide/이-책을-보는-법.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/15-리모델링주택조합.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/02-추진위원회.md",
    "docs/redev/03-조합설립.md",
@@ -193,6 +198,7 @@
    "법인법"
   ],
   "articles_cited": [
+   "제2조",
    "제4조",
    "제6조",
    "제8조",
@@ -207,6 +213,9 @@
   ],
   "pages": [
    "docs/articles/038-조합의-법인격.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/01-정비구역-지정.md",
@@ -271,10 +280,14 @@
   "articles_cited": [
    "제17조",
    "제21조",
+   "제43조",
    "제45조",
+   "제87조",
    "제88조",
    "제89조",
+   "제94조",
    "제95조",
+   "제102조",
    "제104조",
    "제105조",
    "제127조",
@@ -284,6 +297,19 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/housing/14-해산-청산.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/07-관리처분계획인가.md",
@@ -325,6 +351,7 @@
    "제154조",
    "제155조",
    "제156조의2",
+   "제156조의3",
    "제162조",
    "제163조",
    "제164조",
@@ -339,6 +366,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/guide/사업-한눈에.md",
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/12-사용검사-입주.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
@@ -381,6 +412,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/housing/10-일반분양.md",
    "docs/redev/04-시공자-선정.md",
    "docs/redev/09-일반분양.md",
    "docs/redev/12-이전고시.md",
@@ -460,6 +492,15 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/05-사업시행계획인가.md",
@@ -499,6 +540,8 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -516,9 +559,11 @@
    "제3조의2",
    "제7조",
    "제9조",
+   "제10조의4",
    "제11조",
    "제13조",
    "제13조의2",
+   "제15조",
    "제20조",
    "제86조의2",
    "제87조",
@@ -529,6 +574,13 @@
    "제151조"
   ],
   "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
    "docs/reference/예규-판례.md",
@@ -558,6 +610,14 @@
   ],
   "pages": [
    "docs/guide/사업-한눈에.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/index.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -579,6 +639,8 @@
    "제74조"
   ],
   "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/12-사용검사-입주.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
@@ -588,16 +650,36 @@
   ]
  },
  {
+  "name": "종합부동산세법",
+  "aliases": [
+   "종합부동산세법",
+   "종부세법"
+  ],
+  "articles_cited": [
+   "제7조",
+   "제11조",
+   "제12조"
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ]
+ },
+ {
   "name": "종합부동산세법 시행령",
   "aliases": [
    "종합부동산세법 시행령",
    "종부세법 시행령"
   ],
   "articles_cited": [
-   "제4조"
+   "제2조의2",
+   "제4조",
+   "제4조의4"
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/15-리모델링주택조합.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
@@ -606,7 +688,8 @@
  {
   "name": "국세기본법",
   "aliases": [
-   "국세기본법"
+   "국세기본법",
+   "국기법"
   ],
   "articles_cited": [
    "제13조",
@@ -615,6 +698,12 @@
    "제85조의3"
   ],
   "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
    "docs/issues/핵심-쟁점.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
@@ -749,10 +838,48 @@
    "주택법"
   ],
   "articles_cited": [
+   "제2조",
+   "제4조",
+   "제5조",
+   "제11조",
+   "제11조의2",
+   "제11조의3",
+   "제11조의4",
+   "제11조의5",
+   "제11조의6",
+   "제12조",
+   "제12조의2",
+   "제14조의2",
+   "제14조의3",
    "제15조",
-   "제57조"
+   "제21조",
+   "제22조",
+   "제23조",
+   "제32조",
+   "제57조",
+   "제62조",
+   "제66조",
+   "제67조",
+   "제76조",
+   "제101조",
+   "제102조"
   ],
   "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/housing/14-해산-청산.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/stages/09-일반분양.md"
   ]
@@ -767,6 +894,58 @@
   ],
   "pages": [
    "docs/stages/09-일반분양.md"
+  ]
+ },
+ {
+  "name": "주택법 시행령",
+  "aliases": [
+   "주택법 시행령"
+  ],
+  "articles_cited": [
+   "제2조",
+   "제20조",
+   "제21조",
+   "제22조",
+   "제24조의2",
+   "제24조의4",
+   "제24조의5",
+   "제24조의6",
+   "제24조의7",
+   "제25조",
+   "제25조의2",
+   "제26조"
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/housing/14-해산-청산.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md"
+  ]
+ },
+ {
+  "name": "주식회사 등의 외부감사에 관한 법률",
+  "aliases": [
+   "외부감사법",
+   "외감법"
+  ],
+  "articles_cited": [
+   "제2조",
+   "제16조"
+  ],
+  "pages": [
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/11-공사기간-조합운영.md"
   ]
  },
  {

@@ -1,10 +1,12 @@
 """본문에서 법령 조문·예규·심판례·판례 인용을 뽑아 데이터로 만든다.
-사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json]
-트랙: docs/stages = 재건축, docs/redev = 재개발, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
+사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json] [주택조합 대조 housing-cases.json]
+트랙: docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
+주택조합 쪽 '제N조'에 법령명이 없으면 도정법이 아니라 주택법으로 본다.
 """
 import os, re, sys, json, collections, datetime
 repo, fboxes, fcases, out = sys.argv[1:5]
 fredev = sys.argv[5] if len(sys.argv) > 5 else None
+fhousing = sys.argv[6] if len(sys.argv) > 6 else None
 CHECKED = '2026-12-20'
 
 # 1) 법령 이름: 본문에 쓰인 줄임말 -> 정식 이름(국가법령정보센터 법령명)
@@ -28,12 +30,14 @@ LAWS = {
  '지방세특례제한법': ['지방세특례제한법','지특법'],
  '종합부동산세법': ['종합부동산세법','종부세법'],
  '종합부동산세법 시행령': ['종합부동산세법 시행령','종부세법 시행령'],
- '국세기본법': ['국세기본법'],
+ '국세기본법': ['국세기본법','국기법'],
  '국세기본법 시행령': ['국세기본법 시행령'],
  '재건축초과이익 환수에 관한 법률': ['재건축초과이익 환수에 관한 법률','재건축초과이익환수법','재초환법'],
  '재건축초과이익 환수에 관한 법률 시행령': ['재초환법 시행령','재건축초과이익환수법 시행령'],
  '상속세 및 증여세법': ['상속세 및 증여세법','상증법'],
  '민법': ['민법'], '상법': ['상법'], '행정소송법': ['행정소송법'], '주택법': ['주택법'], '건축법': ['건축법'],
+ '주택법 시행령': ['주택법 시행령'], '주택법 시행규칙': ['주택법 시행규칙'],
+ '주식회사 등의 외부감사에 관한 법률': ['외부감사법','외감법'],
  '건설산업기본법': ['건설산업기본법'], '농어촌특별세법': ['농어촌특별세법'],
  '공익사업을 위한 토지 등의 취득 및 보상에 관한 법률': ['토지보상법'],
  '공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙': ['토지보상법 시행규칙'],
@@ -66,6 +70,7 @@ def norm(s): return re.sub(r'\s+', '', s).replace('서울고등법원','서울�
 def track_of(rel):
     if rel.startswith('docs/stages/'): return '재건축'
     if rel.startswith('docs/redev/'): return '재개발'
+    if rel.startswith('docs/housing/'): return '주택조합'
     return '공통'
 
 def front(txt):
@@ -89,6 +94,7 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
         txt = open(p, encoding='utf-8').read(); fm = front(txt)
         pages.append({'file': rel, 'title': fm.get('title',''), 'stage': fm.get('stage',''), 'order': fm.get('order',''), 'track': track_of(rel)})
         h2 = h3 = ''; inbox = False; sec_law = None
+        default_law = '주택법' if rel.startswith('docs/housing/') else '도시 및 주거환경정비법'
         fm_end = txt.find('\n---\n', 4) + 5 if txt.startswith('---') else 0
         fm_lines = txt[:fm_end].count('\n')
         for i, line in enumerate(txt.split('\n'), 1):
@@ -109,7 +115,7 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
                 if any(a <= m.start() < b for a, b in spans): continue
                 before = line[:m.start()]
                 laws_before = [amap[x.group(1)] for x in LAW_ART.finditer(before)] or [amap[x.group(0)] for x in re.finditer(ALIAS_RE, before)]
-                base = laws_before[-1] if laws_before else (sec_law or '도시 및 주거환경정비법')
+                base = laws_before[-1] if laws_before else (sec_law or default_law)
                 inferred = 'line' if laws_before else ('section' if sec_law else 'default')
                 tail = before[-8:]
                 mo = re.search(r'([가-힣]+\s?[가-힣]*(?:기준|규칙|규정|정관|조례|고시|지침|세칙|운영규정|별표\s?\d*))\s*$', before[-25:])
@@ -167,6 +173,14 @@ if fredev:
         if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
             c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
                                  'checked': x.get('checked', CHECKED), 'from': '재개발 대조 ' + ', '.join(x.get('from',[]))}
+# 주택조합 대조 결과도 미대조 인용에만 잇는다
+if fhousing:
+    hv = {norm(x['number']): x for x in json.load(open(fhousing, encoding='utf-8'))}
+    for c in cites.values():
+        x = hv.get(c['key'])
+        if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
+            c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
+                                 'checked': x.get('checked', CHECKED), 'from': '주택조합 대조 ' + ', '.join(x.get('from',[]))}
 # 확인 필요 상자 판정
 boxes_by_file = collections.defaultdict(list)
 for x in B:
