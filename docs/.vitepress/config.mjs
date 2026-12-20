@@ -89,10 +89,29 @@ const remodelStages = [
   ['16-부록-리모델링과-재건축', '부록 2. 리모델링이냐 재건축이냐'],
 ]
 
+const urbanStages = [
+  ['01-도시개발구역-지정', '1. 도시개발구역 지정·개발계획'],
+  ['02-조합설립-준비', '2. 조합설립 준비'],
+  ['03-조합설립인가', '3. 조합설립인가'],
+  ['04-실시계획-인가', '4. 실시계획 인가'],
+  ['05-시공자-선정-자금조달', '5. 시공자 선정·자금 조달'],
+  ['06-종전토지-평가-환지설계', '6. 종전 토지 평가·환지 설계'],
+  ['07-환지계획-인가', '7. 환지계획 인가'],
+  ['08-환지예정지-지정', '8. 환지예정지 지정'],
+  ['09-체비지-매각-보류지', '9. 체비지 매각·보류지'],
+  ['10-공사기간-조합운영', '10. 공사 기간 조합 운영·부담금'],
+  ['11-공사완료-준공검사', '11. 공사 완료·준공검사'],
+  ['12-환지처분-등기', '12. 환지처분·등기'],
+  ['13-청산금', '13. 청산금'],
+  ['14-해산-청산', '14. 해산·청산'],
+  ['참고A-수용-혼용방식', '참고 A. 수용·혼용방식'],
+  ['참고B-입체환지', '참고 B. 입체환지'],
+]
+
 export default defineConfig({
   lang: 'ko-KR',
-  title: '도정법 회계·세무',
-  description: '정비사업조합 실무자를 위한 단계별 회계·세무 가이드',
+  title: '도정법·도시개발법 회계·세무',
+  description: '정비사업조합·도시개발조합 실무자를 위한 단계별 회계·세무 가이드',
   base: '/dojeongbeop/',
   lastUpdated: true,
   head: [
@@ -110,6 +129,7 @@ export default defineConfig({
       { text: '주택조합 트랙(초안)', link: '/housing/' },
       { text: '가로주택 트랙(초안)', link: '/garo/' },
       { text: '리모델링 트랙(초안)', link: '/remodel/' },
+      { text: '도시개발 트랙(초안)', link: '/urban/' },
       { text: '문답 찾기', link: '/문답-찾기' },
       { text: '핵심 쟁점', link: '/issues/핵심-쟁점' },
       { text: '예규·판례', link: '/reference/예규-판례' },
@@ -137,6 +157,10 @@ export default defineConfig({
       { text: '리모델링 트랙(초안)', collapsed: true, items: [
         { text: '리모델링 트랙 보는 법', link: '/remodel/' },
         ...remodelStages.map(([f, t]) => ({ text: t, link: `/remodel/${f}` })),
+      ] },
+      { text: '도시개발 트랙(초안)', collapsed: true, items: [
+        { text: '도시개발 트랙 보는 법', link: '/urban/' },
+        ...urbanStages.map(([f, t]) => ({ text: t, link: `/urban/${f}` })),
       ] },
       { text: '회계', items: [
         { text: '회계처리 기준과 분개 모음', link: '/accounting/회계처리-기준' },
