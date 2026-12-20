@@ -1,14 +1,16 @@
 """본문에서 법령 조문·예규·심판례·판례 인용을 뽑아 데이터로 만든다.
-사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json] [주택조합 대조 housing-cases.json] [가로주택 대조 garo-cases.json]
-트랙: docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, docs/garo = 가로주택, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
+사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json] [주택조합 대조 housing-cases.json] [가로주택 대조 garo-cases.json] [도시개발 대조 urban-cases.json]
+트랙: docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, docs/garo = 가로주택, docs/urban = 도시개발, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
 주택조합 쪽 '제N조'에 법령명이 없으면 도정법이 아니라 주택법으로 본다.
 가로주택 쪽 '제N조'는 소규모주택정비법(빈집 및 소규모주택 정비에 관한 특례법)으로 보고, 같은 칸·같은 문장 안의 법령명만 따진다.
+도시개발 쪽 '제N조'에 법령명이 없으면 도시개발법으로 본다.
 """
 import os, re, sys, json, collections, datetime
 repo, fboxes, fcases, out = sys.argv[1:5]
 fredev = sys.argv[5] if len(sys.argv) > 5 else None
 fhousing = sys.argv[6] if len(sys.argv) > 6 else None
 fgaro = sys.argv[7] if len(sys.argv) > 7 else None
+furban = sys.argv[8] if len(sys.argv) > 8 else None
 CHECKED = '2026-12-20'
 
 # 1) 법령 이름: 본문에 쓰인 줄임말 -> 정식 이름(국가법령정보센터 법령명)
@@ -47,6 +49,11 @@ LAWS = {
  '지방세특례제한법 시행령': ['지방세특례제한법 시행령','지특법 시행령'],
  '개발이익 환수에 관한 법률': ['개발이익환수법'],
  '도시개발법': ['도시개발법'],
+ '도시개발법 시행령': ['도시개발법 시행령'],
+ '도시개발법 시행규칙': ['도시개발법 시행규칙'],
+ '개발이익 환수에 관한 법률 시행령': ['개발이익환수법 시행령','개발이익 환수에 관한 법률 시행령'],
+ '학교용지 확보 등에 관한 특례법': ['학교용지 확보 등에 관한 특례법','학교용지법','학교용지특례법'],
+ '대도시권 광역교통 관리에 관한 특별법': ['대도시권 광역교통 관리에 관한 특별법','대도시권광역교통법','광역교통법'],
  '빈집 및 소규모주택 정비에 관한 특례법': ['소규모주택정비법','빈집 및 소규모주택 정비에 관한 특례법','소규모주택정비에 관한 특례법','소규모법'],
  '빈집 및 소규모주택 정비에 관한 특례법 시행령': ['소규모주택정비법 시행령','빈집 및 소규모주택 정비에 관한 특례법 시행령','소규모법 시행령'],
  '빈집 및 소규모주택 정비에 관한 특례법 시행규칙': ['소규모주택정비법 시행규칙','빈집 및 소규모주택 정비에 관한 특례법 시행규칙','소규모법 시행규칙'],
@@ -66,6 +73,7 @@ CASE_PATS = [
  ('예규', re.compile(r'((?:서면|사전|기준)-\d{4}-\d{3,5}|재조세-\d+)')),
  ('예규', re.compile(r'(서면\d팀-\d{2,5}|서면법규과-\d+|[가-힣]{2,8}(?:세제과|세과|관리과|과|팀)-\d{2,5}|부가46015-\d+|서이46012-\d+|서삼-\d+|법규부가\d{4}-\d+|심사[가-힣]*\d{4}-\d{4})')),
  ('해석례', re.compile(r'(법제처\s?\d{2}-\d{4})')),
+ ('감사원', re.compile(r'(감심\d{4}-\d+)')),
  ('해석례', re.compile(r'(지방세특례제도과-\d+)')),
  ('지방세 해석', re.compile(r'(서울세제-\d+)')),
  ('통칙', re.compile(r'(기본통칙\s?\d+-\d+…\d+|집행기준\s?\d+-\d+-\d+)')),
@@ -77,6 +85,7 @@ def track_of(rel):
     if rel.startswith('docs/redev/'): return '재개발'
     if rel.startswith('docs/housing/'): return '주택조합'
     if rel.startswith('docs/garo/'): return '가로주택'
+    if rel.startswith('docs/urban/'): return '도시개발'
     return '공통'
 
 def front(txt):
@@ -100,7 +109,7 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
         txt = open(p, encoding='utf-8').read(); fm = front(txt)
         pages.append({'file': rel, 'title': fm.get('title',''), 'stage': fm.get('stage',''), 'order': fm.get('order',''), 'track': track_of(rel)})
         h2 = h3 = ''; inbox = False; sec_law = None
-        default_law = '주택법' if rel.startswith('docs/housing/') else ('빈집 및 소규모주택 정비에 관한 특례법' if rel.startswith('docs/garo/') else '도시 및 주거환경정비법')
+        default_law = '주택법' if rel.startswith('docs/housing/') else ('빈집 및 소규모주택 정비에 관한 특례법' if rel.startswith('docs/garo/') else ('도시개발법' if rel.startswith('docs/urban/') else '도시 및 주거환경정비법'))
         fm_end = txt.find('\n---\n', 4) + 5 if txt.startswith('---') else 0
         fm_lines = txt[:fm_end].count('\n')
         for i, line in enumerate(txt.split('\n'), 1):
@@ -132,7 +141,7 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
                 inferred = 'line' if laws_before else ('section' if (sec_law and not rel.startswith('docs/garo/')) else 'default')
                 tail = before[-8:]
                 mo = re.search(r'([가-힣]+\s?[가-힣]*(?:기준|규칙|규정|정관|조례|고시|지침|세칙|운영규정|별표\s?\d*))\s*$', before[-25:])
-                if mo and mo.group(1).strip().endswith('시행규칙'): mo = None
+                if mo and re.search(r'시행(?:규칙|령)$', mo.group(1).strip()): mo = None
                 if mo and not laws_before:
                     other = mo.group(1).strip()
                     art = f"제{m.group(1)}조" + (f"의{m.group(2)}" if m.group(2) else '')
@@ -207,6 +216,14 @@ if fgaro:
         if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
             c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
                                  'checked': x.get('checked', CHECKED), 'from': '가로주택 대조 ' + ', '.join(x.get('from',[]))}
+# 도시개발 대조 결과도 미대조 인용에만 잇는다(판례 번호는 '대법원'을 뗀 꼴로도 찾는다)
+if furban:
+    uv = {norm(x['number']): x for x in json.load(open(furban, encoding='utf-8'))}
+    for c in cites.values():
+        x = uv.get(c['key']) or uv.get(c['key'].replace('대법원', ''))
+        if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
+            c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
+                                 'checked': x.get('checked', CHECKED), 'from': '도시개발 대조 ' + ', '.join(x.get('from',[]))}
 # 확인 필요 상자 판정
 boxes_by_file = collections.defaultdict(list)
 for x in B:
