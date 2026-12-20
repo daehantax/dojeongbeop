@@ -1,5 +1,5 @@
 -- 조합 통합관리 프로그램(Supabase 프로젝트 johap-test)에 가로주택정비사업 유형을 더합니다.
--- 아직 적용하지 않았습니다. 석제 세무사님 승인 뒤 SQL 편집기나 마이그레이션으로 한 번 실행합니다.
+-- 2026-12-21 석제 세무사님 승인으로 johap-test에 적용했습니다(마이그레이션 garo_union_type). 주택조합 SQL을 먼저 적용한 뒤입니다.
 -- 화면(docs/public/app/index.html)의 가로주택 선택지는 이 SQL을 적용한 뒤에 main에 합쳐야 합니다.
 -- 주택조합 SQL(20261220_주택조합_유형.sql)과 어느 순서로 적용해도 됩니다. 사업 유형 목록에 둘 다 넣고,
 -- 주택조합 계정 함수는 있을 때만 부릅니다.
@@ -26,7 +26,7 @@ create or replace function public.seed_accounts_garo(p_union uuid)
 as $function$
 begin
   insert into accounts(union_id, code, name, kind, budget_code, tax_tags, grp, sort)
-  select p_union, c, n, k, nullif(b, ''), '{}'::jsonb, g, s from (values
+  select p_union, c, n, k, nullif(b, ''), tag_default(c), g, s from (values
     ('107', '매도청구·현금청산 공탁금', 'asset', '사업비-각종보상비-손실보상비', '채권·대여금', 14),
     ('197', '개발부담금', 'asset', '사업비-각종부담금-기타부담금', '사업비', 46),
     ('407', '임대주택 매각수입(부속토지)', 'revenue', '분양금수입-일반분양금수입-임대및보금자리아파트', '수익', 73),
@@ -49,6 +49,9 @@ begin
     (p_union, 'garo_other_land_pct', 50, '공동주택 외 건축물 토지면적 동의율(2분의 1)')
   on conflict do nothing;
 end $function$;
+
+-- 다른 seed 함수처럼 안에서만 부름: 화면·외부에서 직접 부르지 못하게 함
+revoke execute on function public.seed_accounts_garo(uuid) from public, anon, authenticated;
 
 create or replace function public.init_union(p_union uuid, p_type text, p_spec boolean, p_est date, p_ct text)
  returns void
@@ -135,7 +138,7 @@ begin
     select count(distinct person), count(distinct person) filter (where yes) into total, agreed from consent_people(p_union, p_kind);
     need_pct := v_p; ratio := case when total > 0 then round(agreed * 100.0 / total, 2) end;
     ok := total > 0 and agreed * 100 >= total * v_p; need_more := greatest(ceil(total * v_p / 100) - agreed, 0);
-    note := '가로주택 조합설립(소규모주택정비법 제23조 제1항). 2026.2.27. 이후 인가 신청분 4분의 3, 그 전 신청분 10분의 8 — 설정에서 바꿈'; return next;
+    note := '가로주택 조합설립(소규모주택정비법 제23조 제1항). 2026.2.27. 이후 인가 신청분 4분의 3, 그 전 신청분 10분의 8(설정에서 바꿈)'; return next;
     ord := 2; scope := '토지면적 (' || (case when v_l = trunc(v_l) then trunc(v_l)::text else regexp_replace(v_l::text, '0+$', '') end) || '%)';
     select coalesce(sum(area), 0), coalesce(sum(area) filter (where yes), 0) into total, agreed from consent_people(p_union, p_kind);
     need_pct := v_l; ratio := case when total > 0 then round(agreed * 100.0 / total, 2) end;
