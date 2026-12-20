@@ -58,6 +58,17 @@ class T(unittest.TestCase):
             text = open(path, encoding="utf-8").read()
             self.assertIn("책 본문은 고치지 않았습니다", text)
 
+    def test_offline_redev_keyword(self):
+        # 재개발 트랙 검색어(주거이전비)로 찾은 새 해석은 후보에 오르고, 재개발 장에 이미 있는 번호는 빠짐
+        with tempfile.TemporaryDirectory() as d:
+            c = lawwatch.Client(offline_dir=FIX)
+            r, path = lawwatch.run("20261214", "20261220", c, d)
+            nums = [x["number"] for x in r["rulings"]]
+            self.assertIn("서면-2099-법규소득-0002", nums)
+            self.assertNotIn("서면-2019-소득-2660", nums)
+            ids = [p["id"] for p in r["pending"]]
+            self.assertIn("2027-조특법-제77조", ids)
+
     def test_no_key_online_stops(self):
         c = lawwatch.Client(oc=None)
         with self.assertRaises(SystemExit):
