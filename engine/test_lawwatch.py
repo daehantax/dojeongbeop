@@ -1,0 +1,50 @@
+"""엔진 시험: python engine/test_lawwatch.py (레포 맨 위 폴더에서)"""
+import json
+import os
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lawwatch  # noqa: E402
+
+FIX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fixtures")
+
+
+class T(unittest.TestCase):
+    def test_jo_code(self):
+        self.assertEqual(lawwatch.jo_code("제2조"), "000200")
+        self.assertEqual(lawwatch.jo_code("제29조의2"), "002902")
+        self.assertEqual(lawwatch.jo_code("제104조의7"), "010407")
+
+    def test_find_records_dict_or_list(self):
+        one = {"a": {"law": {"법령명한글": "x"}}}
+        many = {"a": {"law": [{"법령명한글": "x"}, {"법령명한글": "y"}]}}
+        self.assertEqual(len(lawwatch.find_records(one, ("법령명한글",))), 1)
+        self.assertEqual(len(lawwatch.find_records(many, ("법령명한글",))), 2)
+
+    def test_offline_run(self):
+        with tempfile.TemporaryDirectory() as d:
+            c = lawwatch.Client(offline_dir=FIX)
+            r, path = lawwatch.run("20261214", "20261220", c, d)
+            names = sorted(l["law"] for l in r["laws"])
+            self.assertEqual(names, ["도시 및 주거환경정비법", "소득세법"])  # 관계없는 법은 빠짐
+            dj = [l for l in r["laws"] if l["law"] == "도시 및 주거환경정비법"][0]
+            self.assertEqual([a["article"] for a in dj["articles"]], ["제72조"])  # 2019년에 바뀐 제29조의2는 빠짐
+            self.assertTrue(dj["articles"][0]["places"])  # 영향받는 쪽이 붙음
+            nums = [x["number"] for x in r["rulings"]]
+            self.assertIn("조심2099서0001", nums)
+            self.assertNotIn("조심2021부2860", nums)  # 책에 이미 있음
+            self.assertNotIn("조심2099서0002", nums)  # 기간 밖
+            self.assertTrue(os.path.exists(path))
+            text = open(path, encoding="utf-8").read()
+            self.assertIn("책 본문은 고치지 않았습니다", text)
+
+    def test_no_key_online_stops(self):
+        c = lawwatch.Client(oc=None)
+        with self.assertRaises(SystemExit):
+            c.get("lawSearch.do", target="lsHstInf", regDt="20261216")
+
+
+if __name__ == "__main__":
+    unittest.main()

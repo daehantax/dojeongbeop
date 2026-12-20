@@ -1,0 +1,50 @@
+# 주 1회 법령·판례 변경 감지
+# - main에 합쳐지고, 저장소 Secrets에 LAW_OC(국가법령정보 Open API 인증값)를 넣어야 움직입니다.
+# - 책 본문(docs/)은 고치지 않습니다. 바뀐 것이 있으면 이슈 하나로 알려 줍니다.
+name: 법령 변경 감지
+
+on:
+  schedule:
+    - cron: "0 0 * * 1"   # 매주 월요일 09:00(한국 시간)
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "시작일(YYYYMMDD, 비우면 7일 전)"
+        required: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 시험 먼저
+        run: python engine/test_lawwatch.py
+      - name: 변경 감지
+        id: watch
+        env:
+          LAW_OC: ${{ secrets.LAW_OC }}
+        run: |
+          if [ -z "$LAW_OC" ]; then echo "LAW_OC가 없어 멈춥니다."; exit 1; fi
+          ARGS=""
+          if [ -n "${{ github.event.inputs.since }}" ]; then ARGS="--since ${{ github.event.inputs.since }}"; fi
+          python engine/lawwatch.py $ARGS
+      - name: 보고서 보관
+        uses: actions/upload-artifact@v4
+        with:
+          name: lawwatch-report
+          path: engine/reports/
+      - name: 바뀐 것이 있으면 이슈로 알림
+        if: steps.watch.outputs.changed == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "법령·판례 변경 감지 $(date +%Y-%m-%d)" \
+            --body-file "${{ steps.watch.outputs.report }}"
