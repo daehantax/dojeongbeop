@@ -13,7 +13,7 @@ const slugify = (str) =>
 const plain = (s) => s.replace(/\*\*|`|::: ?\w*/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').trim()
 
 export default {
-  watch: ['../stages/*.md', '../redev/*.md'],
+  watch: ['../stages/*.md', '../redev/*.md', '../housing/*.md'],
   load(files) {
     const out = []
     for (const file of files.sort()) {
