@@ -55,6 +55,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "미대조"
@@ -87,6 +91,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -111,6 +118,9 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -172,6 +182,9 @@
   "pages": [
    "docs/stages/04-시공자-선정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "미대조"
@@ -203,6 +216,9 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 2,
   "verification": {
@@ -236,6 +252,9 @@
   "pages": [
    "docs/accounting/회계처리-기준.md"
   ],
+  "tracks": [
+   "공통"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -267,6 +286,9 @@
   ],
   "pages": [
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -309,7 +331,38 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 도시정비조례 제3조",
+  "type": "기타 규범",
+  "law": "서울시 도시정비조례",
+  "article": "제3조",
+  "raw": [
+   "제3조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공공재개발(도정법§2 2. 나목 후단, §101의2~§101의5)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -341,7 +394,66 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 조례 제2조",
+  "type": "기타 규범",
+  "law": "서울시 조례",
+  "article": "제2조",
+  "raw": [
+   "제2조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 조례 제36조",
+  "type": "기타 규범",
+  "law": "서울시 조례",
+  "article": "제36조",
+  "raw": [
+   "제36조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
+    "in_check_box": true,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -387,6 +499,9 @@
   "pages": [
    "docs/stages/02-추진위원회.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -411,6 +526,9 @@
   ],
   "pages": [
    "docs/stages/02-추진위원회.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -437,6 +555,9 @@
   "pages": [
    "docs/stages/02-추진위원회.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -461,6 +582,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -487,6 +611,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -512,6 +639,9 @@
   "pages": [
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -536,6 +666,9 @@
   ],
   "pages": [
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -569,6 +702,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -613,6 +749,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -645,6 +785,9 @@
   "pages": [
    "docs/stages/04-시공자-선정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -669,6 +812,9 @@
   ],
   "pages": [
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -725,6 +871,9 @@
   "pages": [
    "docs/stages/04-시공자-선정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 5,
   "verification": {
    "status": "미대조"
@@ -750,6 +899,9 @@
   "pages": [
    "docs/stages/04-시공자-선정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -774,6 +926,199 @@
   "pages": [
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙 제10조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙",
+  "article": "제10조",
+  "raw": [
+   "제10조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/index.md",
+    "line": 29,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙 제2조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙",
+  "article": "제2조",
+  "raw": [
+   "제2조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/index.md",
+    "line": 30,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙 제47조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙",
+  "article": "제47조",
+  "raw": [
+   "토지보상법 시행규칙 제47조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 34,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 영업손실보상(도정법 시행령§54②·③)",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙 제54조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙",
+  "article": "제54조",
+  "raw": [
+   "제54조",
+   "토지보상법 시행규칙 제54조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 34,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 28,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙 제55조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙",
+  "article": "제55조",
+  "raw": [
+   "제55조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 34,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 28,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙 제9조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙",
+  "article": "제9조",
+  "raw": [
+   "제9조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/index.md",
+    "line": 29,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -785,6 +1130,7 @@
   "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
   "article": "제30조",
   "raw": [
+   "토지보상법 제30조",
    "토지보상법 제30조 제3항"
   ],
   "occurrences": [
@@ -793,10 +1139,62 @@
     "line": 606,
     "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 60,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 63,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 40,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/13-청산금-현금청산.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제65조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제65조",
+  "raw": [
+   "제65조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/index.md",
+    "line": 28,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 1,
   "verification": {
@@ -834,6 +1232,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -865,6 +1266,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -937,6 +1341,9 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "미대조"
@@ -989,6 +1396,10 @@
   "pages": [
    "docs/issues/핵심-쟁점.md",
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -1066,6 +1477,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 9,
   "verification": {
    "status": "미대조"
@@ -1107,6 +1522,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -1153,6 +1571,9 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -1177,6 +1598,9 @@
   ],
   "pages": [
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -1203,6 +1627,9 @@
   "pages": [
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -1228,6 +1655,9 @@
   "pages": [
    "docs/stages/08-이주-철거-착공.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -1252,6 +1682,9 @@
   ],
   "pages": [
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -1285,6 +1718,9 @@
   "pages": [
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -1310,6 +1746,9 @@
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -1334,6 +1773,9 @@
   ],
   "pages": [
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -1375,6 +1817,9 @@
   "pages": [
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -1399,6 +1844,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -1425,6 +1873,9 @@
   "pages": [
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -1436,7 +1887,8 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제36조",
   "raw": [
-   "제36조"
+   "제36조",
+   "제36조 제1항"
   ],
   "occurrences": [
    {
@@ -1445,12 +1897,24 @@
     "section": "2. 실무: 조합이 할 일 > 2-8. 조합설립등기와 임원 변경등기(도정법§38②)",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/03-조합설립.md"
   ],
-  "count": 1,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -1482,6 +1946,9 @@
   "pages": [
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -1507,7 +1974,53 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제54조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제54조",
+  "raw": [
+   "도정법 시행령 제54조 제3항",
+   "제54조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 36,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 세입자 손실보상 계획",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 34,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -1518,7 +2031,8 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제55조",
   "raw": [
-   "제55조"
+   "제55조",
+   "제55조 제2항"
   ],
   "occurrences": [
    {
@@ -1527,12 +2041,24 @@
     "section": "2. 실무: 조합이 할 일 > 2-8. 세입자 대책(도정법§66)",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
+   "docs/redev/09-일반분양.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
-  "count": 1,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -1564,6 +2090,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -1628,14 +2157,26 @@
     "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 59,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
-  "count": 7,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -1646,6 +2187,7 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제63조",
   "raw": [
+   "도정법 시행령 제63조 제1항",
    "도정법 시행령 제63조 제2항",
    "제63조 제2항"
   ],
@@ -1674,12 +2216,74 @@
     "section": "2. 실무: 조합이 할 일 > 2-8. 현금청산금 평가 기준일",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제68조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제68조",
+  "raw": [
+   "도정법 시행령 제68조 제2항",
+   "제68조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 추정 분담금에 임대주택을 반영하는 법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 57,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 132,
+    "section": "7. 쟁점 문답 > Q5-3. 임대주택은 표준건축비로 넘기는 거 아닌가요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/09-일반분양.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 4,
   "verification": {
@@ -1705,6 +2309,9 @@
   ],
   "pages": [
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -1744,6 +2351,9 @@
   ],
   "pages": [
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -1792,7 +2402,168 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제9조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제9조",
+  "raw": [
+   "제9조",
+   "제9조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제101조의2",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제101조의2",
+  "raw": [
+   "제101조의2",
+   "제101조의2 제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 권리산정기준일(도정법§77)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 60,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공공재개발(도정법§2 2. 나목 후단, §101의2~§101의5)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제101조의3",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제101조의3",
+  "raw": [
+   "제101조의3"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공공재개발(도정법§2 2. 나목 후단, §101의2~§101의5)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제101조의4",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제101조의4",
+  "raw": [
+   "제101조의4"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 62,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공공재개발(도정법§2 2. 나목 후단, §101의2~§101의5)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제101조의5",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제101조의5",
+  "raw": [
+   "제101조의5 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 63,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공공재개발(도정법§2 2. 나목 후단, §101의2~§101의5)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -1852,6 +2623,9 @@
   "pages": [
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -1915,6 +2689,9 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "미대조"
@@ -1939,6 +2716,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -1965,6 +2745,9 @@
   "pages": [
    "docs/stages/02-추진위원회.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -1976,6 +2759,7 @@
   "law": "도시 및 주거환경정비법",
   "article": "제10조",
   "raw": [
+   "도정법 제10조",
    "제10조",
    "제10조 제1항"
   ],
@@ -1993,13 +2777,32 @@
     "section": "2. 실무: 조합이 할 일 > 2-2. 분양가 규제 ① 분양가상한제",
     "in_check_box": true,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/05-사업시행계획인가.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/09-일반분양.md"
   ],
-  "count": 2,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -2287,6 +3090,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 39,
   "verification": {
    "status": "미대조"
@@ -2316,6 +3123,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -2378,6 +3188,9 @@
    "docs/stages/04-시공자-선정.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "미대조"
@@ -2438,6 +3251,9 @@
   "pages": [
    "docs/stages/04-시공자-선정.md",
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -2725,6 +3541,10 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 39,
   "verification": {
    "status": "미대조"
@@ -2784,6 +3604,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "미대조"
@@ -2828,6 +3651,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -2906,7 +3732,38 @@
    "docs/stages/04-시공자-선정.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 9,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제133조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제133조",
+  "raw": [
+   "제133조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 94,
+    "section": "6. 예규·판례",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -2930,6 +3787,9 @@
   ],
   "pages": [
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -3042,6 +3902,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 13,
   "verification": {
    "status": "미대조"
@@ -3117,6 +3981,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "미대조"
@@ -3141,6 +4009,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -3167,6 +4038,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -3192,6 +4066,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -3216,6 +4093,9 @@
   ],
   "pages": [
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -3257,6 +4137,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -3303,6 +4186,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -3373,6 +4259,9 @@
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "미대조"
@@ -3411,6 +4300,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -3458,6 +4350,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -3483,6 +4378,9 @@
   "pages": [
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -3506,6 +4404,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -3563,6 +4464,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "미대조"
@@ -3594,6 +4498,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -3742,6 +4649,9 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 19,
   "verification": {
    "status": "미대조"
@@ -3869,6 +4779,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 16,
   "verification": {
    "status": "미대조"
@@ -3894,6 +4808,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -3905,6 +4822,8 @@
   "law": "도시 및 주거환경정비법",
   "article": "제2조",
   "raw": [
+   "도정법 제2조",
+   "제2조",
    "제2조 제2항"
   ],
   "occurrences": [
@@ -3914,12 +4833,53 @@
     "section": "2. 실무: 추진위원회가 할 일 > 2-2. 추진위원회 승인(도정법§31)",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 98,
+    "section": "7. 쟁점 문답 > Q1-1. 재개발 구역에 빈 땅만 가지고 있습니다. 새 집을 받을 수 있나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 71,
+    "section": "7. 쟁점 문답 > Q2-1. 재개발도 재건축부담금을 걱정해야 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 101,
+    "section": "7. 쟁점 문답 > Q13-1. 재개발에도 재건축부담금이 있나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 23,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/01-정비구역-지정.md",
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/13-청산금-현금청산.md",
+   "docs/redev/index.md",
    "docs/stages/02-추진위원회.md"
   ],
-  "count": 1,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -3943,6 +4903,9 @@
   ],
   "pages": [
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -4086,6 +5049,9 @@
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 17,
   "verification": {
    "status": "미대조"
@@ -4138,6 +5104,9 @@
   ],
   "pages": [
    "docs/stages/02-추진위원회.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -4210,6 +5179,9 @@
   "pages": [
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 7,
   "verification": {
@@ -4399,6 +5371,10 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 24,
   "verification": {
    "status": "미대조"
@@ -4532,15 +5508,49 @@
     "line": 110,
     "section": "④ 세무 > 법인세: 비영리내국법인 의제(조특법§104의7②)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 35,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 동의율(도정법§35②)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 35,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 동의율(도정법§35②)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 54,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 25,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/articles/038-조합의-법인격.md",
+   "docs/redev/03-조합설립.md",
+   "docs/redev/index.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md"
   ],
-  "count": 17,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -4551,7 +5561,8 @@
   "law": "도시 및 주거환경정비법",
   "article": "제36조",
   "raw": [
-   "제36조"
+   "제36조",
+   "제36조 제1항"
   ],
   "occurrences": [
    {
@@ -4581,13 +5592,25 @@
     "section": "2. 실무: 조합이 할 일 > 2-12. 관련 법 조문 정리",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 98,
+    "section": "7. 쟁점 문답 > Q1-1. 재개발 구역에 빈 땅만 가지고 있습니다. 새 집을 받을 수 있나요?",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
+   "docs/redev/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md"
   ],
-  "count": 4,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -4633,6 +5656,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -4812,6 +5838,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 22,
   "verification": {
    "status": "미대조"
@@ -4823,8 +5853,10 @@
   "law": "도시 및 주거환경정비법",
   "article": "제39조",
   "raw": [
+   "도정법 제39조 제1항",
    "도정법 제39조 제2항",
    "제39조",
+   "제39조 제1항",
    "제39조 제2항"
   ],
   "occurrences": [
@@ -4947,9 +5979,61 @@
     "section": "7. 쟁점 문답 > Q10-24. 공사 중에 입주권을 판 조합원이 있다. 조합이 할 일은?",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 98,
+    "section": "7. 쟁점 문답 > Q1-1. 재개발 구역에 빈 땅만 가지고 있습니다. 새 집을 받을 수 있나요?",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 조합원 명부",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 46,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 조합원 명부",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 36,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 86,
+    "section": "7. 쟁점 문답 > Q7-2. 재개발은 관리처분 뒤에도 입주권을 살 수 있나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 24,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/redev/01-정비구역-지정.md",
+   "docs/redev/03-조합설립.md",
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/index.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
@@ -4957,7 +6041,11 @@
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
-  "count": 18,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 25,
   "verification": {
    "status": "미대조"
   }
@@ -5032,6 +6120,9 @@
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "미대조"
@@ -5056,6 +6147,9 @@
   ],
   "pages": [
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -5128,12 +6222,24 @@
     "section": "7. 쟁점 문답 > Q3-23. 정관에서 가장 신경 써야 할 조항은?",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/redev/07-관리처분계획인가.md",
    "docs/stages/03-조합설립.md"
   ],
-  "count": 8,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -5157,6 +6263,9 @@
   ],
   "pages": [
    "docs/stages/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -5190,6 +6299,9 @@
   "pages": [
    "docs/stages/02-추진위원회.md",
    "docs/stages/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -5500,6 +6612,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 41,
   "verification": {
    "status": "미대조"
@@ -5532,6 +6648,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -5555,6 +6674,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -5634,12 +6756,23 @@
     "section": "2. 실무: 조합이 할 일 > 2-11. 현금청산금의 기준 — 권리가액이 아닌 시가",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 19,
+    "section": "",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
-  "count": 9,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -5678,6 +6811,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -5691,7 +6827,9 @@
   "raw": [
    "도시정비법 제54조",
    "도정법 제54조",
-   "제54조"
+   "제54조",
+   "제54조 제1항",
+   "제54조 제2항"
   ],
   "occurrences": [
    {
@@ -5764,15 +6902,57 @@
     "line": 207,
     "section": "2. 실무: 조합이 할 일 > 2-7. 계약 관리(해약·할인·옵션·보류지)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 추정 분담금에 임대주택을 반영하는 법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 59,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 주거이전비·이사비(토지보상법 시행규칙§54·§55)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 주거이전비·이사비(토지보상법 시행규칙§54·§55)",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
-  "count": 11,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 16,
   "verification": {
    "status": "미대조"
   }
@@ -5829,14 +7009,56 @@
     "line": 718,
     "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 추정 분담금에 임대주택을 반영하는 법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 57,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 132,
+    "section": "7. 쟁점 문답 > Q5-3. 임대주택은 표준건축비로 넘기는 거 아닌가요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 주거이전비·이사비(토지보상법 시행규칙§54·§55)",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
-  "count": 6,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -5882,6 +7104,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -5906,6 +7131,9 @@
   ],
   "pages": [
    "docs/stages/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -5981,6 +7209,9 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "미대조"
@@ -6014,6 +7245,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -6046,6 +7280,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -6077,6 +7314,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -6118,7 +7358,46 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제63조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제63조",
+  "raw": [
+   "도정법 제63조",
+   "제63조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 26,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -6190,6 +7469,13 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/redev/index.md",
+    "line": 26,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/reference/용어-풀이.md",
     "line": 74,
     "section": "ㅁ",
@@ -6197,11 +7483,75 @@
    }
   ],
   "pages": [
+   "docs/redev/index.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
-  "count": 9,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 10,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제65조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제65조",
+  "raw": [
+   "도정법 제65조 제2항",
+   "제65조",
+   "제65조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 61,
+    "section": "5. 조합원의 세금 > 5-1. 공익사업용 토지 등 양도세 감면(조특법§77)",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 26,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/13-청산금-현금청산.md",
+   "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -6255,13 +7605,24 @@
     "section": "2. 실무: 조합이 할 일 > 2-6. 청산 비용 통제",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 세입자 손실보상 계획",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
-  "count": 6,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -6486,6 +7847,10 @@
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 29,
   "verification": {
@@ -6764,18 +8129,102 @@
     "section": "② 법률 해설 > 인가의 효력(도정법§81)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 71,
+    "section": "7. 쟁점 문답 > Q3-1. 동의하지 않은 사람도 조합원이면, 분담금도 내야 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 55,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 58,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 63,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 43,
+    "section": "4. 조합의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 27,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/redev/03-조합설립.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/13-청산금-현금청산.md",
+   "docs/redev/index.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
-  "count": 38,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 44,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제73조의2",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제73조의2",
+  "raw": [
+   "제73조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 84,
+    "section": "6. 예규·판례",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 101,
+    "section": "8. 체크리스트",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -7068,6 +8517,33 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 33,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 감정평가법인등 선정(도정법§74④)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 73,
+    "section": "6. 예규·판례",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 94,
+    "section": "7. 쟁점 문답 > Q11-2. 청산금을 내고 넓은 집을 받았습니다. 청산금 부분도 감면되나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/guide/이-책을-보는-법.md",
     "line": 81,
     "section": "책의 짜임 > 공통 페이지",
@@ -7078,6 +8554,9 @@
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/guide/이-책을-보는-법.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/11-준공-입주.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -7087,7 +8566,12 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
-  "count": 41,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 45,
   "verification": {
    "status": "미대조"
   }
@@ -7195,14 +8679,25 @@
     "line": 532,
     "section": "5. 조합원의 세금 > 5-8. 2027년 개정 세법(공포 전)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 47,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md"
   ],
-  "count": 14,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -7213,6 +8708,7 @@
   "law": "도시 및 주거환경정비법",
   "article": "제77조",
   "raw": [
+   "도정법 제77조",
    "도정법 제77조 제1항",
    "제77조",
    "제77조 제1항",
@@ -7262,6 +8758,12 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 35,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/guide/사업-한눈에.md",
     "line": 62,
     "section": "1. 큰 흐름 — 14단계 > 1-2. 단계별 큰 흐름표",
@@ -7276,9 +8778,15 @@
   ],
   "pages": [
    "docs/guide/사업-한눈에.md",
+   "docs/redev/01-정비구역-지정.md",
    "docs/stages/01-정비구역-지정.md"
   ],
-  "count": 8,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -7426,6 +8934,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 18,
   "verification": {
    "status": "미대조"
@@ -7437,7 +8949,8 @@
   "law": "도시 및 주거환경정비법",
   "article": "제79조",
   "raw": [
-   "제79조"
+   "제79조",
+   "제79조 제5항"
   ],
   "occurrences": [
    {
@@ -7460,12 +8973,59 @@
     "section": "2. 실무: 조합이 할 일 > 2-7. 계약 관리(해약·할인·옵션·보류지)",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 의무 임대주택(도정법§10, 시행령§9·§68)",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
-  "count": 3,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제7조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제7조",
+  "raw": [
+   "제7조 제8항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 85,
+    "section": "6. 예규·판례",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/redev/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -7524,6 +9084,10 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -7584,6 +9148,9 @@
   "pages": [
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -7677,6 +9244,9 @@
   ],
   "pages": [
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 11,
   "verification": {
@@ -7783,6 +9353,9 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 13,
   "verification": {
    "status": "미대조"
@@ -7840,6 +9413,9 @@
   "pages": [
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -7913,6 +9489,9 @@
   ],
   "pages": [
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 8,
   "verification": {
@@ -8007,6 +9586,9 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "미대조"
@@ -8031,6 +9613,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8120,6 +9705,9 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 10,
   "verification": {
    "status": "미대조"
@@ -8131,7 +9719,10 @@
   "law": "도시 및 주거환경정비법",
   "article": "제97조",
   "raw": [
-   "도정법 제97조 제2항"
+   "도정법 제97조",
+   "도정법 제97조 제2항",
+   "제97조 제2항",
+   "제97조 제5항"
   ],
   "occurrences": [
    {
@@ -8151,13 +9742,47 @@
     "line": 416,
     "section": "3. 회계: 장부에 이렇게 적는다 > 3-5. 기부채납 토지 원가",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 35,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 63,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 정비기반시설(도정법§96·§97)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 116,
+    "section": "6. 예규·판례",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 20,
+    "section": "",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/12-이전고시.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
-  "count": 3,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -8198,6 +9823,9 @@
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -8223,6 +9851,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -8247,6 +9878,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8316,6 +9950,9 @@
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "미대조"
@@ -8363,6 +10000,10 @@
    "docs/articles/038-조합의-법인격.md",
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -8386,6 +10027,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8411,6 +10055,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8445,6 +10092,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -8469,6 +10119,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8511,6 +10164,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -8535,6 +10191,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8566,6 +10225,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -8589,6 +10251,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8620,6 +10285,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -8643,6 +10311,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8673,6 +10344,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -8706,6 +10380,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -8730,6 +10407,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -8820,6 +10500,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "미대조"
@@ -8906,6 +10590,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 10,
   "verification": {
    "status": "미대조"
@@ -8945,6 +10633,9 @@
   "pages": [
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -8999,6 +10690,9 @@
   ],
   "pages": [
    "docs/stages/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -9157,6 +10851,10 @@
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 22,
   "verification": {
    "status": "미대조"
@@ -9215,6 +10913,10 @@
    "docs/issues/핵심-쟁점.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "미대조"
@@ -9246,6 +10948,9 @@
   ],
   "pages": [
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -9320,6 +11025,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "미대조"
@@ -9343,6 +11052,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -9368,6 +11080,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -9399,6 +11114,9 @@
   "pages": [
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -9429,6 +11147,10 @@
   "pages": [
    "docs/articles/038-조합의-법인격.md",
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -9500,6 +11222,9 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "미대조"
@@ -9529,6 +11254,9 @@
   ],
   "pages": [
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -9573,6 +11301,10 @@
    "docs/articles/038-조합의-법인격.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -9671,6 +11403,9 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 12,
   "verification": {
    "status": "미대조"
@@ -9694,6 +11429,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -9831,6 +11569,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 18,
   "verification": {
    "status": "미대조"
@@ -9893,6 +11635,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "미대조"
@@ -9934,6 +11679,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -9959,6 +11708,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -9982,6 +11734,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -10036,6 +11791,10 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -10097,6 +11856,10 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -10230,6 +11993,10 @@
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 17,
   "verification": {
@@ -10386,6 +12153,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 20,
   "verification": {
    "status": "미대조"
@@ -10425,6 +12196,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -10459,6 +12233,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 46,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 69,
+    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 434,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
@@ -10467,9 +12253,16 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/redev/09-일반분양.md",
+   "docs/redev/12-이전고시.md",
    "docs/stages/09-일반분양.md"
   ],
-  "count": 4,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -10513,6 +12306,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -10538,6 +12335,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -10550,7 +12350,8 @@
   "article": "제39조",
   "raw": [
    "부가가치세법 제39조",
-   "부가가치세법 제39조 제1항"
+   "부가가치세법 제39조 제1항",
+   "부가세법 제39조 제1항"
   ],
   "occurrences": [
    {
@@ -10650,6 +12451,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 58,
+    "section": "7. 쟁점 문답 > Q4-1. 정비기반시설 공사비도 매입세액을 공제받나요?",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 486,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
@@ -10664,6 +12471,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/redev/04-시공자-선정.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -10672,7 +12480,12 @@
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
-  "count": 18,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 19,
   "verification": {
    "status": "미대조"
   }
@@ -10737,6 +12550,9 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "미대조"
@@ -10769,6 +12585,9 @@
   "pages": [
    "docs/accounting/회계처리-기준.md"
   ],
+  "tracks": [
+   "공통"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -10799,6 +12618,9 @@
   "pages": [
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -10824,6 +12646,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -10848,6 +12673,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -10879,6 +12707,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -10904,6 +12735,9 @@
   "pages": [
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -10928,6 +12762,9 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -10968,6 +12805,9 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -10992,6 +12832,9 @@
   ],
   "pages": [
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -11025,7 +12868,38 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "소득세법 시행령 제155조",
+  "type": "법령",
+  "law": "소득세법 시행령",
+  "article": "제155조",
+  "raw": [
+   "제155조 제20항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 63,
+    "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -11036,6 +12910,7 @@
   "law": "소득세법 시행령",
   "article": "제156조의2",
   "raw": [
+   "소득세법 시행령 제156조의2",
    "소득세법 시행령 제156조의2 제4항",
    "소득세법 시행령 제156조의2 제5항",
    "제156조의2 제3항",
@@ -11152,6 +13027,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 36,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 75,
+    "section": "5. 조합원의 세금 > 5-2. 입주와 비과세",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 156,
     "section": "4. 양도소득세 > 4-3. 대체주택",
@@ -11215,6 +13102,8 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/guide/사업-한눈에.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/11-준공-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -11222,7 +13111,12 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
-  "count": 27,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 29,
   "verification": {
    "status": "미대조"
   }
@@ -11233,7 +13127,8 @@
   "law": "소득세법 시행령",
   "article": "제162조",
   "raw": [
-   "소득세법 시행령 제162조 제1항"
+   "소득세법 시행령 제162조 제1항",
+   "제162조 제1항"
   ],
   "occurrences": [
    {
@@ -11351,6 +13246,25 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 97,
+    "section": "5. 조합원의 세금 > 5-2. 양도시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 100,
+    "section": "5. 조합원의 세금 > 5-2. 양도시기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 120,
+    "section": "7. 쟁점 문답 > Q6-2. 현금청산금이 재결로 정해지면 양도일은 언제인가요?",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 121,
     "section": "4. 양도소득세 > 4-1. 입주권·신축 주택·청산금",
@@ -11366,12 +13280,18 @@
   "pages": [
    "docs/guide/사업-한눈에.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
-  "count": 21,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 24,
   "verification": {
    "status": "미대조"
   }
@@ -11401,7 +13321,37 @@
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "소득세법 시행령 제164조",
+  "type": "법령",
+  "law": "소득세법 시행령",
+  "article": "제164조",
+  "raw": [
+   "소득세법 시행령 제164조 제9항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 77,
+    "section": "5. 조합원의 세금 > 5-3. 감면이 안 되는 경우",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -11631,6 +13581,10 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 31,
   "verification": {
    "status": "미대조"
@@ -11671,6 +13625,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -11713,6 +13671,9 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -11752,6 +13713,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -11801,6 +13766,10 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -11843,6 +13812,9 @@
   "pages": [
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -11867,6 +13839,9 @@
   ],
   "pages": [
    "docs/stages/02-추진위원회.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -11893,6 +13868,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -11916,6 +13894,9 @@
   ],
   "pages": [
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -11960,7 +13941,51 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "소득세법 시행령 제51조",
+  "type": "법령",
+  "law": "소득세법 시행령",
+  "article": "제51조",
+  "raw": [
+   "소득세법 시행령 제51조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 126,
+    "section": "7. 쟁점 문답 > Q5-1. 상가 세입자에게 준 영업손실보상금도 22% 떼나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 93,
+    "section": "5. 조합원의 세금(세입자 포함) > 5-2. 상가 세입자가 받는 영업손실보상",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -11998,6 +14023,9 @@
   ],
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -12039,6 +14067,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -12063,6 +14094,9 @@
   ],
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -12096,6 +14130,9 @@
   "pages": [
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -12135,6 +14172,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -12170,6 +14211,9 @@
   ],
   "pages": [
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -12295,6 +14339,30 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 129,
+    "section": "7. 쟁점 문답 > Q5-2. 조합원에게 이사비를 주면 원천징수하나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 75,
+    "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 78,
+    "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
+    "in_check_box": true
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 317,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
@@ -12316,6 +14384,8 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -12325,7 +14395,12 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/14-해산-청산.md"
   ],
-  "count": 20,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 24,
   "verification": {
    "status": "미대조"
   }
@@ -12391,6 +14466,9 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "미대조"
@@ -12420,6 +14498,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -12482,6 +14563,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "미대조"
@@ -12512,6 +14597,9 @@
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -12536,6 +14624,9 @@
   ],
   "pages": [
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -12652,17 +14743,29 @@
     "line": 191,
     "section": "④ 세무 > 취득세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 41,
+    "section": "같은 것",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/redev/index.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
-  "count": 17,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -12743,15 +14846,35 @@
     "line": 559,
     "section": "쟁점 7. 조합원입주권과 1세대1주택·대체주택 > 관련 단계",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 61,
+    "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 41,
+    "section": "같은 것",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/index.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
-  "count": 11,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -12770,12 +14893,23 @@
     "line": 529,
     "section": "5. 조합원의 세금 > 5-6. 숫자 예시 ⑤ 상가 조합원의 산정비율과 현금청산",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 52,
+    "section": "5. 조합원의 세금 > 5-1. 입주권 장기보유특별공제",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/07-관리처분계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
-  "count": 1,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -12799,6 +14933,9 @@
   ],
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -12845,6 +14982,9 @@
   "pages": [
    "docs/stages/03-조합설립.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -12893,6 +15033,9 @@
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -12925,6 +15068,9 @@
   ],
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -12959,6 +15105,9 @@
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -12983,6 +15132,9 @@
   ],
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -13016,6 +15168,9 @@
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -13039,6 +15194,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -13192,6 +15350,10 @@
    "docs/stages/09-일반분양.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 20,
   "verification": {
    "status": "미대조"
@@ -13216,6 +15378,9 @@
   ],
   "pages": [
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -13625,6 +15790,30 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 21,
+    "section": "",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 54,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/14-해산-청산.md",
+    "line": 41,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 38,
+    "section": "같은 것",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 53,
     "section": "1. 법인세",
@@ -13653,6 +15842,9 @@
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/03-조합설립.md",
+   "docs/redev/14-해산-청산.md",
+   "docs/redev/index.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/01-정비구역-지정.md",
@@ -13668,7 +15860,12 @@
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
-  "count": 67,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 71,
   "verification": {
    "status": "미대조"
   }
@@ -13768,6 +15965,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 46,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 40,
+    "section": "같은 것",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 434,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
@@ -13782,6 +15991,8 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/redev/09-일반분양.md",
+   "docs/redev/index.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -13789,7 +16000,39 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md"
   ],
-  "count": 16,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 18,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조세특례제한법 제133조",
+  "type": "법령",
+  "law": "조세특례제한법",
+  "article": "제133조",
+  "raw": [
+   "조특법 제133조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 58,
+    "section": "5. 조합원의 세금 > 5-1. 공익사업용 토지 등 양도세 감면(조특법§77)",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -13813,6 +16056,9 @@
   ],
   "pages": [
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -13838,6 +16084,37 @@
   ],
   "pages": [
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조세특례제한법 제74조",
+  "type": "법령",
+  "law": "조세특례제한법",
+  "article": "제74조",
+  "raw": [
+   "제74조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 35,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 1,
   "verification": {
@@ -13943,13 +16220,63 @@
     "line": 597,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 22,
+    "section": "",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 34,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 110,
+    "section": "5. 조합원의 세금 > 5-2. 현금청산자 양도세 감면의 준비",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 22,
+    "section": "",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 61,
+    "section": "5. 조합원의 세금 > 5-1. 공익사업용 토지 등 양도세 감면(조특법§77)",
+    "in_check_box": true,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 32,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 59,
+    "section": "읽는 순서",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/13-청산금-현금청산.md",
+   "docs/redev/index.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
-  "count": 14,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -14036,6 +16363,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "미대조"
@@ -14059,6 +16390,36 @@
   ],
   "pages": [
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제57조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제57조",
+  "raw": [
+   "주택법 제57조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 64,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공공재개발(도정법§2 2. 나목 후단, §101의2~§101의5)",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 1,
   "verification": {
@@ -14195,6 +16556,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 16,
   "verification": {
    "status": "미대조"
@@ -14235,6 +16600,9 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -14260,6 +16628,9 @@
   "pages": [
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -14283,6 +16654,9 @@
   ],
   "pages": [
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -14349,6 +16723,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 7,
   "verification": {
@@ -14433,6 +16811,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 10,
   "verification": {
    "status": "미대조"
@@ -14473,12 +16855,23 @@
     "section": "7. 쟁점 문답 > Q5-20. 매도청구로 산 아파트에 법인 취득세 중과가 붙나요?",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 94,
+    "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
-  "count": 4,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -14525,6 +16918,9 @@
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -14549,6 +16945,9 @@
   ],
   "pages": [
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -14579,6 +16978,9 @@
   ],
   "pages": [
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -14709,6 +17111,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 17,
   "verification": {
    "status": "미대조"
@@ -14803,6 +17209,9 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 12,
   "verification": {
    "status": "미대조"
@@ -14840,6 +17249,9 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -14863,6 +17275,9 @@
   ],
   "pages": [
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -14900,6 +17315,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -14924,6 +17342,9 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -14961,6 +17382,9 @@
   "pages": [
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
@@ -14986,6 +17410,9 @@
   "pages": [
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -14997,6 +17424,8 @@
   "law": "지방세법",
   "article": "제7조",
   "raw": [
+   "제7조 제8항",
+   "지방세법 제7조 제16항",
    "지방세법 제7조 제8항"
   ],
   "occurrences": [
@@ -15059,13 +17488,31 @@
     "line": 567,
     "section": "7. 쟁점 문답 > Q12-3. 조합이 일반분양분 토지 취득세를 내야 하나? 조합은 땅을 산 적이 없는데.",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 27,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
+   "docs/redev/11-준공-입주.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
-  "count": 10,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -15089,6 +17536,9 @@
   ],
   "pages": [
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -15115,6 +17565,9 @@
   "pages": [
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -15126,6 +17579,7 @@
   "law": "지방세법",
   "article": "제9조",
   "raw": [
+   "지방세법 제9조 제2항",
    "지방세법 제9조 제3항"
   ],
   "occurrences": [
@@ -15140,10 +17594,54 @@
     "line": 689,
     "section": "4. 조합의 세금 > 4-8. 신탁등기와 취득세·취득시기(지방법§9③)",
     "in_check_box": true
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 59,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/12-이전고시.md",
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "지방세특례제한법 제73조의2",
+  "type": "법령",
+  "law": "지방세특례제한법",
+  "article": "제73조의2",
+  "raw": [
+   "지특법 제73조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 60,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 2,
   "verification": {
@@ -15157,7 +17655,9 @@
   "article": "제74조",
   "raw": [
    "지방세특례제한법 제74조",
-   "지방세특례제한법 제74조 제5항"
+   "지방세특례제한법 제74조 제5항",
+   "지특법 제74조",
+   "지특법 제74조 제5항"
   ],
   "occurrences": [
    {
@@ -15219,13 +17719,63 @@
     "line": 606,
     "section": "7. 쟁점 문답 > Q12-16. 조합원도 신축 아파트 취득세를 내나? 원래 내 땅인데.",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 96,
+    "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 22,
+    "section": "",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 40,
+    "section": "4. 조합의 세금 > 4-1. 지특법 제74조 제5항(재개발)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 91,
+    "section": "7. 쟁점 문답 > Q11-1. 재건축 조합원도 이 감면을 받나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 31,
+    "section": "재건축과 무엇이 다른가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/index.md",
+    "line": 57,
+    "section": "읽는 순서",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/11-준공-입주.md",
+   "docs/redev/12-이전고시.md",
+   "docs/redev/index.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
-  "count": 10,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -15273,6 +17823,9 @@
   "pages": [
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -15322,6 +17875,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -15420,6 +17977,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "못 찾음",
@@ -15467,6 +18028,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "맞음",
@@ -15504,6 +18069,9 @@
   ],
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -15659,6 +18227,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 20,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -15670,6 +18242,182 @@
     "https://www.taxcanvas.kr/core/case/000000000000158185",
     "https://www.taxcanvas.kr/core/case/000000000000130327"
    ]
+  }
+ },
+ {
+  "key": "조심2009서4079",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2009서4079"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 41,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 51,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/10-공사기간-조합운영.md",
+    "line": 44,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/10-공사기간-조합운영.md",
+    "line": 56,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/04-시공자-선정.md",
+   "docs/redev/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2009서4079(2010.10.29.) — 재개발조합 철거비·감정평가비·소송비·측량비는 토지 관련 매입세액 — ",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000137302"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2009전0498",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2009전0498"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 93,
+    "section": "5. 조합원의 세금(세입자 포함) > 5-2. 상가 세입자가 받는 영업손실보상",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "이전 없이 폐업하면 이전보상금도 영업손실보상으로 사업소득",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000128156"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "조심2011전2938",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2011전2938"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 87,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 120,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 89,
+    "section": "5. 조합원의 세금(세입자 포함) > 5-1. 세입자가 받는 주거이전비",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "이주대책·생활대책 보상(주거이전비 포함)은 사례금 아님, 인용",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/tt-1008602"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "조심2012부4169",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2012부4169"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 41,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 52,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2012부4169(2013.9.4.) — 재개발조합 정비기반시설 무상양도·양수 감정평가수수료·소송비용은 토지 관련 매입세액 — ",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000163283"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
   }
  },
  {
@@ -15831,6 +18579,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 23,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -15842,6 +18594,45 @@
     "https://www.taxcanvas.kr/core/case/000000000000158185",
     "https://www.taxcanvas.kr/core/case/000000000000130327"
    ]
+  }
+ },
+ {
+  "key": "조심2012서2667",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2012서2667"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 54,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 65,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/03-조합설립.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2012서2667(2012.8.27.) — 재개발조합 일반분양분은 수익사업 — ",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000155551"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
   }
  },
  {
@@ -15868,6 +18659,9 @@
   ],
   "pages": [
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -15925,6 +18719,10 @@
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -16011,6 +18809,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 9,
   "verification": {
    "status": "못 찾음",
@@ -16055,6 +18857,9 @@
   ],
   "pages": [
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -16103,6 +18908,9 @@
   ],
   "pages": [
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -16342,6 +19150,18 @@
     "in_check_box": true
    },
    {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 35,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 87,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 264,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(법인령§72②)",
@@ -16357,6 +19177,7 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/12-이전고시.md",
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -16365,7 +19186,12 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
-  "count": 38,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 40,
   "verification": {
    "status": "고칠 것",
    "verified_number": "조심2021부2860",
@@ -16455,6 +19281,10 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 10,
   "verification": {
    "status": "고칠 것",
@@ -16487,6 +19317,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -16621,6 +19454,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 17,
   "verification": {
    "status": "일부 확인",
@@ -16733,6 +19570,10 @@
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 14,
   "verification": {
@@ -16891,6 +19732,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 21,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -16967,6 +19812,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "맞음",
@@ -16978,6 +19827,177 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 38"
+  }
+ },
+ {
+  "key": "조심2023지4279",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2023지4279"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 96,
+    "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 118,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 46,
+    "section": "4. 조합의 세금 > 4-1. 지특법 제74조 제5항(재개발)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 81,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2023지4279(2025.6.27.) — 토지등소유자 시행 재개발, 사업시행계획인가 전 취득분 감면 불가 — ",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/tt-2057587"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2023지4405",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2023지4405"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 59,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 81,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 71,
+   "note": "정비사업조합이 무상양도받은 용도폐지 기존 시설이나 임대주택 부속토지를 법인세에서 어떻게 처리하는지 직접 다룬 국세청·기재부 예규는 검색 3회 안에서 찾지 못했습니다. 대신 지방세 쪽 결정은 확인했습니다. 조세심판원은 조합이 신설 기반시설을 기부채납하면서 기존 시설(도로 15,967.5㎡)을 무상양도받은 경우, 도정법상 무상양도가 신설 시설 설치비용 범위로 묶여 있으므로 신설 시설은 반대급부를 조건으로 한 것이라 취득세 비과세가 아니라고 보았습니다(조심2023지4405, 2024.7.22.). 이는 본문의 \"두 금액을 함께 계산한다\"",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/tt-326908",
+    "https://www.taxcanvas.kr/core/case/tt-2072755",
+    "https://www.lawtimes.co.kr/news/articleView.html?idxno=230977"
+   ]
+  }
+ },
+ {
+  "key": "조심2023지4765",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2023지4765"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 83,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2023지4765(2024.12.17.) — 재개발 대지조성 감면·면제 인정(일부 인용) — ",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/tt-2059905"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2023지4989",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2023지4989"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 52,
+    "section": "4. 조합의 세금 > 4-1. 지특법 제74조 제5항(재개발)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 82,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2023지4989(2024.11.28.) — 2020.1.1. 전 인가 도시환경정비사업은 현행 제74조 제5항 대상 아님 — ",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/tt-2059995"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
   }
  },
  {
@@ -17025,6 +20045,10 @@
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -17116,6 +20140,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 10,
   "verification": {
    "status": "상자 대조에서 확인: 못 찾음",
@@ -17167,6 +20195,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "일부 확인",
@@ -17176,6 +20208,41 @@
    "sources": [],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 5"
+  }
+ },
+ {
+  "key": "조심2024지1093",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024지1093"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 61,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 121,
+   "note": "조세심판원 조심2022지1792(olta 표기 20231031) 사건에서 재건축조합은 쟁점건축물(일반분양·임대분) 과세표준을 '신축 공사원가 × 해당 아파트 연면적 비율 + 일반분양 옵션계약액'으로 신고했고, 심판원은 이 배분 방식 자체는 문제 삼지 않고 비용 항목의 포함 여부만 판단했습니다. 따라서 본문 예시처럼 총 과세표준을 연면적 비율로 나누는 방식은 실무에서 쓰이는 방식과 같습니다. 다만 세대당 배분·공용시설 면적 배분·조합원별 배분 기준을 정면으로 정한 해석은 열어 본 결정들(조심2022지1792, 조심2023지0187)에",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60097038",
+    "https://olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60094470",
+    "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60099220"
+   ]
   }
  },
  {
@@ -17261,6 +20328,10 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "맞음",
@@ -17272,6 +20343,86 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 34"
+  }
+ },
+ {
+  "key": "조심2024지3502",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024지3502"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 64,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2024지3502(2026.5.26.)·조심2024지2014 — 도시환경정비, 반대급부 과세, 행안부 재편입 면적 해석과 다르게 판단 — ",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099221"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2025부1061",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025부1061"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 66,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/redev/10-공사기간-조합운영.md",
+    "line": 46,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/10-공사기간-조합운영.md",
+    "line": 58,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "상자 대조에서 확인: 못 찾음",
+   "box_id": 29,
+   "note": "'승계잉여금' 계정명은 회계 프로그램 규칙이라 법령 근거가 없고, 추진위원회 비용 중 총회에서 추인하지 않은 금액(839)의 법인세 손금 여부를 다룬 예규·심판례는 2차 검색에서도 찾지 못했습니다. 판단 틀로 쓸 수 있는 자료는 있습니다: 조심2025부1061(택스캔버스 생산일자 2025.12.30., 일부 인용·재조사)은 정비사업조합이 조합원 이사비·지급보증료를 공통손금으로 안분한 데 대해 '조합원의 이익을 위한 지출로서 일반분양(수익사업)과 무관'하다고 보아 공통손금으로 인정하지 않았고, 사전-2017-법령해석법인-0814(20",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/tt-2075941",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=7153"
+   ]
   }
  },
  {
@@ -17418,6 +20569,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 21,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -17459,6 +20614,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 61,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 92,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -17485,11 +20646,17 @@
   ],
   "pages": [
    "docs/guide/사업-한눈에.md",
+   "docs/redev/12-이전고시.md",
    "docs/reference/예규-판례.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
-  "count": 7,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 8,
   "verification": {
    "status": "고칠 것",
    "verified_number": "조심2025지0003 (원문 인용 표기 '조심 25지3')",
@@ -17502,6 +20669,45 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 35"
+  }
+ },
+ {
+  "key": "조심2025지0114",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025지0114"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 60,
+    "section": "4. 조합의 세금 > 4-2. 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 84,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 92,
+   "note": "재건축부담금 개발비용 부분은 확인하지 못했습니다(검색 한도 소진으로 재건축이익환수법 시행령의 개발비용 항목을 열지 못함). 취득세 과세표준 부분은 가까운 최근 결정을 확인했습니다. 조심2025지0114(2026.4.2.)는 재건축조합 신축 공동주택 취득세 과세표준에 대해 ① 무상귀속할 정비기반시설 설계 등 용역비는 제외, ② 세입자 영업보상비·주거이전비·현금청산비는 다른 권리에 대한 지급이라 제외하되 조합원이사비, 이주관리용역비, 이주촉진비, 조사용역·공고료는 포함, ④ 분양·이주 관련 용역비와 조합원 중도금 대출이자, 이자비용·유",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099186"
+   ]
   }
  },
  {
@@ -17659,6 +20865,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 23,
   "verification": {
    "status": "맞음",
@@ -17670,6 +20880,205 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 32"
+  }
+ },
+ {
+  "key": "조심2025지0467",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025지0467"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 59,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 20,
+   "note": "기부채납 토지 취득세 비과세(지방세법 제9조 제2항)에 관해 번호 확인 자료를 찾았습니다. 조세심판원 조심2026지0488(2026.5.28., 기각, olta 게재)은 재개발 사업시행자가 취득한 토지 중 신설 정비기반시설 편입 토지에 대한 비과세 경정청구를 거부한 처분을 유지했습니다. 근거는 도시정비법 제97조 제2항에 따라 귀속에 대응해 용도폐지 기반시설을 무상으로 받았으면 그것이 반대급부라는 것이고, 같은 취지로 조심2025지0467(2025.11.11.)을 들었습니다. 이 결정은 대법원 2011.11.10. 선고 2011두1",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60099322",
+    "https://scourt.go.kr/sjudge/1554684943757_095543.pdf"
+   ]
+  }
+ },
+ {
+  "key": "조심2025지0533",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025지0533"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 55,
+    "section": "4. 조합의 세금 > 4-2. 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 67,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/09-일반분양.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2025지0533(olta 2026.4.28.) — 상계6구역 임대주택은 체비지·보류지 아님 — ",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099153"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2025지0760",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025지0760"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 83,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2025지0760(2026.5.26.) — 재편입 정비기반시설 비과세, 국민주택 부속토지 농특세 비과세 — ",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099233"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2025지0985",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025지0985"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 54,
+    "section": "4. 조합의 세금 > 4-2. 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 66,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 84,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/09-일반분양.md",
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2025지0985(2026.4.16.) — 마포 재개발, 기반시설은 제73조의2 감면 재조사, 공공임대 대지지분은 비과세·감면 불가 — ",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099166"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2025지1002",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025지1002"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 94,
+    "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 117,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 53,
+   "note": "지방세법 시행령 제28조의2(주택 유상거래 취득 중과세의 예외) 제8호는 멸실시킬 목적으로 취득하는 주택 중 가목(공공기관·지방공기업의 공익사업용), 나목(주택건설사업을 위해 취득하는 주택)을 중과 대상에서 빼고, 나목 1)에 「도시 및 주거환경정비법」 제2조 제8호에 따른 사업시행자를 둡니다. 나목은 신축 주택 건축면적 등을 고려해 행정안전부령(시행규칙 제7조의2: 신축 주택 연면적이 전체의 50% 이상이면 전부, 미만이면 비율 부분)으로 산정한 부분으로 한정합니다. 멸실 기한은 '정당한 사유 없이 그 취득일부터 3년이 경과할 때",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60097315",
+    "https://www.taxcanvas.kr/core/case/tt-2056441",
+    "https://www.nepla.ai/law/지방세법-시행령"
+   ]
   }
  },
  {
@@ -17729,6 +21138,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 7,
   "verification": {
@@ -17817,6 +21230,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 85,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 93,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -17824,12 +21243,18 @@
    }
   ],
   "pages": [
+   "docs/redev/11-준공-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
-  "count": 13,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 14,
   "verification": {
    "status": "맞음",
    "verified_number": "조심2025지1183",
@@ -17874,6 +21299,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "맞음",
@@ -17885,6 +21314,86 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 41"
+  }
+ },
+ {
+  "key": "조심2025지2350",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025지2350"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 55,
+    "section": "4. 조합의 세금 > 4-2. 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 82,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/09-일반분양.md",
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "조심2025지2350(olta 2026.3.19.) — 무상양여분을 신설 시설로 재기부채납하면 비과세, 임대주택은 체비지 아님, 국민주택 부속토지 농특세 비과세 — ",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60098831"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2026지0488",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2026지0488"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 59,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 20,
+   "note": "기부채납 토지 취득세 비과세(지방세법 제9조 제2항)에 관해 번호 확인 자료를 찾았습니다. 조세심판원 조심2026지0488(2026.5.28., 기각, olta 게재)은 재개발 사업시행자가 취득한 토지 중 신설 정비기반시설 편입 토지에 대한 비과세 경정청구를 거부한 처분을 유지했습니다. 근거는 도시정비법 제97조 제2항에 따라 귀속에 대응해 용도폐지 기반시설을 무상으로 받았으면 그것이 반대급부라는 것이고, 같은 취지로 조심2025지0467(2025.11.11.)을 들었습니다. 이 결정은 대법원 2011.11.10. 선고 2011두1",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60099322",
+    "https://scourt.go.kr/sjudge/1554684943757_095543.pdf"
+   ]
   }
  },
  {
@@ -17981,6 +21490,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 13,
   "verification": {
    "status": "맞음",
@@ -18045,6 +21558,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "맞음",
@@ -18056,6 +21573,47 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 40"
+  }
+ },
+ {
+  "key": "기준-2017-법령해석소득-0189",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "기준-2017-법령해석소득-0189"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 87,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 89,
+    "section": "5. 조합원의 세금(세입자 포함) > 5-1. 세입자가 받는 주거이전비",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "상자 대조에서 확인: 못 찾음",
+   "box_id": 52,
+   "note": "주거이전비·이사비(토지보상법 제78조) 비과세 예규와 서면법규과-487은 2차 검색에서도 원문을 찾지 못했습니다. 관련 해석으로 기준-2017-법령해석소득-0189(2018.7.2.)는 이주대책 보상금 초과지급분에 대해 '객관적으로 입증되는 현실적 손해와 정신적 피해를 전보하기 위해 지급된 금액이면 소득세 과세대상이 아니며', 사업 관련 손실 보상은 사업소득, 사례금 성격은 기타소득(제21조 제1항 제17호)이 될 수 있어 동기·목적·관계·금액을 종합해 사실판단한다고 했습니다(기획재정부 소득세제과-476, 2018.6.22. 참조)",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10192",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4182"
+   ]
   }
  },
  {
@@ -18124,6 +21682,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -18135,6 +21697,39 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4862",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4182"
    ]
+  }
+ },
+ {
+  "key": "기준-2022-법무재산-0156",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "기준-2022-법무재산-0156"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 93,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "지정일부터 1년 넘어 사업시행계획인가 받았다는 이유만으로 감면 경정청구 거부 불가",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4231"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -18187,6 +21782,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -18308,6 +21907,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 15,
   "verification": {
    "status": "맞음",
@@ -18340,6 +21943,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -18467,6 +22073,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 17,
   "verification": {
    "status": "일부 확인",
@@ -18499,6 +22109,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -18557,6 +22170,10 @@
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -18621,6 +22238,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -18799,6 +22420,10 @@
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 24,
   "verification": {
    "status": "고칠 것",
@@ -18838,6 +22463,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -18886,6 +22515,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 76,
+    "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 791,
     "section": "6. 계정과목과 세무태그",
@@ -18900,12 +22535,18 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
-  "count": 6,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 63,
@@ -18916,6 +22557,51 @@
     "https://ulex.co.kr/tax/%EC%8B%AC%EC%82%AC%EB%B2%95%EC%9D%B820170006-268242?sub_select_type=",
     "https://www.ulex.co.kr/tax/%EB%B2%95%EC%9D%B8%EC%84%B8%EA%B3%BC690-168204?sub_select_type="
    ]
+  }
+ },
+ {
+  "key": "법인세제과-279",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법인세제과-279"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 80,
+    "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 112,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "기획재정부 법인세제과-279(2021.6.4.) — 재개발조합 추가부담금은 수익사업 아님(이후 관리처분인가분부터) — ",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4594"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
   }
  },
  {
@@ -18936,6 +22622,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -19018,6 +22707,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 10,
   "verification": {
@@ -19259,6 +22952,10 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 34,
   "verification": {
    "status": "맞음",
@@ -19292,6 +22989,9 @@
   "pages": [
    "docs/reference/예규-판례.md"
   ],
+  "tracks": [
+   "공통"
+  ],
   "count": 1,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -19324,6 +23024,9 @@
   "pages": [
    "docs/reference/예규-판례.md"
   ],
+  "tracks": [
+   "공통"
+  ],
   "count": 1,
   "verification": {
    "status": "미대조"
@@ -19343,12 +23046,23 @@
     "line": 557,
     "section": "5. 조합원의 세금 > 5-7. 현금청산자의 양도소득세 정리",
     "in_check_box": true
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 61,
+    "section": "5. 조합원의 세금 > 5-1. 공익사업용 토지 등 양도세 감면(조특법§77)",
+    "in_check_box": true
    }
   ],
   "pages": [
+   "docs/redev/13-청산금-현금청산.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
-  "count": 1,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 68,
@@ -19384,6 +23098,9 @@
   ],
   "pages": [
    "docs/stages/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -19429,6 +23146,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "못 찾음",
@@ -19459,6 +23180,9 @@
   "pages": [
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 1,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -19469,6 +23193,33 @@
     "https://www.taxcanvas.kr/core/case/010000000000138925",
     "https://taxly.kr/post/383-%EA%B3%B5%EC%9D%B5%EC%82%AC%EC%97%85%EC%9A%A9-%ED%86%A0%EC%A7%80-%EB%93%B1%EC%97%90-%EB%8C%80%ED%95%9C-%EC%96%91%EB%8F%84%EC%86%8C%EB%93%9D%EC%84%B8-%EA%B0%90%EB%A9%B4-%EC%A1%B0%ED%8A%B9%EB%B2%95-77"
    ]
+  }
+ },
+ {
+  "key": "부동산세제과-564",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "부동산세제과-564"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 64,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
   }
  },
  {
@@ -19529,6 +23280,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "일부 확인",
@@ -19541,6 +23296,97 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 65"
+  }
+ },
+ {
+  "key": "사전-2016-법령해석부가-0566",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2016-법령해석부가-0566"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 69,
+    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 86,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "사전-2016-법령해석부가-0566(2016.12.28.) — 부지 양여받아 지은 주민센터 기부채납은 과세(재건축조합) — ",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=16537"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "사전-2017-법령해석부가-0164",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2017-법령해석부가-0164"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 58,
+    "section": "7. 쟁점 문답 > Q4-1. 정비기반시설 공사비도 매입세액을 공제받나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 34,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 69,
+    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 85,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/04-시공자-선정.md",
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "사전-2017-법령해석부가-0164(2017.5.23.) — 대가 없는 기부채납은 면세, 매입세액 불공제 — ",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10839"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
   }
  },
  {
@@ -19667,6 +23513,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 40,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 90,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 139,
     "section": "4. 양도소득세 > 4-2. 매도청구·현금청산·보상",
@@ -19674,6 +23532,7 @@
    }
   ],
   "pages": [
+   "docs/redev/13-청산금-현금청산.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -19681,7 +23540,12 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
-  "count": 20,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 22,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 76,
@@ -19691,6 +23555,54 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=9373",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=1476",
     "https://www.nepla.ai/wiki/세금/소득세/기타소득-중-계약의-위약-또는-해약으로-인하여-받는-소득-위약금-배상금-부당이득-반환-시-지급이자/계약위반과-무관한-약정이자-및-법정이자의-경우-j21nm0x4973x"
+   ]
+  }
+ },
+ {
+  "key": "사전-2017-법령해석소득-0673",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2017-법령해석소득-0673"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 129,
+    "section": "7. 쟁점 문답 > Q5-2. 조합원에게 이사비를 주면 원천징수하나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 73,
+    "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 103,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 42,
+   "note": "'건설사가 주는 무상환 이주비를 조합의 총수입금액에 산입한다'는 예규 원문은 2차에서도 찾지 못했습니다. 상자의 의심(총수입금액은 소득세 용어라 공동사업 조합 사안일 수 있음)은 근거가 있습니다: 조세특례제한법 제104조의7 제2항은 정비사업조합을 비영리내국법인으로 보아 법인세법을 적용하고, 같은 조 제1항은 2003.6.30. 이전 재건축조합 중 전환정비사업조합을 소득세법상 공동사업장으로 봅니다(사전-2017-법령해석소득-0673 페이지 인용 조문). 법인인 정비사업조합에 관해서는 다른 방향의 해석이 확인됩니다: ① 조합이 조합원",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=8581",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4862",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4182"
    ]
   }
  },
@@ -19832,6 +23744,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 20,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -19843,6 +23759,45 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=1476",
     "https://www.nepla.ai/wiki/세금/소득세/기타소득-중-계약의-위약-또는-해약으로-인하여-받는-소득-위약금-배상금-부당이득-반환-시-지급이자/계약위반과-무관한-약정이자-및-법정이자의-경우-j21nm0x4973x"
    ]
+  }
+ },
+ {
+  "key": "사전-2018-법령해석재산-0107",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2018-법령해석재산-0107"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 89,
+    "section": "5. 조합원의 세금 > 5-1. 분양신청을 하지 않으면",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 108,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "주택 부수토지만 가진 사람의 현금청산은 1세대1주택 비과세 아님",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=6203"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -19871,6 +23826,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "일부 확인",
@@ -19882,6 +23841,58 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 85"
+  }
+ },
+ {
+  "key": "사전-2019-법령해석소득-0318",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2019-법령해석소득-0318"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 121,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-2. 영업손실보상과 명도 합의금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 107,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "임차인 영업손실보상 = 사업소득, 명도 합의금·영업권 대가 = 기타소득",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10186"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -19935,6 +23946,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "미대조"
@@ -19958,6 +23973,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -20029,6 +24047,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 7,
   "verification": {
@@ -20159,6 +24181,10 @@
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 16,
   "verification": {
    "status": "고칠 것",
@@ -20170,6 +24196,45 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 6"
+  }
+ },
+ {
+  "key": "사전-2020-법령해석재산-0140",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2020-법령해석재산-0140"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 77,
+    "section": "5. 조합원의 세금 > 5-3. 감면이 안 되는 경우",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 92,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 사업시행자에게 '매매'로 양도하면 시행령 제164조 제9항 제1호 기준시가 특례 불가",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10033"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -20192,12 +24257,29 @@
     "line": 800,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 75,
+    "section": "5. 조합원의 세금 > 5-3. 감면이 안 되는 경우",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 91,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/13-청산금-현금청산.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
-  "count": 2,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 4,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 56,
@@ -20238,6 +24320,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 46,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 78,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 574,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
@@ -20259,10 +24353,16 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/07-관리처분계획인가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/14-해산-청산.md"
   ],
-  "count": 6,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 8,
   "verification": {
    "status": "맞음",
    "verified_number": "사전-2021-법규소득-0002 [법규과-85]",
@@ -20275,6 +24375,52 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 90"
+  }
+ },
+ {
+  "key": "사전-2021-법령해석재산-0192",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2021-법령해석재산-0192"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 99,
+    "section": "5. 조합원의 세금 > 5-2. 양도시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 109,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 104,
+    "section": "7. 쟁점 문답 > Q13-2. 보상금을 공탁으로 받았습니다. 양도일은 언제인가요?",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재결 불복 공탁 시 공탁일·수용개시일·등기접수일 중 빠른 날",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=11676"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -20422,6 +24568,10 @@
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 21,
   "verification": {
    "status": "맞음",
@@ -20555,6 +24705,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 17,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -20618,6 +24772,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "고칠 것",
@@ -20630,6 +24788,140 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 54"
+  }
+ },
+ {
+  "key": "사전-2022-법규재산-0534",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2022-법규재산-0534"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 94,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "현금분 제77조 감면·대토분 과세이연 각각 적용, 제133조 한도",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=12473"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "사전-2022-법규재산-0962",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2022-법규재산-0962"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 83,
+    "section": "5. 조합원의 세금 > 5-4. 청산금을 낸 조합원",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 청산금 납부로 늘어난 부수토지 양도차익 계산(기준시가 비율)",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=7079"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "사전-2022-법규재산-1043",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2022-법규재산-1043"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 106,
+    "section": "5. 조합원의 세금 > 5-1. 대체주택 특례 기준일",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 사업시행인가 취소 후 재인가 시 대체주택 특례 기준은 당초 인가일",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9950",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4433"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "사전-2022-법규재산-1126",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2022-법규재산-1126"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 82,
+    "section": "5. 조합원의 세금 > 5-4. 청산금을 낸 조합원",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 15,
+   "note": "분담금(청산금 납부분)의 보유기간 기산일: 사전-2022-법규재산-1126(2023.5.26., 재개발아파트 청산금 납부분 장특공 적용범위)이 인용한 소득세법 시행령 제166조 제5항 제2호 가목은 청산금 납부분 양도차익의 보유기간을 '관리처분계획등 인가일부터 신축주택과 그 부수토지의 양도일까지'로 정합니다. 본문 '그 부분의 보유기간은 관리처분인가일부터'와 같습니다(다만 인용 문언은 2022.2.15. 개정 전 것). 같은 예규는 청산금 납부분 거주기간 공제율은 관리처분 인가일 이후 신축아파트에서 실제 거주한 기간만 반영하고 기존",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9401",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=1319"
+   ]
   }
  },
  {
@@ -20684,6 +24976,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 73,
+    "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 105,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 313,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
@@ -20711,12 +25015,18 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
-  "count": 11,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 13,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 80,
@@ -20727,6 +25037,45 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4296",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=9843"
    ]
+  }
+ },
+ {
+  "key": "사전-2023-법규재산-0859",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2023-법규재산-0859"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 87,
+    "section": "5. 조합원의 세금 > 5-1. 분양신청을 하지 않으면",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 107,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "분양신청 안 해 현금청산 = 종전주택·부수토지 양도, 1세대1주택 비과세 가능",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=7126"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -20881,6 +25230,10 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 22,
   "verification": {
    "status": "맞음",
@@ -20952,6 +25305,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -21022,6 +25379,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -21032,6 +25393,45 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=1696",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=699"
    ]
+  }
+ },
+ {
+  "key": "사전-2024-법규재산-0805",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2024-법규재산-0805"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 75,
+    "section": "5. 조합원의 세금 > 5-2. 입주와 비과세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/11-준공-입주.md",
+    "line": 86,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 입주권 신축주택 완성 후 3년 내 이사·1년 거주(최초 입주 아니어도 됨)",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=1315"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -21058,6 +25458,9 @@
   ],
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -21103,6 +25506,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -21200,6 +25607,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "못 찾음",
@@ -21213,6 +25624,39 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 72"
+  }
+ },
+ {
+  "key": "사전-2025-법규재산-0347",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2025-법규재산-0347"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 52,
+    "section": "5. 조합원의 세금 > 5-1. 입주권 장기보유특별공제",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "입주권 장특공 기간 = 기존 건물·부수토지 취득일~관리처분인가일",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=1669"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -21271,6 +25715,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 7,
   "verification": {
@@ -21343,6 +25791,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 53,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 72,
     "section": "2. 부가가치세",
@@ -21351,6 +25805,7 @@
   ],
   "pages": [
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/04-시공자-선정.md",
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
@@ -21358,7 +25813,12 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
-  "count": 9,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 10,
   "verification": {
    "status": "고칠 것",
    "verified_number": "서면-2014-부가-21298 [부가가치세과-298]",
@@ -21370,6 +25830,52 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 24"
+  }
+ },
+ {
+  "key": "서면-2015-부동산-22332",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2015-부동산-22332"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 82,
+    "section": "5. 조합원의 세금 > 5-1. 기준일 뒤 지분 쪼개기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 87,
+    "section": "5. 조합원의 세금 > 5-1. 분양신청을 하지 않으면",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md",
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발조합에 주택·부수토지를 내고 현금청산 받으면 양도, 예정신고는 말일부터 2개월",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=20076"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -21397,6 +25903,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -21435,6 +25945,9 @@
   ],
   "pages": [
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -21479,6 +25992,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -21525,9 +26042,61 @@
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 3,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "서면-2017-법인-0210",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2017-법인-0210"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 76,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/redev/10-공사기간-조합운영.md",
+    "line": 45,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/10-공사기간-조합운영.md",
+    "line": 57,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "상자 대조에서 확인: 못 찾음",
+   "box_id": 43,
+   "note": "진행률 계산에서 사업비 대출이자를 빼는 근거(법인세법 시행규칙 제34조 해석)와 몰취 입찰보증금의 수익사업 해당 여부를 직접 다룬 예규는 찾지 못했습니다. 관련 예규 두 건만 확인했습니다: 서면-2019-법인-3682(2020.3.5.)는 일반기업회계기준을 적용하는 주택재개발정비사업조합이 분양계약기간(착수일~인도일) 1년 이상으로 일반분양하면 작업진행률 기준으로 익금·손금을 산입한다고 했고(법인세법 시행령 제69조 제1항), 서면-2017-법인-0210(2017.7.20.)은 비영리법인 공통손금은 매출액 기준이 불합리하면 사용면적 ",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=5290",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=8940",
+    "https://www.taxcanvas.kr/core/law/0015632025122321217/history/2026-07-01"
+   ]
   }
  },
  {
@@ -21668,6 +26237,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 20,
   "verification": {
    "status": "맞음",
@@ -21680,6 +26253,53 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 25"
+  }
+ },
+ {
+  "key": "서면-2017-부동산-2055",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2017-부동산-2055"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 60,
+    "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 75,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 83,
+    "section": "7. 쟁점 문답 > Q7-1. 상가를 내고 아파트를 받았습니다. 아파트 보유기간은 언제부터인가요?",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 77,
+   "note": "국세청은 최초 관리처분계획인가 뒤 변경인가가 있은 사안에서 장기보유특별공제 보유기간을 나누는 \"관리처분계획인가일\"은 최초 관리처분계획인가일을 뜻한다고 회신했습니다(서면-2019-부동산-0192, 2019.6.18.; 2016.7. 인가 → 2018.3. 변경인가 → 2018.12. 입주권 양도 사안). 또 최초 인가가 무효로 되지 않은 채 변경인가된 경우 입주권(부동산을 취득할 수 있는 권리) 판단은 최초 인가를 기준으로 한다는 사전답변도 있습니다(사전-2019-법령해석재산-0109, 2019.9.3.). 따라서 본문이 \"제1차 변",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=7295",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=6942",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=8433"
+   ]
   }
  },
  {
@@ -21706,6 +26326,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 2,
   "verification": {
@@ -21784,9 +26407,52 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "서면-2018-부동산-2556",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2018-부동산-2556"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 63,
+    "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 77,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발로 1주택이 입주권 2개가 된 경우 제155조 제20항 요건 시 비과세 가능",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=6597"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -21807,6 +26473,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -21895,6 +26564,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 11,
   "verification": {
@@ -22022,6 +26695,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 16,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -22033,6 +26710,39 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=395"
    ]
+  }
+ },
+ {
+  "key": "서면-2019-부동산-1382",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2019-부동산-1382"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 98,
+    "section": "5. 조합원의 세금 > 5-2. 양도시기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "수용 양도시기: 대금청산일·수용개시일·등기접수일 중 빠른 날, 소유권 소송 공탁은 판결 확정일",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=12241"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -22099,6 +26809,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "미대조"
@@ -22124,12 +26838,23 @@
     "line": 801,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 76,
+    "section": "5. 조합원의 세금 > 5-3. 감면이 안 되는 경우",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/13-청산금-현금청산.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
-  "count": 2,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 3,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 56,
@@ -22139,6 +26864,60 @@
     "https://www.taxcanvas.kr/core/case/000000000000133466",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4522",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=5745"
+   ]
+  }
+ },
+ {
+  "key": "서면-2019-소득-2660",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2019-소득-2660"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 129,
+    "section": "7. 쟁점 문답 > Q5-2. 조합원에게 이사비를 주면 원천징수하나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 73,
+    "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 104,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 42,
+   "note": "'건설사가 주는 무상환 이주비를 조합의 총수입금액에 산입한다'는 예규 원문은 2차에서도 찾지 못했습니다. 상자의 의심(총수입금액은 소득세 용어라 공동사업 조합 사안일 수 있음)은 근거가 있습니다: 조세특례제한법 제104조의7 제2항은 정비사업조합을 비영리내국법인으로 보아 법인세법을 적용하고, 같은 조 제1항은 2003.6.30. 이전 재건축조합 중 전환정비사업조합을 소득세법상 공동사업장으로 봅니다(사전-2017-법령해석소득-0673 페이지 인용 조문). 법인인 정비사업조합에 관해서는 다른 방향의 해석이 확인됩니다: ① 조합이 조합원",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=8581",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4862",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4182"
    ]
   }
  },
@@ -22185,6 +26964,10 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -22289,6 +27072,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 12,
   "verification": {
    "status": "맞음",
@@ -22328,6 +27115,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "못 찾음",
@@ -22339,6 +27130,45 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 83"
+  }
+ },
+ {
+  "key": "서면-2021-법규재산-2942",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-법규재산-2942"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 60,
+    "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 76,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "상가분 입주권이 관리처분 변경으로 주택분이 되면 그때 주택분 입주권 취득",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=8093"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -22399,6 +27229,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "미대조"
@@ -22428,6 +27262,9 @@
   ],
   "pages": [
    "docs/issues/핵심-쟁점.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 2,
   "verification": {
@@ -22460,6 +27297,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -22532,6 +27372,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -22543,6 +27387,52 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=5312",
     "https://www.taxcanvas.kr/core/case/000000000000137645"
    ]
+  }
+ },
+ {
+  "key": "서면-2022-법규재산-4782",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2022-법규재산-4782"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 62,
+    "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 84,
+    "section": "5. 조합원의 세금 > 5-4. 청산금을 낸 조합원",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 96,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 무허가주택 청산금 양도일 = 이전고시 다음 날, 요건 충족 시 중과 배제",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=6744"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -22621,6 +27511,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 10,
   "verification": {
    "status": "맞음",
@@ -22659,6 +27553,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -22703,6 +27601,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/12-이전고시.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -22775,6 +27677,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "못 찾음",
@@ -22787,6 +27693,52 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 78"
+  }
+ },
+ {
+  "key": "서면-2024-법인-4040",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2024-법인-4040"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 93,
+    "section": "5. 조합원의 세금(세입자 포함) > 5-2. 상가 세입자가 받는 영업손실보상",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 108,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "법인의 사업장이전·영업손실보상금은 철거이전 확정 사업연도 익금",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=540"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -22891,6 +27843,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 14,
   "verification": {
    "status": "맞음",
@@ -22961,6 +27917,10 @@
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 7,
   "verification": {
@@ -23066,6 +28026,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 12,
   "verification": {
    "status": "일부 확인",
@@ -23123,6 +28087,10 @@
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/stages/14-해산-청산.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -23247,6 +28215,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 15,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -23350,6 +28322,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 12,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -23381,6 +28357,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -23435,6 +28414,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "못 찾음",
@@ -23476,6 +28459,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "미대조"
@@ -23506,6 +28493,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -23634,6 +28625,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 16,
   "verification": {
    "status": "맞음",
@@ -23686,6 +28681,10 @@
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -23801,6 +28800,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 14,
   "verification": {
    "status": "못 찾음",
@@ -23866,6 +28869,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -23936,6 +28943,24 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-2. 영업손실보상과 명도 합의금",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 144,
     "section": "4. 양도소득세 > 4-2. 매도청구·현금청산·보상",
@@ -23943,10 +28968,17 @@
    }
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
-  "count": 9,
+  "tracks": [
+   "공통",
+   "재개발",
+   "재건축"
+  ],
+  "count": 12,
   "verification": {
    "status": "고칠 것",
    "verified_number": "소득세과-3894",
@@ -23978,6 +29010,9 @@
   "pages": [
    "docs/reference/예규-판례.md"
   ],
+  "tracks": [
+   "공통"
+  ],
   "count": 1,
   "verification": {
    "status": "맞음",
@@ -23989,6 +29024,39 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 30"
+  }
+ },
+ {
+  "key": "심사소득2011-0068",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "심사소득2011-0068"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 93,
+    "section": "5. 조합원의 세금(세입자 포함) > 5-2. 상가 세입자가 받는 영업손실보상",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "수용 영업손실보상금·시설이전비 = 사업소득 총수입금액",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000143902"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -24037,6 +29105,10 @@
    "docs/stages/04-시공자-선정.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 5,
   "verification": {
    "status": "고칠 것",
@@ -24078,6 +29150,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "일부 확인",
@@ -24116,6 +29192,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -24349,6 +29429,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 33,
   "verification": {
    "status": "고칠 것",
@@ -24400,6 +29484,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -24505,6 +29593,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 12,
   "verification": {
    "status": "고칠 것",
@@ -24517,6 +29609,46 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 70"
+  }
+ },
+ {
+  "key": "재산세제과-131",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "재산세제과-131"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 106,
+    "section": "5. 조합원의 세금 > 5-1. 대체주택 특례 기준일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 119,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 사업시행인가 취소 후 재인가 시 대체주택 특례 기준은 당초 인가일",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9950",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4433"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -24624,6 +29756,10 @@
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 15,
   "verification": {
@@ -24778,6 +29914,10 @@
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 20,
   "verification": {
    "status": "맞음",
@@ -24810,6 +29950,9 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
   ],
   "count": 1,
   "verification": {
@@ -24909,6 +30052,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -25005,6 +30152,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "맞음",
@@ -25044,6 +30195,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -25121,6 +30276,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "못 찾음",
@@ -25133,6 +30292,39 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 94"
+  }
+ },
+ {
+  "key": "지방세특례제도과-2406",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "지방세특례제도과-2406"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 69,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/09-일반분양.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "지방세특례제도과-2406(2026.10.1.) — 재개발 의무 임대주택 포괄양수 임대사업자, 이전고시 전 입주만으로 감면 배제 안 함 — ",
+   "sources": [
+    "https://olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099427"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
   }
  },
  {
@@ -25215,6 +30407,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 11,
   "verification": {
@@ -25338,6 +30534,10 @@
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 15,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
@@ -25382,6 +30582,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -25438,6 +30642,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -25615,6 +30823,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 25,
   "verification": {
    "status": "고칠 것",
@@ -25660,6 +30872,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -25726,6 +30942,10 @@
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -25932,6 +31152,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 28,
   "verification": {
    "status": "고칠 것",
@@ -25977,6 +31201,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -26112,6 +31340,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 17,
   "verification": {
    "status": "맞음",
@@ -26178,6 +31410,10 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "맞음",
@@ -26222,6 +31458,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -26302,6 +31542,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "고칠 것",
@@ -26365,6 +31609,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -26444,6 +31692,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 8,
   "verification": {
    "status": "맞음",
@@ -26455,6 +31707,39 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 112"
+  }
+ },
+ {
+  "key": "2011두22792",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2011두22792"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 110,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 세입자 주거이전비는 토지보상법 준용, 사업시행인가 고시 당시 시행규칙·고시 시점 기준 산정. 이사비 대상자는 이주하는 거주자",
+   "sources": [
+    "https://www.law.go.kr/precInfoP.do?mode=0&precSeq=165224"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 A-도정법-절차.md"
   }
  },
  {
@@ -26604,6 +31889,10 @@
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 21,
   "verification": {
    "status": "맞음",
@@ -26663,6 +31952,10 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 5,
   "verification": {
    "status": "고칠 것",
@@ -26720,6 +32013,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -26781,6 +32078,10 @@
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 5,
   "verification": {
    "status": "맞음",
@@ -26831,6 +32132,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -26895,6 +32200,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -27024,6 +32333,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 16,
   "verification": {
    "status": "맞음",
@@ -27061,6 +32374,9 @@
   ],
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -27127,6 +32443,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 6,
   "verification": {
@@ -27197,6 +32517,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 7,
   "verification": {
@@ -27338,6 +32662,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 18,
   "verification": {
    "status": "일부 확인",
@@ -27401,6 +32729,9 @@
   "pages": [
    "docs/stages/08-이주-철거-착공.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -27412,6 +32743,39 @@
     "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60075086",
     "http://www.lawtimes.co.kr/news/articleView.html?idxno=201644"
    ]
+  }
+ },
+ {
+  "key": "2015두51309",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2015두51309"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 110,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 현금청산 협의 불성립 시 수용재결로 취득, 보상금 가격산정기준일은 수용재결일. 분양계약 미체결 현금청산 조항의 의미",
+   "sources": [
+    "https://www.law.go.kr/LSW/precInfoP.do?precSeq=183812"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 A-도정법-절차.md"
   }
  },
  {
@@ -27439,6 +32803,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -27490,6 +32858,9 @@
   "pages": [
    "docs/stages/09-일반분양.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -27534,6 +32905,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 3,
   "verification": {
@@ -27606,6 +32981,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "고칠 것",
@@ -27671,6 +33050,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "고칠 것",
@@ -27682,6 +33065,39 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 92"
+  }
+ },
+ {
+  "key": "2017두40068",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "대법원 2017두40068"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 주거이전비·이사비(토지보상법 시행규칙§54·§55)",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 조합원이 같은 구역 다른 건물 세입자이면 세입자 주거이전비 불가(생활법령 요약, 판결문 미열람)",
+   "sources": [
+    "https://www.easylaw.go.kr/CSA/template/hwp/csm/1168/3-2-3-6/parsed/content.view.html"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -27780,6 +33196,10 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 13,
   "verification": {
    "status": "고칠 것",
@@ -27791,6 +33211,98 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 117"
+  }
+ },
+ {
+  "key": "2017두52504",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2017두52504"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 52,
+    "section": "5. 조합원의 세금 > 5-1. 입주권 장기보유특별공제",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 74,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "입주권 장특공은 관리처분인가 전 양도차익만, 1세대1주택 의제 입주권도 같음",
+   "sources": [
+    "https://www.scourt.go.kr/sjudge/1509327514191_103834.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "2017두66824",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2017두66824",
+   "대법원 2017두66824"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 58,
+    "section": "4. 조합의 세금 > 4-1. 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 79,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 92,
+    "section": "7. 쟁점 문답 > Q12-1. 옛 도로를 공짜로 받았는데 취득세를 내나요?",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/12-이전고시.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 20,
+   "note": "기부채납 토지 취득세 비과세(지방세법 제9조 제2항)에 관해 번호 확인 자료를 찾았습니다. 조세심판원 조심2026지0488(2026.5.28., 기각, olta 게재)은 재개발 사업시행자가 취득한 토지 중 신설 정비기반시설 편입 토지에 대한 비과세 경정청구를 거부한 처분을 유지했습니다. 근거는 도시정비법 제97조 제2항에 따라 귀속에 대응해 용도폐지 기반시설을 무상으로 받았으면 그것이 반대급부라는 것이고, 같은 취지로 조심2025지0467(2025.11.11.)을 들었습니다. 이 결정은 대법원 2011.11.10. 선고 2011두1",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60099322",
+    "https://scourt.go.kr/sjudge/1554684943757_095543.pdf"
+   ]
   }
  },
  {
@@ -27833,6 +33345,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/14-해산-청산.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "일부 확인",
@@ -27844,6 +33360,39 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 123"
+  }
+ },
+ {
+  "key": "2018나2061148",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2018나2061148"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 55,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 보상금과 인도",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재결 보상금 지급·공탁하면 소유권 취득, 이주정착금·주거이전비·이사비는 공법상 권리(행정소송)이고 인도의무와 동시이행 아님",
+   "sources": [
+    "https://www.law.go.kr/LSW/precInfoP.do?precSeq=217077"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 A-도정법-절차.md"
   }
  },
  {
@@ -27888,6 +33437,9 @@
   ],
   "pages": [
    "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -27940,6 +33492,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "미대조"
@@ -27963,6 +33519,9 @@
   ],
   "pages": [
    "docs/stages/10-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 1,
   "verification": {
@@ -28032,6 +33591,9 @@
   "pages": [
    "docs/stages/05-사업시행계획인가.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -28043,6 +33605,45 @@
     "https://www.scourt.go.kr/sjudge/1755738626079_101026.pdf",
     "https://housingwatch.co.kr/news/article.html?no=25301"
    ]
+  }
+ },
+ {
+  "key": "2022두44392",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2022두44392"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 주거이전비·이사비(토지보상법 시행규칙§54·§55)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 109,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "무상거주자도 세입자 주거이전비 대상, 사업으로 이주한 인과관계 필요",
+   "sources": [
+    "https://www.scourt.go.kr/sjudge/1691474555406_150235.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  },
  {
@@ -28128,6 +33729,10 @@
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 11,
   "verification": {
    "status": "고칠 것",
@@ -28139,6 +33744,45 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 119"
+  }
+ },
+ {
+  "key": "2022두51901",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2022두51901"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 동의율(도정법§35②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 64,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/03-조합설립.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 조합설립 동의율을 맞추려고 극소 지분을 넘겨 늘린 토지등소유자는 전체 수와 동의자 수에서 모두 뺌(성북구 사건, 인가 취소 유지)",
+   "sources": [
+    "https://www.law.go.kr/LSW/precInfoP.do?precSeq=236785"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 A-도정법-절차.md"
   }
  },
  {
@@ -28204,6 +33848,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 8,
   "verification": {
@@ -28320,6 +33968,10 @@
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 14,
   "verification": {
    "status": "상자 대조에서 확인: 못 찾음",
@@ -28378,6 +34030,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 5,
   "verification": {
    "status": "일부 확인",
@@ -28417,6 +34073,9 @@
   ],
   "pages": [
    "docs/stages/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재건축"
   ],
   "count": 2,
   "verification": {
@@ -28483,6 +34142,10 @@
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 6,
   "verification": {
    "status": "맞음",
@@ -28522,6 +34185,9 @@
   "pages": [
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 2,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -28533,6 +34199,46 @@
     "https://www.sedaily.com/article/20025243",
     "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60086647"
    ]
+  }
+ },
+ {
+  "key": "2024두31185",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2024두31185"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 92,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 111,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md",
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "서울 구 조례 제27조 제2항 제3호 단서(2003.12.30. 전 공유지분 90㎡ 이상)와 상속: 기준일 전 상속 개시면 등기가 늦어도 적용 가능, 쪼개기 목적이면 예외",
+   "sources": [
+    "https://www.scourt.go.kr/sjudge/1748999880361_101800.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 A-도정법-절차.md"
   }
  },
  {
@@ -28579,6 +34285,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/09-일반분양.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -28631,6 +34341,10 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 4,
   "verification": {
@@ -28705,6 +34419,9 @@
   "pages": [
    "docs/stages/11-준공-입주.md"
   ],
+  "tracks": [
+   "재건축"
+  ],
   "count": 9,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
@@ -28732,14 +34449,76 @@
     "line": 862,
     "section": "5. 조합원의 세금 > 5-5. 완공 뒤 신축주택 양도 때의 양도차익",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 81,
+    "section": "5. 조합원의 세금 > 5-4. 청산금을 낸 조합원",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 95,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/13-청산금-현금청산.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
-  "count": 1,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 3,
   "verification": {
-   "status": "미대조"
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "청산금납부분 표2 거주요건은 신축주택 거주기간만으로, 기존건물분은 합산",
+   "sources": [
+    "https://www.scourt.go.kr/sjudge/1768355468895_105108.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "2025두35035",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2025두35035"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 56,
+    "section": "4. 조합의 세금 > 4-2. 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 68,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/09-일반분양.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "체비지 취득세 면제: 일반분양 절차 없이 임대로 쓰다 귀속시킨 부동산은 '체비지' 아님(원심 서울고법 2024누72300, 1심 서울행법 2023구합69749)",
+   "sources": [
+    "https://www.law.go.kr/precInfoP.do?precSeq=622881"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 A-도정법-절차.md"
   }
  },
  {
@@ -28756,12 +34535,42 @@
     "line": 172,
     "section": "2. 실무: 조합이 할 일 > 2-6. 기부채납과 정비기반시설(도정법§97)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 63,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 정비기반시설(도정법§96·§97)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 116,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 80,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/12-이전고시.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
-  "count": 1,
+  "tracks": [
+   "재개발",
+   "재건축"
+  ],
+  "count": 5,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 71,
@@ -28820,6 +34629,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
   ],
   "count": 5,
   "verification": {
@@ -29004,6 +34817,10 @@
    "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 25,
   "verification": {
    "status": "맞음",
@@ -29015,6 +34832,85 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 121"
+  }
+ },
+ {
+  "key": "법제처18-0411",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 18-0411"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 73,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "제74조 제1항 제8호 세입자 손실보상 명세는 재개발·주거환경개선에 적용, 민간 재건축 시행자는 대상 아님",
+   "sources": [
+    "https://www.law.go.kr/LSW/expcInfoP.do?expcSeq=329445&mode=2"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 A-도정법-절차.md"
+  }
+ },
+ {
+  "key": "법제처18-0588",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 18-0588"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 93,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 66,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/01-정비구역-지정.md",
+   "docs/redev/03-조합설립.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재개발 존치 건축물 소유자도 조합설립 동의 대상·조합원 자격 있는 토지등소유자",
+   "sources": [
+    "https://www.law.go.kr/LSW/expcInfoP.do?expcSeq=330645&mode=2"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 A-도정법-절차.md"
   }
  },
  {
@@ -29055,6 +34951,10 @@
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
   "count": 4,
   "verification": {
    "status": "맞음",
@@ -29066,6 +34966,85 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 42"
+  }
+ },
+ {
+  "key": "법제처22-0127",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 22-0127"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 66,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/13-청산금-현금청산.md",
+    "line": 101,
+    "section": "7. 쟁점 문답 > Q13-1. 재개발에도 재건축부담금이 있나요?",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/13-청산금-현금청산.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "법제처 22-0127(2022.5.27.) — 재건축부담금 대상은 재건축·소규모재건축(토지등소유자 직접 시행 소규모재건축 제외) — ",
+   "sources": [
+    "https://www.nepla.ai/wiki/국토와-건설-부동산/재개발-재건축/-유권해석-재건축초과이익-환수에-관한-법률-제2조-정의/-법제처-유권해석-재건축초과이익-환수에-관한-법률-에-따른-재건축부담금의-부과대상-사업의-범위-재건축초과이익-환수에-관한-법률-제2조제1호-등-관련-jxm9lr3vg9pg"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "법제처26-0173",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 26-0173"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 영업손실보상(도정법 시행령§54②·③)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/08-이주-철거-착공.md",
+    "line": 111,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/08-이주-철거-착공.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "재개발 대조에서 확인(열어 본 페이지)",
+   "conclusion": "재정비촉진구역 재개발 영업손실 보상대상자 기준일 = 재정비촉진계획 공람공고일",
+   "sources": [
+    "https://opinion.lawmaking.go.kr/nl4li/lsItptEmp/450377?mode=all"
+   ],
+   "checked": "2026-12-20",
+   "from": "재개발 대조 B-조합원-세입자-세금.md"
   }
  }
 ]

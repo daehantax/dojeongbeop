@@ -12,6 +12,7 @@
    "제3조",
    "제3조의2",
    "제4조",
+   "제7조",
    "제8조",
    "제9조",
    "제10조",
@@ -57,10 +58,13 @@
    "제59조",
    "제60조",
    "제62조",
+   "제63조",
    "제64조",
+   "제65조",
    "제66조",
    "제72조",
    "제73조",
+   "제73조의2",
    "제74조",
    "제76조",
    "제77조",
@@ -75,6 +79,10 @@
    "제89조",
    "제90조",
    "제97조",
+   "제101조의2",
+   "제101조의3",
+   "제101조의4",
+   "제101조의5",
    "제102조",
    "제103조",
    "제104조의7",
@@ -86,6 +94,7 @@
    "제124조",
    "제125조",
    "제132조",
+   "제133조",
    "제135조",
    "제137조",
    "제138조",
@@ -97,6 +106,17 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/guide/사업-한눈에.md",
    "docs/guide/이-책을-보는-법.md",
+   "docs/redev/01-정비구역-지정.md",
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/03-조합설립.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/11-준공-입주.md",
+   "docs/redev/12-이전고시.md",
+   "docs/redev/13-청산금-현금청산.md",
+   "docs/redev/index.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/01-정비구역-지정.md",
@@ -123,6 +143,7 @@
    "도시 및 주거환경정비법 시행령"
   ],
   "articles_cited": [
+   "제9조",
    "제18조의4",
    "제27조",
    "제30조",
@@ -130,10 +151,12 @@
    "제36조",
    "제39조",
    "제42조",
+   "제54조",
    "제55조",
    "제59조",
    "제60조",
    "제63조",
+   "제68조",
    "제81조",
    "제82조",
    "제88조",
@@ -144,6 +167,12 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/redev/01-정비구역-지정.md",
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/09-일반분양.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -256,6 +285,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/index.md",
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
@@ -283,15 +316,18 @@
    "제34조",
    "제45조",
    "제46조",
+   "제51조",
    "제64조",
    "제72조",
    "제74조",
    "제89조",
    "제124조",
    "제154조",
+   "제155조",
    "제156조의2",
    "제162조",
    "제163조",
+   "제164조",
    "제166조",
    "제167조의3",
    "제167조의4",
@@ -304,6 +340,12 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/guide/사업-한눈에.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/11-준공-입주.md",
+   "docs/redev/13-청산금-현금청산.md",
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
@@ -339,6 +381,9 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/redev/04-시공자-선정.md",
+   "docs/redev/09-일반분양.md",
+   "docs/redev/12-이전고시.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -405,15 +450,23 @@
   "articles_cited": [
    "제38조",
    "제73조",
+   "제74조",
    "제77조",
    "제104조의7",
-   "제106조"
+   "제106조",
+   "제133조"
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/redev/03-조합설립.md",
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/09-일반분양.md",
+   "docs/redev/13-청산금-현금청산.md",
+   "docs/redev/14-해산-청산.md",
+   "docs/redev/index.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/01-정비구역-지정.md",
@@ -476,6 +529,8 @@
    "제151조"
   ],
   "pages": [
+   "docs/redev/11-준공-입주.md",
+   "docs/redev/12-이전고시.md",
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -503,6 +558,7 @@
   ],
   "pages": [
    "docs/guide/사업-한눈에.md",
+   "docs/redev/05-사업시행계획인가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
@@ -519,9 +575,14 @@
    "지특법"
   ],
   "articles_cited": [
+   "제73조의2",
    "제74조"
   ],
   "pages": [
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/11-준공-입주.md",
+   "docs/redev/12-이전고시.md",
+   "docs/redev/index.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ]
@@ -688,9 +749,11 @@
    "주택법"
   ],
   "articles_cited": [
-   "제15조"
+   "제15조",
+   "제57조"
   ],
   "pages": [
+   "docs/redev/01-정비구역-지정.md",
    "docs/stages/09-일반분양.md"
   ]
  },
@@ -745,11 +808,34 @@
   ],
   "articles_cited": [
    "제30조",
+   "제65조",
    "제78조"
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/13-청산금-현금청산.md",
+   "docs/redev/index.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
+  ]
+ },
+ {
+  "name": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙",
+  "aliases": [
+   "토지보상법 시행규칙"
+  ],
+  "articles_cited": [
+   "제2조",
+   "제9조",
+   "제10조",
+   "제47조",
+   "제54조",
+   "제55조"
+  ],
+  "pages": [
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/index.md"
   ]
  }
 ]

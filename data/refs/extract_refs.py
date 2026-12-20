@@ -1,8 +1,10 @@
 """본문에서 법령 조문·예규·심판례·판례 인용을 뽑아 데이터로 만든다.
-사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더>
+사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json]
+트랙: docs/stages = 재건축, docs/redev = 재개발, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
 """
 import os, re, sys, json, collections, datetime
 repo, fboxes, fcases, out = sys.argv[1:5]
+fredev = sys.argv[5] if len(sys.argv) > 5 else None
 CHECKED = '2026-12-20'
 
 # 1) 법령 이름: 본문에 쓰인 줄임말 -> 정식 이름(국가법령정보센터 법령명)
@@ -34,6 +36,9 @@ LAWS = {
  '민법': ['민법'], '상법': ['상법'], '행정소송법': ['행정소송법'], '주택법': ['주택법'], '건축법': ['건축법'],
  '건설산업기본법': ['건설산업기본법'], '농어촌특별세법': ['농어촌특별세법'],
  '공익사업을 위한 토지 등의 취득 및 보상에 관한 법률': ['토지보상법'],
+ '공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙': ['토지보상법 시행규칙'],
+ '공공주택 특별법': ['공공주택 특별법','공공주택특별법'],
+ '지방세특례제한법 시행령': ['지방세특례제한법 시행령','지특법 시행령'],
  '개발이익 환수에 관한 법률': ['개발이익환수법'],
  '도시개발법': ['도시개발법'],
 }
@@ -52,10 +57,16 @@ CASE_PATS = [
  ('예규', re.compile(r'((?:서면|사전|기준)-\d{4}-\d{3,5}|재조세-\d+)')),
  ('예규', re.compile(r'(서면\d팀-\d{2,5}|서면법규과-\d+|[가-힣]{2,8}(?:세제과|세과|관리과|과|팀)-\d{2,5}|부가46015-\d+|서이46012-\d+|서삼-\d+|법규부가\d{4}-\d+|심사[가-힣]*\d{4}-\d{4})')),
  ('해석례', re.compile(r'(법제처\s?\d{2}-\d{4})')),
+ ('해석례', re.compile(r'(지방세특례제도과-\d+)')),
  ('지방세 해석', re.compile(r'(서울세제-\d+)')),
  ('통칙', re.compile(r'(기본통칙\s?\d+-\d+…\d+|집행기준\s?\d+-\d+-\d+)')),
 ]
 def norm(s): return re.sub(r'\s+', '', s).replace('서울고등법원','서울고법').replace('서울행정법원','서울행법').replace('부산고등법원','부산고법').replace('부산지방법원','부산지법')
+
+def track_of(rel):
+    if rel.startswith('docs/stages/'): return '재건축'
+    if rel.startswith('docs/redev/'): return '재개발'
+    return '공통'
 
 def front(txt):
     m = re.match(r'---\n(.*?)\n---\n', txt, re.S); d = {}
@@ -76,7 +87,7 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
         if not f.endswith('.md'): continue
         p = os.path.join(dp, f); rel = os.path.relpath(p, repo)
         txt = open(p, encoding='utf-8').read(); fm = front(txt)
-        pages.append({'file': rel, 'title': fm.get('title',''), 'stage': fm.get('stage',''), 'order': fm.get('order','')})
+        pages.append({'file': rel, 'title': fm.get('title',''), 'stage': fm.get('stage',''), 'order': fm.get('order',''), 'track': track_of(rel)})
         h2 = h3 = ''; inbox = False; sec_law = None
         fm_end = txt.find('\n---\n', 4) + 5 if txt.startswith('---') else 0
         fm_lines = txt[:fm_end].count('\n')
@@ -139,6 +150,7 @@ for x in C:
 for c in cites.values():
     c['raw'] = sorted(c['raw'])
     c['pages'] = sorted({o['file'] for o in c['occurrences']})
+    c['tracks'] = sorted({track_of(f) for f in c['pages']})
     c['count'] = len(c['occurrences'])
     c['verification'] = ver.get(c['key']) or ver.get(re.sub(r'^(서울고법|서울행법|부산고법|부산지법)', '', c['key'])) or {'status': '미대조'}
 for c in cites.values():
@@ -147,6 +159,14 @@ for c in cites.values():
         if hits:
             x=hits[0]; c['verification']={'status': '상자 대조에서 확인: '+x['status'], 'box_id': x['id'], 'note': x['finding'][:300], 'checked': CHECKED,
                'sources':[s.get('url') for s in x.get('sources',[]) if s.get('opened') and s.get('url','').startswith('http')][:3]}
+# 재개발 대조 결과는 1단계 결과가 없는(미대조) 인용에만 잇는다
+if fredev:
+    rv = {norm(x['number']): x for x in json.load(open(fredev, encoding='utf-8'))}
+    for c in cites.values():
+        x = rv.get(c['key'])
+        if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
+            c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
+                                 'checked': x.get('checked', CHECKED), 'from': '재개발 대조 ' + ', '.join(x.get('from',[]))}
 # 확인 필요 상자 판정
 boxes_by_file = collections.defaultdict(list)
 for x in B:
@@ -175,6 +195,7 @@ json.dump(sorted(cites.values(), key=lambda c:(c['type'], c['key'])), open(os.pa
 json.dump(chap, open(os.path.join(out,'chapters.json'),'w',encoding='utf-8'), ensure_ascii=False, indent=1)
 tc = collections.Counter(c['type'] for c in cites.values())
 print('pages', len(pages), 'citations', len(cites), dict(tc))
+print('tracks', collections.Counter(t for c in cites.values() for t in c['tracks']))
 print('verification', collections.Counter(c['verification']['status'] for c in cites.values() if c['type']!='법령'))
 print('laws', [(l['name'], len(l['articles_cited'])) for l in lawlist])
 print('inferred', collections.Counter(o.get('law_inferred') for c in cites.values() for o in c['occurrences'] if c['type']=='법령'))
