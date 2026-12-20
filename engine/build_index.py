@@ -3,7 +3,8 @@
 사용: python engine/build_index.py [--dist docs/.vitepress/dist]
   --dist 를 주면 빌드된 화면에서 실제 제목 앵커(#...)를 읽어 정확한 링크를 만듭니다.
 결과: supabase/functions/ask/book_index.json
-조각마다 track(재건축·재개발·주택조합·공통)을 붙입니다. docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, docs/garo = 가로주택, 그 밖 = 공통.
+조각마다 track(재건축·재개발·주택조합·가로주택·도시개발·공통)을 붙입니다. docs/stages = 재건축, docs/redev = 재개발, docs/housing = 주택조합, docs/garo = 가로주택, docs/urban = 도시개발, 그 밖 = 공통.
+  --keep 이전 book_index.json 을 주면, 빌드 없이 다시 만들 때 같은 쪽·같은 줄·같은 소제목 조각은 이전 색인의 앵커(빌드한 화면 기준)를 그대로 씁니다.
 """
 import argparse, html, json, os, re, unicodedata
 
@@ -25,6 +26,7 @@ def track_of(rel):
     if rel.startswith("docs/redev/"): return "재개발"
     if rel.startswith("docs/housing/"): return "주택조합"
     if rel.startswith("docs/garo/"): return "가로주택"
+    if rel.startswith("docs/urban/"): return "도시개발"
     return "공통"
 
 def plain(md):
@@ -48,7 +50,11 @@ def dist_ids(dist, rel):
     return [html.unescape(x) for x in re.findall(r'<h[23][^>]*\sid="([^"]+)"', t)]
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--dist"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--dist"); ap.add_argument("--keep"); a = ap.parse_args()
+    keep = {}
+    if a.keep:
+        for c in json.load(open(a.keep, encoding="utf-8"))["chunks"]:
+            keep[(c["file"], c["line"], c["section"])] = c["url"].split("#", 1)[1]
     cites = json.load(open(os.path.join(ROOT, "data/refs/citations.json"), encoding="utf-8"))
     by_loc = {}
     for c in cites:
@@ -80,7 +86,8 @@ def main():
                 if level == 2: h2 = htxt
                 body = "\n".join(lines[start + 1:end])
                 if level == 2 and not plain(body): continue
-                anchor = ids[k] if ids else slugify(htxt)
+                sec = (h2 + " > " + htxt) if level == 3 else htxt
+                anchor = ids[k] if ids else keep.get((rel, start + 1, sec)) or slugify(htxt)
                 refs = {}
                 for ln in range(start + 1, end + 1):
                     for c in by_loc.get((rel, ln), []):
