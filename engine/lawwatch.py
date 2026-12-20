@@ -165,9 +165,13 @@ def safe(s):
 
 # ---------- 1·2. 법령과 조문 ----------
 
-def changed_laws(client, days, watched_names):
-    """기간 안 매일의 법령 변경이력(lsHstInf)에서 책이 인용하는 법령만 골라 돌려줍니다."""
+def changed_laws(client, days, watched_names, renamed=None):
+    """기간 안 매일의 법령 변경이력(lsHstInf)에서 책이 인용하는 법령만 골라 돌려줍니다.
+    renamed: {새 이름: 책이 쓰는 이름}. 법 이름이 바뀐 뒤에도 같은 법으로 이어 봅니다."""
     watched = {norm_name(n): n for n in watched_names}
+    for new, old in (renamed or {}).items():
+        if norm_name(old) in watched:
+            watched[norm_name(new)] = watched[norm_name(old)]
     found = {}
     for d in days:
         data = client.get("lawSearch.do", target="lsHstInf", regDt=ymd(d), display=100)
@@ -323,7 +327,7 @@ def run(since, until, client, out_dir):
 
     names = [l["name"] for l in laws] + [p["law"] for p in watch["pending"]]
     by_name = {l["name"]: l for l in laws}
-    law_changes = changed_laws(client, days, sorted(set(names)))
+    law_changes = changed_laws(client, days, sorted(set(names)), watch.get("renamed"))
     for lc in law_changes:
         arts = by_name.get(lc["law"], {}).get("articles_cited", [])
         lc["articles"] = changed_articles(client, lc, arts, since) if lc["law_id"] else []

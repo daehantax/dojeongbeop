@@ -87,6 +87,36 @@ class T(unittest.TestCase):
         self.assertIn("주택법", names)
         self.assertIn("주택법 시행령", names)
 
+    def test_offline_garo_keyword(self):
+        # 가로주택 트랙 검색어(가로주택정비사업)로 찾은 새 해석은 후보에 오르고, 가로주택 장에 이미 있는 번호는 빠짐
+        with tempfile.TemporaryDirectory() as d:
+            c = lawwatch.Client(offline_dir=FIX)
+            r, path = lawwatch.run("20261214", "20261220", c, d)
+            nums = [x["number"] for x in r["rulings"]]
+            self.assertIn("서면-2099-법규재산-0007", nums)
+            self.assertNotIn("서면-2021-법규재산-5143", nums)
+            ids = [p["id"] for p in r["pending"]]
+            self.assertIn("소규모주택정비법-제명변경", ids)
+
+    def test_garo_laws_watched(self):
+        # 가로주택 장이 인용하는 소규모주택정비법·시행령이 지켜볼 법령 목록에 들어 있음
+        laws = json.load(open(os.path.join(lawwatch.ROOT, "data", "refs", "laws.json"), encoding="utf-8"))
+        names = {l["name"] for l in laws}
+        self.assertIn("빈집 및 소규모주택 정비에 관한 특례법", names)
+        self.assertIn("빈집 및 소규모주택 정비에 관한 특례법 시행령", names)
+
+    def test_renamed_law_followed(self):
+        # 2027.9.9. 법 이름이 바뀐 뒤 변경이력에 새 이름으로 나와도 책이 쓰는 이름으로 잡힘
+        class Fake:
+            calls = 0
+            def get(self, endpoint, **p):
+                return {"LawSearch": {"law": {"법령명한글": "소규모주택정비에 관한 특례법", "법령ID": "012805",
+                        "법령일련번호": "999100", "공포일자": "20270910", "시행일자": "20270910", "제개정구분명": "일부개정"}}}
+        import datetime as _dt
+        out = lawwatch.changed_laws(Fake(), [_dt.date(2027, 9, 10)], ["빈집 및 소규모주택 정비에 관한 특례법"],
+                                    {"소규모주택정비에 관한 특례법": "빈집 및 소규모주택 정비에 관한 특례법"})
+        self.assertEqual([x["law"] for x in out], ["빈집 및 소규모주택 정비에 관한 특례법"])
+
     def test_no_key_online_stops(self):
         c = lawwatch.Client(oc=None)
         with self.assertRaises(SystemExit):
