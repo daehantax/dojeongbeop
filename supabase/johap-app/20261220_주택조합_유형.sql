@@ -1,5 +1,5 @@
 -- 조합 통합관리 프로그램(Supabase 프로젝트 johap-test)에 주택조합 유형을 더합니다.
--- 아직 적용하지 않았습니다. 석제 세무사님 승인 뒤 SQL 편집기나 마이그레이션으로 한 번 실행합니다.
+-- 2026-12-21 석제 세무사님 승인으로 johap-test에 적용했습니다(마이그레이션 housing_union_type, housing_seed_revoke_public).
 -- 화면(docs/public/app/index.html)의 주택조합 선택지는 이 SQL을 적용한 뒤에 main에 합쳐야 합니다.
 -- 바꾸는 것: ① 사업 유형에 housing(지역·직장주택조합), remodel(리모델링주택조합) 허용
 --            ② 주택조합용 계정 9개를 넣는 seed_accounts_housing
@@ -21,7 +21,7 @@ create or replace function public.seed_accounts_housing(p_union uuid)
 as $function$
 begin
   insert into accounts(union_id, code, name, kind, budget_code, tax_tags, grp, sort)
-  select p_union, c, n, k, nullif(b, ''), '{}'::jsonb, g, s from (values
+  select p_union, c, n, k, nullif(b, ''), tag_default(c), g, s from (values
     ('106', '토지 계약금(매입 진행 중)', 'asset', '', '채권·대여금', 13),
     ('107', '매도청구 공탁금', 'asset', '', '채권·대여금', 14),
     ('138', '가입비등 예치금(예치기관)', 'asset', '', '채권·대여금', 18),
@@ -39,6 +39,9 @@ begin
   update accounts a set tax_tags = tag_default('185') where a.union_id = p_union and a.code = '199'
     and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
 end $function$;
+
+-- 다른 seed 함수처럼 안에서만 부름: 화면·외부에서 직접 부르지 못하게 함
+revoke execute on function public.seed_accounts_housing(uuid) from public, anon, authenticated;
 
 create or replace function public.init_union(p_union uuid, p_type text, p_spec boolean, p_est date, p_ct text)
  returns void
