@@ -9,6 +9,7 @@
   ],
   "articles_cited": [
    "제2조",
+   "제3조",
    "제3조의2",
    "제4조",
    "제8조",
@@ -24,10 +25,12 @@
    "제21조",
    "제22조",
    "제23조",
+   "제26조",
    "제27조",
    "제28조",
    "제29조",
    "제29조의2",
+   "제29조의3",
    "제30조",
    "제31조",
    "제32조",
@@ -39,8 +42,10 @@
    "제38조",
    "제39조",
    "제40조",
+   "제42조",
    "제43조",
    "제45조",
+   "제47조",
    "제50조",
    "제52조",
    "제54조",
@@ -48,8 +53,10 @@
    "제56조",
    "제56조의2",
    "제57조",
+   "제58조",
+   "제59조",
+   "제60조",
    "제62조",
-   "제63조",
    "제64조",
    "제66조",
    "제72조",
@@ -90,6 +97,7 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/guide/사업-한눈에.md",
    "docs/guide/이-책을-보는-법.md",
+   "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
@@ -116,18 +124,21 @@
   ],
   "articles_cited": [
    "제18조의4",
-   "제20조",
    "제27조",
    "제30조",
    "제33조",
    "제36조",
+   "제39조",
    "제42조",
    "제55조",
+   "제59조",
    "제60조",
    "제63조",
    "제81조",
    "제82조",
    "제88조",
+   "제102조",
+   "제103조의2",
    "제156조의2",
    "제166조"
   ],
@@ -139,6 +150,7 @@
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
+   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md",
@@ -166,6 +178,7 @@
   ],
   "pages": [
    "docs/articles/038-조합의-법인격.md",
+   "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
@@ -213,6 +226,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -227,6 +241,7 @@
   ],
   "articles_cited": [
    "제17조",
+   "제21조",
    "제45조",
    "제88조",
    "제89조",
@@ -241,7 +256,10 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md",
+   "docs/stages/02-추진위원회.md",
+   "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -261,12 +279,15 @@
    "소득령"
   ],
   "articles_cited": [
+   "제3조",
    "제34조",
+   "제45조",
    "제46조",
    "제64조",
    "제72조",
    "제74조",
    "제89조",
+   "제124조",
    "제154조",
    "제156조의2",
    "제162조",
@@ -383,6 +404,7 @@
   ],
   "articles_cited": [
    "제38조",
+   "제73조",
    "제77조",
    "제104조의7",
    "제106조"
@@ -391,6 +413,8 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/issues/핵심-쟁점.md",
+   "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
@@ -402,6 +426,7 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/10-공사기간-조합운영.md",
+   "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ]
@@ -414,6 +439,7 @@
    "조특령"
   ],
   "articles_cited": [
+   "제82조",
    "제104조의4"
   ],
   "pages": [
@@ -421,8 +447,10 @@
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/stages/03-조합설립.md",
+   "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
+   "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ]
  },
@@ -441,12 +469,14 @@
    "제20조",
    "제86조의2",
    "제87조",
+   "제103조의2",
    "제103조의29",
    "제106조",
    "제107조",
    "제151조"
   ],
   "pages": [
+   "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
@@ -463,6 +493,7 @@
   ],
   "articles_cited": [
    "제3조의2",
+   "제18조",
    "제18조의4",
    "제20조",
    "제28조의2",
@@ -471,6 +502,7 @@
    "제166조"
   ],
   "pages": [
+   "docs/guide/사업-한눈에.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
@@ -577,6 +609,20 @@
   ]
  },
  {
+  "name": "상속세 및 증여세법",
+  "aliases": [
+   "상속세 및 증여세법",
+   "상증법"
+  ],
+  "articles_cited": [
+   "제4조의2",
+   "제21조"
+  ],
+  "pages": [
+   "docs/stages/01-정비구역-지정.md"
+  ]
+ },
+ {
   "name": "민법",
   "aliases": [
    "민법"
@@ -584,6 +630,11 @@
   "articles_cited": [
    "제49조",
    "제52조",
+   "제56조",
+   "제58조",
+   "제60조",
+   "제62조",
+   "제66조",
    "제81조",
    "제83조",
    "제84조",
@@ -693,10 +744,12 @@
    "토지보상법"
   ],
   "articles_cited": [
+   "제30조",
    "제78조"
   ],
   "pages": [
-   "docs/stages/05-사업시행계획인가.md"
+   "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ]
  }
 ]

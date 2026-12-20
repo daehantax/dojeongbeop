@@ -1,11 +1,12 @@
-# 주 1회 법령·판례 변경 감지
-# - main에 합쳐지고, 저장소 Secrets에 LAW_OC(국가법령정보 Open API 인증값)를 넣어야 움직입니다.
+# 법령·판례 변경 감지 (GitHub에서 손으로 돌리는 방식, 예비용)
+# - 기본은 사무실 PC에서 engine/run_weekly.bat 로 돌립니다(engine/README.md).
+# - 국가법령정보 Open API는 신청서에 적은 서버 IP를 호출마다 확인합니다. GitHub 실행 서버는
+#   IP가 매번 바뀌어 거절될 가능성이 높아, 매주 자동 실행(schedule)은 꺼 두었습니다.
+# - 쓰려면 저장소 Secrets에 LAW_OC를 넣고 Actions 탭에서 "Run workflow"를 누릅니다.
 # - 책 본문(docs/)은 고치지 않습니다. 바뀐 것이 있으면 이슈 하나로 알려 줍니다.
 name: 법령 변경 감지
 
 on:
-  schedule:
-    - cron: "0 0 * * 1"   # 매주 월요일 09:00(한국 시간)
   workflow_dispatch:
     inputs:
       since:

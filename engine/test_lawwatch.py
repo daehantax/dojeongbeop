@@ -23,6 +23,24 @@ class T(unittest.TestCase):
         self.assertEqual(len(lawwatch.find_records(one, ("법령명한글",))), 1)
         self.assertEqual(len(lawwatch.find_records(many, ("법령명한글",))), 2)
 
+    def test_auth_failure_is_caught(self):
+        bad = ('<?xml version="1.0" encoding="UTF-8"?><Response><result>사용자 정보 검증에 실패하였습니다.</result>'
+               '<msg>OPEN API 호출 시 사용자 검증을 위하여 정확한 서버장비의 IP주소 및 도메인주소를 등록해 주세요.</msg></Response>')
+        with self.assertRaises(lawwatch.AuthError):
+            lawwatch.check_auth(bad)
+        lawwatch.check_auth('{"LawSearch": {"law": []}}')  # 정상 응답은 통과
+
+    def test_read_oc_from_env(self):
+        old = os.environ.get("LAW_OC")
+        os.environ["LAW_OC"] = " abc "
+        try:
+            self.assertEqual(lawwatch.read_oc(), "abc")
+        finally:
+            if old is None:
+                del os.environ["LAW_OC"]
+            else:
+                os.environ["LAW_OC"] = old
+
     def test_offline_run(self):
         with tempfile.TemporaryDirectory() as d:
             c = lawwatch.Client(offline_dir=FIX)

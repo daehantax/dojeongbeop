@@ -1,3 +1,7 @@
 node_modules/
 docs/.vitepress/dist/
 docs/.vitepress/cache/
+
+# 국가법령정보 Open API 인증값(개인 정보, 올리지 않음)
+engine/LAW_OC.txt
+engine/reports/

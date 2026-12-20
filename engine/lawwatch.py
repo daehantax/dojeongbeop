@@ -90,7 +90,7 @@ class Client:
             with open(path, encoding="utf-8") as f:
                 return json.load(f)
         if not self.oc:
-            raise SystemExit("LAW_OC(국가법령정보 Open API 인증값)가 없습니다. --offline 으로 시험하거나 환경변수 LAW_OC를 넣어 주세요.")
+            raise SystemExit("LAW_OC(국가법령정보 Open API 인증값)가 없습니다. engine/LAW_OC.txt 첫 줄에 인증값을 적거나 환경변수 LAW_OC를 넣어 주세요. 시험만 하려면 --offline 을 씁니다.")
         params.update({"OC": self.oc, "type": "JSON"})
         url = BASE + endpoint + "?" + urllib.parse.urlencode(params)
         self.calls += 1
@@ -99,16 +99,65 @@ class Client:
                 with urllib.request.urlopen(url, timeout=30) as r:
                     body = r.read().decode("utf-8", "replace")
                 time.sleep(self.pause)
+                check_auth(body)
                 try:
                     return json.loads(body)
                 except json.JSONDecodeError:
                     # 인증값 오류 등은 HTML/텍스트로 옵니다.
                     raise RuntimeError(f"JSON이 아닌 응답: {body[:200]}")
+            except AuthError:
+                raise
             except Exception as e:  # noqa: BLE001
                 if attempt == 2:
                     raise
                 time.sleep(2 * (attempt + 1))
         return {}
+
+
+class AuthError(RuntimeError):
+    """인증값(OC)이나 등록한 IP·도메인이 맞지 않을 때."""
+
+
+AUTH_HELP = (
+    "국가법령정보 Open API가 사용자 검증을 거절했습니다.\n"
+    "1) 인증값(OC)이 open.law.go.kr 가입 이메일의 @ 앞부분과 같은지 확인합니다.\n"
+    "2) OPEN API 신청이 '승인'인지 공동활용 신청리스트에서 확인합니다.\n"
+    "3) 신청서에 적은 서버 IP가 지금 이 PC의 공인 IP와 같은지 확인합니다.\n"
+    "   (IP가 바뀌었으면 open.law.go.kr에서 신청 내용을 고칩니다. 문의 02-2109-6446)"
+)
+
+
+def check_auth(body):
+    """응답이 HTTP 200이어도 본문에 검증 실패 문구가 있으면 멈춥니다."""
+    if "사용자 정보 검증에 실패" in body or "IP주소 및 도메인주소를 등록" in body:
+        raise AuthError(AUTH_HELP + "\n\n받은 응답: " + body[:300])
+
+
+def read_oc():
+    """인증값은 환경변수 LAW_OC, 없으면 engine/LAW_OC.txt 첫 줄에서 읽습니다."""
+    oc = (os.environ.get("LAW_OC") or "").strip()
+    if oc:
+        return oc
+    path = os.path.join(ROOT, "engine", "LAW_OC.txt")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8-sig") as f:
+            for line in f:
+                line = line.strip()
+                if line and not line.startswith("#"):
+                    return line
+    return None
+
+
+def check_connection(client):
+    """인증값이 통하는지 한 번만 불러 봅니다."""
+    data = client.get("lawSearch.do", target="law", query="도시 및 주거환경정비법", display=1)
+    recs = find_records(data, ("법령명한글", "법령명"))
+    if not recs:
+        print("접속은 됐지만 결과가 비었습니다. 신청할 때 '법령' API에 체크했는지 확인합니다.")
+        print("받은 응답 일부:", json.dumps(data, ensure_ascii=False)[:300])
+        return 1
+    print("인증값이 통합니다. 찾은 법령:", pick(recs[0], "법령명한글", "법령명"))
+    return 0
 
 
 def safe(s):
@@ -302,9 +351,16 @@ def main(argv=None):
     ap.add_argument("--until", default=ymd(today))
     ap.add_argument("--offline", help="가짜 응답 폴더(시험용)")
     ap.add_argument("--out", default=os.path.join(ROOT, "engine", "reports"))
+    ap.add_argument("--check", action="store_true", help="인증값이 통하는지 한 번만 시험")
     a = ap.parse_args(argv)
-    client = Client(oc=os.environ.get("LAW_OC"), offline_dir=a.offline)
-    result, path = run(a.since, a.until, client, a.out)
+    client = Client(oc=read_oc(), offline_dir=a.offline)
+    try:
+        if a.check:
+            return check_connection(client)
+        result, path = run(a.since, a.until, client, a.out)
+    except AuthError as e:
+        print(e)
+        return 2
     n_art = sum(len(l["articles"]) for l in result["laws"])
     print(f"보고서: {path}")
     print(f"개정 법령 {len(result['laws'])}건, 바뀐 인용 조문 {n_art}개, 새 판례·해석 후보 {len(result['rulings'])}건")
