@@ -24,7 +24,7 @@ export function bookStyle(md) {
       if (tok.type === 'heading_open') {
         const inline = t[i + 1]
         if (tok.tag === 'h1') {
-          if (wrapFirstText(inline, /^((?:재개발|주택조합)\s*)?(\d+)단계\.\s*/, (m) => `<span class="ch-badge">${m[1] ? m[1].trim() + ' ' : ''}제<b>${m[2]}</b>장</span>`)) {
+          if (wrapFirstText(inline, /^((?:재개발|주택조합|리모델링)\s*)?(\d+)단계\.\s*/, (m) => `<span class="ch-badge">${m[1] ? m[1].trim() + ' ' : ''}제<b>${m[2]}</b>장</span>`)) {
             tok.attrJoin('class', 'ch-head')
           }
         } else if (tok.tag === 'h2') {
