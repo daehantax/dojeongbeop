@@ -76,6 +76,31 @@ for (const [q, t, files] of housing) {
   for (const h of hits.slice(0, 3)) console.log(`      ${h.score.toFixed(1)}  ${h.chunk.file.replace("docs/", "").slice(0, 26)} | ${h.chunk.section.slice(0, 40)}`);
 }
 console.log(`\n주택조합 질문 상위 5개 안에 맞는 조각: ${hok}/${housing.length}`);
+// 가로주택 질문: [질문, 고른 사업 유형, 맞는 파일 일부 목록]
+const garo: [string, "" | "가로주택", string[]][] = [
+  ["가로주택정비사업 조합설립 동의율 4분의 3 토지면적 3분의 2", "", ["garo/03-"]],
+  ["가로주택 입주권 2022년 1월 1일 전에 취득하면 조합원입주권인가요", "", ["garo/07-"]],
+  ["가로주택 조합원 신축 아파트 취득세 감면", "", ["garo/12-"]],
+  ["가로주택 매도청구 회답 60일 지연이자", "", ["garo/08-"]],
+  ["가로주택 세입자 주거이전비 지급 의무", "", ["garo/09-"]],
+  ["모아타운 임대주택 기본형건축비 80% 인수가격", "", ["garo/05-", "garo/10-", "garo/01-"]],
+  ["가로주택 개발부담금 부과 대상", "", ["garo/11-", "garo/01-", "garo/05-"]],
+  ["추진위원회 없이 조합설립 전 비용 승계", "가로주택", ["garo/02-"]],
+  ["가로주택 1+1 60㎡ 이하 전매 제한 3년", "", ["garo/06-", "garo/13-"]],
+  ["가로주택조합 해산 기한", "", ["garo/14-"]],
+  ["가로주택 분양신청 통지 90일 30일 60일", "", ["garo/06-"]],
+  ["2021년에 설립된 가로주택조합 비영리법인 법인세", "", ["garo/03-", "garo/11-"]],
+];
+let gok = 0;
+for (const [q, t, files] of garo) {
+  const hits = index.search(q, 6, t);
+  const good = hits.slice(0, 5).some((h) => files.some((f) => h.chunk.file.includes(f)));
+  if (good) gok++;
+  console.log(`${good ? "OK " : "--  "} [${t || "짐작:" + (detectTrack(q) || "없음")}] ${q}`);
+  for (const h of hits.slice(0, 3)) console.log(`      ${h.score.toFixed(1)}  ${h.chunk.file.replace("docs/", "").slice(0, 26)} | ${h.chunk.section.slice(0, 40)}`);
+}
+console.log(`\n가로주택 질문 상위 5개 안에 맞는 조각: ${gok}/${garo.length}`);
+if (detectTrack("가로주택 매도청구") !== "가로주택" || detectTrack("모아타운 임대주택") !== "가로주택") throw new Error("detectTrack 가로주택 실패");
 if (detectTrack("지역주택조합 매도청구") !== "주택조합" || detectTrack("재건축 매도청구") !== "재건축") throw new Error("detectTrack 주택조합 실패");
 if (detectTrack("재건축부담금 감경") !== "재건축" || detectTrack("세입자 주거이전비") !== "재개발" || detectTrack("청산금 양도시기") !== "") throw new Error("detectTrack 실패");
 
