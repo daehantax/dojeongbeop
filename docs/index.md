@@ -12,6 +12,9 @@ hero:
       text: 재개발 트랙(초안)
       link: /redev/
     - theme: alt
+      text: 가로주택 트랙(초안)
+      link: /garo/
+    - theme: alt
       text: 쟁점 문답 찾아보기
       link: /문답-찾기
     - theme: alt
