@@ -13,14 +13,14 @@ const slugify = (str) =>
 const plain = (s) => s.replace(/\*\*|`|::: ?\w*/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').trim()
 
 export default {
-  watch: ['../stages/*.md'],
+  watch: ['../stages/*.md', '../redev/*.md'],
   load(files) {
     const out = []
     for (const file of files.sort()) {
       const src = fs.readFileSync(file, 'utf8')
       const title = (src.match(/^title:\s*"?(.+?)"?\s*$/m) || [])[1] || ''
       const stage = (src.match(/^stage:\s*(.+)$/m) || [])[1] || ''
-      const url = '/stages/' + path.basename(file, '.md')
+      const url = '/' + path.basename(path.dirname(file)) + '/' + path.basename(file, '.md')
       const lines = src.split('\n')
       lines.forEach((line, i) => {
         const m = line.match(/^### (Q[\d-]+)\.\s*(.+)$/)

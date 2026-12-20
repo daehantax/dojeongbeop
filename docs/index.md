@@ -9,6 +9,9 @@ hero:
       text: 1단계부터 읽기
       link: /stages/01-정비구역-지정
     - theme: alt
+      text: 재개발 트랙(초안)
+      link: /redev/
+    - theme: alt
       text: 쟁점 문답 찾아보기
       link: /문답-찾기
     - theme: alt
