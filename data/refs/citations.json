@@ -907,15 +907,23 @@
     "line": 547,
     "section": "4. 조합의 세금 > 4-3. 종합부동산세: 미분양 주택 합산배제(종부령§4①3.)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 조합원 자격(시행령 제21조 제1항 제3호)",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/remodel/03-조합설립.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -6681,6 +6689,12 @@
     "line": 56,
     "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
     "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 103,
+    "section": "4. 조합의 세금 > 4-2. 그러나 비영리 의제는 없다",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -6692,6 +6706,7 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/index.md",
+   "docs/remodel/03-조합설립.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md"
@@ -6699,11 +6714,12 @@
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 27,
+  "count": 28,
   "verification": {
    "status": "미대조"
   }
@@ -7042,6 +7058,30 @@
     "section": "책의 짜임 > 공통 페이지",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 99,
+    "section": "4. 조합의 세금 > 4-1. 조합은 법인이다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 103,
+    "section": "4. 조합의 세금 > 4-2. 그러나 비영리 의제는 없다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 138,
+    "section": "4. 조합의 세금 > 4-4. 부가가치세 등록",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 35,
+    "section": "2. 조합 방식과 비교",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -7055,6 +7095,8 @@
    "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/reference/용어-풀이.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/15-부록-입주자대표회의.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -7064,10 +7106,11 @@
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 29,
+  "count": 33,
   "verification": {
    "status": "미대조"
   }
@@ -10402,7 +10445,8 @@
    "도정법 제76조",
    "도정법 제76조 제1항",
    "제76조",
-   "제76조 제1항"
+   "제76조 제1항",
+   "제76조 제6항"
   ],
   "occurrences": [
    {
@@ -10508,21 +10552,37 @@
     "line": 47,
     "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 130,
+    "section": "7. 쟁점 문답 > Q13-4. 리모델링에도 이전고시가 있나요?",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 16,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -11638,6 +11698,36 @@
     "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 32,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 130,
+    "section": "7. 쟁점 문답 > Q13-4. 리모델링에도 이전고시가 있나요?",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -11645,15 +11735,17 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 16,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -12506,6 +12598,33 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "민법 제32조",
+  "type": "법령",
+  "law": "민법",
+  "article": "제32조",
+  "raw": [
+   "민법 제32조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 107,
+    "section": "4. 조합의 세금 > 4-3. 그럼 영리법인인가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/03-조합설립.md"
+  ],
+  "tracks": [
+   "리모델링"
   ],
   "count": 1,
   "verification": {
@@ -13885,6 +14004,59 @@
   }
  },
  {
+  "key": "법인세법 제113조",
+  "type": "법령",
+  "law": "법인세법",
+  "article": "제113조",
+  "raw": [
+   "법인세법 제113조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 116,
+    "section": "4. 조합의 세금 > 4-3. 그럼 영리법인인가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-2. 일반분양 이익의 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 107,
+    "section": "4. 조합의 세금 > 4-3. 일반분양 세대의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 105,
+    "section": "4. 조합의 세금 > 4-1. 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 116,
+    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/10-일반분양.md",
+   "docs/remodel/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "법인세법 제29조",
   "type": "법령",
   "law": "법인세법",
@@ -13976,19 +14148,33 @@
     "line": 94,
     "section": "4. 조합의 세금 > 4-2. 법인으로 보는 단체면: 법인세 신고",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 107,
+    "section": "4. 조합의 세금 > 4-3. 그럼 영리법인인가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 127,
+    "section": "4. 조합의 세금 > 4-3. 그럼 영리법인인가",
+    "in_check_box": true
    }
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
    "docs/housing/04-조합설립인가.md",
    "docs/housing/10-일반분양.md",
-   "docs/housing/11-공사기간-조합운영.md"
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/remodel/03-조합설립.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "주택조합"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -14075,19 +14261,27 @@
     "line": 748,
     "section": "7. 쟁점 문답 > Q14-9. 조합은 해산할 때 청산소득 법인세를 내나?",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-2. 일반분양 이익의 법인세",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/garo/14-해산-청산.md",
+   "docs/remodel/10-일반분양.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재건축"
   ],
-  "count": 12,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -23408,6 +23602,130 @@
   }
  },
  {
+  "key": "상가건물 임대차보호법 제68조",
+  "type": "법령",
+  "law": "상가건물 임대차보호법",
+  "article": "제68조",
+  "raw": [
+   "제68조 제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 57,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "상가건물 임대차보호법 제76조",
+  "type": "법령",
+  "law": "상가건물 임대차보호법",
+  "article": "제76조",
+  "raw": [
+   "제76조 제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "상가건물 임대차보호법 제78조",
+  "type": "법령",
+  "law": "상가건물 임대차보호법",
+  "article": "제78조",
+  "raw": [
+   "제78조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 57,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "상가건물 임대차보호법 제9조",
+  "type": "법령",
+  "law": "상가건물 임대차보호법",
+  "article": "제9조",
+  "raw": [
+   "상가건물 임대차보호법 제9조 제1항",
+   "상임법 제9조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 이주와 임대차",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "상법 제11조",
   "type": "법령",
   "law": "상법",
@@ -23743,6 +24061,7 @@
   "law": "소득세법 시행령",
   "article": "제155조",
   "raw": [
+   "소득세법 시행령 제155조 제1항",
    "소득세법 시행령 제155조 제22항",
    "소득세법 시행령 제155조 제2항",
    "제155조 제1항",
@@ -23818,6 +24137,33 @@
     "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 119,
+    "section": "5. 조합원의 세금 > 5-3. 대체주택 특례가 없습니다",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 122,
+    "section": "5. 조합원의 세금 > 5-3. 대체주택 특례가 없습니다",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 134,
+    "section": "5. 조합원의 세금 > 5-3. 대체주택 특례가 없습니다",
+    "in_check_box": true,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 154,
+    "section": "5. 조합원의 세금 > 5-4. 2026년 개정: 공사기간 50%를 거주기간으로",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -23827,14 +24173,16 @@
    "docs/garo/12-준공-입주.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/housing/07-사업계획승인.md",
-   "docs/redev/07-관리처분계획인가.md"
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "주택조합"
   ],
-  "count": 10,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -24181,6 +24529,48 @@
     "line": 178,
     "section": "2. 기준일 달력 — 세금을 바꾸는 여섯 날 > 2-3. 조합원 A의 기준일 예시",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 101,
+    "section": "5. 조합원의 세금 > 5-2. 매수를 검토하는 사람이 미리 알 것",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 108,
+    "section": "5. 조합원의 세금 > 5-2. 매수를 검토하는 사람이 미리 알 것",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 116,
+    "section": "5. 조합원의 세금 > 5-3. 대체주택 특례가 없습니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 153,
+    "section": "5. 조합원의 세금 > 5-4. 2026년 개정: 공사기간 50%를 거주기간으로",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 25,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 27,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -24196,6 +24586,10 @@
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/11-준공-입주.md",
    "docs/reference/예규-판례.md",
+   "docs/remodel/01-사업검토-기본계획.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
@@ -24205,10 +24599,11 @@
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 51,
+  "count": 58,
   "verification": {
    "status": "미대조"
   }
@@ -26699,6 +27094,84 @@
     "line": 30,
     "section": "정비사업조합과 무엇이 다른가",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 100,
+    "section": "5. 조합원의 세금 > 5-2. 매수를 검토하는 사람이 미리 알 것",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 107,
+    "section": "5. 조합원의 세금 > 5-2. 매수를 검토하는 사람이 미리 알 것",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 151,
+    "section": "5. 조합원의 세금 > 5-2. 조합원 지위의 성격",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 158,
+    "section": "5. 조합원의 세금 > 5-2. 조합원 지위의 성격",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 130,
+    "section": "5. 조합원의 세금 > 5-1. 동·호수가 바뀌어도 양도가 아니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 104,
+    "section": "5. 조합원의 세금 > 5-1. 공사 중에도 주택입니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 149,
+    "section": "5. 조합원의 세금 > 5-4. 2026년 개정: 공사기간 50%를 거주기간으로",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 114,
+    "section": "5. 조합원의 세금 > 5-1. 수분양자",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 125,
+    "section": "5. 조합원의 세금 > 5-2. 기존 조합원",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 145,
+    "section": "5. 조합원의 세금 > 5-1. 공사 중 매매",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 23,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 26,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -26719,6 +27192,14 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/housing/index.md",
    "docs/redev/index.md",
+   "docs/remodel/01-사업검토-기본계획.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/remodel/10-일반분양.md",
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -26728,11 +27209,12 @@
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 49,
+  "count": 62,
   "verification": {
    "status": "미대조"
   }
@@ -27113,20 +27595,87 @@
     "line": 52,
     "section": "5. 조합원의 세금 > 5-1. 입주권 장기보유특별공제",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 142,
+    "section": "5. 조합원의 세금 > 5-4. 2026년 개정: 공사기간 50%를 거주기간으로",
+    "in_check_box": true
    }
   ],
   "pages": [
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/12-준공-입주.md",
    "docs/redev/07-관리처분계획인가.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 9,
+  "count": 10,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "소득세법 제97조",
+  "type": "법령",
+  "law": "소득세법",
+  "article": "제97조",
+  "raw": [
+   "소득세법 제97조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 134,
+    "section": "5. 조합원의 세금 > 5-2. 분담금은 필요경비",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 149,
+    "section": "5. 조합원의 세금 > 5-3. 대지지분이 줄어드는 부분",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 129,
+    "section": "5. 조합원의 세금 > 5-1. 공사 중 매매",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 147,
+    "section": "5. 조합원의 세금 > 5-1. 공사 중 매매",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 89,
+    "section": "5. 조합원의 세금 > 5-2. 분담금과 정산금은 필요경비",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 108,
+    "section": "5. 조합원의 세금 > 5-3. 대지지분이 줄거나 돈을 돌려받으면",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -27145,15 +27694,23 @@
     "line": 302,
     "section": "5. 조합원(나가는 사람)의 세금 > 5-2. 양도시기(소득법§98, 소득령§162)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 109,
+    "section": "5. 조합원의 세금 > 5-1. 매도청구를 당한 사람",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/garo/08-매도청구-현금청산.md"
+   "docs/garo/08-매도청구-현금청산.md",
+   "docs/remodel/08-매도청구.md"
   ],
   "tracks": [
-   "가로주택"
+   "가로주택",
+   "리모델링"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -27783,6 +28340,12 @@
     "line": 633,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 103,
+    "section": "4. 조합의 세금 > 4-2. 그러나 비영리 의제는 없다",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -27794,6 +28357,7 @@
    "docs/garo/10-일반분양.md",
    "docs/housing/04-조합설립인가.md",
    "docs/housing/10-일반분양.md",
+   "docs/remodel/03-조합설립.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -27803,10 +28367,44 @@
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 33,
+  "count": 34,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조세특례제한법 시행령 제106조",
+  "type": "법령",
+  "law": "조세특례제한법 시행령",
+  "article": "제106조",
+  "raw": [
+   "조특법 시행령 제106조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 63,
+    "section": "4. 조합의 세금 > 4-1. 국민주택 리모델링 용역 면세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 92,
+    "section": "4. 조합의 세금 > 4-1. 국민주택 리모델링 용역 면세",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/remodel/05-시공자-선정.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -28660,6 +29258,60 @@
     "line": 162,
     "section": "ㅈ",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 103,
+    "section": "4. 조합의 세금 > 4-2. 그러나 비영리 의제는 없다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 103,
+    "section": "4. 조합의 세금 > 4-2. 그러나 비영리 의제는 없다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 139,
+    "section": "4. 조합의 세금 > 4-4. 부가가치세 등록",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 171,
+    "section": "7. 쟁점 문답 > Q3-1. 리모델링주택조합도 재건축조합처럼 비영리법인인가요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 116,
+    "section": "4. 조합의 세금 > 4-1. 분담금은 익금인가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 29,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 30,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 65,
+    "section": "3. 조합 쪽에서 본 차이",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 25,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -28687,6 +29339,10 @@
    "docs/redev/index.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -28703,11 +29359,12 @@
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 133,
+  "count": 142,
   "verification": {
    "status": "미대조"
   }
@@ -28933,6 +29590,36 @@
     "line": 459,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 62,
+    "section": "4. 조합의 세금 > 4-1. 국민주택 리모델링 용역 면세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 113,
+    "section": "4. 조합의 세금 > 4-3. 매입세액 안분",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 63,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 106,
+    "section": "4. 조합의 세금 > 4-3. 일반분양 세대의 취득세",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -28948,6 +29635,9 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/redev/09-일반분양.md",
    "docs/redev/index.md",
+   "docs/remodel/04-1차-안전진단.md",
+   "docs/remodel/05-시공자-선정.md",
+   "docs/remodel/10-일반분양.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -28958,11 +29648,12 @@
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 35,
+  "count": 40,
   "verification": {
    "status": "미대조"
   }
@@ -29353,6 +30044,24 @@
     "line": 59,
     "section": "읽는 순서",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 108,
+    "section": "5. 조합원의 세금 > 5-1. 매도청구를 당한 사람",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 113,
+    "section": "5. 조합원의 세금 > 5-1. 매도청구를 당한 사람",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 143,
+    "section": "7. 쟁점 문답 > Q8-3. 매도청구를 당하면 수용처럼 감면을 받나요?",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -29364,15 +30073,45 @@
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/13-청산금-현금청산.md",
    "docs/redev/index.md",
+   "docs/remodel/08-매도청구.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 43,
+  "count": 46,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "종합부동산세법 시행령 제2조",
+  "type": "법령",
+  "law": "종합부동산세법 시행령",
+  "article": "제2조",
+  "raw": [
+   "제2조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/remodel/08-매도청구.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -29487,19 +30226,27 @@
     "line": 632,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/remodel/08-매도청구.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재건축"
   ],
-  "count": 11,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -29595,7 +30342,8 @@
   "law": "종합부동산세법 시행령",
   "article": "제4조의4",
   "raw": [
-   "제4조의4 제1항"
+   "제4조의4 제1항",
+   "종부세법 시행령 제4조의4 제1항"
   ],
   "occurrences": [
    {
@@ -29604,15 +30352,35 @@
     "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 92,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 101,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/housing/06-토지확보-매도청구.md"
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/remodel/08-매도청구.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 1,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -29707,6 +30475,33 @@
   }
  },
  {
+  "key": "종합부동산세법 제9조",
+  "type": "법령",
+  "law": "종합부동산세법",
+  "article": "제9조",
+  "raw": [
+   "종부세법 제9조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 92,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/remodel/08-매도청구.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주식회사 등의 외부감사에 관한 법률 제16조",
   "type": "법령",
   "law": "주식회사 등의 외부감사에 관한 법률",
@@ -29777,13 +30572,54 @@
   }
  },
  {
+  "key": "주택법 시행령 제13조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제13조",
+  "raw": [
+   "제13조 제2항",
+   "주택법 시행령 제13조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 38,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 39,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/remodel/01-사업검토-기본계획.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주택법 시행령 제20조",
   "type": "법령",
   "law": "주택법 시행령",
   "article": "제20조",
   "raw": [
    "제20조",
-   "제20조 제2항"
+   "제20조 제1항",
+   "제20조 제2항",
+   "제20조 제3항",
+   "제20조 제7항",
+   "제20조 제8항",
+   "제20조 제9항",
+   "주택법 시행령 제20조 제8항"
   ],
   "occurrences": [
    {
@@ -29834,6 +30670,81 @@
     "section": "2. 실무: 조합이 할 일",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 47,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 설립인가 신청",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 설립인가 신청",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 52,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 지역주택조합과 다른 점",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 57,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 총회",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 총회",
+    "in_check_box": true,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 76,
+    "section": "2. 실무: 조합이 할 일 > 2-5. 인가 뒤 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 77,
+    "section": "2. 실무: 조합이 할 일 > 2-5. 인가 뒤 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 177,
+    "section": "7. 쟁점 문답 > Q3-3. 결의에 동의한 사람이 집을 팔면 매수자에게 동의서를 다시 받아야 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 180,
+    "section": "7. 쟁점 문답 > Q3-4. 조합원이 줄어 20명 밑으로 내려가면 인가가 취소되나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 125,
+    "section": "5. 조합원의 세금 > 5-1. 공사 중 매매",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 146,
+    "section": "5. 조합원의 세금 > 5-1. 공사 중 매매",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -29841,12 +30752,15 @@
    "docs/housing/04-조합설립인가.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/12-사용검사-입주.md",
-   "docs/housing/13-탈퇴-제명-분쟁.md"
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/11-공사기간-조합운영.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 7,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -29858,6 +30772,7 @@
   "article": "제21조",
   "raw": [
    "제21조",
+   "제21조 제1항",
    "제21조 제2항",
    "주택법 시행령 제21조",
    "주택법 시행령 제21조 제1항"
@@ -29901,17 +30816,33 @@
     "line": 23,
     "section": "정비사업조합과 무엇이 다른가",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 36,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 조합원 자격(시행령 제21조 제1항 제3호)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 75,
+    "section": "2. 실무: 조합이 할 일 > 2-5. 인가 뒤 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/15-리모델링주택조합.md",
-   "docs/housing/index.md"
+   "docs/housing/index.md",
+   "docs/remodel/03-조합설립.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 6,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -30336,6 +31267,76 @@
     "section": "2. 실무: 조합이 할 일 > 2-2. 사업 완료 뒤 해산",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 68,
+    "section": "2. 실무: 조합이 할 일 > 2-5. 인가 뒤 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 78,
+    "section": "2. 실무: 조합이 할 일 > 2-5. 인가 뒤 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
+    "in_check_box": true,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 65,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 75,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사·정보공개·실적보고",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 58,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 공사비 증액",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 166,
+    "section": "7. 쟁점 문답 > Q11-3. 회계감사는 몇 번 받나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 33,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
@@ -30344,12 +31345,67 @@
    "docs/housing/07-사업계획승인.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/12-사용검사-입주.md",
-   "docs/housing/14-해산-청산.md"
+   "docs/housing/14-해산-청산.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/12-사용검사-입주.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 10,
+  "count": 20,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제27조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제27조",
+  "raw": [
+   "제27조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 30,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 도시계획위원회 심의(세대수 증가형)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
+    "in_check_box": true,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 73,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/06-건축심의-안전성검토.md",
+   "docs/remodel/07-권리변동계획-허가.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -30378,6 +31434,341 @@
    "주택조합"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제75조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제75조",
+  "raw": [
+   "제75조",
+   "제75조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 총회",
+    "in_check_box": true,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 허가 동의 받기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 71,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 72,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 165,
+    "section": "7. 쟁점 문답 > Q7-2. 동의를 철회한 사람이 있으면 어떻게 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 6,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제76조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제76조",
+  "raw": [
+   "제76조 제1항",
+   "제76조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공사비 지급 구조",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 145,
+    "section": "7. 쟁점 문답 > Q5-5. 시공자를 수의계약으로 뽑아도 되나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 29,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 도시계획위원회 심의(세대수 증가형)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 구조기준과 통합심의",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/05-시공자-선정.md",
+   "docs/remodel/06-건축심의-안전성검토.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제77조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제77조",
+  "raw": [
+   "제77조",
+   "제77조 제1항",
+   "제77조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 53,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 74,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 89,
+    "section": "3. 회계: 장부에 이렇게 적는다 > 3-1. 분담금 배분",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 174,
+    "section": "7. 쟁점 문답 > Q7-5. 분담금은 꼭 면적 비례로 나눠야 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 35,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 36,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/10-일반분양.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 9,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제78조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제78조",
+  "raw": [
+   "제78조 제1항",
+   "제78조 제2항",
+   "제78조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 진단 요청과 기관",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 38,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 진단 요청과 기관",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 59,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 비용",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 60,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 비용",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 138,
+    "section": "7. 쟁점 문답 > Q4-4. 1차 진단을 한 기관에 2차 진단도 맡길 수 있나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/04-1차-안전진단.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 6,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제79조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제79조",
+  "raw": [
+   "제79조",
+   "제79조 제1항",
+   "제79조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 수직증축 안전성 검토(제69조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 수직증축 안전성 검토(제69조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 64,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 구조기준과 통합심의",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 65,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 구조기준과 통합심의",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 129,
+    "section": "7. 쟁점 문답 > Q6-3. 검토가 늦어지면 어떻게 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/06-건축심의-안전성검토.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -30590,6 +31981,38 @@
     "line": 25,
     "section": "정비사업조합과 무엇이 다른가",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 46,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 설립인가 신청",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 74,
+    "section": "2. 실무: 조합이 할 일 > 2-5. 인가 뒤 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 61,
+    "section": "4. 조합의 세금 > 4-1. 일반분양 세대 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 34,
+    "section": "2. 조합 방식과 비교",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -30600,12 +32023,16 @@
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/housing/15-리모델링주택조합.md",
-   "docs/housing/index.md"
+   "docs/housing/index.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/12-사용검사-입주.md",
+   "docs/remodel/15-부록-입주자대표회의.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 20,
+  "count": 25,
   "verification": {
    "status": "미대조"
   }
@@ -30931,6 +32358,7 @@
   "law": "주택법",
   "article": "제12조",
   "raw": [
+   "제12조",
    "제12조 제1항",
    "제12조 제2항",
    "제12조 제3항",
@@ -31027,6 +32455,20 @@
     "section": "2. 실무: 조합이 할 일 > 2-1. 실적보고·정보공개",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사·정보공개·실적보고",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 60,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 공사비 증액",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
@@ -31035,12 +32477,14 @@
    "docs/housing/05-업무대행-자금관리.md",
    "docs/housing/07-사업계획승인.md",
    "docs/housing/08-시공자-계약-착공.md",
-   "docs/housing/11-공사기간-조합운영.md"
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/remodel/11-공사기간-조합운영.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 13,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -31095,18 +32539,27 @@
     "section": "2. 실무: 조합이 할 일 > 2-3. 장부 보관과 총회",
     "in_check_box": true,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 공사비 증액",
+    "in_check_box": true,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/housing/05-업무대행-자금관리.md",
    "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/09-분담금-중도금.md",
-   "docs/housing/11-공사기간-조합운영.md"
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/remodel/11-공사기간-조합운영.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -31222,6 +32675,33 @@
     "line": 32,
     "section": "정비사업조합과 무엇이 다른가",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 53,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 지역주택조합과 다른 점",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 111,
+    "section": "7. 쟁점 문답 > Q14-1. 리모델링주택조합도 해산 총회 3년 규정이 있나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
@@ -31229,12 +32709,15 @@
    "docs/housing/04-조합설립인가.md",
    "docs/housing/07-사업계획승인.md",
    "docs/housing/14-해산-청산.md",
-   "docs/housing/index.md"
+   "docs/housing/index.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 14,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -31248,6 +32731,7 @@
    "제14조의3",
    "제14조의3 제1항",
    "제14조의3 제2항",
+   "주택법 제14조의3",
    "주택법 제14조의3 제1항",
    "주택법 제14조의3 제2항"
   ],
@@ -31325,6 +32809,67 @@
     "section": "2. 실무: 조합이 할 일 > 2-2. 사업 완료 뒤 해산",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 68,
+    "section": "2. 실무: 조합이 할 일 > 2-5. 인가 뒤 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사·정보공개·실적보고",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사·정보공개·실적보고",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 58,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 공사비 증액",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 59,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 공사비 증액",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 32,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 38,
+    "section": "2. 조합 방식과 비교",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 77,
+    "section": "4. 쟁점 문답 > Q15-2. 조합이 아니면 회계감사를 안 받나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
@@ -31333,12 +32878,17 @@
    "docs/housing/07-사업계획승인.md",
    "docs/housing/09-분담금-중도금.md",
    "docs/housing/11-공사기간-조합운영.md",
-   "docs/housing/14-해산-청산.md"
+   "docs/housing/14-해산-청산.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/14-해산-청산.md",
+   "docs/remodel/15-부록-입주자대표회의.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 11,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -31363,17 +32913,32 @@
     "line": 547,
     "section": "4. 조합의 세금 > 4-3. 종합부동산세: 미분양 주택 합산배제(종부령§4①3.)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 38,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 조합원 자격(시행령 제21조 제1항 제3호)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/garo/07-사업시행계획인가.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재건축"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -31472,7 +33037,8 @@
   "raw": [
    "제22조",
    "제22조 제1항",
-   "제22조 제2항"
+   "제22조 제2항",
+   "주택법 제22조 제2항"
   ],
   "occurrences": [
    {
@@ -31537,6 +33103,64 @@
     "section": "정비사업조합과 무엇이 다른가",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 허가 동의 받기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구로 산 주택의 쓰임",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 46,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구로 산 주택의 쓰임",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 137,
+    "section": "7. 쟁점 문답 > Q8-1. 동의율을 채우기 전에도 매도청구를 할 수 있나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 140,
+    "section": "7. 쟁점 문답 > Q8-2. 조합이 산 주택에 12% 취득세가 나오나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 36,
+    "section": "2. 조합 방식과 비교",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 31,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 28,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -31544,12 +33168,18 @@
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/07-사업계획승인.md",
    "docs/housing/15-리모델링주택조합.md",
-   "docs/housing/index.md"
+   "docs/housing/index.md",
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/08-매도청구.md",
+   "docs/remodel/15-부록-입주자대표회의.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 9,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -31560,7 +33190,8 @@
   "law": "주택법",
   "article": "제23조",
   "raw": [
-   "제23조"
+   "제23조",
+   "주택법 제23조"
   ],
   "occurrences": [
    {
@@ -31576,15 +33207,23 @@
     "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구(제22조·제23조)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 34,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 절차",
+    "in_check_box": true
    }
   ],
   "pages": [
-   "docs/housing/06-토지확보-매도청구.md"
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/remodel/08-매도청구.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -31663,17 +33302,78 @@
     "section": "1. 쉽게 이해하기",
     "in_check_box": true,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 35,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 42,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 우리 단지가 대상인지 확인",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 126,
+    "section": "7. 쟁점 문답 > Q1-3. 300세대 단지는 몇 세대까지 늘릴 수 있나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 23,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 24,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/06-토지확보-매도청구.md",
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/01-사업검토-기본계획.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/08-매도청구.md",
+   "docs/remodel/index.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 6,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -31706,6 +33406,48 @@
   }
  },
  {
+  "key": "주택법 제49조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제49조",
+  "raw": [
+   "제49조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 32,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 32,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주택법 제4조",
   "type": "법령",
   "law": "주택법",
@@ -31720,15 +33462,24 @@
     "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 68,
+    "section": "4. 조합의 세금 > 4-1. 국민주택 리모델링 용역 면세",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/05-시공자-선정.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -31829,7 +33580,15 @@
   "law": "주택법",
   "article": "제66조",
   "raw": [
-   "제66조"
+   "제66조",
+   "제66조 제2항",
+   "제66조 제3항",
+   "제66조 제4항",
+   "제66조 제6항",
+   "제66조 제7항",
+   "제66조 제9항",
+   "주택법 제66조 제2항",
+   "주택법 제66조 제3항"
   ],
   "occurrences": [
    {
@@ -31852,15 +33611,132 @@
     "section": "2. 실무: 조합이 할 일 > 2-1. 설립 결의와 허가 동의율",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 58,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 리모델링 기본계획(제71조~제73조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 70,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 시기 조정과 지원센터",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 129,
+    "section": "7. 쟁점 문답 > Q1-4. 기본계획에 우리 단지가 없으면 리모델링을 못 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/02-추진위원회.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 업체 계약",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/02-추진위원회.md",
+    "line": 58,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 업체 계약",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공사비 지급 구조",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공사비 지급 구조",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 29,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 도시계획위원회 심의(세대수 증가형)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 구조기준과 통합심의",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 32,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 15,
+    "section": "",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 21,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 37,
+    "section": "2. 조합 방식과 비교",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/01-사업검토-기본계획.md",
+   "docs/remodel/02-추진위원회.md",
+   "docs/remodel/05-시공자-선정.md",
+   "docs/remodel/06-건축심의-안전성검토.md",
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/12-사용검사-입주.md",
+   "docs/remodel/15-부록-입주자대표회의.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 3,
+  "count": 19,
   "verification": {
    "status": "미대조"
   }
@@ -31871,7 +33747,8 @@
   "law": "주택법",
   "article": "제67조",
   "raw": [
-   "제67조"
+   "제67조",
+   "주택법 제67조"
   ],
   "occurrences": [
    {
@@ -31880,15 +33757,520 @@
     "section": "2. 실무: 조합이 할 일 > 2-1. 설립 결의와 허가 동의율",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 53,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 74,
+    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 40,
+    "section": "2. 조합 방식과 비교",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/15-부록-입주자대표회의.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제68조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제68조",
+  "raw": [
+   "제68조 제1항",
+   "제68조 제2항",
+   "제68조 제3항",
+   "제68조 제4항",
+   "제68조 제5항",
+   "제68조 제6항",
+   "주택법 제68조 제1항",
+   "주택법 제68조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 9,
+    "section": "",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 36,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 진단 요청과 기관",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 진단 요청과 기관",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 진단 요청과 기관",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 결과에 따라 달라지는 길",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 비용",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 58,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 비용",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 59,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 비용",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 비용",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 62,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 비용",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 129,
+    "section": "7. 쟁점 문답 > Q4-1. 대수선형 리모델링도 안전진단을 받아야 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 132,
+    "section": "7. 쟁점 문답 > Q4-2. 진단에서 재건축이 필요하다고 나오면 어떻게 되나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 135,
+    "section": "7. 쟁점 문답 > Q4-3. 진단비는 조합원이 나눠 내나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 75,
+    "section": "4. 쟁점 문답 > Q16-2. 안전진단에서 재건축 판정이 나오면 리모델링을 못 하나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 46,
+    "section": "읽는 순서",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/04-1차-안전진단.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 22,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제69조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제69조",
+  "raw": [
+   "제69조",
+   "제69조 제1항",
+   "제69조 제2항",
+   "제69조 제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 수직증축 안전성 검토(제69조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 수직증축 안전성 검토(제69조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 수직증축 안전성 검토(제69조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 46,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 수직증축 안전성 검토(제69조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 62,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 구조기준과 통합심의",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 63,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 구조기준과 통합심의",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 126,
+    "section": "7. 쟁점 문답 > Q6-2. 안전성 검토는 몇 번 받나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 46,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/06-건축심의-안전성검토.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 8,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제70조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제70조",
+  "raw": [
+   "제70조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 구조기준과 통합심의",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/06-건축심의-안전성검토.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제71조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제71조",
+  "raw": [
+   "제71조",
+   "제71조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 리모델링 기본계획(제71조~제73조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 리모델링 기본계획(제71조~제73조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 69,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 시기 조정과 지원센터",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/01-사업검토-기본계획.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제72조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제72조",
+  "raw": [
+   "제72조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 57,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 리모델링 기본계획(제71조~제73조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/01-사업검토-기본계획.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제73조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제73조",
+  "raw": [
+   "제73조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 리모델링 기본계획(제71조~제73조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 57,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 리모델링 기본계획(제71조~제73조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 69,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 시기 조정과 지원센터",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/01-사업검토-기본계획.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제74조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제74조",
+  "raw": [
+   "제74조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 62,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 시기 조정과 지원센터",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 71,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 시기 조정과 지원센터",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/01-사업검토-기본계획.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제75조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제75조",
+  "raw": [
+   "제75조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 63,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 시기 조정과 지원센터",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 72,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 시기 조정과 지원센터",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/remodel/01-사업검토-기본계획.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -31899,7 +34281,13 @@
   "law": "주택법",
   "article": "제76조",
   "raw": [
-   "주택법 제76조"
+   "제76조 제4항",
+   "주택법 제76조",
+   "주택법 제76조 제1항",
+   "주택법 제76조 제2항",
+   "주택법 제76조 제4항",
+   "주택법 제76조 제5항",
+   "주택법 제76조 제6항"
   ],
   "occurrences": [
    {
@@ -31919,14 +34307,165 @@
     "line": 56,
     "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
     "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 99,
+    "section": "4. 조합의 세금 > 4-1. 조합은 법인이다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 103,
+    "section": "4. 조합의 세금 > 4-2. 그러나 비영리 의제는 없다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 138,
+    "section": "4. 조합의 세금 > 4-4. 부가가치세 등록",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 171,
+    "section": "7. 쟁점 문답 > Q3-1. 리모델링주택조합도 재건축조합처럼 비영리법인인가요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 이주와 임대차",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": true,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 35,
+    "section": "2. 조합 방식과 비교",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 39,
+    "section": "2. 조합 방식과 비교",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 29,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 25,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/01-사업구상-모집주체.md",
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
+   "docs/remodel/14-해산-청산.md",
+   "docs/remodel/15-부록-입주자대표회의.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
+  ],
+  "count": 20,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택임대차보호법 제4조",
+  "type": "법령",
+  "law": "주택임대차보호법",
+  "article": "제4조",
+  "raw": [
+   "주임법 제4조 제1항",
+   "주택임대차보호법 제4조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 이주와 임대차",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 상세 안전진단(제68조 제4항)",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
   ],
   "count": 3,
   "verification": {
@@ -32501,6 +35040,7 @@
   "article": "제20조",
   "raw": [
    "제20조 제7항",
+   "지방세법 시행령 제20조",
    "지방세법 시행령 제20조 제7항"
   ],
   "occurrences": [
@@ -32591,6 +35131,12 @@
     "line": 182,
     "section": "2. 기준일 달력 — 세금을 바꾸는 여섯 날 > 2-3. 조합원 A의 기준일 예시",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 121,
+    "section": "5. 조합원의 세금 > 5-3. 납세의무자와 취득시기",
+    "in_check_box": true
    }
   ],
   "pages": [
@@ -32599,15 +35145,45 @@
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/index.md",
    "docs/reference/예규-판례.md",
+   "docs/remodel/12-사용검사-입주.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 14,
+  "count": 15,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "지방세법 시행령 제22조",
+  "type": "법령",
+  "law": "지방세법 시행령",
+  "article": "제22조",
+  "raw": [
+   "제22조제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 79,
+    "section": "4. 조합의 세금 > 4-1. 취득세 — 법인 중과 예외",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/remodel/08-매도청구.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -32758,6 +35334,43 @@
     "line": 94,
     "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 69,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 76,
+    "section": "4. 조합의 세금 > 4-1. 취득세 — 법인 중과 예외",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 82,
+    "section": "4. 조합의 세금 > 4-1. 취득세 — 법인 중과 예외",
+    "in_check_box": true,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 99,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 140,
+    "section": "7. 쟁점 문답 > Q8-2. 조합이 산 주택에 12% 취득세가 나오나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 153,
+    "section": "8. 체크리스트",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -32765,14 +35378,16 @@
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/redev/05-사업시행계획인가.md",
+   "docs/remodel/08-매도청구.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 13,
+  "count": 19,
   "verification": {
    "status": "미대조"
   }
@@ -33037,6 +35652,7 @@
   "article": "제107조",
   "raw": [
    "지방세법 제107조",
+   "지방세법 제107조 제1항",
    "지방세법 제107조 제2항"
   ],
   "occurrences": [
@@ -33147,6 +35763,18 @@
     "line": 76,
     "section": "4. 조합의 세금",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 87,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 100,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -33156,6 +35784,7 @@
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/08-매도청구.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
@@ -33163,10 +35792,11 @@
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 18,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -33186,15 +35816,73 @@
     "section": "4. 조합의 세금 > 4-1. 건축물 원시취득",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 26,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 134,
+    "section": "5. 조합원의 세금 > 5-4. 입주 뒤 보유세",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/housing/12-사용검사-입주.md"
+   "docs/housing/12-사용검사-입주.md",
+   "docs/remodel/12-사용검사-입주.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 1,
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "지방세법 제10조의6",
+  "type": "법령",
+  "law": "지방세법",
+  "article": "제10조의6",
+  "raw": [
+   "제10조의6 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 26,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 28,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 134,
+    "section": "5. 조합원의 세금 > 5-4. 입주 뒤 보유세",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/remodel/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -33268,6 +35956,36 @@
     "line": 96,
     "section": "5. 조합원의 세금 > 5-2. 취득세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 132,
+    "section": "5. 조합원의 세금 > 5-4. 입주 뒤 보유세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 27,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 29,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -33276,15 +35994,20 @@
    "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/12-사용검사-입주.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 10,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -33360,17 +36083,25 @@
     "line": 864,
     "section": "7. 쟁점 문답 > Q5-20. 매도청구로 산 아파트에 법인 취득세 중과가 붙나요?",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 76,
+    "section": "4. 조합의 세금 > 4-1. 취득세 — 법인 중과 예외",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/garo/08-매도청구-현금청산.md",
+   "docs/remodel/08-매도청구.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재건축"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -33538,7 +36269,8 @@
   "law": "지방세법",
   "article": "제151조",
   "raw": [
-   "제151조"
+   "제151조",
+   "지방세법 제151조"
   ],
   "occurrences": [
    {
@@ -33547,15 +36279,23 @@
     "section": "5. 조합원의 세금 > 5-2. 조합설립인가 전후 매수자 비교(투기과열지구)",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 86,
+    "section": "5. 조합원의 세금 > 5-1. 세율",
+    "in_check_box": true
    }
   ],
   "pages": [
+   "docs/remodel/12-사용검사-입주.md",
    "docs/stages/03-조합설립.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -33566,7 +36306,8 @@
   "law": "지방세법",
   "article": "제15조",
   "raw": [
-   "제15조 제2항"
+   "제15조 제2항",
+   "지방세법 제15조 제2항"
   ],
   "occurrences": [
    {
@@ -33575,15 +36316,60 @@
     "section": "5. 조합원의 세금 > 5-2. 취득세",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 26,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 28,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 133,
+    "section": "5. 조합원의 세금 > 5-4. 입주 뒤 보유세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 27,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 29,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/12-사용검사-입주.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 1,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -33623,6 +36409,34 @@
    "재건축"
   ],
   "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "지방세법 제22조",
+  "type": "법령",
+  "law": "지방세법",
+  "article": "제22조",
+  "raw": [
+   "제22조제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 76,
+    "section": "4. 조합의 세금 > 4-1. 취득세 — 법인 중과 예외",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/remodel/08-매도청구.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -33700,6 +36514,7 @@
   "law": "지방세법",
   "article": "제7조",
   "raw": [
+   "제7조 제2항",
    "제7조 제8항",
    "지방세법 제7조",
    "지방세법 제7조 제16항",
@@ -33944,6 +36759,32 @@
     "line": 31,
     "section": "정비사업조합과 무엇이 다른가",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 95,
+    "section": "4. 조합의 세금 > 4-3. 일반분양 세대의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 28,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 28,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 61,
+    "section": "4. 조합의 세금 > 4-1. 일반분양 세대 취득세",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -33959,16 +36800,19 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/housing/index.md",
    "docs/redev/11-준공-입주.md",
+   "docs/remodel/10-일반분양.md",
+   "docs/remodel/12-사용검사-입주.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 39,
+  "count": 43,
   "verification": {
    "status": "미대조"
   }
@@ -34494,6 +37338,18 @@
     "line": 98,
     "section": "5. 조합원의 세금 > 5-1. 취득세",
     "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 65,
+    "section": "4. 조합의 세금 > 4-2. 감면",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 156,
+    "section": "7. 쟁점 문답 > Q12-3. 재개발처럼 조합원 감면이 있나요?",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -34506,16 +37362,144 @@
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
    "docs/redev/index.md",
+   "docs/remodel/12-사용검사-입주.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 35,
+  "count": 37,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "집합건물의 소유 및 관리에 관한 법률 제22조",
+  "type": "법령",
+  "law": "집합건물의 소유 및 관리에 관한 법률",
+  "article": "제22조",
+  "raw": [
+   "제22조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 47,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구로 산 주택의 쓰임",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/remodel/08-매도청구.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "집합건물의 소유 및 관리에 관한 법률 제28조",
+  "type": "법령",
+  "law": "집합건물의 소유 및 관리에 관한 법률",
+  "article": "제28조",
+  "raw": [
+   "집합건물법 제28조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/13-권리확정-등기-정산.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "집합건물의 소유 및 관리에 관한 법률 제48조",
+  "type": "법령",
+  "law": "집합건물의 소유 및 관리에 관한 법률",
+  "article": "제48조",
+  "raw": [
+   "집합건물법 제48조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 30,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 절차",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 34,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 절차",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 47,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구로 산 주택의 쓰임",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구로 산 주택의 쓰임",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 151,
+    "section": "8. 체크리스트",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 50,
+    "section": "읽는 순서",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/08-매도청구.md",
+   "docs/remodel/index.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -34756,11 +37740,30 @@
     "line": 54,
     "section": "1. 법인세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 121,
+    "section": "4. 조합의 세금 > 4-3. 그럼 영리법인인가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 140,
+    "section": "4. 조합의 세금 > 4-4. 부가가치세 등록",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 165,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/reference/예규-판례.md",
+   "docs/remodel/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -34768,9 +37771,10 @@
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재건축"
   ],
-  "count": 11,
+  "count": 14,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -35720,6 +38724,70 @@
   }
  },
  {
+  "key": "조심2015지0971",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2015지0971"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 96,
+    "section": "4. 조합의 세금 > 4-3. 일반분양 세대의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 135,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 117,
+    "section": "5. 조합원의 세금 > 5-3. 납세의무자와 취득시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 121,
+    "section": "5. 조합원의 세금 > 5-3. 납세의무자와 취득시기",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 145,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 159,
+    "section": "7. 쟁점 문답 > Q12-4. 조합 명의로 사용승인을 받으면 조합이 취득세를 내나요?",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/10-일반분양.md",
+   "docs/remodel/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 6,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "- 조심2015지0971(2015.12.9.) [조세심판원]: 공유 건축물을 증축한 경우 증축분 납세의무자는 건축비를 사실상 낸 자가 아니라 건축허가서·사용승인서상 건축주이며, \"건축주인 공동소유법인들에게 각각 그 지분별로 성립\"한다고 봤습니다. 건축허가를 받아 지은 건물은 사용승인일에 건축주가 원시취득한다는 논리입니다. https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60076776",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60076776"
+   ],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 C-지방세-회계.md 87줄"
+  }
+ },
+ {
   "key": "조심2017서2344",
   "type": "심판례",
   "law": "",
@@ -36425,15 +39493,23 @@
     "line": 192,
     "section": "5. 배당·청산·경정청구",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 85,
+    "section": "4. 조합의 세금 > 4-1. 이주비 이자·이사비의 원천세 위험",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/reference/예규-판례.md"
+   "docs/reference/예규-판례.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md"
   ],
   "tracks": [
-   "공통"
+   "공통",
+   "리모델링"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 80,
@@ -36698,6 +39774,60 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 16"
+  }
+ },
+ {
+  "key": "조심2022지1792",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2022지1792"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 93,
+    "section": "4. 조합의 세금 > 4-2. 취득세 과세표준에 들어가나",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-1. 취득세 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 98,
+    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 117,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/04-1차-안전진단.md",
+   "docs/remodel/06-건축심의-안전성검토.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 121,
+   "note": "조세심판원 조심2022지1792(olta 표기 20231031) 사건에서 재건축조합은 쟁점건축물(일반분양·임대분) 과세표준을 '신축 공사원가 × 해당 아파트 연면적 비율 + 일반분양 옵션계약액'으로 신고했고, 심판원은 이 배분 방식 자체는 문제 삼지 않고 비용 항목의 포함 여부만 판단했습니다. 따라서 본문 예시처럼 총 과세표준을 연면적 비율로 나누는 방식은 실무에서 쓰이는 방식과 같습니다. 다만 세대당 배분·공용시설 면적 배분·조합원별 배분 기준을 정면으로 정한 해석은 열어 본 결정들(조심2022지1792, 조심2023지0187)에",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60097038",
+    "https://olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60094470",
+    "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60099220"
+   ]
   }
  },
  {
@@ -37665,6 +40795,62 @@
   }
  },
  {
+  "key": "조심2024지0876",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024지0876"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 93,
+    "section": "4. 조합의 세금 > 4-2. 취득세 과세표준에 들어가나",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 124,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 106,
+    "section": "4. 조합의 세금 > 4-1. 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 118,
+    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 154,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/04-1차-안전진단.md",
+   "docs/remodel/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "정비사업 심판례가 과표 포함(조심2024지0876, 조심2025지0114)",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 C-지방세-회계.md 223줄"
+  }
+ },
+ {
   "key": "조심2024지1093",
   "type": "심판례",
   "law": "",
@@ -38153,15 +41339,23 @@
     "line": 84,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 68,
+    "section": "4. 조합의 세금 > 4-2. 감면",
+    "in_check_box": true
    }
   ],
   "pages": [
-   "docs/redev/11-준공-입주.md"
+   "docs/redev/11-준공-입주.md",
+   "docs/remodel/12-사용검사-입주.md"
   ],
   "tracks": [
+   "리모델링",
    "재개발"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 92,
@@ -39124,6 +42318,213 @@
   }
  },
  {
+  "key": "행심2006-194",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "행심2006-194"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 87,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 100,
+    "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 131,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 111,
+    "section": "5. 조합원의 세금 > 5-2. 재산세가 계속 나옵니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 152,
+    "section": "5. 조합원의 세금 > 5-4. 2026년 개정: 공사기간 50%를 거주기간으로",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 161,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 179,
+    "section": "7. 쟁점 문답 > Q9-4. 공사 중인데 재산세가 왜 나오나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 24,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/index.md",
+    "line": 30,
+    "section": "재건축·주택조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/08-매도청구.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md",
+   "docs/remodel/index.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 10,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "- 행심2006-194(2006.5.29.) [행안부 행정심판], 제목 \"리모델링공사 중에 있는 아파트에 대하여 그 중 주택분에 해당하는 재산세를 부과하는 처분의 당부\" — 기각(과세 유지)",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60047966",
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60086424"
+   ],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 C-지방세-회계.md 158줄"
+  }
+ },
+ {
+  "key": "행심2006-331",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "행심2006-331"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 143,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "- 행심2006-331 [행안부 행정심판]: 같은 단지 사건. 제7조 제8항이 아니라 구분소유자를 취득자로 보는 일반 원칙으로 판단. https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60048091",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60048091"
+   ],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 C-지방세-회계.md 82줄"
+  }
+ },
+ {
+  "key": "행심2006-332",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "행심2006-332"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 99,
+    "section": "5. 조합원의 세금 > 5-2. 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 111,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 91,
+    "section": "5. 조합원의 세금 > 5-2. 과세표준: 분담금이 아니라 공사비",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 116,
+    "section": "5. 조합원의 세금 > 5-3. 납세의무자와 취득시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 121,
+    "section": "5. 조합원의 세금 > 5-3. 납세의무자와 취득시기",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 135,
+    "section": "5. 조합원의 세금 > 5-4. 입주 뒤 보유세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 142,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 150,
+    "section": "7. 쟁점 문답 > Q12-1. 분담금 2억원을 냈으면 2억원에 취득세를 내나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 159,
+    "section": "7. 쟁점 문답 > Q12-4. 조합 명의로 사용승인을 받으면 조합이 취득세를 내나요?",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "리모델링",
+   "주택조합"
+  ],
+  "count": 9,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "- 행심2006-332(2006.7.31.) [행안부 행정심판]: 리모델링 사용승인 때 각 구분소유자가 전유부분과 공용부분 지분을 취득합니다. 과표는 세대별 분담금이 아니라 (총공사비 − 증축비용) ÷ 사업면적 × 지분으로 산정했습니다. https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60048092",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60048092"
+   ],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 C-지방세-회계.md 81줄"
+  }
+ },
+ {
   "key": "기준-2017-법령해석소득-0189",
   "type": "예규",
   "law": "",
@@ -39234,21 +42635,41 @@
     "line": 189,
     "section": "5. 배당·청산·경정청구",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 84,
+    "section": "4. 조합의 세금 > 4-1. 이주비 이자·이사비의 원천세 위험",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 98,
+    "section": "4. 조합의 세금 > 4-1. 이주비 이자·이사비의 원천세 위험",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 165,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재건축"
   ],
-  "count": 8,
+  "count": 11,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 42,
@@ -40866,6 +44287,46 @@
   }
  },
  {
+  "key": "부동산세제과-1076",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "부동산세제과-1076"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 111,
+    "section": "5. 조합원의 세금 > 5-2. 재산세가 계속 나옵니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 162,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "- 부동산세제과-1076(2020.5.14.) [행안부 해석] — 철거 진행 중 재건축 공동주택",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60047966",
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60086424"
+   ],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 C-지방세-회계.md 164줄"
+  }
+ },
+ {
   "key": "부동산세제과-564",
   "type": "예규",
   "law": "",
@@ -41008,6 +44469,37 @@
   }
  },
  {
+  "key": "사전-2016-법령해석재산-0457",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2016-법령해석재산-0457"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 114,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/01-사업검토-기본계획.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "가로주택 대조 기록에 있음",
+   "conclusion": "책에 이미 있음:** 없음. 재개발 B군 5항목(구법 제89조 제2항의 조합원입주권 범위, 사전-2016-법령해석재산-0457: 도시환경정비 입주권 제외)과 같은 틀이나, 가로주택은 2022.1.1.까지가 이 \"권리\" 구간. 책에는 2022 전 가로주택 권리 서술이 없음.",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "가로주택 대조 B-조합원-세금.md"
+  }
+ },
+ {
   "key": "사전-2017-법령해석부가-0164",
   "type": "예규",
   "law": "",
@@ -41057,6 +44549,62 @@
    ],
    "checked": "2026-12-20",
    "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "사전-2017-법령해석부가-0518",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2017-법령해석부가-0518"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 64,
+    "section": "4. 조합의 세금 > 4-1. 국민주택 리모델링 용역 면세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 114,
+    "section": "4. 조합의 세금 > 4-3. 매입세액 안분",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 127,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 91,
+    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 99,
+    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/05-시공자-선정.md",
+   "docs/remodel/06-건축심의-안전성검토.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "(직원아파트 보수공사) 해당 용역이 \"「주택법」·「도시 및 주거환경정비법」및「건축법」에 의하여 리모델링하는 것인지 여부는 관련법에 따르는 것\"이다. 건설산업기본법 등에 따라 등록한 자가 공급하는 리모델링 용역이나 \"「건축사법」에 의하여 등록을 한 자가 공급하는 당해 리모델링에 사용되는 설계용역\"이 아니면 면제되지 않는다는 취지. 관련법령란: 조특법 시행령 제106조 제4항 제1호, 제5항(등록업체 공급·등록 건축사 설계용역 요건).",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 B-국세.md 98줄"
   }
  },
  {
@@ -41364,18 +44912,26 @@
     "line": 103,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-1. 이주비 이자·이사비의 원천세 위험",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/garo/09-이주-철거-착공.md",
    "docs/redev/05-사업시행계획인가.md",
-   "docs/redev/08-이주-철거-착공.md"
+   "docs/redev/08-이주-철거-착공.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 42,
@@ -42956,15 +46512,87 @@
     "line": 110,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 110,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/06-건축심의-안전성검토.md",
+    "line": 118,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 32,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 106,
+    "section": "5. 조합원의 세금 > 5-1. 공사 중에도 주택입니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 150,
+    "section": "5. 조합원의 세금 > 5-4. 2026년 개정: 공사기간 50%를 거주기간으로",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 163,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 155,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 85,
+    "section": "5. 조합원의 세금 > 5-1. 동·호수가 바뀐 것은 양도가 아니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 107,
+    "section": "5. 조합원의 세금 > 5-3. 대지지분이 줄거나 돈을 돌려받으면",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 116,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/16-부록-리모델링과-재건축.md",
+    "line": 26,
+    "section": "1. 세금으로 본 선택표",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/06-건축심의-안전성검토.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
+   "docs/remodel/16-부록-리모델링과-재건축.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 2,
+  "count": 13,
   "verification": {
    "status": "맞음",
    "conclusion": "각 세대 주거전용면적 30% 이내 증축 리모델링(주택법 제2조25호나목, 적법 증축 전제)은 증가 면적을 따로 떼지 않고 기존 주택 취득일부터 보유기간·장기보유특별공제·세율을 계산함. 증가 면적의 취득시기도 기존 주택과 같음. 집합건물 양도차익은 토지·건물을 나누지 않고 하나로 계산.",
@@ -43283,6 +46911,12 @@
     "line": 190,
     "section": "5. 배당·청산·경정청구",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 84,
+    "section": "4. 조합의 세금 > 4-1. 이주비 이자·이사비의 원천세 위험",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -43291,17 +46925,19 @@
    "docs/issues/핵심-쟁점.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/reference/예규-판례.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 14,
+  "count": 15,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 80,
@@ -44457,16 +48093,43 @@
     "line": 112,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 63,
+    "section": "4. 조합의 세금 > 4-1. 국민주택 리모델링 용역 면세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 113,
+    "section": "4. 조합의 세금 > 4-3. 매입세액 안분",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 126,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/15-부록-입주자대표회의.md",
+    "line": 58,
+    "section": "3. 세금은 어떻게 다른가 > 3-2. 소유자의 세금",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/08-시공자-계약-착공.md",
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/05-시공자-선정.md",
+   "docs/remodel/15-부록-입주자대표회의.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 3,
+  "count": 7,
   "verification": {
    "status": "맞음",
    "conclusion": "국민주택(리모델링 전 기준) 리모델링 용역은 면세. 리모델링 후 국민주택규모를 넘어도 리모델링 전의 130% 이내면 면세(조특법 제106조①4호, 시행령 제106조).",
@@ -44701,16 +48364,36 @@
     "line": 57,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-2. 일반분양 이익의 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 107,
+    "section": "4. 조합의 세금 > 4-3. 일반분양 세대의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 133,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/redev/05-사업시행계획인가.md",
-   "docs/redev/10-공사기간-조합운영.md"
+   "docs/redev/10-공사기간-조합운영.md",
+   "docs/remodel/10-일반분양.md"
   ],
   "tracks": [
+   "리모델링",
    "재개발"
   ],
-  "count": 3,
+  "count": 6,
   "verification": {
    "status": "상자 대조에서 확인: 못 찾음",
    "box_id": 43,
@@ -45132,16 +48815,49 @@
     "line": 75,
     "section": "4. 조합의 세금",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/05-시공자-선정.md",
+    "line": 128,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 28,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 64,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 106,
+    "section": "4. 조합의 세금 > 4-3. 일반분양 세대의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 132,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/10-일반분양.md",
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/05-시공자-선정.md",
+   "docs/remodel/10-일반분양.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 2,
+  "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 87,
@@ -45902,16 +49618,55 @@
     "line": 104,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-1. 이주비 이자·이사비의 원천세 위험",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 97,
+    "section": "4. 조합의 세금 > 4-1. 이주비 이자·이사비의 원천세 위험",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 164,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 81,
+    "section": "5. 조합원의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 99,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 105,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/redev/05-사업시행계획인가.md",
-   "docs/redev/08-이주-철거-착공.md"
+   "docs/redev/08-이주-철거-착공.md",
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
+   "리모델링",
    "재개발"
   ],
-  "count": 4,
+  "count": 10,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 42,
@@ -47294,16 +51049,24 @@
     "line": 109,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/08-매도청구.md",
+    "line": 132,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/04-조합설립인가.md",
-   "docs/housing/06-토지확보-매도청구.md"
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/remodel/08-매도청구.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "맞음",
    "conclusion": "법인등기 안 한 주택조합의 종부세 일반누진세율 특례(종부법 제9조②, 시행령 제4조의4①). 특례는 \"법인 또는 법인으로 보는 단체\"에만 적용되고, 비법인 주택조합이 해당하는지는 기존 해석(서면-2018-법령해석기본-1900, 서면-2019-징세-1699, 재경부 조세정책과-717)을 참고해 사실판단할 사항이라고 함.",
@@ -47537,15 +51300,60 @@
     "line": 109,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 130,
+    "section": "5. 조합원의 세금 > 5-1. 동·호수가 바뀌어도 양도가 아니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 148,
+    "section": "5. 조합원의 세금 > 5-3. 대지지분이 줄어드는 부분",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 156,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 85,
+    "section": "5. 조합원의 세금 > 5-1. 동·호수가 바뀐 것은 양도가 아니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 97,
+    "section": "5. 조합원의 세금 > 5-3. 대지지분이 줄거나 돈을 돌려받으면",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 106,
+    "section": "5. 조합원의 세금 > 5-3. 대지지분이 줄거나 돈을 돌려받으면",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 115,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 3,
+  "count": 10,
   "verification": {
    "status": "일부 확인",
    "conclusion": "리모델링주택조합에 종전주택을 이전하고 세대수 증가형 리모델링 권리변동계획에 따라 동·호수가 바뀐 주택을 받는 것은 \"제88조제1호에 따른 양도로 보지 않는 것\".",
@@ -47605,6 +51413,37 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 59"
+  }
+ },
+ {
+  "key": "서면-2023-법인-2208",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2023-법인-2208"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 일반분양 이익의 법인세",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/remodel/10-일반분양.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "못 찾음",
+   "conclusion": "이번 조사에서 열어 보지 못함(검색 한도).",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 B-국세.md 84줄"
   }
  },
  {
@@ -48508,6 +52347,49 @@
   "count": 2,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "서면4팀-1634",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면4팀-1634"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 107,
+    "section": "5. 조합원의 세금 > 5-1. 공사 중에도 주택입니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/09-이주-착공-2차안전진단.md",
+    "line": 151,
+    "section": "5. 조합원의 세금 > 5-4. 2026년 개정: 공사기간 50%를 거주기간으로",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/09-이주-착공-2차안전진단.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "리모델링 전·중·후 보유기간 통산. 거주기간은 \"실제 거주하지 않은 기간은 제외되는 것\" (위 칼럼 인용)",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 B-국세.md 121줄"
   }
  },
  {
@@ -50991,15 +54873,67 @@
     "line": 99,
     "section": "5. 조합원의 세금 > 5-2. 취득세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 82,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/04-1차-안전진단.md",
+    "line": 123,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 153,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/11-공사기간-조합운영.md",
+    "line": 163,
+    "section": "7. 쟁점 문답 > Q11-2. 공통비는 어떤 기준으로 나누나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 92,
+    "section": "5. 조합원의 세금 > 5-2. 과세표준: 분담금이 아니라 공사비",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 135,
+    "section": "5. 조합원의 세금 > 5-4. 입주 뒤 보유세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/12-사용검사-입주.md",
+    "line": 144,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/04-1차-안전진단.md",
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/12-사용검사-입주.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 1,
+  "count": 9,
   "verification": {
    "status": "일부 확인",
    "conclusion": "- 납세의무자·안분: 리모델링 사용승인 시 각 구분소유자가 전유부분과 공용부분 지분을 취득합니다. 과표는 세대별 분담금이 아니라 (총공사비 − 증축비용) ÷ 사업면적 × 지분으로 산정합니다(행심2006-332, 2006.7.31.; 당시 세액은 과표의 약 2%). 증축·리모델링 공통비는 면적 비율로 나눌 수 있습니다(지방세운영과-401, 2009.1.30.).",
@@ -51894,12 +55828,58 @@
     "line": 53,
     "section": "1. 법인세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 121,
+    "section": "4. 조합의 세금 > 4-3. 그럼 영리법인인가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 140,
+    "section": "4. 조합의 세금 > 4-4. 부가가치세 등록",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 164,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 157,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-2. 일반분양 이익의 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/10-일반분양.md",
+    "line": 134,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/10-일반분양.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -51911,9 +55891,10 @@
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재건축"
   ],
-  "count": 28,
+  "count": 35,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2008두17479",
@@ -56807,6 +60788,46 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 42"
+  }
+ },
+ {
+  "key": "법제처21-0388",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 21-0388"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/01-사업검토-기본계획.md",
+    "line": 115,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/03-조합설립.md",
+    "line": 166,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/remodel/01-사업검토-기본계획.md",
+   "docs/remodel/03-조합설립.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "[법제처 해석] https://www.nepla.ai/wiki/주택과-임대차/주택-집합건물/-유권해석-주택법-시행령-제20조-주택조합의-설립인가-등/-법제처-유권해석-정비사업이-완료되어-정비구역이-해제된-정비사업의-조합이-등기상-존속하고-있는-경우-리모델링주택조합의-설립인가가-제한되는지-여부-주택법-시행령-제20조제9항-등-관련-gy3807med9rx",
+   "sources": [
+    "https://www.nepla.ai/wiki/주택과-임대차/주택-집합건물/-유권해석-주택법-시행령-제20조-주택조합의-설립인가-등/-법제처-유권해석-정비사업이-완료되어-정비구역이-해제된-정비사업의-조합이-등기상-존속하고-있는-경우-리모델링주택조합의-설립인가가-제한되는지-여부-주택법-시행령-제20조제9항-등-관련-gy3807med9rx"
+   ],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 A-주택법-절차.md 57줄"
   }
  },
  {
