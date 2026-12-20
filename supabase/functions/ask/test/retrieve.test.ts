@@ -54,6 +54,30 @@ for (const [q, t, files] of redev) {
   for (const h of hits.slice(0, 3)) console.log(`      ${h.score.toFixed(1)}  ${h.chunk.file.replace("docs/", "").slice(0, 26)} | ${h.chunk.section.slice(0, 40)}`);
 }
 console.log(`\n재개발 질문 상위 5개 안에 맞는 조각: ${rok}/${redev.length}`);
+// 도시개발 질문: [질문, 고른 사업 유형, 맞는 파일 일부 목록]
+const urban: [string, "" | "재개발" | "재건축" | "도시개발", string[]][] = [
+  ["도시개발조합 체비지 매각 수익 법인세 수익사업", "", ["urban/09-", "urban/03-"]],
+  ["감환지 청산금 양도시기", "", ["urban/13-", "urban/07-"]],
+  ["증환지 청산금 수익사업 2021.6.4.", "도시개발", ["urban/13-", "urban/07-"]],
+  ["환지예정지 지정 후 8년 자경 감면", "", ["urban/08-"]],
+  ["체비지 취득세 비례산식 75% 경감", "", ["urban/12-"]],
+  ["조합원 환지 취득세 초과 면적", "도시개발", ["urban/12-", "urban/13-"]],
+  ["도시개발조합 설립 동의 토지면적 3분의 2", "", ["urban/03-", "urban/02-"]],
+  ["토지부담률 감보율 평가식", "", ["urban/06-"]],
+  ["개발부담금 조합 해산 뒤 조합원 납부", "", ["urban/10-"]],
+  ["입체환지 분양권 주택 수", "", ["urban/참고B"]],
+];
+let uok = 0;
+for (const [q, t, files] of urban) {
+  const hits = index.search(q, 6, t);
+  const good = hits.slice(0, 5).some((h) => files.some((f) => h.chunk.file.includes(f)));
+  if (good) uok++;
+  console.log(`${good ? "OK " : "--  "} [${t || "짐작:" + (detectTrack(q) || "없음")}] ${q}`);
+  for (const h of hits.slice(0, 3)) console.log(`      ${h.score.toFixed(1)}  ${h.chunk.file.replace("docs/", "").slice(0, 26)} | ${h.chunk.section.slice(0, 40)}`);
+}
+console.log(`\n도시개발 질문 상위 5개 안에 맞는 조각: ${uok}/${urban.length}`);
+if (detectTrack("환지예정지 재산세") !== "도시개발" || detectTrack("재개발 환지 의제") !== "") throw new Error("detectTrack 도시개발 실패");
+
 if (detectTrack("재건축부담금 감경") !== "재건축" || detectTrack("세입자 주거이전비") !== "재개발" || detectTrack("청산금 양도시기") !== "") throw new Error("detectTrack 실패");
 
 // 기본 동작
@@ -63,3 +87,4 @@ const docs = toDocuments(index.search("재산세제과-1024", 2));
 if (!docs[0].citations.enabled || !docs[0].context.startsWith("https://")) throw new Error("문서 블록 실패");
 if (ok < cases.length - 1) { console.error("찾기 품질이 기준(14/15)보다 낮음"); process.exit(1); }
 if (rok < redev.length - 1) { console.error("재개발 찾기 품질이 기준(7/8)보다 낮음"); process.exit(1); }
+if (uok < urban.length - 1) { console.error("도시개발 찾기 품질이 기준(9/10)보다 낮음"); process.exit(1); }
