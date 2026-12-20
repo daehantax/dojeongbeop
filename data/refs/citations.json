@@ -1281,8 +1281,12 @@
   "law": "국세기본법",
   "article": "제13조",
   "raw": [
+   "국기법 제13조",
+   "국기법 제13조 제2항",
+   "국기법 제13조 제3항",
    "국세기본법 제13조",
    "국세기본법 제13조 제1항",
+   "국세기본법 제13조 제3항",
    "제13조",
    "제13조 제1항",
    "제13조 제2항"
@@ -1334,17 +1338,126 @@
     "line": 582,
     "section": "4. 조합의 세금 > 4-3. 추진위원회 사업자등록번호의 승계",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 89,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 116,
+    "section": "7. 쟁점 문답 > Q1-2. 주택조합도 재건축 조합처럼 법인세를 내나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 17,
+    "section": "",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 사업자등록",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 64,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 67,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 69,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-2. 사업자등록",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 78,
+    "section": "4. 조합의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 32,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 94,
+    "section": "4. 조합의 세금 > 4-2. 법인으로 보는 단체면: 법인세 신고",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 7,
+  "count": 24,
   "verification": {
    "status": "미대조"
   }
@@ -3033,6 +3146,24 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 93,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 97,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 57,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 67,
     "section": "2. 장부의 기준 > 2-1. 적용 규정",
@@ -3082,6 +3213,8 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/11-공사기간-조합운영.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -3092,9 +3225,10 @@
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 39,
+  "count": 42,
   "verification": {
    "status": "미대조"
   }
@@ -5386,6 +5520,7 @@
   "law": "도시 및 주거환경정비법",
   "article": "제35조",
   "raw": [
+   "도시 및 주거환경정비법 제35조",
    "도시정비법 제35조",
    "도시정비법 제35조 제3항",
    "도정법 제35조",
@@ -5535,10 +5670,38 @@
     "section": "재건축과 무엇이 다른가",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 76,
+    "section": "4. 조합(모집주체)의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
+    "in_check_box": true
    }
   ],
   "pages": [
    "docs/articles/038-조합의-법인격.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/15-리모델링주택조합.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/index.md",
    "docs/stages/02-추진위원회.md",
@@ -5548,9 +5711,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 21,
+  "count": 25,
   "verification": {
    "status": "미대조"
   }
@@ -5807,6 +5971,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 97,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 53,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 67,
     "section": "2. 장부의 기준 > 2-1. 적용 규정",
@@ -5831,6 +6007,8 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
    "docs/guide/이-책을-보는-법.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/15-리모델링주택조합.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
@@ -5840,9 +6018,10 @@
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 22,
+  "count": 24,
   "verification": {
    "status": "미대조"
   }
@@ -9408,16 +9587,25 @@
     "line": 278,
     "section": "4. 조합의 세금 > 4-1. 일반분양분(비조합원용) 토지 취득세(지방법§7)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 53,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
+   "docs/housing/15-리모델링주택조합.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -11158,6 +11346,53 @@
   }
  },
  {
+  "key": "법인세법 제2조",
+  "type": "법령",
+  "law": "법인세법",
+  "article": "제2조",
+  "raw": [
+   "법인세법 제2조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 94,
+    "section": "4. 조합의 세금 > 4-2. 법인으로 보는 단체면: 법인세 신고",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "법인세법 제4조",
   "type": "법령",
   "law": "법인세법",
@@ -12210,6 +12445,7 @@
   "law": "부가가치세법",
   "article": "제26조",
   "raw": [
+   "부가가치세법 제26조",
    "부가가치세법 제26조 제1항",
    "부가세법 제26조 제1항"
   ],
@@ -12245,6 +12481,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 69,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 434,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
@@ -12253,6 +12495,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/housing/10-일반분양.md",
    "docs/redev/09-일반분양.md",
    "docs/redev/12-이전고시.md",
    "docs/stages/09-일반분양.md"
@@ -12260,9 +12503,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -12848,6 +13092,7 @@
   "article": "제154조",
   "raw": [
    "소득세법 시행령 제154조",
+   "소득세법 시행령 제154조 제1항",
    "소득세법 시행령 제154조 제8항"
   ],
   "occurrences": [
@@ -12862,16 +13107,31 @@
     "line": 477,
     "section": "5. 조합원의 세금 > 5-4. 조합원입주권에서 주택으로의 전환(소득법§88 9.)",
     "in_check_box": true
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 96,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 95,
+    "section": "5. 조합원의 세금 > 5-2. 완공 주택 비과세와 거주요건",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/09-분담금-중도금.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -12882,6 +13142,7 @@
   "law": "소득세법 시행령",
   "article": "제155조",
   "raw": [
+   "제155조 제1항",
    "제155조 제20항"
   ],
   "occurrences": [
@@ -12891,15 +13152,24 @@
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 82,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/housing/07-사업계획승인.md",
    "docs/redev/07-관리처분계획인가.md"
   ],
   "tracks": [
-   "재개발"
+   "재개발",
+   "주택조합"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -13122,6 +13392,34 @@
   }
  },
  {
+  "key": "소득세법 시행령 제156조의3",
+  "type": "법령",
+  "law": "소득세법 시행령",
+  "article": "제156조의3",
+  "raw": [
+   "제156조의3"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 85,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 주택 수에 들어갑니다",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "소득세법 시행령 제162조",
   "type": "법령",
   "law": "소득세법 시행령",
@@ -13265,6 +13563,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 103,
+    "section": "5. 조합원의 세금 > 5-2. 양도세 취득시기와 보유기간",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 121,
     "section": "4. 양도소득세 > 4-1. 입주권·신축 주택·청산금",
@@ -13279,6 +13583,7 @@
   ],
   "pages": [
    "docs/guide/사업-한눈에.md",
+   "docs/housing/12-사용검사-입주.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
@@ -13289,9 +13594,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 24,
+  "count": 25,
   "verification": {
    "status": "미대조"
   }
@@ -14140,11 +14446,39 @@
   }
  },
  {
+  "key": "소득세법 제102조",
+  "type": "법령",
+  "law": "소득세법",
+  "article": "제102조",
+  "raw": [
+   "소득세법 제102조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 87,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "소득세법 제104조",
   "type": "법령",
   "law": "소득세법",
   "article": "제104조",
   "raw": [
+   "소득세법 제104조 제1항",
    "소득세법 제104조 제7항"
   ],
   "occurrences": [
@@ -14165,18 +14499,33 @@
     "line": 635,
     "section": "쟁점 9. 2027년 개정(공포 전) — 다주택 중과와 장기보유특별공제 > 국회 통과안의 주요 내용",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 97,
+    "section": "5. 조합원의 세금 > 5-2. 승인 전후로 세율이 달라집니다",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 99,
+    "section": "5. 조합원의 세금 > 5-3. 분양권을 팔 때",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/09-분담금-중도금.md",
    "docs/issues/핵심-쟁점.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -14592,15 +14941,77 @@
     "line": 892,
     "section": "7. 쟁점 문답 > Q13-22. 현금청산 지연이자는 원천징수하나?",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 92,
+    "section": "4. 조합(모집주체)의 세금 > 4-2. 반환 지연이자의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 68,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 2,
+  "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "소득세법 제43조",
+  "type": "법령",
+  "law": "소득세법",
+  "article": "제43조",
+  "raw": [
+   "소득세법 제43조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 97,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/10-일반분양.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -14611,6 +15022,7 @@
   "law": "소득세법",
   "article": "제45조",
   "raw": [
+   "소득세법 제45조",
    "제45조"
   ],
   "occurrences": [
@@ -14620,15 +15032,80 @@
     "section": "7. 쟁점 문답 > Q4-10. 조합원에게 돈을 빌리고 이자를 줍니다. 어떻게 하나요?",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 87,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/14-해산-청산.md",
    "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 1,
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "소득세법 제87조",
+  "type": "법령",
+  "law": "소득세법",
+  "article": "제87조",
+  "raw": [
+   "소득세법 제87조",
+   "제87조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-1. 공동사업이면: 매년 소득세 신고",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 77,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/14-해산-청산.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -14749,10 +15226,45 @@
     "line": 41,
     "section": "같은 것",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 90,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 99,
+    "section": "5. 조합원의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 81,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 84,
+    "section": "5. 조합원의 세금 > 5-1. 양도세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 30,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md",
    "docs/redev/index.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -14763,9 +15275,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 18,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -14777,6 +15290,7 @@
   "article": "제89조",
   "raw": [
    "소득세법 제89조 제1항",
+   "소득세법 제89조 제2항",
    "제89조 제1항"
   ],
   "occurrences": [
@@ -14859,10 +15373,17 @@
     "section": "같은 것",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 85,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 주택 수에 들어갑니다",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/housing/09-분담금-중도금.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/07-관리처분계획인가.md",
    "docs/redev/index.md",
@@ -14872,9 +15393,46 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 13,
+  "count": 14,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "소득세법 제94조",
+  "type": "법령",
+  "law": "소득세법",
+  "article": "제94조",
+  "raw": [
+   "소득세법 제94조 제1항",
+   "제94조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 100,
+    "section": "5. 조합원의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 85,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": true,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/07-사업계획승인.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -15310,6 +15868,20 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 72,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": true,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": true,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 165,
     "section": "3. 확정 규칙 10개 > 규칙 1. 운영비와 사업비의 구분",
@@ -15344,6 +15916,8 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -15352,9 +15926,10 @@
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 20,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -15814,6 +16389,84 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 76,
+    "section": "4. 조합(모집주체)의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 79,
+    "section": "4. 조합(모집주체)의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 89,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 72,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 97,
+    "section": "4. 조합의 세금 > 4-2. 법인으로 보는 단체면: 법인세 신고",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 69,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 28,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 53,
     "section": "1. 법인세",
@@ -15841,6 +16494,13 @@
   "pages": [
    "docs/articles/038-조합의-법인격.md",
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/14-해산-청산.md",
@@ -15863,9 +16523,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 71,
+  "count": 84,
   "verification": {
    "status": "미대조"
   }
@@ -15977,6 +16638,30 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 85,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 78,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 69,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 74,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 434,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
@@ -15991,6 +16676,10 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/15-리모델링주택조합.md",
    "docs/redev/09-일반분양.md",
    "docs/redev/index.md",
    "docs/stages/02-추진위원회.md",
@@ -16003,9 +16692,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 18,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -16282,6 +16972,42 @@
   }
  },
  {
+  "key": "종합부동산세법 시행령 제2조의2",
+  "type": "법령",
+  "law": "종합부동산세법 시행령",
+  "article": "제2조의2",
+  "raw": [
+   "제2조의2",
+   "종부세법 시행령 제2조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 85,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 76,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "종합부동산세법 시행령 제4조",
   "type": "법령",
   "law": "종합부동산세법 시행령",
@@ -16373,6 +17099,1760 @@
   }
  },
  {
+  "key": "종합부동산세법 시행령 제4조의4",
+  "type": "법령",
+  "law": "종합부동산세법 시행령",
+  "article": "제4조의4",
+  "raw": [
+   "제4조의4 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "종합부동산세법 제11조",
+  "type": "법령",
+  "law": "종합부동산세법",
+  "article": "제11조",
+  "raw": [
+   "종부세법 제11조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "종합부동산세법 제12조",
+  "type": "법령",
+  "law": "종합부동산세법",
+  "article": "제12조",
+  "raw": [
+   "종부세법 제12조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 85,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 104,
+    "section": "4. 조합의 세금 > 4-3. 부가가치세·원천세·보유세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "종합부동산세법 제7조",
+  "type": "법령",
+  "law": "종합부동산세법",
+  "article": "제7조",
+  "raw": [
+   "제7조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 85,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주식회사 등의 외부감사에 관한 법률 제16조",
+  "type": "법령",
+  "law": "주식회사 등의 외부감사에 관한 법률",
+  "article": "제16조",
+  "raw": [
+   "외감법 제16조",
+   "외부감사법 제16조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 52,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 55,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주식회사 등의 외부감사에 관한 법률 제2조",
+  "type": "법령",
+  "law": "주식회사 등의 외부감사에 관한 법률",
+  "article": "제2조",
+  "raw": [
+   "외감법 제2조",
+   "외부감사법 제2조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 52,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 55,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제20조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제20조",
+  "raw": [
+   "제20조",
+   "제20조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 47,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 30일이 지난 뒤의 탈퇴·환급(제11조 제8항·제9항)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 118,
+    "section": "7. 쟁점 문답 > Q3-2. 30일이 지난 뒤 탈퇴하면 얼마를 돌려받나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 35,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립인가 요건(주택법 제11조, 시행령 제20조)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립인가 요건(주택법 제11조, 시행령 제20조)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 62,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 장부 보관과 총회",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 36,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 7,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제21조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제21조",
+  "raw": [
+   "제21조",
+   "제21조 제2항",
+   "주택법 시행령 제21조",
+   "주택법 시행령 제21조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 37,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 조합원 자격 확인(주택법 시행령 제21조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 45,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 조합원 자격 확인(주택법 시행령 제21조)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 61,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집주체의 기록 의무",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 88,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 14,
+    "section": "",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 23,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 6,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제22조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제22조",
+  "raw": [
+   "제22조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 45,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 조합원 자격 확인(주택법 시행령 제21조)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제24조의2",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제24조의2",
+  "raw": [
+   "제24조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/05-업무대행-자금관리.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제24조의4",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제24조의4",
+  "raw": [
+   "제24조의4"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 50,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집 광고(제11조의5, 시행령 제24조의4)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 67,
+    "section": "2. 실무: 모집주체가 할 일 > 2-3. 2년 기한(제14조의2 제2항, 시행령 제25조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/02-조합원-모집신고.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제24조의5",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제24조의5",
+  "raw": [
+   "제24조의5"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제24조의6",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제24조의6",
+  "raw": [
+   "제24조의6"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제24조의7",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제24조의7",
+  "raw": [
+   "제24조의7"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 자금관리 대리사무계약",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/05-업무대행-자금관리.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제25조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제25조",
+  "raw": [
+   "제25조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공개와 보고",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 32,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 공사비 증액 통제",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 수납과 집행",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 추가분담금",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 실적보고·정보공개",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 8,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제25조의2",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제25조의2",
+  "raw": [
+   "제25조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 58,
+    "section": "2. 실무: 모집주체가 할 일 > 2-3. 2년 기한(제14조의2 제2항, 시행령 제25조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 68,
+    "section": "2. 실무: 모집주체가 할 일 > 2-3. 2년 기한(제14조의2 제2항, 시행령 제25조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 인가 뒤 기한",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 승인 기한(제14조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 정체 사업의 해산·종결 총회",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 정체 사업의 해산·종결 총회",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 정체 사업의 해산·종결 총회",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 105,
+    "section": "7. 쟁점 문답 > Q14-1. 설립인가 3년이 지나면 조합이 자동으로 없어지나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/14-해산-청산.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 8,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제26조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제26조",
+  "raw": [
+   "제26조",
+   "제26조 제1항",
+   "주택법 시행령 제26조",
+   "주택법 시행령 제26조 제1항",
+   "주택법 시행령 제26조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 93,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 46,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 인가 뒤 기한",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 52,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 47,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 55,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 127,
+    "section": "7. 쟁점 문답 > Q11-1. 조합이 작아도 회계감사를 받아야 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 35,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 사업 완료 뒤 해산",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/14-해산-청산.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 10,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제2조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제2조",
+  "raw": [
+   "제2조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 48,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 조합원 자격 확인(주택법 시행령 제21조)",
+    "in_check_box": true,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제101조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제101조",
+  "raw": [
+   "제101조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 2026년 개정과 정부 발표",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/05-업무대행-자금관리.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제102조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제102조",
+  "raw": [
+   "제102조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 31,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 공사비 증액 통제",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/housing/08-시공자-계약-착공.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제11조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제11조",
+  "raw": [
+   "제11조 제1항",
+   "제11조 제2항",
+   "제11조 제3항",
+   "제11조 제8항",
+   "제11조 제9항",
+   "주택법 제11조",
+   "주택법 제11조 제2항",
+   "주택법 제11조 제3항",
+   "주택법 제11조 제8항",
+   "주택법 제11조 제9항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 60,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집주체의 기록 의무",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 40,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 청약 철회와 위약금 금지(제11조의6)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 45,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 30일이 지난 뒤의 탈퇴·환급(제11조 제8항·제9항)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 118,
+    "section": "7. 쟁점 문답 > Q3-2. 30일이 지난 뒤 탈퇴하면 얼마를 돌려받나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 35,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립인가 요건(주택법 제11조, 시행령 제20조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립인가 요건(주택법 제11조, 시행령 제20조)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 38,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립인가 요건(주택법 제11조, 시행령 제20조)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립인가 요건(주택법 제11조, 시행령 제20조)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립인가 요건(주택법 제11조, 시행령 제20조)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 35,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 36,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 106,
+    "section": "7. 쟁점 문답 > Q13-1. 제명당했는데 환급을 청구할 수 있나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립 결의와 허가 동의율",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 25,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 20,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제11조의2",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제11조의2",
+  "raw": [
+   "제11조의2",
+   "제11조의2 제3항",
+   "제11조의2 제6항",
+   "제11조의2 제7항",
+   "주택법 제11조의2",
+   "주택법 제11조의2 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 2026년 개정과 정부 발표",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 2026년 개정과 정부 발표",
+    "in_check_box": true,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 116,
+    "section": "7. 쟁점 문답 > Q5-1. 업무대행사 계좌로 계약금을 받아도 되나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 토지 매입과 명의",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 38,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 10,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제11조의3",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제11조의3",
+  "raw": [
+   "제11조의3",
+   "제11조의3 제1항",
+   "제11조의3 제8항",
+   "주택법 제11조의3",
+   "주택법 제11조의3 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 38,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 모집 신고와 공개모집(제11조의3)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 47,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 모집 신고와 공개모집(제11조의3)",
+    "in_check_box": true,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 66,
+    "section": "2. 실무: 모집주체가 할 일 > 2-3. 2년 기한(제14조의2 제2항, 시행령 제25조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 106,
+    "section": "7. 쟁점 문답 > Q2-1. 땅을 50% 확보했다고 지금 모집 신고를 해도 되나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 117,
+    "section": "8. 체크리스트",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 24,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 8,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제11조의4",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제11조의4",
+  "raw": [
+   "제11조의4"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 44,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 모집 신고와 공개모집(제11조의3)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/02-조합원-모집신고.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제11조의5",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제11조의5",
+  "raw": [
+   "제11조의5",
+   "제11조의5 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 50,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집 광고(제11조의5, 시행령 제24조의4)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 56,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집 광고(제11조의5, 시행령 제24조의4)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/02-조합원-모집신고.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제11조의6",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제11조의6",
+  "raw": [
+   "제11조의6",
+   "제11조의6 제1항",
+   "제11조의6 제6항",
+   "주택법 제11조의6",
+   "주택법 제11조의6 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 37,
+    "section": "2. 실무: 모집주체가 할 일 > 2-1. 청약 철회와 위약금 금지(제11조의6)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 115,
+    "section": "7. 쟁점 문답 > Q3-1. 가입 20일 만에 마음이 바뀌었습니다. 위약금을 내야 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 27,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 7,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제12조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제12조",
+  "raw": [
+   "제12조 제1항",
+   "제12조 제2항",
+   "제12조 제3항",
+   "제12조 제4항",
+   "주택법 제12조",
+   "주택법 제12조 제1항",
+   "주택법 제12조 제2항",
+   "주택법 제12조 제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 53,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집주체의 기록 의무",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 62,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집주체의 기록 의무",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 121,
+    "section": "8. 체크리스트",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공개와 보고",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 공개와 보고",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 38,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 실적보고·정보공개",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 실적보고·정보공개",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 실적보고·정보공개",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 실적보고·정보공개",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 13,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제12조의2",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제12조의2",
+  "raw": [
+   "제12조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 2026년 개정과 정부 발표",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 31,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 공사비 증액 통제",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 35,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 공사비 증액 통제",
+    "in_check_box": true,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 112,
+    "section": "7. 쟁점 문답 > Q8-1. 지금 공사비를 12% 올리려면 3분의 2 의결이 필요한가요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 추가분담금",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 65,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 장부 보관과 총회",
+    "in_check_box": true,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 6,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제14조의2",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제14조의2",
+  "raw": [
+   "제14조의2",
+   "제14조의2 제1항",
+   "제14조의2 제2항",
+   "제14조의2 제3항",
+   "제14조의2 제4항",
+   "제14조의2 제5항",
+   "주택법 제14조의2",
+   "주택법 제14조의2 제1항",
+   "주택법 제14조의2 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 58,
+    "section": "2. 실무: 모집주체가 할 일 > 2-3. 2년 기한(제14조의2 제2항, 시행령 제25조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 68,
+    "section": "2. 실무: 모집주체가 할 일 > 2-3. 2년 기한(제14조의2 제2항, 시행령 제25조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 112,
+    "section": "7. 쟁점 문답 > Q2-3. 신고 수리 뒤 2년이 지나면 사업이 자동으로 끝나나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 인가 뒤 기한",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 46,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 승인 기한(제14조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 승인 기한(제14조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 48,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 승인 기한(제14조의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 34,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 정체 사업의 해산·종결 총회",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 44,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 정체 사업의 해산·종결 총회",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 정체 사업의 해산·종결 총회",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 105,
+    "section": "7. 쟁점 문답 > Q14-1. 설립인가 3년이 지나면 조합이 자동으로 없어지나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 32,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/14-해산-청산.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 14,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제14조의3",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제14조의3",
+  "raw": [
+   "제14조의3",
+   "제14조의3 제1항",
+   "제14조의3 제2항",
+   "주택법 제14조의3 제1항",
+   "주택법 제14조의3 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 53,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집주체의 기록 의무",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 62,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집주체의 기록 의무",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 46,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 인가 뒤 기한",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 54,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 두 번째 회계감사(제14조의3, 시행령 제26조)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 장부 보관과 총회",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 사업 완료 뒤 해산",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/14-해산-청산.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 11,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주택법 제15조",
   "type": "법령",
   "law": "주택법",
@@ -16393,6 +18873,306 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제21조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제21조",
+  "raw": [
+   "제21조 제1항",
+   "주택법 제21조",
+   "주택법 제21조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 36,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 토지 확보 요건(주택법 제21조 제1항 제1호)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 38,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 토지 확보 요건(주택법 제21조 제1항 제1호)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 26,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제22조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제22조",
+  "raw": [
+   "제22조",
+   "제22조 제1항",
+   "제22조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 32,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 32,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구(제22조·제23조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 47,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구(제22조·제23조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 114,
+    "section": "7. 쟁점 문답 > Q6-1. 80%만 사면 나머지 땅은 모두 매도청구할 수 있나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 114,
+    "section": "7. 쟁점 문답 > Q7-2. 80%를 채웠는데 나머지 20%는 어떻게 하나요?",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립 결의와 허가 동의율",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 26,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 9,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제23조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제23조",
+  "raw": [
+   "제23조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 45,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구(제22조·제23조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 49,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구(제22조·제23조)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제2조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제2조",
+  "raw": [
+   "제2조",
+   "주택법 제2조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 59,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집주체의 기록 의무",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 22,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 28,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": true,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 6,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제32조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제32조",
+  "raw": [
+   "주택법 제32조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 66,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제4조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제4조",
+  "raw": [
+   "제4조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
   ],
   "count": 1,
   "verification": {
@@ -16427,13 +19207,187 @@
   }
  },
  {
+  "key": "주택법 제5조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제5조",
+  "raw": [
+   "제5조 제2항",
+   "주택법 제5조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 토지 확보 요건(주택법 제21조 제1항 제1호)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/08-시공자-계약-착공.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제62조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제62조",
+  "raw": [
+   "주택법 제62조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 37,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제66조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제66조",
+  "raw": [
+   "제66조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 30,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립 결의와 허가 동의율",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립 결의와 허가 동의율",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제67조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제67조",
+  "raw": [
+   "제67조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 43,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 설립 결의와 허가 동의율",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 제76조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제76조",
+  "raw": [
+   "주택법 제76조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 97,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 53,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 56,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "지방세법 시행령 제102조",
   "type": "법령",
   "law": "지방세법 시행령",
   "article": "제102조",
   "raw": [
    "제102조 제5항",
-   "제102조 제7항"
+   "제102조 제7항",
+   "지방세법 시행령 제102조 제7항"
   ],
   "occurrences": [
    {
@@ -16535,6 +19489,32 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-3. 재산세·종부세",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 84,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 74,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 104,
+    "section": "4. 조합의 세금 > 4-3. 부가가치세·원천세·보유세",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 96,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -16550,6 +19530,10 @@
    }
   ],
   "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/11-공사기간-조합운영.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
@@ -16558,9 +19542,10 @@
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 16,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -16642,6 +19627,10 @@
   "law": "지방세법 시행령",
   "article": "제18조",
   "raw": [
+   "제18조",
+   "제18조 제1항",
+   "제18조 제2항",
+   "지방세법 시행령 제18조 제1항",
    "지방세법 시행령 제18조 제2항"
   ],
   "occurrences": [
@@ -16650,15 +19639,64 @@
     "line": 347,
     "section": "4. 조합의 세금 > 4-2. 신축 건물 취득세 과세표준의 범위",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 취득세 과세표준에 넣는 것과 빼는 것",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 62,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 65,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 118,
+    "section": "7. 쟁점 문답 > Q8-3. 브릿지 이자와 PF 이자를 왜 나누나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 57,
+    "section": "4. 조합의 세금 > 4-1. 건축물 원시취득",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 63,
+    "section": "4. 조합의 세금 > 4-1. 건축물 원시취득",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 64,
+    "section": "4. 조합의 세금 > 4-1. 건축물 원시취득",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/12-사용검사-입주.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 1,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -16670,6 +19708,7 @@
   "article": "제18조의4",
   "raw": [
    "제18조의4",
+   "제18조의4 제1항",
    "지방세법 시행령 제18조의4"
   ],
   "occurrences": [
@@ -16713,6 +19752,13 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 80,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 92,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -16720,15 +19766,17 @@
    }
   ],
   "pages": [
+   "docs/housing/12-사용검사-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -16787,6 +19835,33 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 76,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 75,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 31,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 91,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -16807,15 +19882,19 @@
   ],
   "pages": [
    "docs/guide/사업-한눈에.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/index.md",
    "docs/reference/예규-판례.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 10,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -16912,16 +19991,25 @@
     "section": "4. 조합의 세금 > 4-1. 일반분양분(비조합원용) 토지 취득세(지방법§7)",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": true,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/housing/12-사용검사-입주.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -17201,18 +20289,75 @@
     "line": 534,
     "section": "5. 조합원의 세금 > 5-8. 2027년 개정 세법(공포 전)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-3. 재산세·종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 104,
+    "section": "4. 조합의 세금 > 4-3. 부가가치세·원천세·보유세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 76,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/15-리모델링주택조합.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 12,
+  "count": 16,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "지방세법 제10조의4",
+  "type": "법령",
+  "law": "지방세법",
+  "article": "제10조의4",
+  "raw": [
+   "제10조의4"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 57,
+    "section": "4. 조합의 세금 > 4-1. 건축물 원시취득",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -17223,7 +20368,8 @@
   "law": "지방세법",
   "article": "제11조",
   "raw": [
-   "지방세법 제11조 제1항"
+   "지방세법 제11조 제1항",
+   "지방세법 제11조 제3항"
   ],
   "occurrences": [
    {
@@ -17243,16 +20389,45 @@
     "line": 446,
     "section": "4. 조합의 세금 > 4-5. 준공 뒤 조합 소유 주택의 재산세·종부세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 94,
+    "section": "4. 조합의 세금 > 4-3. 취득세는 아직 없습니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 57,
+    "section": "4. 조합의 세금 > 4-1. 건축물 원시취득",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 96,
+    "section": "5. 조합원의 세금 > 5-2. 취득세",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/15-리모델링주택조합.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 3,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -17345,6 +20520,34 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "지방세법 제15조",
+  "type": "법령",
+  "law": "지방세법",
+  "article": "제15조",
+  "raw": [
+   "제15조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 97,
+    "section": "5. 조합원의 세금 > 5-2. 취득세",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
   ],
   "count": 1,
   "verification": {
@@ -17501,18 +20704,73 @@
     "section": "1. 쉽게 이해하기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-3. 재산세·종부세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 93,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 75,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 78,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 29,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 102,
+    "section": "5. 조합원의 세금 > 5-2. 취득세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 31,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/12-사용검사-입주.md",
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/housing/index.md",
    "docs/redev/11-준공-입주.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 12,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -17579,6 +20837,7 @@
   "law": "지방세법",
   "article": "제9조",
   "raw": [
+   "제9조 제3항",
    "지방세법 제9조 제2항",
    "지방세법 제9조 제3항"
   ],
@@ -17600,17 +20859,47 @@
     "line": 59,
     "section": "4. 조합의 세금 > 4-1. 취득세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 93,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 79,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": true,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 117,
+    "section": "7. 쟁점 문답 > Q6-2. 조합원이 땅을 신탁만 했는데 조합이 취득세를 내나요?",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md",
    "docs/redev/12-이전고시.md",
    "docs/stages/03-조합설립.md"
   ],
   "tracks": [
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 3,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -17761,9 +21050,23 @@
     "line": 57,
     "section": "읽는 순서",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 94,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 98,
+    "section": "5. 조합원의 세금 > 5-1. 취득세",
+    "in_check_box": true
    }
   ],
   "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/12-사용검사-입주.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
@@ -17773,9 +21076,10 @@
   ],
   "tracks": [
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 17,
+  "count": 19,
   "verification": {
    "status": "미대조"
   }
@@ -17830,6 +21134,55 @@
   "count": 5,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "국심2000서1169",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "국심2000서1169"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 31,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-1. 공동사업이면: 매년 소득세 신고",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "반대 방향 사례. 정관에 이익 분배방법·비율이 없고 조합 명의로 사업자등록했으며 조합원이 아파트 1세대씩 받은 재건축조합에 대해, 조합원을 공동사업자로 보지 않고 조합을 1거주자로 과세해야 한다며 처분을 취소함.",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000109430",
+    "https://www.taxcanvas.kr/core/case/000000000000122684",
+    "https://www.taxcanvas.kr/core/case/000000000000160902"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 72줄"
   }
  },
  {
@@ -18084,6 +21437,48 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4522",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=5745"
    ]
+  }
+ },
+ {
+  "key": "조심2009서3458",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2009서3458"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 84,
+    "section": "4. 조합(모집주체)의 세금 > 4-1. 모집 단계 비용의 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 81,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/08-시공자-계약-착공.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "분양대행수수료는 실지 귀속에 따라 국민주택 초과·이하로 나누고, 초과분은 다시 건물·토지로 안분. 귀속이 불명확한 광고비와 건물 신축과 직접 관련 없는 공사비는 공급가액비율로 안분(일부인용). 분양업자 사안.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4118",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9018"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 92줄"
   }
  },
  {
@@ -18421,6 +21816,54 @@
   }
  },
  {
+  "key": "조심2012서0812",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2012서0812"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 87,
+    "section": "4. 조합(모집주체)의 세금 > 4-1. 모집 단계 비용의 매입세액",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 81,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 85,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/08-시공자-계약-착공.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "총공급가액이 확정되지 않은 신축 건물은 예정사용면적 비율로 안분(조합원 공급 예정면적 포함 사안). 조합 종류는 확인 못 함.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4118",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9018"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 91줄"
+  }
+ },
+ {
   "key": "조심2012서2267",
   "type": "심판례",
   "law": "",
@@ -18633,6 +22076,133 @@
    ],
    "checked": "2026-12-20",
    "from": "재개발 대조 C-조합-세금-지방세.md"
+  }
+ },
+ {
+  "key": "조심2012서3651",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2012서3651"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-2. 공동사업으로 과세될 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-2. 일반분양 이익: 공동사업 사업소득",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 108,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 117,
+    "section": "7. 쟁점 문답 > Q10-2. 일반분양 이익의 세금은 누가 내나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-1. 공동사업이면: 매년 소득세 신고",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 120,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 6,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "조합 대표자가 신고한 일반분양수입금액 등의 공동사업자별 분배명세서에 따라 조합원에게 종합소득세를 과세한 처분이 정당함. 청구인 증빙만으로 허위·오류 신고를 인정할 수 없다고 봄(기각).",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000109430",
+    "https://www.taxcanvas.kr/core/case/000000000000122684",
+    "https://www.taxcanvas.kr/core/case/000000000000160902"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 67줄"
+  }
+ },
+ {
+  "key": "조심2012중3688",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2012중3688"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 114,
+    "section": "7. 쟁점 문답 > Q4-2. 조합장이 매월 받는 돈은 무슨 소득인가요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 117,
+    "section": "7. 쟁점 문답 > Q4-2. 조합장이 매월 받는 돈은 무슨 소득인가요?",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 103,
+    "section": "4. 조합의 세금 > 4-3. 부가가치세·원천세·보유세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 107,
+    "section": "4. 조합의 세금 > 4-3. 부가가치세·원천세·보유세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 122,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "조합장이 사용 목적·방법 기준 없이 매월 일정액을 받았고, 조합도 이를 인건비로 예산 편성·집행했으며, 업무추진비 사용 증빙도 없으면 근로소득. 조합장이 퇴사해 조합의 원천징수 이행이 어려우면 소득세법 제80조②에 따라 본인에게 직접 고지해도 적법(기각). 조합 종류(주택조합 여부)는 확인 못 함.",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000163437",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9843",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4296"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 202줄"
   }
  },
  {
@@ -19750,6 +23320,80 @@
   }
  },
  {
+  "key": "조심2023지1632",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2023지1632"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 취득세 과세표준에 넣는 것과 빼는 것",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 111,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 63,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 65,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 67,
+    "section": "4. 조합의 세금 > 4-1. 건축물 원시취득",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 112,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 7,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "주택법 제11조의2 제3항(자금 보관 신탁업자 의무). 대법원 2026.8.13. 2026다203000: 대리사무계약은 자금집행 투명성 목적, 보류 조항은 조합원 환불금에도 적용 가능",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3609",
+    "https://www.scourt.go.kr/sjudge/1755741197443_105317.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 260줄"
+  }
+ },
+ {
   "key": "조심2023지3606",
   "type": "심판례",
   "law": "",
@@ -19827,6 +23471,112 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 38"
+  }
+ },
+ {
+  "key": "조심2023지3779",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2023지3779"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 취득세 과세표준에 넣는 것과 빼는 것",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 110,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 120,
+    "section": "7. 쟁점 문답 > Q6-3. 브릿지대출 이자는 건축원가에 넣나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 70,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 64,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 65,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 66,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 107,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 118,
+    "section": "7. 쟁점 문답 > Q8-3. 브릿지 이자와 PF 이자를 왜 나누나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 65,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 67,
+    "section": "4. 조합의 세금 > 4-1. 건축물 원시취득",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 112,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 12,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "건축물 과표에서 제외(조심2023지3779, 조심2023지1632)",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3609",
+    "https://www.scourt.go.kr/sjudge/1755741197443_105317.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 262줄"
   }
  },
  {
@@ -20208,6 +23958,59 @@
    "sources": [],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 5"
+  }
+ },
+ {
+  "key": "조심2024지0112",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024지0112"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-3. 재산세·종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 84,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 74,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/07-사업계획승인.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "### 4-2. 재산세 분리과세 — 지방세법 시행령 제102조 제7항 제7호(조심2024지0112, 2024.11.27. 인용)",
+   "sources": [
+    "https://olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60097254"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 156줄"
   }
  },
  {
@@ -20620,6 +24423,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 92,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -20646,6 +24455,7 @@
   ],
   "pages": [
    "docs/guide/사업-한눈에.md",
+   "docs/housing/12-사용검사-입주.md",
    "docs/redev/12-이전고시.md",
    "docs/reference/예규-판례.md",
    "docs/stages/11-준공-입주.md",
@@ -20654,9 +24464,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 8,
+  "count": 9,
   "verification": {
    "status": "고칠 것",
    "verified_number": "조심2025지0003 (원문 인용 표기 '조심 25지3')",
@@ -20936,15 +24747,30 @@
     "line": 67,
     "section": "6. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 68,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 64,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/redev/09-일반분양.md"
   ],
   "tracks": [
-   "재개발"
+   "재개발",
+   "주택조합"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "조심2025지0533(olta 2026.4.28.) — 상계6구역 임대주택은 체비지·보류지 아님 — ",
@@ -21236,6 +25062,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 93,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -21243,6 +25081,8 @@
    }
   ],
   "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/12-사용검사-입주.md",
    "docs/redev/11-준공-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -21252,9 +25092,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 14,
+  "count": 16,
   "verification": {
    "status": "맞음",
    "verified_number": "조심2025지1183",
@@ -21265,6 +25106,47 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 36"
+  }
+ },
+ {
+  "key": "조심2025지1818",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025지1818"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 89,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "- 조심2025지1818(재건축조합): 결정문 원문에 \"지방세법 제11조 제1항 제2호 취득세율 3.5%\"(상속 외 무상취득) 적용이 나옵니다.",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099260",
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60098822"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 89줄"
   }
  },
  {
@@ -21472,6 +25354,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 92,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -21485,6 +25379,8 @@
    }
   ],
   "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/12-사용검사-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md",
@@ -21492,9 +25388,10 @@
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 13,
+  "count": 15,
   "verification": {
    "status": "맞음",
    "verified_number": "조심2026지0625",
@@ -21697,6 +25594,80 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4862",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4182"
    ]
+  }
+ },
+ {
+  "key": "기준-2022-법규기본-0207",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "기준-2022-법규기본-0207"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 68,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 105,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 87,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 120,
+    "section": "7. 쟁점 문답 > Q10-3. 법인으로 보는 단체 승인을 받으면 좋은가요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 94,
+    "section": "4. 조합의 세금 > 4-2. 법인으로 보는 단체면: 법인세 신고",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 78,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 99,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/14-해산-청산.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 7,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "승인받은 주택조합이 정관에 조합원 수익분배 규정을 두었다면, 사업실패로 실제 분배가 없었더라도 과세관청은 승인을 취소할 수 있음. 취소 시점은 서면2팀-347(2004.3.2.)을 참고하라고 함.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10698",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=12559",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=1980"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 51줄"
   }
  },
  {
@@ -23559,6 +27530,66 @@
   }
  },
  {
+  "key": "사전-2017-법령해석소득-0432",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2017-법령해석소득-0432"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 92,
+    "section": "4. 조합(모집주체)의 세금 > 4-2. 반환 지연이자의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 108,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 68,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 72,
+    "section": "4. 조합의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 101,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "주택조합원이 시공사에 보관한 출자금을 돌려받을 때 지급 지연으로 받는 손해배상금(지연이자)은 원천징수 대상 기타소득(소득세법 제21조①10호). (재건축 사안)",
+   "sources": [
+    "https://scourt.go.kr/sjudge/1451266530865_103530.pdf",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9154",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=18930"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 155줄"
+  }
+ },
+ {
   "key": "사전-2017-법령해석소득-0673",
   "type": "예규",
   "law": "",
@@ -24199,6 +28230,41 @@
   }
  },
  {
+  "key": "사전-2020-법령해석소득-0485",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2020-법령해석소득-0485"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 78,
+    "section": "4. 조합의 세금 > 4-2. 일반분양 이익: 공동사업 사업소득",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/10-일반분양.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "법인으로 보지 않는 재건축조합이 미완성 건물·토지·건축주 지위를 제3자에게 넘길 때, 일반분양분 해당 소득은 조합원 공동사업소득, 조합원 입주분 해당 소득은 양도소득으로 구분함.",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000109430",
+    "https://www.taxcanvas.kr/core/case/000000000000122684",
+    "https://www.taxcanvas.kr/core/case/000000000000160902"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 68줄"
+  }
+ },
+ {
   "key": "사전-2020-법령해석재산-0140",
   "type": "예규",
   "law": "",
@@ -24375,6 +28441,111 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 90"
+  }
+ },
+ {
+  "key": "사전-2021-법규소득-0318",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2021-법규소득-0318"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 74,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "공동사업자들이 신축한 주택을 1채씩 자가사용으로 가져갈 때 그 가액을 공동사업장 총수입금액에 넣는지는 사실판단. 판단 기준은 약정서상 자가사용 목적, 지분과 무관한 배분 여부, 회계처리의 적법성, 지분별 가치 정산 여부 등. 기재부 소득세제과-464(2022.10.13.) 참고.",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000109430",
+    "https://www.taxcanvas.kr/core/case/000000000000122684",
+    "https://www.taxcanvas.kr/core/case/000000000000160902"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 70줄"
+  }
+ },
+ {
+  "key": "사전-2021-법규재산-1099",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2021-법규재산-1099"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 82,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/07-사업계획승인.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "질의는 지역주택조합 조합원 지위가 소득세법 시행령 제155조①2호의 \"신규주택을 취득할 수 있는 권리\"에 해당하는지(일시적 2주택 맥락). 회신: 주택법 제15조 사업계획승인일 \"이후에 한하여\" 해당. 국세청 서면-2021-법규재산-3039(2022.1.18.), 사전-2021-법규재산-1099(2022.1.18.), 사전-2021-법규재산-1186(2022.1.13.)이 모두 이 회신을 따름.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4717",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10867",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 23줄"
+  }
+ },
+ {
+  "key": "사전-2021-법규재산-1186",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2021-법규재산-1186"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 82,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/07-사업계획승인.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "질의는 지역주택조합 조합원 지위가 소득세법 시행령 제155조①2호의 \"신규주택을 취득할 수 있는 권리\"에 해당하는지(일시적 2주택 맥락). 회신: 주택법 제15조 사업계획승인일 \"이후에 한하여\" 해당. 국세청 서면-2021-법규재산-3039(2022.1.18.), 사전-2021-법규재산-1099(2022.1.18.), 사전-2021-법규재산-1186(2022.1.13.)이 모두 이 회신을 따름.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4717",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10867",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 23줄"
   }
  },
  {
@@ -24791,6 +28962,47 @@
   }
  },
  {
+  "key": "사전-2022-법규재산-0303",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2022-법규재산-0303"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 83,
+    "section": "5. 조합원의 세금 > 5-1. 양도세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 110,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "각 세대 주거전용면적 30% 이내 증축 리모델링(주택법 제2조25호나목, 적법 증축 전제)은 증가 면적을 따로 떼지 않고 기존 주택 취득일부터 보유기간·장기보유특별공제·세율을 계산함. 증가 면적의 취득시기도 기존 주택과 같음. 집합건물 양도차익은 토지·건물을 나누지 않고 하나로 계산.",
+   "sources": [
+    "https://taxly.kr/post/2026-양도세-리모델링-사업으로-다른-동호수의-주택을-배정받는-것이-양도에-해당하는지-여부",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=7326",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9046"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 186줄"
+  }
+ },
+ {
   "key": "사전-2022-법규재산-0534",
   "type": "예규",
   "law": "",
@@ -24891,6 +29103,86 @@
   }
  },
  {
+  "key": "사전-2022-법규재산-1096",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2022-법규재산-1096"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 91,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 97,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 91,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 94,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 108,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 104,
+    "section": "5. 조합원의 세금 > 5-2. 양도세 취득시기와 보유기간",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 114,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 8,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "종전주택을 지역주택조합에 이전하고 신축주택을 받는 것은 소득세법 제88조1호가목 환지처분이 아니고 양도에 해당. 조합원가입비는 양도차익 계산 시 필요경비 아님.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3609",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=5905"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 173줄"
+  }
+ },
+ {
   "key": "사전-2022-법규재산-1126",
   "type": "예규",
   "law": "",
@@ -24988,6 +29280,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 75,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 313,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
@@ -25014,6 +29312,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/housing/09-분담금-중도금.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/reference/예규-판례.md",
@@ -25024,9 +29323,10 @@
   "tracks": [
    "공통",
    "재개발",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 13,
+  "count": 14,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 80,
@@ -25037,6 +29337,44 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4296",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=9843"
    ]
+  }
+ },
+ {
+  "key": "사전-2023-법규재산-0604",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2023-법규재산-0604"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 96,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 95,
+    "section": "5. 조합원의 세금 > 5-2. 완공 주택 비과세와 거주요건",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "사전-2023-법규재산-0604 [법규과-3211]",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 115줄"
   }
  },
  {
@@ -25319,6 +29657,44 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=546",
     "https://ai.bznav.com/contents/646569"
    ]
+  }
+ },
+ {
+  "key": "사전-2024-법규재산-0309",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2024-법규재산-0309"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 96,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 95,
+    "section": "5. 조합원의 세금 > 5-2. 완공 주택 비과세와 거주요건",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "조합원이 조합과 맺은 공급계약은 거주요건 배제 대상 \"매매계약\"이 아님.",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 116줄"
   }
  },
  {
@@ -25734,6 +30110,37 @@
   }
  },
  {
+  "key": "사전-2026-법규재산-0327",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "사전-2026-법규재산-0327"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 90,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 주택 수에 들어갑니다",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "  - 사전-2026-법규재산-0327 [법규과-718] (2026.03.24., taxly 게재 요지): 2021.1.1. 전 가입, 이후 사업승인된 상태에서 일시적 2주택 비과세 가능 취지(서면-2024-부동산-3277 인용). 사실관계를 원문으로 확인하지 못함.",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 126줄"
+  }
+ },
+ {
   "key": "서면-2014-부가-21298",
   "type": "예규",
   "law": "",
@@ -25830,6 +30237,46 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 24"
+  }
+ },
+ {
+  "key": "서면-2015-부동산-1854",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2015-부동산-1854"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 103,
+    "section": "5. 조합원의 세금 > 5-2. 양도세 취득시기와 보유기간",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 113,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "지역주택조합 조합원 자격으로 취득한 아파트의 취득시기는 사용승인서 교부일. 그 전에 사실상 사용하거나 임시사용승인을 받으면 그중 빠른 날(시행령 제162조①4호 — 자기가 건설한 건축물).",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=20368",
+    "https://taxly.kr/post/2272-양도소득세-지역주택조합의-조합원-자격으로-취득하는-조합주택의-취득시기-사용승인일임"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 140줄"
   }
  },
  {
@@ -25962,6 +30409,54 @@
   }
  },
  {
+  "key": "서면-2016-부가-6225",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2016-부가-6225"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 78,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 74,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 112,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "국민주택(리모델링 전 기준) 리모델링 용역은 면세. 리모델링 후 국민주택규모를 넘어도 리모델링 전의 130% 이내면 면세(조특법 제106조①4호, 시행령 제106조).",
+   "sources": [
+    "https://taxly.kr/post/2026-양도세-리모델링-사업으로-다른-동호수의-주택을-배정받는-것이-양도에-해당하는지-여부",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=7326",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9046"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 191줄"
+  }
+ },
+ {
   "key": "서면-2016-부가-6230",
   "type": "예규",
   "law": "",
@@ -25983,6 +30478,48 @@
     "in_check_box": false
    },
    {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 74,
+    "section": "4. 조합(모집주체)의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 104,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 113,
+    "section": "7. 쟁점 문답 > Q1-1. 추진위원회 때 낸 부가세는 나중에 조합이 돌려받을 수 있나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 100,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 79,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 104,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 115,
+    "section": "7. 쟁점 문답 > Q8-2. 추진위원회 때 받은 세금계산서를 조합이 공제받을 수 있나요?",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 80,
     "section": "2. 부가가치세",
@@ -25990,14 +30527,18 @@
    }
   ],
   "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/08-시공자-계약-착공.md",
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md"
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 3,
+  "count": 10,
   "verification": {
    "status": "맞음",
    "verified_number": "서면-2016-부가-6230 [부가가치세과-1375]",
@@ -26049,6 +30590,48 @@
   "count": 3,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "서면-2016-소득-3781",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2016-소득-3781"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-2. 공동사업으로 과세될 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 74,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "공동사업자인 주택조합이 조합원 각자의 거주용 1주택을 일반분양가보다 낮게 분양해도 부당행위계산부인 대상 아님.",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000109430",
+    "https://www.taxcanvas.kr/core/case/000000000000122684",
+    "https://www.taxcanvas.kr/core/case/000000000000160902"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 69줄"
   }
  },
  {
@@ -26312,6 +30895,12 @@
   ],
   "occurrences": [
    {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 107,
+    "section": "4. 조합의 세금 > 4-3. 부가가치세·원천세·보유세",
+    "in_check_box": true
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 57,
     "section": "1. 법인세",
@@ -26325,12 +30914,14 @@
    }
   ],
   "pages": [
+   "docs/housing/11-공사기간-조합운영.md",
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
-   "공통"
+   "공통",
+   "주택조합"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 80,
@@ -26340,6 +30931,121 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=8581",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4296",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=9843"
+   ]
+  }
+ },
+ {
+  "key": "서면-2018-법령해석기본-1900",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2018-법령해석기본-1900"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 67,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 104,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 87,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 109,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 120,
+    "section": "7. 쟁점 문답 > Q10-3. 법인으로 보는 단체 승인을 받으면 좋은가요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 94,
+    "section": "4. 조합의 세금 > 4-2. 법인으로 보는 단체면: 법인세 신고",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 121,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 7,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "법인등기 안 한 주택조합의 종부세 일반누진세율 특례(종부법 제9조②, 시행령 제4조의4①). 특례는 \"법인 또는 법인으로 보는 단체\"에만 적용되고, 비법인 주택조합이 해당하는지는 기존 해석(서면-2018-법령해석기본-1900, 서면-2019-징세-1699, 재경부 조세정책과-717)을 참고해 사실판단할 사항이라고 함.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4717",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10867",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 20줄"
+  }
+ },
+ {
+  "key": "서면-2018-법령해석부가-2990",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2018-법령해석부가-2990"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 70,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 75,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/10-일반분양.md",
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 87,
+   "note": "철거 공사를 직접 다룬 해석은 이번에도 찾지 못했지만, 면세 범위의 기준을 밝힌 판결을 확인했습니다. 인천지방법원 2015구합50188(2016.8.11., 원고 청구 기각, 전심 조심2014중5004 2014.12.24. 기각)은 조특법 제106조의 면세 대상은 '국민주택 자체의 건설용역과 그에 필수적인 관련 건설용역'이고, 주택 건설에 앞서 독자적으로 진행된 단지 조성(토공사 등) 공사는 공사비가 분양가에 반영되었더라도 국민주택 건설용역이 아니라고 보았습니다. 또 부가가치세법상 필수 부수 용역의 면세는 면세 재화·용역을 공급하는",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://ulex.co.kr/tax/2015%EA%B5%AC%ED%95%A950188-292538?sub_select_type=",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=15827",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4118"
    ]
   }
  },
@@ -26686,9 +31392,101 @@
     "line": 407,
     "section": "쟁점 5. 부가세 3단계 안분 > 관련 단계",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 92,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 105,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 108,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 84,
+    "section": "4. 조합(모집주체)의 세금 > 4-1. 모집 단계 비용의 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 85,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 80,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 73,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 107,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 68,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 72,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 114,
+    "section": "7. 쟁점 문답 > Q10-1. 조합원이 받는 110㎡ 아파트에도 부가세가 붙나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 102,
+    "section": "4. 조합의 세금 > 4-3. 부가가치세·원천세·보유세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 29,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/index.md",
    "docs/issues/핵심-쟁점.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
@@ -26697,9 +31495,10 @@
   ],
   "tracks": [
    "공통",
-   "재건축"
+   "재건축",
+   "주택조합"
   ],
-  "count": 16,
+  "count": 30,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 75,
@@ -26922,6 +31721,78 @@
   }
  },
  {
+  "key": "서면-2019-징세-1699",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2019-징세-1699"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 66,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 103,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 33,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 25,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 32,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 119,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 28,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 7,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "구 주택법 제32조 지역주택조합은 원칙적으로 국기법 제13조 '법인으로 보는 단체'에 해당하지 않음. 최종 판단은 관할 세무서장이 단체 현황 등 사실관계를 확인해 함. 공동사업자인 경우 조합 명의 재산·채무의 명의 변경 문제는 세법 해석 사항이 아니라며 답하지 않음. 재정경제부 조세정책과-717(2007.6.11.)을 인용함.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4717"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 19줄"
+  }
+ },
+ {
   "key": "서면-2020-법령해석법인-5079",
   "type": "예규",
   "law": "",
@@ -27133,6 +32004,50 @@
   }
  },
  {
+  "key": "서면-2021-법규재산-2823",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-법규재산-2823"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 96,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 107,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 95,
+    "section": "5. 조합원의 세금 > 5-2. 완공 주택 비과세와 거주요건",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "조정대상지역 공고 전 조합원 가입계약 체결이나 사업계획승인은 시행령 제154조①5호의 \"매매계약을 체결하고 계약금을 지급\"한 경우가 아님 → 거주요건 적용.",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 114줄"
+  }
+ },
+ {
   "key": "서면-2021-법규재산-2942",
   "type": "예규",
   "law": "",
@@ -27169,6 +32084,231 @@
    ],
    "checked": "2026-12-20",
    "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "서면-2021-법규재산-3039",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-법규재산-3039"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 82,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/07-사업계획승인.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "질의는 지역주택조합 조합원 지위가 소득세법 시행령 제155조①2호의 \"신규주택을 취득할 수 있는 권리\"에 해당하는지(일시적 2주택 맥락). 회신: 주택법 제15조 사업계획승인일 \"이후에 한하여\" 해당. 국세청 서면-2021-법규재산-3039(2022.1.18.), 사전-2021-법규재산-1099(2022.1.18.), 사전-2021-법규재산-1186(2022.1.13.)이 모두 이 회신을 따름.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4717",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10867",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 23줄"
+  }
+ },
+ {
+  "key": "서면-2021-법규재산-4466",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-법규재산-4466"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 81,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 104,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 113,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/index.md",
+    "line": 30,
+    "section": "정비사업조합과 무엇이 다른가",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/index.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "지역주택조합 조합원이 주택법상 공급계약으로 주택을 공급받는 자로 선정된 지위(매매·증여 등으로 취득한 것 포함)는 소득세법 제88조제10호 분양권에 해당함. 1주택 비과세는 소득세법 제89조②을 참고하라고 함. 회신에는 분양권이 되는 시점이 없다.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=17740",
+    "https://taxly.kr/post/472-사전답변-지역주택조합의-조합원으로-주택을-공급받는-자로-선정된-지위는-분양권"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 22줄"
+  }
+ },
+ {
+  "key": "서면-2021-법규재산-5349",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-법규재산-5349"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 86,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 주택 수에 들어갑니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 108,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "  - 서면-2021-법규재산-5349 [법규과-1876] (2022.06.22.): 2021.1.1. 전에 사업계획승인된 지역주택조합 지위 + 재개발 대체주택 특례 적용 가능.",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 124줄"
+  }
+ },
+ {
+  "key": "서면-2021-법규재산-5924",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-법규재산-5924"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 87,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 주택 수에 들어갑니다",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "- 서면-2021-법규재산-5924 [법규과-605] (2022.02.17.): 조합원 지위 승계취득 시 일시적 2주택 허용기간은 기재부 재산세제과-512(2021.5.25.) 세부 집행원칙(Case1) 참고.",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 127줄"
+  }
+ },
+ {
+  "key": "서면-2021-법규재산-6302",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-법규재산-6302"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 86,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 주택 수에 들어갑니다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 119,
+    "section": "7. 쟁점 문답 > Q9-3. 2020년에 승인된 지역주택조합 지위를 2023년에 샀습니다. 주택 수에 들어가나요?",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "  - 서면-2021-법규재산-6302 [법규과-792] (2023.03.29.): 2020.12.31. 이전 사업계획승인 조합 지위를 승계해 완공된 신규주택 → 시행령 제154조①(일시적 2주택) 적용.",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 125줄"
+  }
+ },
+ {
+  "key": "서면-2021-법규재산-6441",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-법규재산-6441"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 95,
+    "section": "5. 조합원의 세금 > 5-2. 완공 주택 비과세와 거주요건",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "반대로, 조정대상지역 공고 전 사업계획승인을 받은 조합원 지위를 매매로 승계하며 계약금을 지급했다면 거주요건 미적용(무주택 세대 등 요건).",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 117줄"
   }
  },
  {
@@ -27258,15 +32398,29 @@
     "line": 114,
     "section": "쟁점 1. 청산금은 양도, 잔여재산은 배당 — 출자액을 어디서 재나 > 관련 단계",
     "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 81,
+    "section": "4. 조합의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 100,
+    "section": "6. 예규·판례",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/housing/14-해산-청산.md",
    "docs/issues/핵심-쟁점.md"
   ],
   "tracks": [
-   "공통"
+   "공통",
+   "주택조합"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 160,
@@ -27390,6 +32544,78 @@
   }
  },
  {
+  "key": "서면-2022-법규재산-3135",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2022-법규재산-3135"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 95,
+    "section": "5. 조합원의 세금 > 5-2. 완공 주택 비과세와 거주요건",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "반대로, 조정대상지역 공고 전 사업계획승인을 받은 조합원 지위를 매매로 승계하며 계약금을 지급했다면 거주요건 미적용(무주택 세대 등 요건).",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 117줄"
+  }
+ },
+ {
+  "key": "서면-2022-법규재산-3520",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2022-법규재산-3520"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 91,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 94,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "도시개발구역 집단환지 토지소유자들이 지역주택조합을 설립하고 환지 토지를 조합에 이전 → 환지처분 아님, 양도에 해당.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3609",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=5905"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 174줄"
+  }
+ },
+ {
   "key": "서면-2022-법규재산-4782",
   "type": "예규",
   "law": "",
@@ -27433,6 +32659,58 @@
    ],
    "checked": "2026-12-20",
    "from": "재개발 대조 B-조합원-세입자-세금.md"
+  }
+ },
+ {
+  "key": "서면-2022-부동산-0606",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2022-부동산-0606"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-3. 재산세·종부세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 109,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "법인등기 안 한 주택조합의 종부세 일반누진세율 특례(종부법 제9조②, 시행령 제4조의4①). 특례는 \"법인 또는 법인으로 보는 단체\"에만 적용되고, 비법인 주택조합이 해당하는지는 기존 해석(서면-2018-법령해석기본-1900, 서면-2019-징세-1699, 재경부 조세정책과-717)을 참고해 사실판단할 사항이라고 함.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10867"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 20줄"
   }
  },
  {
@@ -27529,6 +32807,54 @@
   }
  },
  {
+  "key": "서면-2022-징세-1349",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2022-징세-1349"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 50,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 사업자등록",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 69,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-2. 사업자등록",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/08-시공자-계약-착공.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "승인이 거부되어 조합원 전원을 공동사업자로 사업자등록한 지역주택조합이 다시 승인을 신청한 사안. 해당 여부는 \"관할세무서장이 단체의 현황 등 제반 사실관계를 확인하여 판단\"한다고 회신함. 징세과-948(2012.8.31.) 인용.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10698",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=12559",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=1980"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 50줄"
+  }
+ },
+ {
   "key": "서면-2023-법규재산-1499",
   "type": "예규",
   "law": "",
@@ -27568,6 +32894,53 @@
     "https://taxly.kr/post/1418-승계조합원의-재건축아파트-취득시기사용승인일-또는-임시사용승인일",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=1891"
    ]
+  }
+ },
+ {
+  "key": "서면-2023-법규재산-1877",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2023-법규재산-1877"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 82,
+    "section": "5. 조합원의 세금 > 5-1. 양도세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 87,
+    "section": "5. 조합원의 세금 > 5-1. 양도세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 109,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "리모델링주택조합에 종전주택을 이전하고 세대수 증가형 리모델링 권리변동계획에 따라 동·호수가 바뀐 주택을 받는 것은 \"제88조제1호에 따른 양도로 보지 않는 것\".",
+   "sources": [
+    "https://taxly.kr/post/2026-양도세-리모델링-사업으로-다른-동호수의-주택을-배정받는-것이-양도에-해당하는지-여부",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=7326",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9046"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 185줄"
   }
  },
  {
@@ -27934,6 +33307,47 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 79"
+  }
+ },
+ {
+  "key": "서면-2025-부가-1279",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2025-부가-1279"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 82,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 105,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/08-시공자-계약-착공.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 75,
+   "note": "서면-2014-부가-21298(부가가치세과-298, 2016.2.15.)은 85㎡ 초과 조합원 분담금의 과세 여부를 다룬 예규가 아니었습니다. 철거만 끝나고 착공 전인 재건축조합이 낸 용역별 매입세액(교통영향분석, 문화재 시굴조사, 정비용역 등)이 토지 관련(불공제)인지 건축비 관련인지는 사용목적·이용현황으로 사실판단한다는 회신입니다(부가세법 제39조 제1항 제7호, 시행령 제80조). 조합원 분양 자체는 국민주택규모를 넘어도 재화의 공급이 아니라 과세되지 않는다는 해석은 확인했습니다(서면-2019-부가-2964, 2020.4.17",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=15827",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=395"
+   ]
   }
  },
  {
@@ -28431,6 +33845,40 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 1"
+  }
+ },
+ {
+  "key": "서면3팀-1507",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면3팀-1507"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 74,
+    "section": "4. 조합(모집주체)의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/08-시공자-계약-착공.md",
+    "line": 79,
+    "section": "4. 조합의 세금 > 4-1. 부가가치세 매입세액",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/08-시공자-계약-착공.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
   }
  },
  {
@@ -29024,6 +34472,61 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 30"
+  }
+ },
+ {
+  "key": "심사소득1999-0809",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "심사소득1999-0809"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-2. 공동사업으로 과세될 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 76,
+    "section": "4. 조합의 세금 > 4-2. 일반분양 이익: 공동사업 사업소득",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 107,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 88,
+    "section": "4. 조합의 세금 > 4-1. 공동사업이면: 매년 소득세 신고",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "주택조합이 조합원 외 일반인에게 분양한 주택·상가의 분양수입은 사업소득이고, 조합원 지분에 따라 배분한 소득금액을 조합원 소득으로 본 처분이 정당함(기각).",
+   "sources": [
+    "https://www.taxcanvas.kr/core/case/000000000000109430",
+    "https://www.taxcanvas.kr/core/case/000000000000122684",
+    "https://www.taxcanvas.kr/core/case/000000000000160902"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 66줄"
   }
  },
  {
@@ -29933,6 +35436,86 @@
   }
  },
  {
+  "key": "재산세제과-40",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "재산세제과-40"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/01-사업구상-모집주체.md",
+    "line": 97,
+    "section": "5. 정비사업조합과 다른 점 한눈에",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 89,
+    "section": "5. 조합원(가입 예정자)의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 92,
+    "section": "5. 조합원(가입 예정자)의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/02-조합원-모집신고.md",
+    "line": 101,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 82,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 85,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 승인일부터",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/07-사업계획승인.md",
+    "line": 105,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 113,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/07-사업계획승인.md",
+   "docs/housing/11-공사기간-조합운영.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 8,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "지역주택조합 조합원이 주택법상 공급계약으로 주택을 공급받는 자로 선정된 지위(매매·증여 등으로 취득한 것 포함)는 소득세법 제88조제10호 분양권에 해당함. 1주택 비과세는 소득세법 제89조②을 참고하라고 함. 회신에는 분양권이 되는 시점이 없다.",
+   "sources": [
+    "https://taxly.kr/post/608-양도-기획재정부-재산세제과-40---20220107-지역주택조합관련",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4180",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4490"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 22줄"
+  }
+ },
+ {
   "key": "재산세제과-461",
   "type": "예규",
   "law": "",
@@ -29966,6 +35549,37 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 58"
+  }
+ },
+ {
+  "key": "재산세제과-512",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "재산세제과-512"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 87,
+    "section": "5. 조합원의 세금 > 5-1. 분양권은 주택 수에 들어갑니다",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "- 서면-2021-법규재산-5924 [법규과-605] (2022.02.17.): 조합원 지위 승계취득 시 일시적 2주택 허용기간은 기재부 재산세제과-512(2021.5.25.) 세부 집행원칙(Case1) 참고.",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 127줄"
   }
  },
  {
@@ -30292,6 +35906,123 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 94"
+  }
+ },
+ {
+  "key": "조세정책과-717",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조세정책과-717"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 72,
+    "section": "4. 조합의 세금 > 4-1. 국기법 제13조 승인",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 90,
+    "section": "4. 조합의 세금 > 4-3. 법인으로 보는 단체인 경우",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/10-일반분양.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "구 주택법 제32조 지역주택조합은 원칙적으로 국기법 제13조 '법인으로 보는 단체'에 해당하지 않음. 최종 판단은 관할 세무서장이 단체 현황 등 사실관계를 확인해 함. 공동사업자인 경우 조합 명의 재산·채무의 명의 변경 문제는 세법 해석 사항이 아니라며 답하지 않음. 재정경제부 조세정책과-717(2007.6.11.)을 인용함.",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4717",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=10867",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 19줄"
+  }
+ },
+ {
+  "key": "지방세운영과-1424",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "지방세운영과-1424"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-3. 재산세·종부세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 78,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "고칠 것",
+   "conclusion": "### 2-2. 지방세운영과-1424(2014.4.24.)",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60045286"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 63줄"
+  }
+ },
+ {
+  "key": "지방세운영과-401",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "지방세운영과-401"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/15-리모델링주택조합.md",
+    "line": 99,
+    "section": "5. 조합원의 세금 > 5-2. 취득세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/15-리모델링주택조합.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "- 납세의무자·안분: 리모델링 사용승인 시 각 구분소유자가 전유부분과 공용부분 지분을 취득합니다. 과표는 세대별 분담금이 아니라 (총공사비 − 증축비용) ÷ 사업면적 × 지분으로 산정합니다(행심2006-332, 2006.7.31.; 당시 세액은 과표의 약 2%). 증축·리모델링 공통비는 면적 비율로 나눌 수 있습니다(지방세운영과-401, 2009.1.30.).",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60085312",
+    "https://www.nepla.ai/law/지방세법",
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60048092"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 136줄"
   }
  },
  {
@@ -31428,6 +37159,40 @@
   }
  },
  {
+  "key": "2010다97068",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "대법원 2010다97068"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구(제22조·제23조)",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "고칠 것",
+   "conclusion": "대법원 2011. 11. 10. 선고 2010다97068(승인 후 협의 개시일부터 3개월 경과 시 청구 가능), 2014. 8. 26. 선고 2013다99256, 2019. 11. 28. 선고 2019다235566(시가에 개발이익 포함) — [2차] 법률신문 판례해설로 확인",
+   "sources": [
+    "https://www.nepla.ai/law/주택법",
+    "https://www.lawtimes.co.kr/news/articleView.html?idxno=228002"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 A-주택법-절차.md 143줄"
+  }
+ },
+ {
   "key": "2010두13463",
   "type": "판례",
   "law": "",
@@ -31474,6 +37239,66 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 105"
+  }
+ },
+ {
+  "key": "2010두1804",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "대법원 2010두1804"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 107,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 77,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 111,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 119,
+    "section": "7. 쟁점 문답 > Q12-1. 토지 살 때 조합이 취득세를 다 냈는데 사용검사 때 또 나왔습니다.",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "- 구 지방세법 제105조 제10항(2008.12.31. 개정 전)에는 비조합원용 단서가 없었습니다. 2008.12.31. 개정(2009.1.1. 시행)으로 비조합원용 부동산이 과세대상에 추가됐습니다(대법원 2010두1804 판결문 인용).",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099259",
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60099303",
+    "https://www.nepla.ai/law/지방세법"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 42줄"
   }
  },
  {
@@ -31740,6 +37565,60 @@
    ],
    "checked": "2026-12-20",
    "from": "재개발 대조 A-도정법-절차.md"
+  }
+ },
+ {
+  "key": "2011두532",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "대법원 2011두532"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 76,
+    "section": "4. 조합의 세금 > 4-1. 토지 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 76,
+    "section": "4. 조합의 세금 > 4-2. 비조합원용 토지",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/12-사용검사-입주.md",
+    "line": 110,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/12-사용검사-입주.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "잔금 전까지 토지선급금(선급금) → 잔금·등기 시 토지(건설중인자산-토지)",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3529",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=3609",
+    "https://www.scourt.go.kr/sjudge/1755741197443_105317.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 264줄"
   }
  },
  {
@@ -32032,6 +37911,120 @@
   }
  },
  {
+  "key": "2012두8977",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2012두8977",
+   "대법원 2012두8977"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 100,
+    "section": "5. 조합원의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 79,
+    "section": "4. 조합의 세금 > 4-2. 공동사업으로 과세될 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 97,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 75,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/10-일반분양.md",
+    "line": 95,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 18,
+    "section": "",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 77,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 91,
+    "section": "5. 조합원의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 98,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 112,
+    "section": "7. 쟁점 문답 > Q13-3. 환급금이 배당소득으로 원천징수되나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 77,
+    "section": "4. 조합의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 91,
+    "section": "5. 조합원의 세금",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/14-해산-청산.md",
+    "line": 98,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/10-일반분양.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md",
+   "docs/housing/14-해산-청산.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 13,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "동업(민법상 조합)에서 탈퇴하며 지분 계산으로 조합재산 일부를 받으면, 세법상 탈퇴자와 잔류 조합원 사이에 지분을 교환·매매한 것으로 본다. 소득 성격은 조합재산 구성에 따라 정한다(재고자산이면 사업소득, 양도소득세 과세대상 고정자산이면 양도소득). 배당소득이 아니다. (상가 공동 분양·임대 동업 사안)",
+   "sources": [
+    "https://scourt.go.kr/sjudge/1451266530865_103530.pdf",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9154",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=18930"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 B-국세.md 154줄"
+  }
+ },
+ {
   "key": "2013나49338",
   "type": "판례",
   "law": "",
@@ -32216,6 +38209,46 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 104"
+  }
+ },
+ {
+  "key": "2014구합68034",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서울행정법원 2014구합68034"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/04-조합설립인가.md",
+    "line": 86,
+    "section": "4. 조합의 세금 > 4-3. 재산세·종부세",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 83,
+    "section": "4. 조합의 세금 > 4-2. 재산세·종합부동산세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/04-조합설립인가.md",
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "고칠 것",
+   "conclusion": "- 관련 사례: 서울행정법원 2014구합68034(2019.10.8.로 표기)는 설립인가를 받지 않은 지역주택조합에는 재산세 신탁 단서(조합 납세의무)가 적용되지 않는다고 봤습니다(→ 4-1).",
+   "sources": [
+    "https://www.olta.re.kr/explainInfo/authoInterpretationDetail.do?num=60045286"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 69줄"
   }
  },
  {
@@ -33396,6 +39429,40 @@
   }
  },
  {
+  "key": "2019다235566",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "대법원 2019다235566"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/06-토지확보-매도청구.md",
+    "line": 51,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 매도청구(제22조·제23조)",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/06-토지확보-매도청구.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "고칠 것",
+   "conclusion": "대법원 2011. 11. 10. 선고 2010다97068(승인 후 협의 개시일부터 3개월 경과 시 청구 가능), 2014. 8. 26. 선고 2013다99256, 2019. 11. 28. 선고 2019다235566(시가에 개발이익 포함) — [2차] 법률신문 판례해설로 확인",
+   "sources": [
+    "https://www.nepla.ai/law/주택법",
+    "https://www.lawtimes.co.kr/news/articleView.html?idxno=228002"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 A-주택법-절차.md 143줄"
+  }
+ },
+ {
   "key": "2020구합24081",
   "type": "판례",
   "law": "",
@@ -33534,6 +39601,48 @@
     "https://www.nepla.ai/case/대법원/2011두6400",
     "https://www.nepla.ai/case/대법원/2015두2048"
    ]
+  }
+ },
+ {
+  "key": "2021다281999",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2021다281999"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 50,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 30일이 지난 뒤의 탈퇴·환급(제11조 제8항·제9항)",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "대법원 2023다209403, 2024다249040, 2021다281999(자격 요건 위반만으로 가입계약이 당연 무효는 아님), 2024다326541(부득이한 세대주 자격 일시 상실) — [2차] korea.legal 요약으로만 확인",
+   "sources": [
+    "https://www.nepla.ai/law/주택법시행령",
+    "https://korea.legal/wiki/지역주택조합-조합원-자격-요건과-위반한-가입/",
+    "https://www.korea.kr/news/policyNewsView.do?newsId=148975891"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 A-주택법-절차.md 49줄"
   }
  },
  {
@@ -34091,6 +40200,48 @@
   }
  },
  {
+  "key": "2023다209403",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "대법원 2023다209403"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 50,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 30일이 지난 뒤의 탈퇴·환급(제11조 제8항·제9항)",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "대법원 2023다209403, 2024다249040, 2021다281999(자격 요건 위반만으로 가입계약이 당연 무효는 아님), 2024다326541(부득이한 세대주 자격 일시 상실) — [2차] korea.legal 요약으로만 확인",
+   "sources": [
+    "https://www.nepla.ai/law/주택법시행령",
+    "https://korea.legal/wiki/지역주택조합-조합원-자격-요건과-위반한-가입/",
+    "https://www.korea.kr/news/policyNewsView.do?newsId=148975891"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 A-주택법-절차.md 49줄"
+  }
+ },
+ {
   "key": "2024구합10237",
   "type": "판례",
   "law": "",
@@ -34199,6 +40350,146 @@
     "https://www.sedaily.com/article/20025243",
     "https://www.olta.re.kr/explainInfo/judgeDecisionDetail.do?num=60086647"
    ]
+  }
+ },
+ {
+  "key": "2024다249040",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2024다249040"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 50,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 30일이 지난 뒤의 탈퇴·환급(제11조 제8항·제9항)",
+    "in_check_box": true
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 42,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": true
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "맞음",
+   "conclusion": "대법원 2023다209403, 2024다249040, 2021다281999(자격 요건 위반만으로 가입계약이 당연 무효는 아님), 2024다326541(부득이한 세대주 자격 일시 상실) — [2차] korea.legal 요약으로만 확인",
+   "sources": [
+    "https://www.nepla.ai/law/주택법시행령",
+    "https://korea.legal/wiki/지역주택조합-조합원-자격-요건과-위반한-가입/",
+    "https://www.korea.kr/news/policyNewsView.do?newsId=148975891"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 A-주택법-절차.md 49줄"
+  }
+ },
+ {
+  "key": "2024다292679",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2024다292679",
+   "대법원 2024다292679"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 78,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 109,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 41,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 자금관리 대리사무계약",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 97,
+    "section": "5. 조합원의 세금",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 108,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 105,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 113,
+    "section": "7. 쟁점 문답 > Q9-1. 조합장이 분담금으로 다른 사업 비용을 내도 되나요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/11-공사기간-조합운영.md",
+    "line": 82,
+    "section": "3. 회계: 장부에 이렇게 적는다",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 39,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 100,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/11-공사기간-조합운영.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 11,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "대법원 2025.8.14. 2024다292679: \"조합원 분담금은 용도와 보관 방법이 특정되어 있으므로 조합원들의 총유물\". 대법원 2026.2.26. 2025다216948: 분담금은 사업비용 재원",
+   "sources": [
+    "https://www.scourt.go.kr/sjudge/1755741197443_105317.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 258줄"
   }
  },
  {
@@ -34349,6 +40640,39 @@
   "count": 4,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "2025다216948",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "대법원 2025다216948"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 23,
+    "section": "1. 쉽게 이해하기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/09-분담금-중도금.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "일부 확인",
+   "conclusion": "대법원 2025.8.14. 2024다292679: \"조합원 분담금은 용도와 보관 방법이 특정되어 있으므로 조합원들의 총유물\". 대법원 2026.2.26. 2025다216948: 분담금은 사업비용 재원",
+   "sources": [
+    "https://www.scourt.go.kr/sjudge/1772687418450_141018.pdf"
+   ],
+   "checked": "2026-12-20",
+   "from": "주택조합 대조 C-지방세-회계.md 258줄"
   }
  },
  {
@@ -34580,6 +40904,92 @@
     "https://www.taxcanvas.kr/core/case/tt-326908",
     "https://www.taxcanvas.kr/core/case/tt-2072755",
     "https://www.lawtimes.co.kr/news/articleView.html?idxno=230977"
+   ]
+  }
+ },
+ {
+  "key": "2026다203000",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2026다203000",
+   "대법원 2026다203000"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 47,
+    "section": "2. 실무: 모집주체가 할 일 > 2-2. 30일이 지난 뒤의 탈퇴·환급(제11조 제8항·제9항)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/03-가입-가입비.md",
+    "line": 110,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 40,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 자금관리 대리사무계약",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 107,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/05-업무대행-자금관리.md",
+    "line": 119,
+    "section": "7. 쟁점 문답 > Q5-2. 신탁사가 탈퇴 환불금 지급을 미룹니다. 가능한가요?",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 38,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 수납과 집행",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/09-분담금-중도금.md",
+    "line": 106,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 38,
+    "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/housing/13-탈퇴-제명-분쟁.md",
+    "line": 99,
+    "section": "6. 예규·판례",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/housing/03-가입-가입비.md",
+   "docs/housing/05-업무대행-자금관리.md",
+   "docs/housing/09-분담금-중도금.md",
+   "docs/housing/13-탈퇴-제명-분쟁.md"
+  ],
+  "tracks": [
+   "주택조합"
+  ],
+  "count": 9,
+  "verification": {
+   "status": "상자 대조에서 확인: 못 찾음",
+   "box_id": 139,
+   "note": "판결문 원문을 찾지 못했습니다. nepla.ai 대법원 사건 페이지(2026다203192)는 열리지 않았고(사이트 오류), 대법원이 공개한 2026.8.13. 선고 '중요판결 요지'(16건)에도 이 사건이나 재건축·현금청산·이주비 이자 상계 사건은 없었습니다(민사는 2024다205361 등 8건, 2026다203000은 지역주택조합 분담금 반환 사건). 2026.8.12. 요지 목록에도 없습니다. 따라서 중요판결로 공개되지 않은 판결(또는 날짜·번호가 다른 판결)일 수 있어, 번호와 선고일 모두 원문 확인이 남았습니다. 이 사건번호",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.scourt.go.kr/sjudge/1787008350584_081230.pdf",
+    "https://www.scourt.go.kr/sjudge/1786692665654_163105.pdf"
    ]
   }
  },
