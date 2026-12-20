@@ -54,6 +54,29 @@ for (const [q, t, files] of redev) {
   for (const h of hits.slice(0, 3)) console.log(`      ${h.score.toFixed(1)}  ${h.chunk.file.replace("docs/", "").slice(0, 26)} | ${h.chunk.section.slice(0, 40)}`);
 }
 console.log(`\n재개발 질문 상위 5개 안에 맞는 조각: ${rok}/${redev.length}`);
+// 주택조합 질문: [질문, 고른 사업 유형, 맞는 파일 일부 목록]
+const housing: [string, "" | "주택조합", string[]][] = [
+  ["지역주택조합 가입비 30일 청약 철회", "", ["housing/03-"]],
+  ["주택조합 설립인가 토지 사용권원 80% 소유권 15%", "", ["housing/04-"]],
+  ["지역주택조합은 법인으로 보는 단체인가요", "", ["housing/04-", "housing/01-"]],
+  ["지역주택조합 조합원 지위 분양권 사업계획승인일", "", ["housing/07-", "housing/09-"]],
+  ["조합원분 주택 부가세 재화의 공급", "주택조합", ["housing/10-"]],
+  ["비조합원용 토지 취득세 사용검사일", "", ["housing/12-", "housing/06-"]],
+  ["주택조합 탈퇴 환급금 세금", "", ["housing/13-"]],
+  ["설립인가 3년 사업계획승인 해산 총회", "", ["housing/14-", "housing/07-", "housing/04-"]],
+  ["업무대행비 매입세액 공제", "", ["housing/05-", "housing/03-"]],
+  ["리모델링주택조합 증축 취득세", "", ["housing/15-"]],
+];
+let hok = 0;
+for (const [q, t, files] of housing) {
+  const hits = index.search(q, 6, t);
+  const good = hits.slice(0, 5).some((h) => files.some((f) => h.chunk.file.includes(f)));
+  if (good) hok++;
+  console.log(`${good ? "OK " : "--  "} [${t || "짐작:" + (detectTrack(q) || "없음")}] ${q}`);
+  for (const h of hits.slice(0, 3)) console.log(`      ${h.score.toFixed(1)}  ${h.chunk.file.replace("docs/", "").slice(0, 26)} | ${h.chunk.section.slice(0, 40)}`);
+}
+console.log(`\n주택조합 질문 상위 5개 안에 맞는 조각: ${hok}/${housing.length}`);
+if (detectTrack("지역주택조합 매도청구") !== "주택조합" || detectTrack("재건축 매도청구") !== "재건축") throw new Error("detectTrack 주택조합 실패");
 if (detectTrack("재건축부담금 감경") !== "재건축" || detectTrack("세입자 주거이전비") !== "재개발" || detectTrack("청산금 양도시기") !== "") throw new Error("detectTrack 실패");
 
 // 기본 동작
