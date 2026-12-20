@@ -1,7 +1,7 @@
 ---
 layout: home
 hero:
-  name: 도정법 회계·세무
+  name: 도정법·도시개발법 회계·세무
   text: 정비사업 한 건을 처음부터 끝까지
   tagline: 정비구역 지정부터 조합 해산까지 14단계. 조합이 할 일, 장부, 조합의 세금, 조합원의 세금을 시간 순서대로 한 흐름으로 정리했다.
   actions:
@@ -11,6 +11,9 @@ hero:
     - theme: alt
       text: 재개발 트랙(초안)
       link: /redev/
+    - theme: alt
+      text: 도시개발 트랙(초안)
+      link: /urban/
     - theme: alt
       text: 쟁점 문답 찾아보기
       link: /문답-찾기

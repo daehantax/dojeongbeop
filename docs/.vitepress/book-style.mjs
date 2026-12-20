@@ -24,7 +24,8 @@ export function bookStyle(md) {
       if (tok.type === 'heading_open') {
         const inline = t[i + 1]
         if (tok.tag === 'h1') {
-          if (wrapFirstText(inline, /^(재개발\s*)?(\d+)단계\.\s*/, (m) => `<span class="ch-badge">${m[1] ? '재개발 ' : ''}제<b>${m[2]}</b>장</span>`)) {
+          if (wrapFirstText(inline, /^(재개발\s*|도시개발\s*)?(\d+)단계\.\s*/, (m) => `<span class="ch-badge">${m[1] ? m[1].trim() + ' ' : ''}제<b>${m[2]}</b>장</span>`)
+            || wrapFirstText(inline, /^(도시개발\s*)참고\s*([A-Z])\.\s*/, (m) => `<span class="ch-badge">${m[1].trim()} 참고 <b>${m[2]}</b></span>`)) {
             tok.attrJoin('class', 'ch-head')
           }
         } else if (tok.tag === 'h2') {
@@ -32,7 +33,7 @@ export function bookStyle(md) {
             tok.attrJoin('class', 'sec-head')
           }
         } else if (tok.tag === 'h3') {
-          if (wrapFirstText(inline, /^Q(\d+(?:-\d+)*)\.\s*/, (m) => `<span class="q-badge">Q</span><span class="q-no">${esc(m[1])}</span>`)) {
+          if (wrapFirstText(inline, /^Q([A-Z]?\d*(?:-\d+)*)\.\s*/, (m) => `<span class="q-badge">Q</span><span class="q-no">${esc(m[1])}</span>`)) {
             tok.attrJoin('class', 'q-head')
           } else if (wrapFirstText(inline, /^(\d+-\d+)\.\s*/, (m) => `<span class="sub-num">${m[1]}</span>`)) {
             tok.attrJoin('class', 'sub-head')

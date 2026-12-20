@@ -13,7 +13,7 @@ const slugify = (str) =>
 const plain = (s) => s.replace(/\*\*|`|::: ?\w*/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').trim()
 
 export default {
-  watch: ['../stages/*.md', '../redev/*.md'],
+  watch: ['../stages/*.md', '../redev/*.md', '../urban/*.md'],
   load(files) {
     const out = []
     for (const file of files.sort()) {
@@ -23,7 +23,7 @@ export default {
       const url = '/' + path.basename(path.dirname(file)) + '/' + path.basename(file, '.md')
       const lines = src.split('\n')
       lines.forEach((line, i) => {
-        const m = line.match(/^### (Q[\d-]+)\.\s*(.+)$/)
+        const m = line.match(/^### (Q[A-Z]?[\d-]+)\.\s*(.+)$/)
         if (!m) return
         const heading = line.slice(4).trim()
         let answer = []

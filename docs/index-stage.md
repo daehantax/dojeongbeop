@@ -5,7 +5,7 @@ title: 단계별 색인
 <script setup>
 import { withBase } from 'vitepress'
 import { data as pages } from './.vitepress/articles.data.mjs'
-const order = ['구역지정', '추진위', '조합설립', '시공자선정', '사업시행', '분양신청', '관리처분', '이주·철거', '일반분양', '공사기간', '준공', '이전고시', '청산금', '청산', '전반']
+const order = ['구역지정', '추진위', '조합설립', '실시계획', '시공자선정', '사업시행', '분양신청', '관리처분', '환지계획', '환지예정지', '이주·철거', '일반분양', '체비지', '공사기간', '준공', '이전고시', '환지처분', '청산금', '청산', '전반']
 const groups = order
   .map((s) => ({ stage: s, items: pages.filter((p) => p.stage === s) }))
   .filter((g) => g.items.length)
