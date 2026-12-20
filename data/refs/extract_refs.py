@@ -1,10 +1,11 @@
 """본문에서 법령 조문·예규·심판례·판례 인용을 뽑아 데이터로 만든다.
-사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json]
-트랙: docs/stages = 재건축, docs/redev = 재개발, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
+사용: python3 -I extract_refs.py <레포 경로> <1단계 final-boxes.json> <1단계 final-cases.json> <출력 폴더> [재개발 대조 redev-cases.json] [가로주택 대조 garo-cases.json]
+트랙: docs/stages = 재건축, docs/redev = 재개발, docs/garo = 가로주택, 그 밖 = 공통. 인용마다 나온 트랙을 tracks에 적는다.
 """
 import os, re, sys, json, collections, datetime
 repo, fboxes, fcases, out = sys.argv[1:5]
 fredev = sys.argv[5] if len(sys.argv) > 5 else None
+fgaro = sys.argv[6] if len(sys.argv) > 6 else None
 CHECKED = '2026-12-20'
 
 # 1) 법령 이름: 본문에 쓰인 줄임말 -> 정식 이름(국가법령정보센터 법령명)
@@ -30,7 +31,7 @@ LAWS = {
  '종합부동산세법 시행령': ['종합부동산세법 시행령','종부세법 시행령'],
  '국세기본법': ['국세기본법'],
  '국세기본법 시행령': ['국세기본법 시행령'],
- '재건축초과이익 환수에 관한 법률': ['재건축초과이익 환수에 관한 법률','재건축초과이익환수법','재초환법'],
+ '재건축초과이익 환수에 관한 법률': ['재건축초과이익 환수에 관한 법률','재건축초과이익환수법','재건축이익환수법','재초환법'],
  '재건축초과이익 환수에 관한 법률 시행령': ['재초환법 시행령','재건축초과이익환수법 시행령'],
  '상속세 및 증여세법': ['상속세 및 증여세법','상증법'],
  '민법': ['민법'], '상법': ['상법'], '행정소송법': ['행정소송법'], '주택법': ['주택법'], '건축법': ['건축법'],
@@ -41,6 +42,9 @@ LAWS = {
  '지방세특례제한법 시행령': ['지방세특례제한법 시행령','지특법 시행령'],
  '개발이익 환수에 관한 법률': ['개발이익환수법'],
  '도시개발법': ['도시개발법'],
+ '빈집 및 소규모주택 정비에 관한 특례법': ['소규모주택정비법','빈집 및 소규모주택 정비에 관한 특례법','소규모주택정비에 관한 특례법','소규모법'],
+ '빈집 및 소규모주택 정비에 관한 특례법 시행령': ['소규모주택정비법 시행령','빈집 및 소규모주택 정비에 관한 특례법 시행령','소규모법 시행령'],
+ '빈집 및 소규모주택 정비에 관한 특례법 시행규칙': ['소규모주택정비법 시행규칙','빈집 및 소규모주택 정비에 관한 특례법 시행규칙','소규모법 시행규칙'],
 }
 alias = sorted(((a, k) for k, v in LAWS.items() for a in v), key=lambda t: -len(t[0]))
 ALIAS_RE = '|'.join(re.escape(a) for a, _ in alias)
@@ -66,6 +70,7 @@ def norm(s): return re.sub(r'\s+', '', s).replace('서울고등법원','서울�
 def track_of(rel):
     if rel.startswith('docs/stages/'): return '재건축'
     if rel.startswith('docs/redev/'): return '재개발'
+    if rel.startswith('docs/garo/'): return '가로주택'
     return '공통'
 
 def front(txt):
@@ -108,11 +113,20 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
             for m in BARE_ART.finditer(line):
                 if any(a <= m.start() < b for a, b in spans): continue
                 before = line[:m.start()]
+                if rel.startswith('docs/garo/'):
+                    # 가로주택 쪽은 도정법·세법과 나란히 비교하는 표가 많다. 같은 칸·같은 문장 안의 법령명만 본다.
+                    before = re.split(r'\||(?<=[다요])\. ', before)[-1]
                 laws_before = [amap[x.group(1)] for x in LAW_ART.finditer(before)] or [amap[x.group(0)] for x in re.finditer(ALIAS_RE, before)]
-                base = laws_before[-1] if laws_before else (sec_law or '도시 및 주거환경정비법')
-                inferred = 'line' if laws_before else ('section' if sec_law else 'default')
+                deflaw = '빈집 및 소규모주택 정비에 관한 특례법' if rel.startswith('docs/garo/') else '도시 및 주거환경정비법'
+                base = laws_before[-1] if laws_before else (sec_law or deflaw)
+                if rel.startswith('docs/garo/') and not laws_before: base = deflaw
+                if rel.startswith('docs/garo/') and before.endswith('(') and laws_before and laws_before[-1] == '도시 및 주거환경정비법':
+                    # "도정법 제90조를 준용합니다(제56조 제1항)"처럼 괄호 첫머리의 조문은 근거인 소규모주택정비법 조문이다.
+                    laws_before = []; base = deflaw
+                inferred = 'line' if laws_before else ('section' if (sec_law and not rel.startswith('docs/garo/')) else 'default')
                 tail = before[-8:]
                 mo = re.search(r'([가-힣]+\s?[가-힣]*(?:기준|규칙|규정|정관|조례|고시|지침|세칙|운영규정|별표\s?\d*))\s*$', before[-25:])
+                if mo and mo.group(1).strip().endswith('시행규칙'): mo = None
                 if mo and not laws_before:
                     other = mo.group(1).strip()
                     art = f"제{m.group(1)}조" + (f"의{m.group(2)}" if m.group(2) else '')
@@ -126,6 +140,10 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
                     base = cand if cand in LAWS else base
                 law = base
                 art = f"제{m.group(1)}조" + (f"의{m.group(2)}" if m.group(2) else '')
+                if rel.startswith('docs/garo/') and re.search(r'부칙[\s제0-9조의항·,및]*$', before): continue
+                if rel.startswith('docs/garo/') and not laws_before and law.startswith('빈집') and int(m.group(1)) > (60 if law.endswith('시행령') else 71):
+                    # 소규모주택정비법(약 70개 조)·시행령 범위를 넘는 번호는 준용하는 도정법이나 세법 시행령 조문이다.
+                    law = '소득세법 시행령' if law.endswith('시행령') else '도시 및 주거환경정비법'; inferred = 'range'
                 o = dict(occ); o['law_inferred'] = inferred
                 add(f"{law} {art}", '법령', law, art, m.group(0), o)
             exp = [amap[x.group(1)] for x in LAW_ART.finditer(line)]
@@ -167,6 +185,14 @@ if fredev:
         if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
             c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
                                  'checked': x.get('checked', CHECKED), 'from': '재개발 대조 ' + ', '.join(x.get('from',[]))}
+# 가로주택 대조 결과도 미대조 인용에만 잇는다
+if fgaro:
+    gv = {norm(x['number']): x for x in json.load(open(fgaro, encoding='utf-8'))}
+    for c in cites.values():
+        x = gv.get(c['key'])
+        if c['type'] != '법령' and x and c['verification']['status'] == '미대조':
+            c['verification'] = {'status': x['status'], 'conclusion': x.get('summary',''), 'sources': x.get('sources',[])[:3],
+                                 'checked': x.get('checked', CHECKED), 'from': '가로주택 대조 ' + ', '.join(x.get('from',[]))}
 # 확인 필요 상자 판정
 boxes_by_file = collections.defaultdict(list)
 for x in B:
