@@ -1323,7 +1323,8 @@ async function vSim() {
 const SKIND = { prep: '준비위원회', committee: '추진위원회', union: '조합', liquidation: '청산' };
 async function vStage() {
   const T = can.tax(), W = can.write();
-  const [stages, periods, gaps] = await Promise.all([q(sb.from('stages').select('*').eq('union_id', S.U).order('seq')), call('fiscal_periods', { p_union: S.U }), call('stage_gap', { p_union: S.U })]);
+  const [stages, periods, gaps, [u0]] = await Promise.all([q(sb.from('stages').select('*').eq('union_id', S.U).order('seq')), call('fiscal_periods', { p_union: S.U }), call('stage_gap', { p_union: S.U }), q(sb.from('unions').select('project_type').eq('id', S.U))]);
+  const garoNote = u0?.project_type === 'garo' ? ['가로주택정비사업에는 추진위원회가 없습니다. 준비 모임(준비위원회)에서 바로 조합으로 넘어갑니다. 도정법 제34조(추진위원회 승계)를 준용하지 않으므로, 조합 창립총회에서 항목별로 추인한 금액만 기초 금액으로 넘겨오고, 추인하지 않은 비용은 원칙적으로 조합 장부에 넣지 않습니다. 별도 결의로 부담하기로 한 것만 839 조합설립 전 미추인비용에 둡니다(가로주택 2장).'] : [];
   const heads = stages.filter(x => x.opening_header).length ? await q(sb.from('journal_headers').select('id,status,jdate,memo').in('id', stages.filter(x => x.opening_header).map(x => x.opening_header))) : [];
   const hs = Object.fromEntries(heads.map(h => [h.id, h])), last = stages[stages.length - 1];
   const nat = { prep: ['committee', 'union'], committee: ['union'], union: ['liquidation'], liquidation: [] }[last?.kind] || ['prep', 'committee', 'union'];
@@ -1334,7 +1335,7 @@ async function vStage() {
     '단계가 바뀌는 날에는 "기초 금액 전표" 한 장으로 넘어갑니다. [넘겨오기]는 앞 단계 장부의 끝 잔액(거래처별)을 가져오고, [직접 넣기]는 앞 장부 없이 잔액만 넣습니다(프로그램을 중간에 도입한 조합, 준비위 장부가 없는 경우).', '가져온 뒤 승계하지 않는 줄은 아래에서 줄이거나 지웁니다. 전표 화면에서 결재하기 전에는 몇 번이든 고치거나 다시 만들 수 있습니다.', '앞 단계에서 비용으로 쓴 돈(운영비·총회비 등)의 누계는 결손금이 아니라 사업원가(앞 단계 승계 사업비)로 가져옵니다. 조합에서 청산으로 넘어갈 때는 같은 법인이라 이월잉여금(결손금)으로 그대로 이월합니다.', '단계는 필요한 것만 넣습니다. 조합 단계부터 시작해도 되고, 준비위는 건너뛰어도 됩니다.',
     '시산표·재무상태표·원장·자금수지표는 그 단계 시작일부터만 셉니다. 사업비 누계·회계감사 기준·진행률 같은 사업 전체 숫자는 모든 단계를 이어서 셉니다.',
     '기수는 단계 안에서 1월 1일~12월 31일입니다. 첫 기는 단계 시작일(조합은 설립등기일)부터, 마지막 기는 단계가 끝나는 날(해산등기일)까지입니다.',
-    '준비위원회는 법정 단체가 아니어서, 추진위원회가 주민총회 추인 등으로 승계하는 금액만 넘겨옵니다. 추진위원회의 권리·의무는 조합이 포괄승계합니다(도정법 제34조). 해산등기 다음 날부터가 청산 단계입니다.'])
+    '준비위원회는 법정 단체가 아니어서, 추진위원회가 주민총회 추인 등으로 승계하는 금액만 넘겨옵니다. 추진위원회의 권리·의무는 조합이 포괄승계합니다(도정법 제34조). 해산등기 다음 날부터가 청산 단계입니다.'].concat(garoNote))
     + `<h3 style="margin:8px 0 6px">단계</h3>` + (stages.length ? `<div class="scroll"><table class="ledger"><thead><tr><th>순서</th><th>단계</th><th>시작일</th><th>끝</th><th>근거 · 사업자(고유)번호 · 대표자</th><th>기초 금액 전표</th><th>상태</th><th></th></tr></thead><tbody>
     ${stages.map(x => { const h = hs[x.opening_header]; return `<tr><td>${x.seq}</td><td><b>${SKIND[x.kind]}</b></td><td>${x.start_on}</td><td>${x.end_on || '<span class="mute">진행 중</span>'}</td><td style="white-space:normal">${esc([x.basis, x.biz_no, x.rep_name].filter(Boolean).join(' · '))}${W ? ` <button class="btn sm sinfo" data-id="${x.id}">고치기</button>` : ''}</td>
       <td>${h ? (h.status === 'approved' ? '<b class="c-ok">결재됨</b>' : `<b class="c-warn">결재 대기</b> <button class="btn sm sopen" data-id="${x.id}">고치기</button>`) : x.seq === 1 ? '<span class="mute">없음(새로 시작)</span>' : '<b class="c-bad">아직 없음</b>'}
@@ -1392,7 +1393,7 @@ async function vWizard() {
     ${T ? `<h3 style="margin:22px 0 6px">새 조합 만들기</h3><div class="panel">
       <div class="bar" style="margin:0;flex-wrap:wrap"><label class="f">조합 이름<input id="wn" placeholder="예: ○○아파트 재건축정비사업조합" style="width:300px"></label>
         <label class="f">지역<select id="wr"><option value="seoul">서울</option><option value="gyeonggi">경기</option><option value="etc">그 밖</option></select></label>
-        <label class="f">사업 유형<select id="wt"><option value="rebuild">재건축</option><option value="redevelop">재개발</option><option value="housing">주택조합(지역·직장)</option><option value="remodel">리모델링주택조합</option></select></label>
+        <label class="f">사업 유형<select id="wt"><option value="rebuild">재건축</option><option value="redevelop">재개발</option><option value="housing">주택조합(지역·직장)</option><option value="remodel">리모델링주택조합</option><option value="garo">가로주택정비사업</option></select></label>
         <label class="f">조합설립인가일<input type="date" id="we"></label>
         <label class="f">시공자 선정 시점<select id="wc"><option value="after">사업시행계획인가 후</option><option value="before">사업시행계획인가 전</option></select></label>
         <label style="align-self:end"><input type="checkbox" id="ws"> 투기과열지구</label></div>
@@ -1523,8 +1524,9 @@ async function vConsent() {
   $('#main').innerHTML = `<ul class="foot" style="margin-top:0"><li>동의서를 한 장씩 넣으면 법정 동의율을 바로 계산합니다. 자필 서명·지장 날인·신분증 사본이 모두 있어야 유효한 동의로 셉니다(도정법 제36조).</li>
     <li>같은 사람이 여러 물건을 가지면 1명, 공유자는 묶어서 1명으로 셉니다(시행령 제33조). 공유자는 묶음 전원의 동의서가 유효해야 동의 1명으로 셉니다. "같은 사람 표시"와 "공유 묶음" 칸에 같은 글자를 넣습니다.</li>
     <li>재건축 조합설립은 동별 과반수(상가 등 복리시설은 전체를 1개 동), 전체 구분소유자 70%, 토지면적 70%입니다(2025. 5. 1. 시행). 재개발은 소유자 4분의 3, 토지면적 2분의 1입니다.</li>
+    <li>가로주택정비사업은 토지등소유자 4분의 3(2026. 2. 27. 이후 인가 신청분, 그 전 10분의 8), 토지면적 3분의 2, 공동주택 동별 구분소유자 과반수입니다(소규모주택정비법 제23조 제1항). 단독주택·상가처럼 공동주택이 아닌 물건은 동 칸을 비우거나 "단독"으로 적습니다. 기준 비율은 세무 화면의 설정값에서 바꿀 수 있습니다.</li>
     <li>개발 단계에서는 가짜 명부만 씁니다. 주민번호는 넣지 않습니다.</li></ul>
-  <div class="bar"><label class="f">사업 유형<select id="cpt" ${can.admin() ? '' : 'disabled'}><option value="rebuild" ${u?.project_type !== 'redevelop' ? 'selected' : ''}>재건축</option><option value="redevelop" ${u?.project_type === 'redevelop' ? 'selected' : ''}>재개발</option></select></label>
+  <div class="bar"><label class="f">사업 유형<select id="cpt" ${can.admin() ? '' : 'disabled'}><option value="rebuild" ${!['redevelop', 'garo'].includes(u?.project_type) ? 'selected' : ''}>재건축</option><option value="redevelop" ${u?.project_type === 'redevelop' ? 'selected' : ''}>재개발</option><option value="garo" ${u?.project_type === 'garo' ? 'selected' : ''}>가로주택정비사업</option></select></label>
     <label class="f">동의 종류<select id="ckd">${Object.entries(CKIND).map(([k, v]) => `<option value="${k}" ${k === K ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div>
   <div class="panel" style="border-color:${allOk ? '#9fd3b5' : '#e3b3ad'}"><b class="${allOk ? 'c-ok' : 'c-bad'}" style="font-size:18px">${allOk ? '법정 동의율을 모두 채웠습니다.' : '아직 채우지 못한 요건이 있습니다.'}</b></div>
   ${table([{ h: '요건', k: 'scope' }, { h: '전체', f: x => /면적/.test(x.scope) ? fmt(Math.round(+x.total)) + '㎡' : fmt(+x.total) + '명', n: 1 }, { h: '동의', f: x => /면적/.test(x.scope) ? fmt(Math.round(+x.agreed)) + '㎡' : fmt(+x.agreed) + '명', n: 1 },
@@ -1574,7 +1576,10 @@ const TPARAMS = [
   ['sale_rate_pct', '일반분양 분양률(%)', '진행기준 수익은 계약된 분양분에만 인식합니다.'],
   ['progress_total_cost', '총예정원가(원, 비우면 사업비 계획)', '진행률 분모입니다. 비우면 최신 사업비 계획에서 T4 "포함" 과목을 더합니다.'],
   ['prior_opex', '프로그램 도입 전 운영비 누계(원)', '기초 금액을 직접 넣고 시작한 조합만 씁니다. 장부에 없는 과거 운영비를 회계감사 기준 누계(3.5억·7억·14억)에 더합니다. 과거 사업비(공사비 등)는 기초 금액 전표의 자산 잔액으로 들어갑니다.'],
-  ['acq_rate_pct', '취득세 세율 합계(%)', '원시취득 2.8% + 농특세 0.2% + 지방교육세 0.16% = 3.16%가 기본값입니다.']];
+  ['acq_rate_pct', '취득세 세율 합계(%)', '원시취득 2.8% + 농특세 0.2% + 지방교육세 0.16% = 3.16%가 기본값입니다.'],
+  ['garo_consent_pct', '가로주택 조합설립 토지등소유자 동의율(%)', '가로주택정비사업만 씁니다. 2026. 2. 27. 이후 인가 신청분은 75(4분의 3), 그 전에 신청한 조합은 80(10분의 8)입니다(소규모주택정비법 제23조 제1항, 법률 제21040호 부칙).'],
+  ['garo_land_pct', '가로주택 조합설립 토지면적 동의율(%)', '가로주택정비사업만 씁니다. 3분의 2는 66.67로 넣으면 정확히 3분의 2로 계산합니다.'],
+  ['garo_other_land_pct', '가로주택 공동주택 외 건축물 토지면적 동의율(%)', '가로주택정비사업만 씁니다. 단독주택·상가 등 공동주택이 아닌 물건의 토지면적 기준입니다. 계산 방법은 확인 필요(가로주택 3장)라 기본값 50으로 둡니다.']];
 async function vTax() {
   const W = can.write(), T = can.tax(), Y = +S.month.slice(0, 4), [ms, me] = monthRange(S.month);
   const NAMES = { vat: '부가세 안분', wh: '원천세', corp: '법인세(진행률)', inv: '세금계산서 발급', acq: '취득세', param: '설정값' };
