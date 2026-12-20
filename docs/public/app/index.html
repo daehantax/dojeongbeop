@@ -314,7 +314,7 @@ async function boot() {
 async function pickUnion(id) {
   const u = S.unions.find(x => x.id === id);
   S.U = u.id; S.role = u.role; S.uname = u.name;
-  { const uf = (await q(sb.from('unions').select('store_separate, require_purpose, contractor_timing').eq('id', S.U)))[0] || {}; S.storeSep = !!uf.store_separate; S.reqPurpose = !!uf.require_purpose; S.ctTiming = uf.contractor_timing || 'after'; }
+  { const uf = (await q(sb.from('unions').select('store_separate, require_purpose, contractor_timing, project_type').eq('id', S.U)))[0] || {}; S.storeSep = !!uf.store_separate; S.reqPurpose = !!uf.require_purpose; S.ctTiming = uf.contractor_timing || 'after'; S.ptype = uf.project_type || 'rebuild'; }
   S.showDraft = !!(await q(sb.from('user_flags').select('show_draft')))[0]?.show_draft;
   await loadMaster();
   renderShell();
@@ -361,14 +361,14 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산'], ['urban', '환지·체비지·청산금']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
     <div class="brand"><i></i>조합 통합관리</div>
     <select id="usel" aria-label="조합">${S.unions.map(u => `<option value="${u.id}" ${u.id === S.U ? 'selected' : ''}>${esc(u.name)}</option>`).join('')}</select>
     <input type="month" id="mon" value="${S.month}" aria-label="기준 월">
-    ${MENU.map(([g, l], gi) => `<div><div class="grp" data-g="${gi}">${g}</div><nav>${l.filter(([k]) => k !== 'multi' || S.unions.some(u => u.role === 'tax')).map(([k, t]) => `<button data-t="${k}" aria-selected="${k === S.tab}">${t}<b hidden id="cnt-${k}"></b></button>`).join('')}</nav></div>`).join('')}
+    ${MENU.map(([g, l], gi) => `<div><div class="grp" data-g="${gi}">${g}</div><nav>${l.filter(([k]) => (k !== 'multi' || S.unions.some(u => u.role === 'tax')) && (k !== 'urban' || S.ptype === 'urban') && (k !== 'rebuild' || S.ptype !== 'urban')).map(([k, t]) => `<button data-t="${k}" aria-selected="${k === S.tab}">${t}<b hidden id="cnt-${k}"></b></button>`).join('')}</nav></div>`).join('')}
     <div class="me">${esc(S.user.email)}<br>${ROLE[S.role]} · <a href="#" id="out">로그아웃</a><br><a href="../">회계·세무 이북 보기</a><br><span style="color:var(--amber)">시험판 · 실제 조합원 정보 금지</span></div>
   </aside><div class="main"><div class="ptitle"><h1 id="ptitle"></h1><span class="sp"></span><span class="mute" id="pmonth"></span></div><section id="main"></section></div></div>`;
   $('#out').onclick = e => { e.preventDefault(); sb.auth.signOut(); };
@@ -392,7 +392,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report', 'brief'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental, sim: vSim, rebuild: vRebuild, urban: vUrban, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -1324,6 +1324,7 @@ const SKIND = { prep: '준비위원회', committee: '추진위원회', union: '�
 async function vStage() {
   const T = can.tax(), W = can.write();
   const [stages, periods, gaps, [u0]] = await Promise.all([q(sb.from('stages').select('*').eq('union_id', S.U).order('seq')), call('fiscal_periods', { p_union: S.U }), call('stage_gap', { p_union: S.U }), q(sb.from('unions').select('project_type').eq('id', S.U))]);
+  const urbanNote = u0?.project_type === 'urban' ? ['도시개발조합에는 정비사업 같은 법정 추진위원회가 없습니다. 토지 소유자 7명 이상(발기인)이 정관을 만들어 조합설립 인가를 받습니다(도시개발법 제13조 제1항). 법이 정한 승계 규정이 없어서, 발기인 단계 비용은 정관과 총회 결의로 조합이 이어받기로 정한 금액만 기초 금액으로 넘겨옵니다(도시개발 2장). 준비위원회 단계로 넣고 추진위원회 단계는 건너뜁니다.'] : [];
   const garoNote = u0?.project_type === 'garo' ? ['가로주택정비사업에는 추진위원회가 없습니다. 준비 모임(준비위원회)에서 바로 조합으로 넘어갑니다. 도정법 제34조(추진위원회 승계)를 준용하지 않으므로, 조합 창립총회에서 항목별로 추인한 금액만 기초 금액으로 넘겨오고, 추인하지 않은 비용은 원칙적으로 조합 장부에 넣지 않습니다. 별도 결의로 부담하기로 한 것만 839 조합설립 전 미추인비용에 둡니다(가로주택 2장).'] : [];
   const heads = stages.filter(x => x.opening_header).length ? await q(sb.from('journal_headers').select('id,status,jdate,memo').in('id', stages.filter(x => x.opening_header).map(x => x.opening_header))) : [];
   const hs = Object.fromEntries(heads.map(h => [h.id, h])), last = stages[stages.length - 1];
@@ -1335,7 +1336,7 @@ async function vStage() {
     '단계가 바뀌는 날에는 "기초 금액 전표" 한 장으로 넘어갑니다. [넘겨오기]는 앞 단계 장부의 끝 잔액(거래처별)을 가져오고, [직접 넣기]는 앞 장부 없이 잔액만 넣습니다(프로그램을 중간에 도입한 조합, 준비위 장부가 없는 경우).', '가져온 뒤 승계하지 않는 줄은 아래에서 줄이거나 지웁니다. 전표 화면에서 결재하기 전에는 몇 번이든 고치거나 다시 만들 수 있습니다.', '앞 단계에서 비용으로 쓴 돈(운영비·총회비 등)의 누계는 결손금이 아니라 사업원가(앞 단계 승계 사업비)로 가져옵니다. 조합에서 청산으로 넘어갈 때는 같은 법인이라 이월잉여금(결손금)으로 그대로 이월합니다.', '단계는 필요한 것만 넣습니다. 조합 단계부터 시작해도 되고, 준비위는 건너뛰어도 됩니다.',
     '시산표·재무상태표·원장·자금수지표는 그 단계 시작일부터만 셉니다. 사업비 누계·회계감사 기준·진행률 같은 사업 전체 숫자는 모든 단계를 이어서 셉니다.',
     '기수는 단계 안에서 1월 1일~12월 31일입니다. 첫 기는 단계 시작일(조합은 설립등기일)부터, 마지막 기는 단계가 끝나는 날(해산등기일)까지입니다.',
-    '준비위원회는 법정 단체가 아니어서, 추진위원회가 주민총회 추인 등으로 승계하는 금액만 넘겨옵니다. 추진위원회의 권리·의무는 조합이 포괄승계합니다(도정법 제34조). 해산등기 다음 날부터가 청산 단계입니다.'].concat(garoNote))
+    '준비위원회는 법정 단체가 아니어서, 추진위원회가 주민총회 추인 등으로 승계하는 금액만 넘겨옵니다. 추진위원회의 권리·의무는 조합이 포괄승계합니다(도정법 제34조). 해산등기 다음 날부터가 청산 단계입니다.'].concat(garoNote, urbanNote))
     + `<h3 style="margin:8px 0 6px">단계</h3>` + (stages.length ? `<div class="scroll"><table class="ledger"><thead><tr><th>순서</th><th>단계</th><th>시작일</th><th>끝</th><th>근거 · 사업자(고유)번호 · 대표자</th><th>기초 금액 전표</th><th>상태</th><th></th></tr></thead><tbody>
     ${stages.map(x => { const h = hs[x.opening_header]; return `<tr><td>${x.seq}</td><td><b>${SKIND[x.kind]}</b></td><td>${x.start_on}</td><td>${x.end_on || '<span class="mute">진행 중</span>'}</td><td style="white-space:normal">${esc([x.basis, x.biz_no, x.rep_name].filter(Boolean).join(' · '))}${W ? ` <button class="btn sm sinfo" data-id="${x.id}">고치기</button>` : ''}</td>
       <td>${h ? (h.status === 'approved' ? '<b class="c-ok">결재됨</b>' : `<b class="c-warn">결재 대기</b> <button class="btn sm sopen" data-id="${x.id}">고치기</button>`) : x.seq === 1 ? '<span class="mute">없음(새로 시작)</span>' : '<b class="c-bad">아직 없음</b>'}
@@ -1393,17 +1394,242 @@ async function vWizard() {
     ${T ? `<h3 style="margin:22px 0 6px">새 조합 만들기</h3><div class="panel">
       <div class="bar" style="margin:0;flex-wrap:wrap"><label class="f">조합 이름<input id="wn" placeholder="예: ○○아파트 재건축정비사업조합" style="width:300px"></label>
         <label class="f">지역<select id="wr"><option value="seoul">서울</option><option value="gyeonggi">경기</option><option value="etc">그 밖</option></select></label>
-        <label class="f">사업 유형<select id="wt"><option value="rebuild">재건축</option><option value="redevelop">재개발</option><option value="housing">주택조합(지역·직장)</option><option value="remodel">리모델링주택조합</option><option value="garo">가로주택정비사업</option></select></label>
+        <label class="f">사업 유형<select id="wt"><option value="rebuild">재건축</option><option value="redevelop">재개발</option><option value="housing">주택조합(지역·직장)</option><option value="remodel">리모델링주택조합</option><option value="garo">가로주택정비사업</option><option value="urban">도시개발조합(환지방식)</option></select></label>
         <label class="f">조합설립인가일<input type="date" id="we"></label>
         <label class="f">시공자 선정 시점<select id="wc"><option value="after">사업시행계획인가 후</option><option value="before">사업시행계획인가 전</option></select></label>
         <label style="align-self:end"><input type="checkbox" id="ws"> 투기과열지구</label></div>
-      <ul class="foot" style="margin:8px 0 0"><li>만들면 표준 계정표(재건축·재개발용), 자동분류 규칙, 카드 규칙, 꼬리표 기본값이 들어갑니다. 만든 사람은 재무책임자가 됩니다.</li></ul>
+      <ul class="foot" style="margin:8px 0 0"><li>만들면 표준 계정표(재건축·재개발용), 자동분류 규칙, 카드 규칙, 꼬리표 기본값이 들어갑니다. 도시개발조합이면 체비지·부과금·청산금 계정 12개와 동의율 기본값이 더해지고, 메뉴에 "환지·체비지·청산금"이 생깁니다. 만든 사람은 재무책임자가 됩니다.</li></ul>
       <div class="bar" style="margin:10px 0 0"><button class="btn pri" id="wgo">조합 만들기</button></div></div>` : ''}`;
   document.querySelectorAll('.wgo').forEach(b => b.onclick = () => { const v = VIEW[+b.dataset.o]; if (v) { if (v[0] === 'plan') planView = v[1]; if (v[0] === 'tax') taxView = v[1]; } go(b.dataset.t); });
   if ($('#wgo')) $('#wgo').onclick = async () => { const name = $('#wn').value.trim(); if (!name) return toast('조합 이름을 넣습니다.');
     const id = await call('create_union', { p_name: name, p_region: $('#wr').value });
     await call('init_union', { p_union: id, p_type: $('#wt').value, p_spec: $('#ws').checked, p_est: $('#we').value || null, p_ct: $('#wc').value });
     toast('조합을 만들었습니다. 준비 상태를 차례로 채웁니다.'); S.U = id; S.tab = 'wizard'; await boot(); };
+}
+
+/* ===== 도시개발(환지방식) — 도시개발 트랙 5단계 ===== */
+// 계산식은 이북 도시개발 6장(토지부담률·평가식)·12장·13장(청산금·조합원 세금)을 따릅니다. 화면 밖에서도 시험할 수 있게 순수 함수로 둡니다.
+const URB = {
+  // 토지부담률(실무: 감보율). 사유지에서 떼는 공공시설용지 = 정리 후 공공시설용지 − 종전 국공유지(충당분), 체비지(보류지 포함)는 전부 사유지에서.
+  burden({ priv = 0, pub = 0, facility = 0, chebi = 0 }) {
+    const fromPriv = Math.max(facility - pub, 0), cut = fromPriv + chebi, rate = priv > 0 ? cut / priv : 0;
+    const level = rate <= 0.5 ? 'ok' : rate <= 0.6 ? 'approve' : 'consent';
+    return { fromPriv, cut, rate, hwanji: priv - cut, level };
+  },
+  // 평가식(개념식): 비례율 = 환지 대상 토지 정리 후 평가액 합계 ÷ 종전 토지 평가액 합계
+  ratio(beforeSum, afterSum) { return beforeSum > 0 ? afterSum / beforeSum : 0; },
+  // 필지 하나: 권리가액·권리면적·환지 평가액·청산금(+징수, −교부)
+  parcel(p, ratio) {
+    const vb = +p.value_before || 0, unit = +p.unit_after || 0, aa = +p.area_after || 0;
+    const right = Math.round(vb * ratio);
+    const noLand = p.kind === '부지정';
+    const va = noLand ? 0 : (p.value_after === null || p.value_after === undefined || p.value_after === '' ? Math.round(aa * unit) : +p.value_after);
+    const rightArea = unit > 0 ? right / unit : 0;
+    const calc = noLand ? -right : va - right;
+    const fixed = p.settle_fixed !== null && p.settle_fixed !== undefined && p.settle_fixed !== '';
+    const settle = fixed ? +p.settle_fixed : calc;
+    const kind = noLand ? '부지정' : settle > 0 ? '증환지' : settle < 0 ? '감환지' : '권리면적대로';
+    return { right, rightArea, valueAfter: va, calc, settle, fixed, kind, diffArea: noLand ? -rightArea : aa - rightArea };
+  },
+  // 대장 전체: 비례율(직접 넣은 값이 있으면 그 값), 필지별 계산, 합계
+  ledger(rows, ratioPct) {
+    const before = rows.reduce((a, r) => a + (+r.value_before || 0), 0);
+    const after = rows.filter(r => r.kind !== '부지정').reduce((a, r) => a + (r.value_after === null || r.value_after === undefined || r.value_after === '' ? (+r.area_after || 0) * (+r.unit_after || 0) : +r.value_after), 0);
+    const auto = URB.ratio(before, after), ratio = ratioPct ? ratioPct / 100 : auto;
+    const list = rows.map(r => ({ r, x: URB.parcel(r, ratio) }));
+    const sum = k => list.reduce((a, o) => a + o.x[k], 0);
+    const areaB = rows.reduce((a, r) => a + (+r.area_before || 0), 0), areaA = rows.filter(r => r.kind !== '부지정').reduce((a, r) => a + (+r.area_after || 0), 0);
+    return { before, after, auto, ratio, list, areaB, areaA, burden: areaB > 0 ? 1 - areaA / areaB : 0,
+      collect: list.filter(o => o.x.settle > 0).reduce((a, o) => a + o.x.settle, 0), pay: -list.filter(o => o.x.settle < 0).reduce((a, o) => a + o.x.settle, 0), net: sum('settle') };
+  },
+  // 날짜: 공고 다음 날(청산금 확정·취득·양도시기), 5년 소멸시효 끝(제47조, 기산점은 공고 다음 날 — 대법원 99두11349)
+  addDays(d, n) { if (!d) return ''; const x = new Date(d + 'T00:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); },
+  addMonths(d, m) { if (!d) return ''; const x = new Date(d + 'T00:00:00Z'), day = x.getUTCDate(); x.setUTCDate(1); x.setUTCMonth(x.getUTCMonth() + m); const last = new Date(Date.UTC(x.getUTCFullYear(), x.getUTCMonth() + 1, 0)).getUTCDate(); x.setUTCDate(Math.min(day, last)); return x.toISOString().slice(0, 10); },
+  fixDay(notice) { return URB.addDays(notice, 1); },
+  // 민법 제160조: 5년 뒤 같은 날의 전날에 끝나고, 같은 날이 없으면(2월 29일) 그달 말일에 끝남
+  expiry(notice) { if (!notice) return ''; const [y, m, d] = URB.fixDay(notice).split('-').map(Number), last = new Date(Date.UTC(y + 5, m, 0)).getUTCDate(), ym = `${y + 5}-${String(m).padStart(2, '0')}`;
+    return d > last ? `${ym}-${String(last).padStart(2, '0')}` : URB.addDays(`${ym}-${String(d).padStart(2, '0')}`, -1); },
+  // 양도세 예정신고 기한: 공고일이 속한 달의 말일부터 2개월(사전-2017-법령해석재산-0065 취지, 도시개발 12장)
+  cgtDue(notice) { if (!notice) return ''; const x = new Date(notice + 'T00:00:00Z'); return new Date(Date.UTC(x.getUTCFullYear(), x.getUTCMonth() + 3, 0)).toISOString().slice(0, 10); },
+  // 청산금 분할: n회, m개월 간격, 연 이자율(정관), 남은 원금에 기간 이자(단리)
+  split(total, n, months, ratePct, first) {
+    const out = [], base = Math.floor(total / n); let left = total;
+    for (let i = 0; i < n; i++) {
+      const amt = i === n - 1 ? left : base, interest = i === 0 ? 0 : Math.round(left * (ratePct || 0) / 100 * months / 12);
+      out.push({ seq: i + 1, due_on: URB.addMonths(first, months * i), amount: amt, interest }); left -= amt;
+    }
+    return out;
+  },
+  // 체비지 진행기준 수익 추정: 연말까지 계약한 금액 × 누적 진행률 − 전년 말까지 계약한 금액 × 전년 말 진행률
+  progressRevenue(chebi, year, rateNow, ratePrev) {
+    const upTo = y => chebi.filter(c => c.contract_on && +c.contract_on.slice(0, 4) <= y).reduce((a, c) => a + (+c.contract_amount || 0), 0);
+    const now = upTo(year), prev = upTo(year - 1);
+    return { now, prev, cumNow: Math.round(now * rateNow), cumPrev: Math.round(prev * ratePrev), year: Math.round(now * rateNow) - Math.round(prev * ratePrev) };
+  },
+};
+let ubView = 'calc';
+async function vUrban() {
+  const W = can.write(), T = can.tax();
+  const NAMES = { calc: '토지부담률·평가식 계산기', ledger: '환지 대장', chebi: '체비지 대장', settle: '청산금', mtax: '조합원 세금 안내' };
+  $('#main').innerHTML = `<div class="sub-nav">${Object.entries(NAMES).map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${ubView === k}">${l}</button>`).join('')}</div><div id="ub"></div>`;
+  document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { ubView = b.dataset.v; vUrban(); });
+  const el = $('#ub'), pct = v => (v * 100).toFixed(2) + '%', num = v => Number(v).toLocaleString('ko-KR', { maximumFractionDigits: 2 });
+
+  if (ubView === 'calc') {
+    const c = S.urbCalc || (S.urbCalc = { priv: 180000, pub: 20000, facility: 70000, chebi: 40000, before: 180000000000, after: 270000000000, mine: 1000000000, unit: 3000000, got: 480 });
+    const b = URB.burden(c), r = URB.ratio(c.before, c.after), right = Math.round(c.mine * r), rArea = c.unit ? right / c.unit : 0, dA = c.got - rArea, st = Math.round(dA * c.unit);
+    const inp = (k, l) => `<label class="f" style="display:block;margin:6px 0">${l}<input class="ucalc n" data-k="${k}" value="${num(c[k])}" style="width:100%" inputmode="decimal"></label>`;
+    el.innerHTML = footList(['저장하지 않는 계산기입니다. 숫자를 바꾸면 바로 다시 계산합니다. 처음 숫자는 이북 도시개발 6장 계산사례입니다.',
+      '토지부담률(실무: 감보율) = 사유지에서 떼는 면적(공공시설용지 − 종전 국공유지 충당분 + 체비지) ÷ 사유지 면적. 평균 50% 이하가 원칙이고, 지정권자가 인정하면 60%까지, 토지 소유자 총수 3분의 2 이상(조합은 총회 의결권 3분의 2 이상)이 동의하면 60%를 넘을 수 있습니다(시행규칙 제29조 제2항).',
+      '평가식: 비례율 = 환지 대상 토지의 정리 후 평가액 합계 ÷ 종전 토지 평가액 합계, 권리가액 = 내 종전 평가액 × 비례율, 권리면적 = 권리가액 ÷ 환지 위치 ㎡당 단가. 실제 환지 면적과의 차이가 증환지·감환지이고 청산금이 됩니다.',
+      '<b class="c-warn">확인 필요</b>: 위 식은 이해를 돕는 개념식입니다. 법령에서 비례율 산식과 평균 토지부담률 산식(시행규칙 제29조 제3항) 원문은 확인하지 못했습니다. 실제 값은 환지설계 용역 결과와 「도시개발업무지침」을 따릅니다(도시개발 6장).'])
+      + `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;align-items:start">
+        <div class="panel"><h3 style="margin:0 0 6px">토지부담률</h3>${inp('priv', '사유지(조합원 토지) 면적(㎡)')}${inp('pub', '종전 국공유지 면적(㎡)')}${inp('facility', '정리 후 공공시설용지 면적(㎡)')}${inp('chebi', '체비지·보류지 면적(㎡)')}
+          <table class="ledger"><tbody><tr><td>사유지에서 떼는 공공시설용지</td><td class="n">${num(b.fromPriv)}㎡</td></tr><tr><td>사유지에서 떼는 면적 합계</td><td class="n">${num(b.cut)}㎡</td></tr>
+          <tr><td><b>토지부담률</b></td><td class="n"><b class="${b.level === 'ok' ? 'c-ok' : 'c-bad'}">${pct(b.rate)}</b></td></tr><tr><td>조합원에게 돌아갈 환지 면적</td><td class="n">${num(b.hwanji)}㎡</td></tr></tbody></table>
+          <p class="${b.level === 'ok' ? 'c-ok' : 'c-warn'}" style="margin:8px 0 0">${b.level === 'ok' ? '평균 50% 안이라 지정권자 인정이나 3분의 2 동의 없이 됩니다.' : b.level === 'approve' ? '50%를 넘어 60% 안입니다. 지정권자 인정이 필요합니다.' : '60%를 넘습니다. 토지 소유자 총수 3분의 2 이상(조합은 총회 의결권 3분의 2 이상) 동의가 필요합니다.'}</p></div>
+        <div class="panel"><h3 style="margin:0 0 6px">평가식 환지(개념)</h3>${inp('before', '종전 토지 평가액 합계(원)')}${inp('after', '환지 대상 토지 정리 후 평가액 합계(원)')}${inp('mine', '내 종전 평가액(원)')}${inp('unit', '내 환지 위치 정리 후 ㎡당 단가(원)')}${inp('got', '실제로 받는 환지 면적(㎡)')}
+          <table class="ledger"><tbody><tr><td>비례율</td><td class="n"><b>${pct(r)}</b></td></tr><tr><td>권리가액</td><td class="n">${fmt(right)}</td></tr><tr><td>권리면적</td><td class="n">${num(Math.round(rArea * 100) / 100)}㎡</td></tr>
+          <tr><td>${dA >= 0 ? '늘어난 면적(증환지)' : '줄어든 면적(감환지)'}</td><td class="n">${num(Math.round(Math.abs(dA) * 100) / 100)}㎡</td></tr><tr><td><b>${st > 0 ? '낼 청산금(징수)' : st < 0 ? '받을 청산금(교부)' : '청산금'}</b></td><td class="n"><b class="${st > 0 ? 'c-bad' : st < 0 ? 'c-ok' : ''}">${fmt(Math.abs(st))}</b></td></tr></tbody></table>
+          <p class="mute" style="margin:8px 0 0">청산금은 정리 후 단가로 정산한다고 가정했습니다. 실제 기준은 환지계획과 정관이 정합니다.</p></div></div>`;
+    document.querySelectorAll('.ucalc').forEach(i => { i.addEventListener('input', () => { const n = toNum(i.value); i.value = n ? n.toLocaleString('ko-KR') : ''; }); i.onchange = () => { c[i.dataset.k] = toNum(i.value); vUrban(); }; });
+    return;
+  }
+
+  const [infoRows, parcels] = await Promise.all([q(sb.from('urban_info').select('*').eq('union_id', S.U)), q(sb.from('urban_parcels').select('*').eq('union_id', S.U).order('seq'))]);
+  const info = infoRows[0] || {}, L = URB.ledger(parcels, +info.ratio_pct || 0);
+  const saveInfo = async (k, v) => { await q(sb.from('urban_info').upsert({ union_id: S.U, ...info, [k]: v, updated_at: new Date().toISOString() })); vUrban(); };
+  const dateBar = `<div class="bar" style="flex-wrap:wrap"><label class="f">실시계획 인가일<input type="date" class="uinf" data-k="impl_approved" value="${info.impl_approved || ''}" ${W ? '' : 'disabled'}></label>
+    <label class="f">환지계획 인가일<input type="date" class="uinf" data-k="plan_approved" value="${info.plan_approved || ''}" ${W ? '' : 'disabled'}></label>
+    <label class="f">환지처분 공고일<input type="date" class="uinf" data-k="notice_date" value="${info.notice_date || ''}" ${W ? '' : 'disabled'}></label>
+    <label class="f">비례율 직접 넣기(%)<input class="uinf" data-k="ratio_pct" value="${info.ratio_pct ?? ''}" style="width:110px" placeholder="${(L.auto * 100).toFixed(2)}" ${T ? '' : 'disabled'} inputmode="decimal"></label>
+    <label class="f">청산금 분할 이자율(연 %)<input class="uinf" data-k="settle_rate_pct" value="${info.settle_rate_pct ?? ''}" style="width:110px" ${T ? '' : 'disabled'} inputmode="decimal"></label></div>`;
+  const bindInfo = () => document.querySelectorAll('.uinf').forEach(i => i.onchange = () => saveInfo(i.dataset.k, i.type === 'date' ? (i.value || null) : (i.value.trim() === '' ? null : toNum(i.value))));
+
+  if (ubView === 'ledger') {
+    const F = [['seq', '번호', 60], ['owner_name', '조합원', 110, 't'], ['owner_key', '같은 사람', 80, 't'], ['jibun', '종전 지번', 120, 't'], ['area_before', '종전 면적(㎡)', 100], ['value_before', '종전 평가액', 130], ['acquired_on', '종전 취득일', 130, 'd'],
+      ['kind', '구분', 90, 'k'], ['lot', '환지 블록·롯트', 100, 't'], ['area_after', '환지 면적(㎡)', 100], ['unit_after', '정리 후 ㎡당 단가', 120], ['value_after', '환지 평가액(비우면 면적×단가)', 130], ['settle_fixed', '환지계획 청산금(+징수 −교부)', 130]];
+    const cell = (p, [k, , w, t]) => !W ? esc(t === 'k' || t === 't' || t === 'd' ? (p[k] ?? '') : fmt(p[k])) : t === 'k' ? `<select class="upv" data-id="${p.id}" data-k="${k}">${['환지', '부지정', '입체환지'].map(o => `<option ${p[k] === o ? 'selected' : ''}>${o}</option>`).join('')}</select>`
+      : `<input class="upv ${t ? '' : 'n'}" data-id="${p.id}" data-k="${k}" data-t="${t || 'n'}" ${t === 'd' ? 'type="date"' : ''} value="${t === 'd' || t === 't' ? esc(p[k] ?? '') : (p[k] === null || p[k] === undefined || p[k] === '' ? '' : Number(p[k]).toLocaleString('ko-KR'))}" style="width:${w}px" ${t ? '' : 'inputmode="decimal"'}>`;
+    el.innerHTML = footList(['조합원 필지마다 종전 토지(지번·면적·평가액)와 환지(위치·면적·단가)를 적습니다. 권리가액·권리면적·청산금은 비례율로 자동 계산합니다(도시개발 6장 개념식).',
+      '비례율은 환지 대장 합계(환지 대상 정리 후 평가액 ÷ 종전 평가액)로 계산하고, 환지계획의 확정 비례율이 있으면 "비례율 직접 넣기"에 넣습니다. 환지계획에서 청산금을 정했으면 마지막 칸에 넣으면 그 값을 씁니다.',
+      '구분: 환지(땅으로 돌려받음), 부지정(환지를 정하지 않고 돈으로 청산, 제30조·제31조), 입체환지(건축물로 받음, 참고 B). "같은 사람"에 같은 글자를 넣으면 여러 필지를 가진 조합원을 묶어 봅니다.',
+      '조합원 원장은 동의 산정용·의결권용·부과·환지용을 따로 둡니다(도시개발 2장). 이 대장은 부과·환지용입니다. 개발 단계에서는 가짜 명부만 씁니다.'])
+      + dateBar
+      + `<div class="panel" style="display:flex;gap:26px;flex-wrap:wrap">${[['필지', parcels.length + '필지'], ['종전 면적', num(L.areaB) + '㎡'], ['환지 면적', num(L.areaA) + '㎡'], ['면적 기준 부담률', pct(L.burden)], ['비례율' + (info.ratio_pct ? '(직접)' : '(계산)'), pct(L.ratio)], ['징수 청산금', fmt(L.collect)], ['교부 청산금', fmt(L.pay)]].map(([a, v]) => `<div><div class="mute">${a}</div><b style="font-size:18px">${v}</b></div>`).join('')}</div>
+      <div class="bar"><span class="sp"></span>${W ? '<button class="btn" id="uadd">필지 더하기</button><label class="btn">엑셀 올리기<input type="file" id="uup" accept=".xlsx,.xls,.csv" hidden></label>' : ''}<button class="btn" id="uxl">엑셀</button></div>
+      <div class="scroll"><table class="ledger"><thead><tr>${F.map(([, h]) => `<th>${h}</th>`).join('')}<th class="n">권리가액</th><th class="n">권리면적(㎡)</th><th class="n">청산금</th><th>구분</th>${W ? '<th></th>' : ''}</tr></thead><tbody>
+      ${L.list.slice(0, 1000).map(({ r, x }) => `<tr>${F.map(f => `<td>${cell(r, f)}</td>`).join('')}<td class="n">${fmt(x.right)}</td><td class="n">${num(Math.round(x.rightArea * 100) / 100)}</td><td class="n"><b>${fmt(Math.abs(x.settle))}</b>${x.fixed ? ' <span class="mute">(확정)</span>' : ''}</td>
+        <td>${x.settle > 0 ? '<b class="c-bad">징수</b>' : x.settle < 0 ? '<b class="c-ok">교부</b>' : ''} <span class="mute">${x.kind}</span></td>${W ? `<td><button class="btn sm udel" data-id="${r.id}">지우기</button></td>` : ''}</tr>`).join('') || `<tr><td colspan="${F.length + 5}" class="mute">환지 대장이 비었습니다. [필지 더하기]나 [엑셀 올리기]로 넣습니다.</td></tr>`}</tbody></table></div>`;
+    bindInfo();
+    const ins = [...document.querySelectorAll('.upv')];
+    ins.forEach((i, k) => { if (i.tagName === 'INPUT') { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (ins[k + 1] || ins[0]).focus(); } };
+        if (i.dataset.t === 'n') i.addEventListener('input', () => { const s = String(i.value).replace(/[^0-9.\-]/g, ''); i.value = s === '' ? '' : (/\.$/.test(s) ? s : Number(s).toLocaleString('ko-KR', { maximumFractionDigits: 4 })); }); }
+      i.onchange = async () => { const t = i.dataset.t, v = i.tagName === 'SELECT' ? i.value : t === 'n' ? (String(i.value).trim() === '' ? (['value_after', 'settle_fixed'].includes(i.dataset.k) ? null : 0) : toNum(i.value)) : (i.value.trim() || null);
+        await q(sb.from('urban_parcels').update({ [i.dataset.k]: v }).eq('id', i.dataset.id)); vUrban(); }; });
+    document.querySelectorAll('.udel').forEach(b => b.onclick = async () => { if (!confirm('이 필지를 환지 대장에서 지웁니다. 이 필지의 청산금 회차도 함께 지워집니다.')) return; await q(sb.from('urban_parcels').delete().eq('id', b.dataset.id)); vUrban(); });
+    if ($('#uadd')) $('#uadd').onclick = async () => { await q(sb.from('urban_parcels').insert({ union_id: S.U, seq: (parcels.reduce((a, p) => Math.max(a, +p.seq || 0), 0)) + 1, owner_name: '새 조합원' })); vUrban(); };
+    if ($('#uup')) $('#uup').onchange = async e => { try { const { head, rows: rs } = await readSheet(e.target.files[0], /조합원/);
+        const c = re => col(head, re), ci = { s: c(/번호/), o: c(/조합원/), k: c(/같은/), j: c(/지번/), ab: c(/종전.*면적/), vb: c(/종전.*평가/), ac: c(/취득일/), kd: c(/^구분/), l: c(/블록|롯트/), aa: c(/환지.*면적/), u: c(/단가/), va: c(/환지.*평가/), sf: c(/청산금/) };
+        const g = (r, i) => i < 0 ? null : r[i], d = v => { if (!v) return null; if (typeof v === 'number') return new Date(Math.round((v - 25569) * 864e5)).toISOString().slice(0, 10); const s = String(v).trim().replace(/[.\/]/g, '-'); return /^\d{4}-\d{1,2}-\d{1,2}$/.test(s) ? s.replace(/-(\d)(?=-|$)/g, '-0$1') : null; };
+        const opt = (r, i) => { const v = g(r, i); return v === null || v === undefined || String(v).trim() === '' ? null : toNum(v); };
+        const data = rs.filter(r => String(g(r, ci.o) ?? '').trim()).map((r, n) => ({ union_id: S.U, seq: opt(r, ci.s) ?? n + 1, owner_name: String(g(r, ci.o)).trim(), owner_key: String(g(r, ci.k) ?? '').trim() || null, jibun: String(g(r, ci.j) ?? '').trim() || null,
+          area_before: toNum(g(r, ci.ab)), value_before: toNum(g(r, ci.vb)), acquired_on: d(g(r, ci.ac)), kind: ['환지', '부지정', '입체환지'].includes(String(g(r, ci.kd) ?? '').trim()) ? String(g(r, ci.kd)).trim() : '환지',
+          lot: String(g(r, ci.l) ?? '').trim() || null, area_after: toNum(g(r, ci.aa)), unit_after: toNum(g(r, ci.u)), value_after: opt(r, ci.va), settle_fixed: opt(r, ci.sf) }));
+        if (parcels.length && !confirm(`지금 대장의 ${parcels.length}필지를 지우고 엑셀의 ${data.length}필지로 바꿉니다. 청산금 회차도 함께 지워집니다.`)) return;
+        if (parcels.length) await q(sb.from('urban_parcels').delete().eq('union_id', S.U));
+        await q(sb.from('urban_parcels').insert(data)); toast(`${data.length}필지를 올렸습니다.`); vUrban(); } catch (err) { toast(err.message); } };
+    $('#uxl').onclick = () => xlsxDownload(`환지대장_${S.uname}.xlsx`, { 환지대장: L.list.map(({ r, x }) => ({ 번호: r.seq, 조합원: r.owner_name, 같은사람: r.owner_key || '', 종전지번: r.jibun || '', 종전면적: +r.area_before || 0, 종전평가액: +r.value_before || 0, 종전취득일: r.acquired_on || '', 구분: r.kind, 환지블록롯트: r.lot || '', 환지면적: +r.area_after || 0, 정리후단가: +r.unit_after || 0, 환지평가액: x.valueAfter, 비례율: +(L.ratio * 100).toFixed(4), 권리가액: x.right, 권리면적: Math.round(x.rightArea * 100) / 100, 청산금: x.settle, 징수교부: x.settle > 0 ? '징수' : x.settle < 0 ? '교부' : '' })) });
+    return;
+  }
+
+  if (ubView === 'chebi') {
+    const yr = S.taxYear || +S.month.slice(0, 4);
+    const [chebi, pNow, pPrev] = await Promise.all([q(sb.from('urban_chebi').select('*').eq('union_id', S.U).order('lot')), call('progress_tax', { p_union: S.U, p_year: yr }), call('progress_tax', { p_union: S.U, p_year: yr - 1 })]);
+    const rate = r => (+((r || []).find(x => x.ord === 3)?.amount) || 0) / 100, rv = URB.progressRevenue(chebi, yr, rate(pNow), rate(pPrev));
+    const F = [['lot', '블록·롯트', 90, 't'], ['kind', '구분', 80, 'k'], ['use_type', '용도', 110, 't'], ['area', '면적(㎡)', 90], ['planned_price', '책정 가격', 120], ['buyer', '매수인', 100, 't'], ['contract_on', '계약일', 130, 'd'], ['contract_amount', '계약금액', 120], ['received', '받은 돈 누계', 120], ['handover_on', '인도·사용 개시일', 130, 'd'], ['paid_off_on', '잔금일', 130, 'd'], ['registered_on', '매수인 등기일', 130, 'd']];
+    const state = c => c.registered_on ? '등기' : c.paid_off_on ? '잔금' : c.contract_on ? '계약' : '보유';
+    const cell = (p, [k, , w, t]) => !W ? esc(t ? (p[k] ?? '') : fmt(p[k])) : t === 'k' ? `<select class="ucv" data-id="${p.id}" data-k="${k}">${['체비지', '보류지'].map(o => `<option ${p[k] === o ? 'selected' : ''}>${o}</option>`).join('')}</select>`
+      : `<input class="ucv ${t ? '' : 'n'}" data-id="${p.id}" data-k="${k}" data-t="${t || 'n'}" ${t === 'd' ? 'type="date"' : ''} value="${t ? esc(p[k] ?? '') : (+p[k] ? Number(p[k]).toLocaleString('ko-KR') : '')}" style="width:${w}px" ${t ? '' : 'inputmode="decimal"'}>`;
+    const tot = k => chebi.reduce((a, c) => a + (+c[k] || 0), 0);
+    el.innerHTML = footList(['체비지 매각은 조합의 법인세 수익사업입니다(서면-2017-법인-1216). 체비지(토지) 공급은 부가세 면세라 세금계산서가 아니라 계산서를 발행합니다(부가가치세법 제26조 제1항 제14호). 토지 조성 공사의 매입세액은 불공제입니다(도시개발 9장).',
+      '수익 인식: 진행기준이면 해마다 작업진행률만큼 잡고(법인세법 시행령 제69조, 법령해석과-2662) 토지원가는 진행률에서 뺍니다. 인도기준이면 대금청산일·소유권이전등기일·인도일·사용수익일 중 빠른 날입니다(시행령 제68조). 두 해석의 방향이 달라 보여, 첫 신고 전에 방법을 정하고 필지별 계약·인도일을 관리합니다(9장).',
+      '아래 "진행기준 추정"은 세무 화면 법인세(진행률)의 누적 진행률을 그대로 씁니다. 진행률 원가는 꼬리표 T4 "포함" 과목(부지조성·기반시설 공사비 159는 기본 포함)입니다. 세무조정 전 추정입니다.',
+      '환지예정지 지정 뒤 6월 1일 현재 남은 체비지·보류지의 재산세는 조합이 냅니다(지방세법 제107조 제2항, 8장). 환지처분 공고 다음 날 조합이 체비지를 취득하고 60일 안에 취득세를 신고합니다(12장). 실시계획 인가일이 2020.1.1. 이후면 지특법 제74조 제3항 75% 경감 대상인지 확인합니다(일몰 확인 필요).'])
+      + `<div class="panel" style="display:flex;gap:26px;flex-wrap:wrap">${[['체비지·보류지', chebi.length + '필지 · ' + num(tot('area')) + '㎡'], ['계약금액 합계', fmt(tot('contract_amount'))], ['받은 돈', fmt(tot('received'))], ['못 받은 돈', fmt(tot('contract_amount') - tot('received'))], ['팔지 않은 필지', chebi.filter(c => !c.contract_on).length + '필지']].map(([a, v]) => `<div><div class="mute">${a}</div><b style="font-size:18px">${v}</b></div>`).join('')}</div>
+      <div class="panel"><b>진행기준 추정(${yr}년)</b> <label class="f" style="display:inline-flex;margin-left:10px">사업연도<input type="number" id="ucy" value="${yr}" style="width:90px"></label>
+        <table class="ledger" style="margin-top:6px"><tbody><tr><td>${yr}년 말까지 계약한 금액</td><td class="n">${fmt(rv.now)}</td></tr><tr><td>누적 진행률(${yr}년 말 / ${yr - 1}년 말)</td><td class="n">${pct(rate(pNow))} / ${pct(rate(pPrev))}</td></tr>
+        <tr><td>누적 수익(${yr}년 말)</td><td class="n">${fmt(rv.cumNow)}</td></tr><tr><td>전년 말까지 잡은 수익</td><td class="n">${fmt(rv.cumPrev)}</td></tr><tr><td><b>${yr}년 체비지 수익(추정)</b></td><td class="n"><b>${fmt(rv.year)}</b></td></tr></tbody></table>
+        ${info.impl_approved ? `<p class="mute" style="margin:6px 0 0">실시계획 인가일 ${info.impl_approved}: ${info.impl_approved >= '2020-01-01' ? '2020.1.1. 이후라 체비지 취득세 75% 경감(지특법 제74조 제3항) 대상인지 확인합니다. 일몰 연장 여부는 확인 필요입니다.' : '2020.1.1. 전 인가라 종전 규정(감면 경과조치)을 확인합니다.'}</p>` : ''}</div>
+      <div class="bar"><span class="sp"></span>${W ? '<button class="btn" id="cadd">필지 더하기</button>' : ''}<button class="btn" id="cxl2">엑셀</button></div>
+      <div class="scroll"><table class="ledger"><thead><tr>${F.map(([, h]) => `<th>${h}</th>`).join('')}<th>상태</th><th>부가세</th>${W ? '<th></th>' : ''}</tr></thead><tbody>
+      ${chebi.map(c => `<tr>${F.map(f => `<td>${cell(c, f)}</td>`).join('')}<td><b>${state(c)}</b></td><td><span class="chip">면세(계산서)</span></td>${W ? `<td><button class="btn sm cdel" data-id="${c.id}">지우기</button></td>` : ''}</tr>`).join('') || `<tr><td colspan="${F.length + 3}" class="mute">체비지 대장이 비었습니다.</td></tr>`}</tbody></table></div>`;
+    $('#ucy').onchange = e => { S.taxYear = +e.target.value; vUrban(); };
+    const ins = [...document.querySelectorAll('.ucv')];
+    ins.forEach((i, k) => { if (i.tagName === 'INPUT') { i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (ins[k + 1] || ins[0]).focus(); } }; if (i.dataset.t === 'n') i.addEventListener('input', () => { const n = toNum(i.value); i.value = n ? n.toLocaleString('ko-KR') : ''; }); }
+      i.onchange = async () => { const t = i.dataset.t, v = i.tagName === 'SELECT' ? i.value : t === 'n' ? toNum(i.value) : (i.value.trim() || null); await q(sb.from('urban_chebi').update({ [i.dataset.k]: v }).eq('id', i.dataset.id)); vUrban(); }; });
+    document.querySelectorAll('.cdel').forEach(b => b.onclick = async () => { if (!confirm('이 필지를 체비지 대장에서 지웁니다.')) return; await q(sb.from('urban_chebi').delete().eq('id', b.dataset.id)); vUrban(); });
+    if ($('#cadd')) $('#cadd').onclick = async () => { await q(sb.from('urban_chebi').insert({ union_id: S.U, lot: '새 필지' })); vUrban(); };
+    $('#cxl2').onclick = () => xlsxDownload(`체비지대장_${S.uname}.xlsx`, { 체비지대장: chebi.map(c => ({ 블록롯트: c.lot, 구분: c.kind, 용도: c.use_type || '', 면적: +c.area || 0, 책정가격: +c.planned_price || 0, 매수인: c.buyer || '', 계약일: c.contract_on || '', 계약금액: +c.contract_amount || 0, 받은돈: +c.received || 0, 인도일: c.handover_on || '', 잔금일: c.paid_off_on || '', 등기일: c.registered_on || '', 상태: state(c), 부가세: '면세' })) });
+    return;
+  }
+
+  if (ubView === 'settle') {
+    const pays = await q(sb.from('urban_settle_pay').select('*').eq('union_id', S.U).order('seq'));
+    const by = {}; pays.forEach(p => (by[p.parcel_id] = by[p.parcel_id] || []).push(p));
+    const n0 = info.notice_date, fix = URB.fixDay(n0), exp = URB.expiry(n0), today0 = today();
+    const near = exp && today0 >= URB.addMonths(exp, -12), over = exp && today0 > exp;
+    const rows = L.list.filter(o => o.x.settle !== 0).map(o => { const ps = by[o.r.id] || [], paid = ps.reduce((a, p) => a + (+p.paid_amount || 0), 0), intr = ps.reduce((a, p) => a + (+p.interest || 0), 0);
+      return { ...o, ps, paid, intr, left: Math.abs(o.x.settle) + intr - paid, dep: ps.some(p => p.deposited), ent: ps.some(p => p.entrusted) }; });
+    const sum = f => rows.reduce((a, r) => a + f(r), 0);
+    el.innerHTML = footList(['청산금은 환지처분 때 정하고 공고 다음 날 확정됩니다(도시개발법 제41조·제42조). 징수·교부는 공고 뒤에 하고, 환지를 정하지 않은 토지(부지정·과소토지)는 공고 전에도 교부할 수 있습니다(제46조 제1항 단서).',
+      '이자를 붙여 나눠 걷거나 나눠 줄 수 있습니다(제46조 제2항). 이자율은 규약·정관·시행규정의 이자율입니다(시행령 제68조). 이자 없이 몇 년 뒤 한꺼번에 주기로 정하면 이행기 유예가 되어 무효 위험이 있습니다(13장).',
+      '안 내는 조합원 몫은 시장·군수·구청장에게 징수를 맡길 수 있고(수수료 100분의 4), 받기를 거부하거나 받을 수 없는 몫은 공탁합니다(제46조).',
+      '받을 권리·징수할 권리는 5년간 행사하지 않으면 소멸합니다(제47조). 기산점은 공고 다음 날입니다(대법원 99두11349). 해산 전에 모두 정리합니다.'])
+      + dateBar
+      + (n0 ? `<div class="panel" style="border-color:${over ? '#e3b3ad' : near ? '#f0d58a' : '#9fd3b5'}">청산금 확정일 <b>${fix}</b> · 5년 시효 끝 <b class="${over ? 'c-bad' : near ? 'c-warn' : ''}">${exp}</b>${over ? ' — <b class="c-bad">시효가 지났습니다. 남은 금액의 처리 방법을 법률 자문으로 확인합니다.</b>' : near ? ' — <b class="c-warn">1년 안에 시효가 끝납니다. 남은 징수·교부를 서둘러 정리합니다.</b>' : ''}</div>` : '<div class="panel"><b class="c-warn">환지처분 공고일을 넣으면 확정일과 5년 시효 끝을 보여 줍니다.</b></div>')
+      + `<div class="panel" style="display:flex;gap:26px;flex-wrap:wrap">${[['징수할 청산금', fmt(sum(r => r.x.settle > 0 ? r.x.settle : 0))], ['교부할 청산금', fmt(sum(r => r.x.settle < 0 ? -r.x.settle : 0))], ['분할 이자', fmt(sum(r => r.intr))], ['처리한 금액', fmt(sum(r => r.paid))], ['남은 금액', fmt(sum(r => Math.max(r.left, 0)))]].map(([a, v]) => `<div><div class="mute">${a}</div><b style="font-size:18px">${v}</b></div>`).join('')}</div>
+      ${W ? `<div class="bar"><label class="f">나눌 횟수<input id="usn" type="number" value="${S.urbSplitN || 1}" min="1" max="60" style="width:80px"></label><label class="f">간격(개월)<input id="usm" type="number" value="${S.urbSplitM || 6}" min="1" style="width:80px"></label><label class="f">첫 회 날짜<input id="usf" type="date" value="${S.urbSplitF || fix || ''}"></label><span class="mute">필지 줄의 [회차 만들기]를 누르면 이 값으로 회차를 다시 만듭니다(이자율은 위 칸).</span></div>` : ''}
+      <div class="scroll"><table class="ledger"><thead><tr><th>번호</th><th>조합원</th><th>구분</th><th class="n">청산금</th><th>징수·교부</th><th>회차(기한 · 원금 · 이자 · 처리)</th><th class="n">처리한 금액</th><th class="n">남은 금액</th><th>공탁·위탁</th>${W ? '<th></th>' : ''}</tr></thead><tbody>
+      ${rows.map(o => `<tr><td>${esc(o.r.seq ?? '')}</td><td>${esc(o.r.owner_name)}</td><td>${o.x.kind}</td><td class="n"><b>${fmt(Math.abs(o.x.settle))}</b></td><td>${o.x.settle > 0 ? '<b class="c-bad">징수</b>' : '<b class="c-ok">교부</b>'}</td>
+        <td style="white-space:normal">${o.ps.map(p => `<div>${p.seq}회 ${p.due_on || '기한 없음'} · ${fmt(p.amount)}${+p.interest ? ' + 이자 ' + fmt(p.interest) : ''} · ${W ? `<input class="upay n" data-id="${p.id}" data-k="paid_amount" value="${+p.paid_amount ? Number(p.paid_amount).toLocaleString('ko-KR') : ''}" placeholder="처리 금액" style="width:110px" inputmode="numeric"> <input type="date" class="upay" data-id="${p.id}" data-k="paid_on" value="${p.paid_on || ''}">` : (p.paid_on ? `${p.paid_on} ${fmt(p.paid_amount)}` : '<span class="mute">미처리</span>')}${p.due_on && !p.paid_on && p.due_on < today0 ? ' <b class="c-bad">기한 지남</b>' : ''}</div>`).join('') || '<span class="mute">회차 없음(한 번에)</span>'}</td>
+        <td class="n">${fmt(o.paid)}</td><td class="n">${fmt(Math.max(o.left, 0))}</td>
+        <td>${W && o.ps.length ? `<label><input type="checkbox" class="uflag" data-p="${o.r.id}" data-k="deposited" ${o.dep ? 'checked' : ''}> 공탁</label> <label><input type="checkbox" class="uflag" data-p="${o.r.id}" data-k="entrusted" ${o.ent ? 'checked' : ''}> 징수 위탁</label>` : [o.dep && '공탁', o.ent && '징수 위탁'].filter(Boolean).join(' · ')}</td>
+        ${W ? `<td><button class="btn sm usplit" data-p="${o.r.id}" data-amt="${Math.abs(o.x.settle)}">회차 만들기</button></td>` : ''}</tr>`).join('') || `<tr><td colspan="10" class="mute">청산금이 있는 필지가 없습니다. 환지 대장을 먼저 채웁니다.</td></tr>`}</tbody></table></div>`;
+    bindInfo();
+    const keep = () => { if ($('#usn')) { S.urbSplitN = +$('#usn').value || 1; S.urbSplitM = +$('#usm').value || 6; S.urbSplitF = $('#usf').value; } };
+    document.querySelectorAll('.usplit').forEach(b => b.onclick = async () => { keep(); const n = S.urbSplitN || 1, m = S.urbSplitM || 6, f = S.urbSplitF || fix;
+      if (!f) return toast('첫 회 날짜나 환지처분 공고일을 넣습니다.');
+      if ((by[b.dataset.p] || []).some(p => +p.paid_amount) && !confirm('이미 처리한 회차가 있습니다. 회차를 다시 만들면 처리 기록이 지워집니다. 계속합니다.')) return;
+      const plan = URB.split(+b.dataset.amt, n, m, +info.settle_rate_pct || 0, f);
+      await q(sb.from('urban_settle_pay').delete().eq('parcel_id', b.dataset.p));
+      await q(sb.from('urban_settle_pay').insert(plan.map(x => ({ ...x, union_id: S.U, parcel_id: b.dataset.p })))); vUrban(); });
+    document.querySelectorAll('.upay').forEach(i => { if (i.classList.contains('n')) i.addEventListener('input', () => { const n = toNum(i.value); i.value = n ? n.toLocaleString('ko-KR') : ''; });
+      i.onchange = async () => { await q(sb.from('urban_settle_pay').update({ [i.dataset.k]: i.type === 'date' ? (i.value || null) : toNum(i.value) }).eq('id', i.dataset.id)); vUrban(); }; });
+    document.querySelectorAll('.uflag').forEach(i => i.onchange = async () => { await q(sb.from('urban_settle_pay').update({ [i.dataset.k]: i.checked }).eq('parcel_id', i.dataset.p)); vUrban(); });
+    return;
+  }
+
+  // 조합원 세금 안내
+  const n0 = info.notice_date, fix = URB.fixDay(n0), early = info.plan_approved && info.plan_approved < '2021-06-04';
+  const owners = {}; L.list.forEach(o => { const k = o.r.owner_key || o.r.owner_name; (owners[k] = owners[k] || []).push(o); });
+  const lines = o => { const x = o.x, r = o.r, a = [];
+    a.push(`환지는 양도가 아닙니다(소득세법 제88조 제1호 가목). 취득시기는 종전 토지 취득일${r.acquired_on ? `(${r.acquired_on})` : ''}을 이어 씁니다. 늘거나 준 면적만 환지처분 공고 다음 날${fix ? `(${fix})` : ''} 취득·양도한 것으로 봅니다(소득세법 시행령 제162조 제1항 제9호).`);
+    if (x.kind === '증환지') a.push(`<b>증환지</b>: 권리면적보다 ${num(Math.round(x.diffArea * 100) / 100)}㎡ 더 받고 청산금 ${fmt(x.settle)}원을 냅니다. 늘어난 면적의 취득가액이자 취득세 과세표준이 이 청산금입니다. 취득세는 당초 면적을 넘는 부분만 내고(지방세법 제7조 제16항), 공고 다음 날부터 60일 안에 신고합니다(12·13장). <span class="c-warn">확인 필요: "당초 면적"이 종전 면적인지 권리면적인지(12장).</span>`);
+    if (x.kind === '감환지') a.push(`<b>감환지</b>: 권리면적보다 ${num(Math.round(-x.diffArea * 100) / 100)}㎡ 덜 받고 청산금 ${fmt(-x.settle)}원을 받습니다. 줄어든 면적의 양도로 양도세 대상이고, 양도시기는 공고 다음 날입니다(미리 받아도 같음). 예정신고는 공고일이 속한 달의 말일부터 2개월 안${n0 ? `(${URB.cgtDue(n0)}까지)` : ''}입니다(13장).`);
+    if (x.kind === '부지정') a.push(`<b>부지정</b>: 환지 없이 청산금 ${fmt(-x.settle)}원을 받습니다. 종전 토지 양도로 보고, 양도시기는 청산금 지급일·등기접수일·공고 다음 날 중 빠른 날입니다(13장).`);
+    if (r.kind === '입체환지') a.push('<b>입체환지</b>: 건축물로 받은 부분은 원시취득(2.8%)으로 봅니다. 분양권인지 등 세법상 성격은 확인 필요입니다(참고 B).');
+    a.push('재산세: 환지예정지 지정 뒤에는 종전 토지가 아니라 환지예정지 현황으로 냅니다(대법원 2023두30529, 8장). 환지처분 뒤 6월 1일부터는 새 땅의 소유자로 과세됩니다(12장).');
+    return a; };
+  el.innerHTML = footList(['환지 대장을 바탕으로 조합원마다 세금에서 챙길 일을 보여 줍니다. 조합원에게 줄 안내문 초안이며, 실제 신고는 조합원 각자 또는 세무대리인이 합니다.',
+    `조합 쪽: 증환지 청산금은 환지계획 인가일이 2021.6.4. 전인 조합만 수익사업 익금입니다(13장).${info.plan_approved ? ` 이 조합의 환지계획 인가일은 ${info.plan_approved}라 <b>${early ? '익금에 넣는 대상' : '익금 대상이 아님'}</b>입니다.` : ' 환지계획 인가일을 넣으면 해당 여부를 보여 줍니다.'} 청산금 지급 때 원천징수 근거는 찾지 못했습니다(확인 필요).`,
+    '조합원 취득세 신고에 쓰도록 청산금 대장(엑셀)을 조합원에게 넘겨 줍니다(13장). 지목이 바뀐 환지는 지목변경 간주취득(지방세법 제7조 제4항 후단)이 생길 수 있습니다(12장).'])
+    + dateBar
+    + `<div class="bar"><span class="sp"></span><button class="btn" id="umx">안내 엑셀</button></div>`
+    + (Object.entries(owners).map(([k, os]) => `<div class="panel"><b>${esc(os[0].r.owner_name)}</b> <span class="mute">${os.length}필지${os[0].r.owner_key ? ' · 같은 사람 ' + esc(k) : ''}</span>
+      ${os.map(o => `<div style="margin-top:6px"><span class="chip">${esc(o.r.jibun || '지번 없음')} → ${esc(o.r.lot || (o.x.kind === '부지정' ? '부지정' : '환지 미정'))} · ${o.x.kind}</span><ul class="foot" style="margin:4px 0 0">${lines(o).map(t => `<li>${t}</li>`).join('')}</ul></div>`).join('')}</div>`).join('') || '<p class="mute">환지 대장이 비었습니다.</p>');
+  bindInfo();
+  $('#umx').onclick = () => xlsxDownload(`조합원세금안내_${S.uname}.xlsx`, { 안내: L.list.map(({ r, x }) => ({ 조합원: r.owner_name, 종전지번: r.jibun || '', 종전취득일: r.acquired_on || '', 환지: r.lot || '', 구분: x.kind, 늘거나준면적: Math.round(x.diffArea * 100) / 100, 청산금: x.settle, 증감면적취득양도일: fix, 양도세예정신고기한: x.settle < 0 && n0 ? URB.cgtDue(n0) : '', 취득세신고기한: x.settle > 0 && fix ? URB.addDays(fix, 59) : '' })) });
 }
 
 /* ===== 재건축부담금·청산 (블록 8) ===== */
@@ -1525,8 +1751,9 @@ async function vConsent() {
     <li>같은 사람이 여러 물건을 가지면 1명, 공유자는 묶어서 1명으로 셉니다(시행령 제33조). 공유자는 묶음 전원의 동의서가 유효해야 동의 1명으로 셉니다. "같은 사람 표시"와 "공유 묶음" 칸에 같은 글자를 넣습니다.</li>
     <li>재건축 조합설립은 동별 과반수(상가 등 복리시설은 전체를 1개 동), 전체 구분소유자 70%, 토지면적 70%입니다(2025. 5. 1. 시행). 재개발은 소유자 4분의 3, 토지면적 2분의 1입니다.</li>
     <li>가로주택정비사업은 토지등소유자 4분의 3(2026. 2. 27. 이후 인가 신청분, 그 전 10분의 8), 토지면적 3분의 2, 공동주택 동별 구분소유자 과반수입니다(소규모주택정비법 제23조 제1항). 단독주택·상가처럼 공동주택이 아닌 물건은 동 칸을 비우거나 "단독"으로 적습니다. 기준 비율은 세무 화면의 설정값에서 바꿀 수 있습니다.</li>
+    <li>도시개발조합(환지방식)은 토지면적 3분의 2 이상에 해당하는 토지 소유자와 토지 소유자 총수 2분의 1 이상의 동의입니다(도시개발법 제13조 제3항). 국공유지 면적도 넣어 세고, 공유토지는 대표 공유자 1명(공유 묶음), 여러 필지 소유자는 1명(같은 사람 표시)으로 셉니다(시행령 제31조, 제6조 제4항). 국공유지는 관리청을 한 줄로 넣습니다. 추진위원회 단계는 없습니다.</li>
     <li>개발 단계에서는 가짜 명부만 씁니다. 주민번호는 넣지 않습니다.</li></ul>
-  <div class="bar"><label class="f">사업 유형<select id="cpt" ${can.admin() ? '' : 'disabled'}><option value="rebuild" ${!['redevelop', 'garo'].includes(u?.project_type) ? 'selected' : ''}>재건축</option><option value="redevelop" ${u?.project_type === 'redevelop' ? 'selected' : ''}>재개발</option><option value="garo" ${u?.project_type === 'garo' ? 'selected' : ''}>가로주택정비사업</option></select></label>
+  <div class="bar"><label class="f">사업 유형<select id="cpt" ${can.admin() ? '' : 'disabled'}><option value="rebuild" ${!['redevelop', 'garo', 'urban'].includes(u?.project_type) ? 'selected' : ''}>재건축</option><option value="redevelop" ${u?.project_type === 'redevelop' ? 'selected' : ''}>재개발</option><option value="garo" ${u?.project_type === 'garo' ? 'selected' : ''}>가로주택정비사업</option><option value="urban" ${u?.project_type === 'urban' ? 'selected' : ''}>도시개발조합(환지방식)</option></select></label>
     <label class="f">동의 종류<select id="ckd">${Object.entries(CKIND).map(([k, v]) => `<option value="${k}" ${k === K ? 'selected' : ''}>${v}</option>`).join('')}</select></label></div>
   <div class="panel" style="border-color:${allOk ? '#9fd3b5' : '#e3b3ad'}"><b class="${allOk ? 'c-ok' : 'c-bad'}" style="font-size:18px">${allOk ? '법정 동의율을 모두 채웠습니다.' : '아직 채우지 못한 요건이 있습니다.'}</b></div>
   ${table([{ h: '요건', k: 'scope' }, { h: '전체', f: x => /면적/.test(x.scope) ? fmt(Math.round(+x.total)) + '㎡' : fmt(+x.total) + '명', n: 1 }, { h: '동의', f: x => /면적/.test(x.scope) ? fmt(Math.round(+x.agreed)) + '㎡' : fmt(+x.agreed) + '명', n: 1 },
@@ -1543,7 +1770,7 @@ async function vConsent() {
       <td><input type="date" class="cv" data-f="withdrawn_on" value="${c.withdrawn_on || ''}" ${dis}></td><td>${valid(c) ? '<b class="c-ok">유효</b>' : c.signed_on || c.withdrawn_on ? '<b class="c-bad">무효</b>' : '<span class="mute">미동의</span>'}</td></tr>`; }).join('')}
   </tbody></table></div>`;
   $('#ckd').onchange = e => { S.cKind = e.target.value; vConsent(); };
-  $('#cpt').onchange = async e => { await call('set_project_type', { p_union: S.U, p_v: e.target.value }); vConsent(); };
+  $('#cpt').onchange = async e => { await call('set_project_type', { p_union: S.U, p_v: e.target.value }); const was = S.ptype; S.ptype = e.target.value; if ((was === 'urban') !== (S.ptype === 'urban')) renderShell(); else vConsent(); };
   $('#cdf').onchange = e => { S.cDong = e.target.value; vConsent(); };
   $('#cfq').onchange = e => { S.cFind = e.target.value; vConsent(); };
   document.querySelectorAll('.cv').forEach(i => i.onchange = async () => {
@@ -1579,7 +1806,9 @@ const TPARAMS = [
   ['acq_rate_pct', '취득세 세율 합계(%)', '원시취득 2.8% + 농특세 0.2% + 지방교육세 0.16% = 3.16%가 기본값입니다.'],
   ['garo_consent_pct', '가로주택 조합설립 토지등소유자 동의율(%)', '가로주택정비사업만 씁니다. 2026. 2. 27. 이후 인가 신청분은 75(4분의 3), 그 전에 신청한 조합은 80(10분의 8)입니다(소규모주택정비법 제23조 제1항, 법률 제21040호 부칙).'],
   ['garo_land_pct', '가로주택 조합설립 토지면적 동의율(%)', '가로주택정비사업만 씁니다. 3분의 2는 66.67로 넣으면 정확히 3분의 2로 계산합니다.'],
-  ['garo_other_land_pct', '가로주택 공동주택 외 건축물 토지면적 동의율(%)', '가로주택정비사업만 씁니다. 단독주택·상가 등 공동주택이 아닌 물건의 토지면적 기준입니다. 계산 방법은 확인 필요(가로주택 3장)라 기본값 50으로 둡니다.']];
+  ['garo_other_land_pct', '가로주택 공동주택 외 건축물 토지면적 동의율(%)', '가로주택정비사업만 씁니다. 단독주택·상가 등 공동주택이 아닌 물건의 토지면적 기준입니다. 계산 방법은 확인 필요(가로주택 3장)라 기본값 50으로 둡니다.'],
+  ['urban_land_pct', '도시개발조합 설립 토지면적 동의율(%)', '도시개발조합만 씁니다. 토지면적 3분의 2 이상에 해당하는 토지 소유자의 동의입니다(도시개발법 제13조 제3항). 66.67로 넣으면 정확히 3분의 2로 계산합니다.'],
+  ['urban_owner_pct', '도시개발조합 설립 토지 소유자 총수 동의율(%)', '도시개발조합만 씁니다. 토지 소유자 총수 2분의 1 이상의 동의입니다(도시개발법 제13조 제3항). 2분의 1 "이상"이라 절반이면 채웁니다.']];
 async function vTax() {
   const W = can.write(), T = can.tax(), Y = +S.month.slice(0, 4), [ms, me] = monthRange(S.month);
   const NAMES = { vat: '부가세 안분', wh: '원천세', corp: '법인세(진행률)', inv: '세금계산서 발급', acq: '취득세', param: '설정값' };
