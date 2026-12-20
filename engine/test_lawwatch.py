@@ -69,6 +69,24 @@ class T(unittest.TestCase):
             ids = [p["id"] for p in r["pending"]]
             self.assertIn("2027-조특법-제77조", ids)
 
+    def test_offline_housing_keyword(self):
+        # 주택조합 트랙 검색어(지역주택조합)로 찾은 새 해석은 후보에 오르고, 주택조합 장에 이미 있는 번호는 빠짐
+        with tempfile.TemporaryDirectory() as d:
+            c = lawwatch.Client(offline_dir=FIX)
+            r, path = lawwatch.run("20261214", "20261220", c, d)
+            nums = [x["number"] for x in r["rulings"]]
+            self.assertIn("서면-2099-법규재산-0003", nums)
+            self.assertNotIn("서면-2019-징세-1699", nums)
+            ids = [p["id"] for p in r["pending"]]
+            self.assertIn("주택법-2026-지주택개정", ids)
+
+    def test_housing_laws_watched(self):
+        # 주택조합 장이 인용하는 주택법·주택법 시행령이 지켜볼 법령 목록에 들어 있음
+        laws = json.load(open(os.path.join(lawwatch.ROOT, "data", "refs", "laws.json"), encoding="utf-8"))
+        names = {l["name"] for l in laws}
+        self.assertIn("주택법", names)
+        self.assertIn("주택법 시행령", names)
+
     def test_no_key_online_stops(self):
         c = lawwatch.Client(oc=None)
         with self.assertRaises(SystemExit):
