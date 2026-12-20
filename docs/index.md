@@ -15,6 +15,9 @@ hero:
       text: 주택조합 트랙(초안)
       link: /housing/
     - theme: alt
+      text: 가로주택 트랙(초안)
+      link: /garo/
+    - theme: alt
       text: 쟁점 문답 찾아보기
       link: /문답-찾기
     - theme: alt

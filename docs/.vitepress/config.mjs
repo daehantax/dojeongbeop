@@ -53,6 +53,23 @@ const housingStages = [
   ['15-리모델링주택조합', '부록. 리모델링주택조합'],
 ]
 
+const garoStages = [
+  ['01-사업대상-확인', '1. 사업 대상 확인'],
+  ['02-조합설립-준비', '2. 조합설립 준비'],
+  ['03-조합설립인가', '3. 조합설립인가'],
+  ['04-시공자-선정', '4. 시공자 선정'],
+  ['05-건축심의-통합심의', '5. 건축심의·통합심의'],
+  ['06-분양신청-종전자산평가', '6. 분양신청·종전자산 평가'],
+  ['07-사업시행계획인가', '7. 사업시행계획인가'],
+  ['08-매도청구-현금청산', '8. 매도청구·현금청산'],
+  ['09-이주-철거-착공', '9. 이주·철거·착공'],
+  ['10-일반분양', '10. 일반분양'],
+  ['11-공사기간-조합운영', '11. 공사 기간 조합 운영'],
+  ['12-준공-입주', '12. 준공·입주'],
+  ['13-이전고시-청산금', '13. 이전고시·청산금'],
+  ['14-해산-청산', '14. 해산·청산'],
+]
+
 export default defineConfig({
   lang: 'ko-KR',
   title: '도정법 회계·세무',
@@ -72,6 +89,7 @@ export default defineConfig({
       { text: '단계별 14장', link: '/stages/01-정비구역-지정' },
       { text: '재개발 트랙(초안)', link: '/redev/' },
       { text: '주택조합 트랙(초안)', link: '/housing/' },
+      { text: '가로주택 트랙(초안)', link: '/garo/' },
       { text: '문답 찾기', link: '/문답-찾기' },
       { text: '핵심 쟁점', link: '/issues/핵심-쟁점' },
       { text: '예규·판례', link: '/reference/예규-판례' },
@@ -91,6 +109,10 @@ export default defineConfig({
       { text: '주택조합 트랙(초안)', collapsed: true, items: [
         { text: '주택조합 트랙 보는 법', link: '/housing/' },
         ...housingStages.map(([f, t]) => ({ text: t, link: `/housing/${f}` })),
+      ] },
+      { text: '가로주택 트랙(초안)', collapsed: true, items: [
+        { text: '가로주택 트랙 보는 법', link: '/garo/' },
+        ...garoStages.map(([f, t]) => ({ text: t, link: `/garo/${f}` })),
       ] },
       { text: '회계', items: [
         { text: '회계처리 기준과 분개 모음', link: '/accounting/회계처리-기준' },
