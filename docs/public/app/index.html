@@ -1512,7 +1512,7 @@ async function vConsent() {
   const [[u], st, iss, owners, cs] = await Promise.all([q(sb.from('unions').select('project_type').eq('id', S.U)), call('consent_status', { p_union: S.U, p_kind: K }), call('consent_issues', { p_union: S.U, p_kind: K }),
     q(sb.from('consent_owners').select('*').eq('union_id', S.U).order('dong').order('ho')), q(sb.from('consents').select('*').eq('union_id', S.U).eq('kind', K))]);
   if (u?.project_type === 'housing' || u?.project_type === 'remodel') {
-    $('#main').innerHTML = `<div class="panel"><b>주택조합은 이 화면의 동의율 계산을 쓰지 않습니다.</b><ul class="foot"><li>지역·직장주택조합 설립인가는 동의율이 아니라 주택건설대지 80% 이상 토지 사용권원과 15% 이상 소유권으로 봅니다(주택법 제11조 제2항).</li><li>리모델링주택조합은 단지 전체 구분소유자·의결권 각 3분의 2 이상과 각 동 과반수 결의입니다(주택법 제11조 제3항). 계산 화면은 아직 없습니다.</li><li>자세한 내용은 사이트의 주택조합 트랙 4단계를 봅니다.</li></ul></div>`;
+    $('#main').innerHTML = `<div class="panel"><b>주택조합은 이 화면의 동의율 계산을 쓰지 않습니다.</b><ul class="foot"><li>지역·직장주택조합 설립인가는 동의율이 아니라 주택건설대지 80% 이상 토지 사용권원과 15% 이상 소유권으로 봅니다(주택법 제11조 제2항).</li><li>리모델링주택조합은 단지 전체 구분소유자·의결권 각 3분의 2 이상과 각 동 과반수 결의입니다(주택법 제11조 제3항). 설립 결의와 허가 동의율(75%, 2027.1.1. 이후 신청분 70%)은 <a href="./remodel.html">리모델링 계산 화면</a>에서 명부를 붙여 넣어 계산합니다.</li><li>자세한 내용은 사이트의 주택조합 트랙 4단계를 봅니다.</li></ul></div>`;
     return;
   }
   const cmap = Object.fromEntries(cs.map(c => [c.owner_id, c]));
