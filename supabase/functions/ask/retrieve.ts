@@ -11,7 +11,19 @@ export interface Chunk {
   line: number;
   text: string;
   check_box: boolean;
+  track?: Track; // 재건축·재개발·공통(책 쪽 위치로 정함)
   refs: Record<string, { status: string; verified_number: string; verified_date: string; note: string }>;
+}
+
+export type Track = "재건축" | "재개발" | "공통";
+
+// 질문 글에서 사업 유형을 짐작합니다. 둘 다 나오거나 둘 다 없으면 정하지 않습니다.
+export function detectTrack(q: string): Track | "" {
+  const a = /재개발|세입자|주거이전비|영업손실|수용재결|공공재개발|정비기반시설|임대주택 인수/.test(q);
+  const b = /재건축(?!부담금)|매도청구|재건축부담금|재초환/.test(q);
+  if (a && !b) return "재개발";
+  if (b && !a) return "재건축";
+  return "";
 }
 
 export interface Hit {
@@ -75,7 +87,10 @@ export class Index {
     this.avg = total / Math.max(1, this.docs.length);
   }
 
-  search(query: string, k = 8): Hit[] {
+  // track: 고른 사업 유형(재건축·재개발). 비우면 질문 글에서 짐작합니다.
+  // 고른 유형과 다른 트랙의 조각은 점수를 낮춰(0.6배) 뒤로 보냅니다. 공통 조각은 그대로입니다.
+  search(query: string, k = 8, track: Track | "" = ""): Hit[] {
+    const want = track || detectTrack(query);
     const q = [...new Set(tokens(query))];
     const N = this.docs.length;
     const k1 = 1.2, b = 0.75;
@@ -90,6 +105,8 @@ export class Index {
         const w = t.startsWith("#") ? 3 : 1; // 조문·번호가 정확히 맞으면 더 무겁게
         s += w * idf * (f * (k1 + 1)) / (f + k1 * (1 - b + b * d.len / this.avg));
       }
+      const t = d.chunk.track ?? "공통";
+      if (want && t !== "공통" && t !== want) s *= 0.6;
       if (s > 0) hits.push({ chunk: d.chunk, score: s });
     }
     hits.sort((a, c) => c.score - a.score);
@@ -123,7 +140,7 @@ export function toDocuments(hits: Hit[]) {
     return {
       type: "document" as const,
       source: { type: "text" as const, media_type: "text/plain" as const, data: c.text + extra },
-      title: `${c.page} — ${c.section}`,
+      title: `${c.track && c.track !== "공통" ? `[${c.track}] ` : ""}${c.page} — ${c.section}`,
       context: c.url,
       citations: { enabled: true },
     };

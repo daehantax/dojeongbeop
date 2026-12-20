@@ -48,3 +48,11 @@ node --experimental-strip-types supabase/functions/ask/test/retrieve.test.ts   #
 
 - 책에 없는 내용(새 예규 등)은 답하지 않습니다. 새 자료는 3단계 엔진이 알려 주면 책에 반영한 뒤 색인을 다시 만듭니다.
 - 찾기는 낱말 기반이라, 책과 전혀 다른 말로 물으면 놓칠 수 있습니다. 놓치는 질문이 쌓이면 시험 질문에 넣고 고칩니다.
+
+## 재개발 트랙(2026-12-20 추가)
+
+- `engine/build_index.py`가 조각마다 `track`(재건축·재개발·공통)을 붙입니다. docs/stages는 재건축, docs/redev는 재개발입니다.
+- 질문 화면에 "사업 유형"(질문 글로 짐작·재건축·재개발)을 골라 보낼 수 있습니다. 고르지 않으면 질문 글의 낱말(재개발·세입자·주거이전비·매도청구 등)로 짐작합니다.
+- 고른 유형과 다른 트랙 조각은 점수를 0.6배로 낮춥니다. 공통 조각은 그대로입니다. 답변 근거 목록에 [재건축]·[재개발] 표시가 붙습니다.
+- 시험: 재건축 15문항 15/15, 재개발 8문항 8/8 (`node --experimental-strip-types supabase/functions/ask/test/retrieve.test.ts`).
+- 켜는 방법(API 키·Supabase·배포)은 위 내용과 같고, 아직 켜지 않았습니다.

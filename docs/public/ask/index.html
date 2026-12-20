@@ -29,6 +29,7 @@
 
 <div id="askBox" class="hidden">
   <p class="muted" id="who"></p>
+  <label class="muted">사업 유형 <select id="track"><option value="">질문 글로 짐작</option><option value="재건축">재건축</option><option value="재개발">재개발</option></select></label>
   <textarea id="q" placeholder="예: 조합원 토지 현물출자 취득시기는 언제로 보나요?"></textarea>
   <button id="go">묻기</button> <button id="out" style="background:#666">로그아웃</button>
   <div id="answer"></div>
@@ -63,7 +64,7 @@ $("go").onclick = async () => {
   const question = $("q").value.trim(); if (!question) return;
   $("go").disabled = true; $("answer").innerHTML = "<p class='muted'>책을 찾아 답을 만들고 있습니다…</p>";
   try {
-    const { data, error } = await sb.functions.invoke("ask", { body: { question } });
+    const { data, error } = await sb.functions.invoke("ask", { body: { question, track: $("track").value } });
     if (error) throw error;
     const used = new Set();
     let html = "<div>";
@@ -76,7 +77,8 @@ $("go").onclick = async () => {
     data.sources.forEach((s, i) => {
       const w = s.check_box ? " <span class='warn'>(이 절에 확인 필요 표시 있음)</span>" : "";
       const b = used.has(i) ? "" : " <span class='muted'>(찾았지만 답에 쓰지 않음)</span>";
-      html += `<li id="s${i}"><a href="${esc(s.url)}" target="_blank">${esc(s.page)} — ${esc(s.section)}</a>${w}${b}</li>`;
+      const t = s.track && s.track !== "공통" ? `[${esc(s.track)}] ` : "";
+      html += `<li id="s${i}">${t}<a href="${esc(s.url)}" target="_blank">${esc(s.page)} — ${esc(s.section)}</a>${w}${b}</li>`;
     });
     html += `</ol><p class="muted">책 색인 기준일 ${esc(data.book_built)}</p></div>`;
     $("answer").innerHTML = html;

@@ -1,6 +1,6 @@
 // 찾기 품질 시험: node --experimental-strip-types supabase/functions/ask/test/retrieve.test.ts
 import { readFileSync } from "node:fs";
-import { Index, tokens, toDocuments } from "../retrieve.ts";
+import { Index, tokens, toDocuments, detectTrack } from "../retrieve.ts";
 
 const idx = JSON.parse(readFileSync(new URL("../book_index.json", import.meta.url), "utf-8"));
 const index = new Index(idx.chunks);
@@ -34,9 +34,32 @@ for (const [q, f, s] of cases) {
 }
 console.log(`\n상위 5개 안에 맞는 조각: ${ok}/${cases.length}`);
 
+// 재개발 질문: [질문, 고른 사업 유형, 맞는 파일 일부 목록]
+const redev: [string, "" | "재개발" | "재건축", string[]][] = [
+  ["재개발 세입자 주거이전비 원천징수", "", ["redev/05-", "redev/08-"]],
+  ["재개발 조합원 취득세 감면 60㎡ 이하", "", ["redev/11-", "redev/12-"]],
+  ["현금청산자 공익사업 양도세 감면 10%", "재개발", ["redev/13-"]],
+  ["정비기반시설 무상양도 취득세", "", ["redev/05-", "redev/12-"]],
+  ["재개발 임대주택 인수가격", "", ["redev/05-", "redev/07-", "redev/09-"]],
+  ["조합원 이사비 배당소득 원천징수", "재개발", ["redev/08-"]],
+  ["영업손실보상 사업소득", "", ["redev/05-", "redev/08-"]],
+  ["재개발 조합설립 동의율 토지등소유자 4분의 3", "", ["redev/03-"]],
+];
+let rok = 0;
+for (const [q, t, files] of redev) {
+  const hits = index.search(q, 6, t);
+  const good = hits.slice(0, 5).some((h) => files.some((f) => h.chunk.file.includes(f)));
+  if (good) rok++;
+  console.log(`${good ? "OK " : "--  "} [${t || "짐작:" + (detectTrack(q) || "없음")}] ${q}`);
+  for (const h of hits.slice(0, 3)) console.log(`      ${h.score.toFixed(1)}  ${h.chunk.file.replace("docs/", "").slice(0, 26)} | ${h.chunk.section.slice(0, 40)}`);
+}
+console.log(`\n재개발 질문 상위 5개 안에 맞는 조각: ${rok}/${redev.length}`);
+if (detectTrack("재건축부담금 감경") !== "재건축" || detectTrack("세입자 주거이전비") !== "재개발" || detectTrack("청산금 양도시기") !== "") throw new Error("detectTrack 실패");
+
 // 기본 동작
 const t = tokens("도시정비법 제29조의2 공사비");
 if (!t.includes("#제29조의2") || !t.includes("공사")) throw new Error("tokens 실패");
 const docs = toDocuments(index.search("재산세제과-1024", 2));
 if (!docs[0].citations.enabled || !docs[0].context.startsWith("https://")) throw new Error("문서 블록 실패");
 if (ok < cases.length - 1) { console.error("찾기 품질이 기준(14/15)보다 낮음"); process.exit(1); }
+if (rok < redev.length - 1) { console.error("재개발 찾기 품질이 기준(7/8)보다 낮음"); process.exit(1); }

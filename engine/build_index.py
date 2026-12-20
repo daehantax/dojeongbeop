@@ -3,6 +3,7 @@
 사용: python engine/build_index.py [--dist docs/.vitepress/dist]
   --dist 를 주면 빌드된 화면에서 실제 제목 앵커(#...)를 읽어 정확한 링크를 만듭니다.
 결과: supabase/functions/ask/book_index.json
+조각마다 track(재건축·재개발·공통)을 붙입니다. docs/stages = 재건축, docs/redev = 재개발, 그 밖 = 공통.
 """
 import argparse, html, json, os, re, unicodedata
 
@@ -18,6 +19,11 @@ def slugify(s):  # VitePress(@mdit-vue/shared) 방식을 흉내 냄 — --dist�
     s = re.sub(r"-{2,}", "-", s).strip("-")
     s = re.sub(r"^(\d)", r"_\1", s)
     return s.lower()
+
+def track_of(rel):
+    if rel.startswith("docs/stages/"): return "재건축"
+    if rel.startswith("docs/redev/"): return "재개발"
+    return "공통"
 
 def plain(md):
     md = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", md)
@@ -84,7 +90,7 @@ def main():
                 parts = [text[i:i + MAX] for i in range(0, len(text), MAX)] or [""]
                 for j, part in enumerate(parts):
                     chunks.append({"id": f"{rel}#{anchor}" + (f"~{j+1}" if len(parts) > 1 else ""),
-                                   "page": title, "file": rel, "section": (h2 + " > " + htxt) if level == 3 else htxt,
+                                   "page": title, "file": rel, "track": track_of(rel), "section": (h2 + " > " + htxt) if level == 3 else htxt,
                                    "url": page + "#" + anchor, "line": start + 1, "text": part,
                                    "check_box": "[확인 필요]" in part, "refs": refs if j == 0 else {}})
     out = os.path.join(ROOT, "supabase/functions/ask/book_index.json")
