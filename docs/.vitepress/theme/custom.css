@@ -290,3 +290,18 @@
 }
 .doc-notice p { margin: 4px 0; }
 .doc-notice .doc-notice-by { font-weight: 600; color: var(--vp-c-text-1); }
+
+/* ---------- 위 메뉴의 "조합 회계·세무 프로그램"을 녹색 버튼으로 강조 ---------- */
+.VPNavBarMenuLink[href*="/dojeongbeop/app/"] {
+  margin-left: 8px;
+  padding: 0 14px !important;
+  height: 36px;
+  line-height: 36px;
+  border-radius: 10px;
+  background: var(--bk-green);
+  color: #fff !important;
+  font-weight: 800;
+}
+.VPNavBarMenuLink[href*="/dojeongbeop/app/"]:hover { background: var(--bk-green-dark); color: #fff !important; }
+.dark .VPNavBarMenuLink[href*="/dojeongbeop/app/"]:hover { background: #0c6b4d; }
+.VPNavScreenMenuLink[href*="/dojeongbeop/app/"] { color: var(--bk-green) !important; font-weight: 800; }

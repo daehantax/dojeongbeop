@@ -4,6 +4,9 @@ import { h } from 'vue'
 import { useData } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
 import './custom.css'
+import PortalHome from './components/PortalHome.vue'
+import BizHub from './components/BizHub.vue'
+import ProgramCta from './components/ProgramCta.vue'
 
 const DocNotice = {
   setup() {
@@ -20,6 +23,12 @@ const DocNotice = {
 
 export default {
   extends: DefaultTheme,
+  // 대문(PortalHome), 사업별 페이지(BizHub), 녹색 프로그램 상자(ProgramCta)를 마크다운에서 바로 쓰게 등록한다.
+  enhanceApp({ app }) {
+    app.component('PortalHome', PortalHome)
+    app.component('BizHub', BizHub)
+    app.component('ProgramCta', ProgramCta)
+  },
   Layout() {
     return h(DefaultTheme.Layout, null, {
       'doc-after': () => h(DocNotice),
