@@ -216,7 +216,7 @@ const partnerOpts = sel => `<option value="">거래처 없음</option>` + S.part
 
 /* ===== 쳐서 찾는 칸(계정·거래처) ===== */
 const ALIAS = { '103': '통장 예금', '114': '이주대여 이주비 대여', '134': '가지급', '169': '공사 기성 시공사', '172': '설계', '173': '감리', '174': '철거', '179': '보상', '180': '이주보상 이사비',
-  '181': '이주이자 이주비대출이자', '182': '감정 감평', '183': '정비업체 PM', '185': '세무 회계 기장 결산', '186': '변호사 소송 법무', '191': '등기 채권', '193': '대출이자 PF', '194': 'HUG 보증',
+  '119': '이주이자대납 대납이자 이주비이자대납', '181': '이주이자 이주비대출이자', '182': '감정 감평', '183': '정비업체 PM', '185': '세무 회계 기장 결산', '186': '변호사 소송 법무', '191': '등기 채권', '193': '대출이자 PF', '194': 'HUG 보증',
   '253': '카드대금 미지급', '254': '원천세 4대보험 예수', '257': '가수금 모름', '259': '분담금 조합원', '263': '일반분양 계약금 중도금', '801': '조합장 급여', '802': '직원 급여 월급',
   '812': '교통 출장', '813': '업무추진 식대', '814': '전화 인터넷', '815': '전기 수도', '819': '임대료 월세 사무실', '821': '4대보험 국민연금 건강보험', '831': '수수료 이체수수료',
   '834': '이사회 대의원회', '835': '감사', '840': '총회', '901': '예금이자', '904': '연체료' };
@@ -361,7 +361,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['move', '이주비 원장'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -392,7 +392,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report', 'brief'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, move: vMove, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -1350,14 +1350,15 @@ function confirmStep(msg) { return S.skipConfirm || confirm(msg); }
 async function vReloc() {
   const td = today();
   const [sum, units, rel] = await Promise.all([call('relocation_summary', { p_union: S.U, p_today: td }), q(sb.from('units').select('id,dong,ho,members(name)').eq('union_id', S.U).eq('active', true).order('dong').order('ho')), q(sb.from('relocations').select('*').eq('union_id', S.U))]);
+  const mled = await call('move_ledger', { p_union: S.U, p_to: td }), mbal = {}; mled.forEach(r => { mbal[r.unit_id] = (mbal[r.unit_id] || 0) + +r.balance; });
   const rm = Object.fromEntries(rel.map(r => [r.unit_id, r])), W = can.write(), fl = S.rFilter || 'all';
   const show = units.filter(x => { const r = rm[x.id] || {}; return fl === 'all' || (fl === 'late' && !r.moved_on && r.due_on && r.due_on < td) || (fl === 'not' && !r.moved_on); }).slice(0, 300);
   const cell = (x, k, t) => { const r = rm[x.id] || {}, v = r[k], dis = W ? '' : 'disabled';
     return t === 'bool' ? `<input type="checkbox" data-u="${x.id}" data-k="${k}" ${v ? 'checked' : ''} ${dis}>` : t === 'num' ? `<input class="n" data-u="${x.id}" data-k="${k}" data-num="1" value="${+v ? Number(v).toLocaleString('ko-KR') : ''}" style="width:130px" ${dis}>` : `<input type="date" data-u="${x.id}" data-k="${k}" value="${v || ''}" ${dis}>`; };
-  $('#main').innerHTML = footList(['관리처분인가 후 이주 기간에 세대별 이주·명도·이주비 대여를 관리합니다.', '기한이 지났는데 이주하지 않은 세대는 인도 청구(명도) 대상인지 법무 검토를 합니다. 세입자는 주거이전비·이사비 대상인지 확인합니다.', '이주비 대여 합계는 장부의 이주비대여금(114) 잔액과 맞아야 합니다.'])
+  $('#main').innerHTML = footList(['관리처분인가 후 이주 기간에 세대별 이주·명도·이주비 대여를 관리합니다.', '기한이 지났는데 이주하지 않은 세대는 인도 청구(명도) 대상인지 법무 검토를 합니다. 세입자는 주거이전비·이사비 대상인지 확인합니다.', '이주비 대출과 이자는 이주비 원장 화면에서 넣습니다. 이 화면에는 대출 잔액만 보여 줍니다.'])
     + okTable(sum) + `<div class="bar" style="margin-top:12px"><select id="rf"><option value="all" ${fl === 'all' ? 'selected' : ''}>전체</option><option value="not" ${fl === 'not' ? 'selected' : ''}>미이주</option><option value="late" ${fl === 'late' ? 'selected' : ''}>기한 지남</option></select><span class="mute">${show.length}세대</span></div>
-    <div class="scroll"><table class="ledger"><thead><tr><th>동</th><th>호</th><th>조합원</th><th>이주 기한</th><th>이주일</th><th class="n">이주비 대여</th><th>대여일</th><th>세입자</th><th>세입자 이주일</th><th>철거 가능</th></tr></thead><tbody>
-    ${show.map(x => `<tr class="${!(rm[x.id] || {}).moved_on && (rm[x.id] || {}).due_on < td ? 'rv' : ''}"><td>${esc(x.dong)}</td><td>${esc(x.ho)}</td><td>${esc(x.members?.name || '')}</td><td>${cell(x, 'due_on')}</td><td>${cell(x, 'moved_on')}</td><td class="n">${cell(x, 'loan_amount', 'num')}</td><td>${cell(x, 'loan_on')}</td><td style="text-align:center">${cell(x, 'tenant', 'bool')}</td><td>${cell(x, 'tenant_moved_on')}</td><td style="text-align:center">${cell(x, 'demolish_ok', 'bool')}</td></tr>`).join('') || '<tr><td colspan="10" class="mute">권리(동·호) 자료가 없습니다.</td></tr>'}</tbody></table></div>
+    <div class="scroll"><table class="ledger"><thead><tr><th>동</th><th>호</th><th>조합원</th><th>이주 기한</th><th>이주일</th><th class="n">이주비 대출 잔액</th><th>세입자</th><th>세입자 이주일</th><th>철거 가능</th></tr></thead><tbody>
+    ${show.map(x => `<tr class="${!(rm[x.id] || {}).moved_on && (rm[x.id] || {}).due_on < td ? 'rv' : ''}"><td>${esc(x.dong)}</td><td>${esc(x.ho)}</td><td>${esc(x.members?.name || '')}</td><td>${cell(x, 'due_on')}</td><td>${cell(x, 'moved_on')}</td><td class="n">${mbal[x.id] ? fmt(mbal[x.id]) : ''}</td><td style="text-align:center">${cell(x, 'tenant', 'bool')}</td><td>${cell(x, 'tenant_moved_on')}</td><td style="text-align:center">${cell(x, 'demolish_ok', 'bool')}</td></tr>`).join('') || '<tr><td colspan="9" class="mute">권리(동·호) 자료가 없습니다.</td></tr>'}</tbody></table></div>
     ${W ? `<div class="panel"><b>기한 한꺼번에 넣기</b><div class="bar" style="margin:6px 0 0"><input type="date" id="rall"><button class="btn" id="rgo">기한 없는 세대에 넣기</button></div></div>` : ''}`;
   $('#rf').onchange = e => { S.rFilter = e.target.value; vReloc(); };
   const ins = [...document.querySelectorAll('[data-u]')];
@@ -1368,6 +1369,120 @@ async function vReloc() {
   if ($('#rgo')) $('#rgo').onclick = async () => { const d = $('#rall').value; if (!d) return;
     const rows = units.filter(x => !(rm[x.id] || {}).due_on).map(x => ({ ...(rm[x.id] || {}), unit_id: x.id, union_id: S.U, due_on: d }));
     if (rows.length) await q(sb.from('relocations').upsert(rows)); toast(`${rows.length}세대에 기한을 넣었습니다.`); vReloc(); };
+}
+
+/* ===== 이주비 원장 (설계 ⑯-2 1차) ===== */
+const MVS = { A: '조합이 빌려 다시 대여', B: '조합원 직접 대출' }, MVT = { basic: '기본', extra: '추가' }, MVC = { monthly: '월할(÷12)', daily: '일할(÷365)' },
+  MVB = { project: '사업비로 처리', member: '조합원 부담(나중에 상계)', self: '조합원이 직접 냄' }, MVG = { levy: '분담금에 더해 청구', refund: '청산금에서 차감', cash: '현금청산금에서 차감' };
+const mvEnd = m => { const [y, mo] = m.split('-').map(Number); return `${m}-${String(new Date(y, mo, 0).getDate()).padStart(2, '0')}`; };
+async function vMove() {
+  const W = can.write(), m0 = S.month + '-01', asof = mvEnd(S.month), tab = S.mvTab || 'unit';
+  const [sum, led, src, units] = await Promise.all([call('move_unit_summary', { p_union: S.U, p_to: asof }), call('move_ledger', { p_union: S.U, p_to: asof }),
+    q(sb.from('move_sources').select('*').eq('union_id', S.U).order('created_at')), q(sb.from('units').select('id,dong,ho,active,members(name)').eq('union_id', S.U).eq('active', true).order('dong').order('ho'))]);
+  const T = k => sum.reduce((a, r) => a + +r[k], 0), ulab = u => `${u.dong}-${u.ho} ${u.members?.name || ''}`.trim(), uByLab = Object.fromEntries(units.map(u => [ulab(u), u.id]));
+  const card = (l, v, s) => `<div><div class="mute">${l}</div><b style="font-size:18px">${v}</b>${s ? `<div class="mute" style="font-size:12px">${s}</div>` : ''}</div>`;
+  const nav = `<div class="sub-nav">${[['unit', '물건별 원장'], ['loan', `대출 ${led.length}`], ['src', `대출 원천 ${src.length}`], ['int', '이자 내역'], ['settle', '상계·정산'], ['recon', '장부 대사']].map(([k, l]) => `<button class="btn sm" data-mv="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>`;
+  $('#main').innerHTML = footList(['조합원 한 사람(한 물건)의 이주비를 빌린 날부터 분담금·청산금과 상계할 때까지 잇는 원장입니다.', '은행이 조합원에게 바로 빌려준 원금은 조합 장부에 잡지 않습니다. 조합이 대신 낸 이자만 장부에 잡습니다.', '조합이 빌려 조합원에게 다시 빌려준 돈은 원금도 장부(114 이주비대여금)에 잡습니다.', '돈이 나간 전표(이자 지급, 대여 실행)는 통장 확인에서 만듭니다. 원장은 그 금액이 장부와 맞는지 [장부 대사]에서 보여 줍니다.', '돈이 움직이지 않는 전표(미수이자, 상계)만 이 화면에서 초안을 만듭니다.', `위쪽 기준 달(${S.month}) 말일까지의 금액입니다.`])
+    + `<div class="panel" style="display:flex;gap:26px;flex-wrap:wrap">${card('대출 물건', sum.filter(r => r.active).length + '건')}${card('조합이 빌려준 원금', fmt(T('principal_a')), '장부 114')}${card('조합원 직접 대출 원금', fmt(T('principal_b')), '장부 밖')}${card('사업비로 처리한 이자', fmt(T('int_project')), '장부 181')}${card('조합원 부담 대납 이자', fmt(T('int_adv')), '장부 119')}${card('상계 예정액', fmt(T('remain')), '원금 + 대납 이자 + 미수이자')}</div>` + nav + '<div id="mvb"></div>';
+  document.querySelectorAll('[data-mv]').forEach(b => b.onclick = () => { S.mvTab = b.dataset.mv; vMove(); });
+  const B = $('#mvb'), ulist = `<datalist id="mvul">${units.map(u => `<option value="${esc(ulab(u))}">`).join('')}</datalist>`;
+  const noUnits = units.length ? '' : '<p class="c-warn">조합원 명부(동·호)가 아직 없습니다. 분담금 > 추가분담금 화면에서 명부 엑셀을 먼저 올립니다.</p>';
+  const numIn = el => el.addEventListener('input', () => { const n = toNum(el.value); el.value = n ? n.toLocaleString('ko-KR') : ''; });
+  const enterNext = sel => { const ins = [...B.querySelectorAll(sel)]; ins.forEach((i, k) => i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (ins[k + 1] || ins[0]).focus(); } }); };
+
+  if (tab === 'unit') {
+    B.innerHTML = `<div class="bar"><span class="mute">물건 ${sum.length}건(지난 조합원 포함)</span><span class="sp"></span><button class="btn" id="mvx">엑셀</button></div>` + table([
+      { h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '조합원', f: r => esc(r.member) + (r.active ? '' : ' <span class="mute">(지난 조합원)</span>') }, { h: '대출', k: 'loans', n: 1 },
+      { h: '조합이 빌려준 원금', k: 'principal_a', n: 1 }, { h: '직접 대출 원금(장부 밖)', k: 'principal_b', n: 1 }, { h: '사업비 처리 이자', k: 'int_project', n: 1 }, { h: '조합원 부담 대납 이자', k: 'int_adv', n: 1 }, { h: '미수이자', k: 'int_recv', n: 1 }, { h: '직접 낸 이자', k: 'int_self', n: 1 },
+      { h: '상계한 금액', n: 1, f: r => fmt(+r.off_principal + +r.off_adv + +r.off_recv) }, { h: '상계 예정액', n: 1, f: r => `<b>${fmt(r.remain)}</b>` },
+      { h: '', f: r => W ? `<button class="btn sm mvgo" data-l="${esc(r.dong + '-' + r.ho + ' ' + r.member)}" data-u="${r.unit_id}">상계</button>` : '' }], sum, { empty: '아직 이주비 대출이 없습니다. [대출 원천]을 먼저 넣고 [대출]에서 물건별 대출을 넣습니다.' });
+    if ($('#mvx')) $('#mvx').onclick = () => xlsxDownload(`이주비 원장_물건별_${S.uname}_${S.month}.xlsx`, { 물건별: sum.map(r => ({ 동: r.dong, 호: r.ho, 조합원: r.member, 현재조합원: r.active ? '예' : '아니오', 대출건수: r.loans, '조합이 빌려준 원금': +r.principal_a, '직접 대출 원금(장부 밖)': +r.principal_b, '사업비 처리 이자': +r.int_project, '조합원 부담 대납 이자': +r.int_adv, 미수이자: +r.int_recv, '직접 낸 이자': +r.int_self, '상계한 원금': +r.off_principal, '상계한 대납 이자': +r.off_adv, '상계한 미수이자': +r.off_recv, '상계 예정액': +r.remain })) });
+    B.querySelectorAll('.mvgo').forEach(b => b.onclick = () => { S.mvTab = 'settle'; S.mvSet = { unit: b.dataset.u, label: b.dataset.l }; vMove(); });
+  }
+
+  if (tab === 'src') {
+    B.innerHTML = `<p class="foot" style="margin:6px 0">대출 약정 한 건을 한 줄로 넣습니다. 한 조합에서 기본 이주비는 은행 직접 대출, 추가 이주비는 조합 차입처럼 섞이면 줄을 나눕니다. 금리는 연 %로 넣습니다(예: 4.5). 조합이 빌려 다시 빌려주는 구조에는 '조합원이 직접 냄'을 고를 수 없습니다. 대주가 은행이 아니면 이자를 줄 때 27.5%를 원천징수하므로 원천징수에 표시합니다.</p><div id="mvs"></div><div id="mvr"></div>`;
+    const rates = await q(sb.from('move_rates').select('*').eq('union_id', S.U));
+    await crud($('#mvs'), { table: 'move_sources', order: ['created_at'], addLabel: '대출 원천 추가', defaults: () => ({ name: '기본 이주비' }), empty: '아직 넣은 대출 원천이 없습니다.', after: vMove,
+      cols: [{ k: 'name', h: '이름', w: 150 }, { k: 'lender', h: '대주(은행·시공사)', w: 110 }, { k: 'structure', h: '구조', t: 'sel', opts: MVS, w: 150 }, { k: 'tier', h: '구분', t: 'sel', opts: MVT, w: 60 }, { k: 'rate', h: '금리(연 %)', w: 60 }, { k: 'calc', h: '이자 계산', t: 'sel', opts: MVC, w: 100 },
+        { k: 'burden', h: '이자 부담', t: 'sel', opts: MVB, w: 170 }, { k: 'withholding', h: '원천징수', t: 'bool' }, { k: 'limit_amount', h: '약정·보증 한도', t: 'num', w: 130 }, { k: 'guarantor', h: '보증기관', w: 80 }, { k: 'pay_day', h: '이자 지급일', w: 50 }, { k: 'resolution_no', h: '의결 번호', w: 120 }, { k: 'note', h: '메모', w: 160 }],
+      extra: r => `<button class="btn sm mvrt ${S.mvSrc === r.id ? 'pri' : ''}" data-id="${r.id}">금리 변경 ${rates.filter(x => x.source_id === r.id).length}</button>`,
+      bind: el => el.querySelectorAll('.mvrt').forEach(b => b.onclick = () => { S.mvSrc = S.mvSrc === b.dataset.id ? null : b.dataset.id; vMove(); }) });
+    const cs = src.find(s => s.id === S.mvSrc);
+    if (cs) { $('#mvr').innerHTML = `<div class="panel" style="margin-top:12px"><b>${esc(cs.name)} — 금리가 바뀐 날</b><p class="foot" style="margin:4px 0">변동금리는 은행이 알려 준 적용일과 금리를 넣습니다. 그날부터 새 금리로 계산합니다. 넣은 뒤 [이자 내역]에서 다시 계산합니다.</p><div id="mvrc"></div></div>`;
+      crud($('#mvrc'), { table: 'move_rates', match: { source_id: cs.id }, order: ['from_on'], addLabel: '금리 변경 추가', defaults: () => ({ source_id: cs.id, from_on: today(), rate: cs.rate }), empty: '금리 변경이 없습니다. 처음 약정 금리로 계산합니다.', cols: [{ k: 'from_on', h: '적용일', t: 'date' }, { k: 'rate', h: '금리(연 %)', w: 70 }] }); }
+  }
+
+  if (tab === 'loan') {
+    const ft = (S.mvFind || '').trim(), show = led.filter(r => !ft || `${r.dong}-${r.ho} ${r.member} ${r.source}`.includes(ft));
+    const sopt = src.map(s => `<option value="${s.id}">${esc(s.name)} · ${s.structure} · ${s.rate}%</option>`).join('');
+    B.innerHTML = noUnits + ulist + (W && src.length ? `<div class="panel"><b>대출 넣기</b><div class="bar" style="margin:6px 0 0;flex-wrap:wrap"><input id="mlu" list="mvul" placeholder="동-호 또는 이름으로 찾기" style="width:210px"><select id="mls">${sopt}</select><input type="date" id="mld" value="${today()}"><input id="mla" class="n" placeholder="대출 원금" style="width:150px"><button class="btn pri" id="mlgo">추가</button><span class="mute">Enter로 다음 칸, 마지막 칸에서 Enter로 추가</span></div></div>` : (src.length ? '' : '<p class="c-warn">[대출 원천]을 먼저 넣습니다.</p>'))
+      + `<div class="bar" style="margin-top:10px"><input id="mvf" placeholder="동·호·이름·원천으로 거르기" value="${esc(ft)}" style="width:220px"><span class="mute">${show.length}건${show.length > 300 ? ' 중 300건 표시' : ''}</span><span class="sp"></span><button class="btn" id="mvx">엑셀</button></div>
+      <div class="scroll"><table class="ledger"><thead><tr><th>동</th><th>호</th><th>조합원</th><th>대출 원천</th><th>구조</th><th>이자 부담</th><th>대여일</th><th class="n">원금</th><th class="n">상환·상계</th><th class="n">잔액</th><th class="n">금리</th><th class="n">이자 누계</th><th>끝난 날</th><th>메모</th><th></th></tr></thead><tbody style="white-space:nowrap">
+      ${show.slice(0, 300).map(r => `<tr data-id="${r.loan_id}"><td>${esc(r.dong)}</td><td>${esc(r.ho)}</td><td>${esc(r.member)}${r.active ? '' : ' <span class="mute">(지난)</span>'}</td><td>${esc(r.source)}</td><td>${r.structure}</td><td>${MVB[r.burden]}</td>
+        <td><input type="date" data-k="loan_on" value="${r.loan_on}" ${W ? '' : 'disabled'}></td><td class="n"><input class="n" data-k="principal" data-num="1" value="${fmt(r.principal)}" style="width:130px" ${W ? '' : 'disabled'}></td><td class="n">${fmt(r.repaid)}</td><td class="n"><b>${fmt(r.balance)}</b></td><td class="n">${+r.rate}%</td><td class="n">${fmt(r.interest)}</td>
+        <td><input type="date" data-k="closed_on" value="${r.closed_on || ''}" ${W ? '' : 'disabled'}></td><td><input data-k="note" value="${esc(r.note || '')}" style="width:150px" ${W ? '' : 'disabled'}></td><td style="white-space:nowrap">${W ? `<button class="btn sm mvrp ${S.mvLoan === r.loan_id ? 'pri' : ''}">상환</button> <button class="btn sm mvdel">삭제</button>` : ''}</td></tr>`).join('') || '<tr><td colspan="15" class="mute">아직 넣은 대출이 없습니다.</td></tr>'}</tbody></table></div>
+      <p class="foot">끝난 날은 잔금 대출로 바뀌었거나 다 갚은 날입니다. 그 전날까지 이자를 계산합니다. 상계하면 자동으로 들어갑니다. 조합원이 바뀌면 앞 사람 대출은 변동일에 닫히고 새 사람 이름으로 이어집니다.</p><div id="mvrp"></div>`;
+    if ($('#mla')) { numIn($('#mla')); const ins = ['#mlu', '#mls', '#mld', '#mla'].map(s => $(s));
+      const add = async () => { const uid = uByLab[$('#mlu').value.trim()], amt = toNum($('#mla').value); if (!uid) return toast('물건을 목록에서 고릅니다.', true); if (!amt) return toast('대출 원금을 넣습니다.', true);
+        await q(sb.from('move_loans').insert({ union_id: S.U, unit_id: uid, source_id: $('#mls').value, loan_on: $('#mld').value, principal: amt })); toast('대출을 넣었습니다. [이자 내역]에서 이자를 계산합니다.'); vMove(); };
+      ins.forEach((i, k) => i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); k === ins.length - 1 ? add() : ins[k + 1].focus(); } }); $('#mlgo').onclick = add; }
+    $('#mvf').onchange = e => { S.mvFind = e.target.value; vMove(); };
+    $('#mvx').onclick = () => xlsxDownload(`이주비 원장_대출_${S.uname}_${S.month}.xlsx`, { 대출: show.map(r => ({ 동: r.dong, 호: r.ho, 조합원: r.member, '대출 원천': r.source, 대주: r.lender || '', 구조: MVS[r.structure], 구분: MVT[r.tier], '이자 부담': MVB[r.burden], 대여일: r.loan_on, 원금: +r.principal, '상환·상계': +r.repaid, 잔액: +r.balance, '금리(%)': +r.rate, '이자 누계': +r.interest, '끝난 날': r.closed_on || '', 메모: r.note || '' })) });
+    B.querySelectorAll('tbody [data-k]').forEach(i => { if (i.dataset.num) numIn(i); i.onchange = async () => { const v = i.dataset.num ? toNum(i.value) : (i.value || null); await q(sb.from('move_loans').update({ [i.dataset.k]: v }).eq('id', i.closest('tr').dataset.id)); toast('저장했습니다. 금액·날짜를 고쳤으면 이자를 다시 계산합니다.'); vMove(); }; });
+    B.querySelectorAll('.mvdel').forEach(b => b.onclick = async () => { const id = b.closest('tr').dataset.id, r = led.find(x => x.loan_id === id); if (+r.interest && !confirm('이 대출의 이자 내역도 함께 지워집니다. 지울까요?')) return; await q(sb.from('move_loans').delete().eq('id', id)); toast('지웠습니다.'); vMove(); });
+    B.querySelectorAll('.mvrp').forEach(b => b.onclick = () => { const id = b.closest('tr').dataset.id; S.mvLoan = S.mvLoan === id ? null : id; vMove(); });
+    const cl = led.find(r => r.loan_id === S.mvLoan);
+    if (cl) { $('#mvrp').innerHTML = `<div class="panel" style="margin-top:12px"><b>${esc(cl.dong)}-${esc(cl.ho)} ${esc(cl.member)} · ${esc(cl.source)} — 중도 상환</b><p class="foot" style="margin:4px 0">상환한 날부터 줄어든 잔액으로 이자를 계산합니다. '상계'로 적힌 줄은 [상계·정산]에서 취소합니다.</p><div id="mvrpc"></div></div>`;
+      crud($('#mvrpc'), { table: 'move_repayments', match: { loan_id: cl.loan_id }, order: ['rdate'], addLabel: '상환 추가', defaults: () => ({ loan_id: cl.loan_id, rdate: today(), amount: 1 }), empty: '상환 내역이 없습니다.', after: vMove, cols: [{ k: 'rdate', h: '상환일', t: 'date' }, { k: 'amount', h: '상환액', t: 'num', w: 150 }, { k: 'note', h: '메모', w: 220 }] }); }
+  }
+
+  if (tab === 'int') {
+    const rows = await q(sb.from('move_interest').select('*, move_loans(unit_id, units(dong,ho,members(name)), move_sources(name,structure,burden,withholding))').eq('union_id', S.U).eq('month', m0));
+    const R = rows.map(r => ({ ...r, dong: r.move_loans.units.dong, ho: r.move_loans.units.ho, member: r.move_loans.units.members?.name || '', src: r.move_loans.move_sources })).sort((a, b) => (a.dong + a.ho).localeCompare(b.dong + b.ho, 'ko', { numeric: true }));
+    const sm = f => R.filter(f).reduce((a, r) => a + +r.amount, 0), sP = sm(r => r.src.structure === 'A' || r.src.burden === 'project'), sA = sm(r => r.src.structure === 'B' && r.src.burden === 'member'), sR = sm(r => r.src.structure === 'A' && r.src.burden === 'member'), sS = sm(r => r.src.burden === 'self'), sW = R.reduce((a, r) => a + +r.withholding, 0);
+    const first = led.reduce((a, r) => !a || r.loan_on < a ? r.loan_on : a, null), todo = R.filter(r => r.src.structure === 'A' && r.src.burden === 'member' && !r.accrual_header).length;
+    B.innerHTML = `<div class="bar" style="flex-wrap:wrap">${W ? `<button class="btn pri" id="mir">${S.month} 이자 계산</button><button class="btn" id="mia">처음부터 ${S.month}까지 계산</button>${sR ? `<button class="btn" id="mic" ${todo ? '' : 'disabled'}>미수이자 전표 초안${todo ? '' : '(만듦)'}</button>` : ''}` : ''}<span class="mute">${R.length}건</span><span class="sp"></span><button class="btn" id="mvx">엑셀</button></div>
+      <div class="panel" style="display:flex;gap:26px;flex-wrap:wrap">${card('사업비로 처리(181)', fmt(sP), '조합이 은행·시공사에 낸 이자')}${card('조합원 부담 대납(119)', fmt(sA), '입주 때 상계')}${card('미수이자(120)', fmt(sR), '조합원에게 받을 이자')}${card('조합원이 직접 낸 이자', fmt(sS), '장부 밖')}${card('원천징수(27.5%)', fmt(sW), sW ? '이자를 줄 때 떼고 다음 달 10일까지 신고·납부' : '')}</div>
+      <div class="scroll"><table class="ledger"><thead><tr><th>동</th><th>호</th><th>조합원</th><th>대출 원천</th><th>이자 부담</th><th>기간</th><th class="n">일수</th><th class="n">금리</th><th class="n">계산한 이자</th><th class="n">실제 이자</th><th class="n">차이</th><th class="n">원천징수</th><th>메모</th></tr></thead><tbody style="white-space:nowrap">
+      ${R.slice(0, 400).map(r => `<tr data-id="${r.id}" class="${Math.abs(r.amount - r.calc_amount) > 10000 ? 'rv' : ''}"><td>${esc(r.dong)}</td><td>${esc(r.ho)}</td><td>${esc(r.member)}</td><td>${esc(r.src.name)}</td><td>${MVB[r.src.burden]}</td><td>${r.from_on.slice(5)} ~ ${r.to_on.slice(5)}</td><td class="n">${r.days}</td><td class="n">${+r.rate}%</td><td class="n">${fmt(r.calc_amount)}</td>
+        <td class="n"><input class="n" data-k="amount" data-num="1" value="${fmt(r.amount)}" style="width:120px" ${W ? '' : 'disabled'}></td><td class="n">${+r.amount - +r.calc_amount ? fmt(r.amount - r.calc_amount) : ''}</td><td class="n">${r.src.withholding ? `<input class="n" data-k="withholding" data-num="1" value="${fmt(r.withholding)}" style="width:100px" ${W ? '' : 'disabled'}>` : ''}</td><td><input data-k="note" value="${esc(r.note || '')}" style="width:140px" ${W ? '' : 'disabled'}></td></tr>`).join('') || `<tr><td colspan="13" class="mute">${S.month} 이자 내역이 없습니다. ${led.length ? '[이자 계산]을 누릅니다.' : '[대출]을 먼저 넣습니다.'}</td></tr>`}</tbody></table></div>
+      <ul class="foot"><li>계산한 이자는 약정 금리로 프로그램이 계산한 금액입니다. 은행이 실제로 가져간 이자가 다르면 실제 이자 칸을 고칩니다. 고친 값은 다시 계산해도 지워지지 않습니다.</li><li>차이가 1만 원을 넘으면 줄이 노랑이 되고 월 마감 점검에 나옵니다. 금리가 바뀌었으면 [대출 원천]의 금리 변경에 넣습니다.</li><li>이 달 통장 확인에서 181 이주비이자로 ${fmt(sP)}원, 119 이주비이자대납금으로 ${fmt(sA)}원이 잡혀야 [장부 대사]가 맞습니다.</li><li>월할은 잔액 × 금리 ÷ 12이고, 달 중간에 시작하거나 끝나면 날짜만큼만 계산합니다.</li></ul>`;
+    const run = async (f) => { const n = await call('move_interest_run', { p_union: S.U, p_from: f, p_to: asof }); toast(`${n}건을 계산했습니다.`); vMove(); };
+    if ($('#mir')) $('#mir').onclick = () => run(m0);
+    if ($('#mia')) $('#mia').onclick = () => first ? run(first) : toast('대출이 없습니다.', true);
+    if ($('#mic')) $('#mic').onclick = async () => { await call('move_accrue', { p_union: S.U, p_month: m0 }); toast('미수이자 전표 초안을 만들었습니다. 전표 화면에서 확인하고 조합장 결재를 받습니다.'); vMove(); };
+    $('#mvx').onclick = () => xlsxDownload(`이주비 이자 내역_${S.uname}_${S.month}.xlsx`, { 이자: R.map(r => ({ 동: r.dong, 호: r.ho, 조합원: r.member, '대출 원천': r.src.name, '이자 부담': MVB[r.src.burden], 시작: r.from_on, 끝: r.to_on, 일수: r.days, '금리(%)': +r.rate, '계산한 이자': +r.calc_amount, '실제 이자': +r.amount, 차이: r.amount - r.calc_amount, 원천징수: +r.withholding, 메모: r.note || '' })) });
+    B.querySelectorAll('tbody [data-k]').forEach(i => { if (i.dataset.num) numIn(i); i.onchange = async () => { await q(sb.from('move_interest').update({ [i.dataset.k]: i.dataset.num ? toNum(i.value) : (i.value || null) }).eq('id', i.closest('tr').dataset.id)); toast('저장했습니다.'); vMove(); }; });
+    enterNext('tbody [data-k]');
+  }
+
+  if (tab === 'settle') {
+    const sts = await q(sb.from('move_settlements').select('*, units(dong,ho,members(name))').eq('union_id', S.U).order('sdate', { ascending: false }));
+    const pre = S.mvSet || {};
+    B.innerHTML = ulist + (W ? `<div class="panel"><b>상계하기</b><p class="foot" style="margin:4px 0">입주 때(또는 청산할 때) 조합원에게 받을 원금·대납 이자·미수이자를 분담금에 더해 청구하거나, 줄 청산금에서 뺍니다. 청산금에서 뺄 때는 원금 → 대납 이자 → 미수이자 순서로 청산금 한도까지만 빼고, 남으면 미수로 남습니다. 공제 근거(정관·총회 결의)의 의결 번호를 적습니다.</p>
+      <div class="bar" style="flex-wrap:wrap"><input id="msu" list="mvul" placeholder="동-호 또는 이름" value="${esc(pre.label || '')}" style="width:210px"><input type="date" id="msd" value="${asof < today() ? asof : today()}"><select id="mst">${Object.entries(MVG).map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select><input id="msa" class="n" placeholder="분담금 또는 청산금 금액" style="width:170px"><input id="msr" placeholder="의결 번호" style="width:130px"><input id="msn" placeholder="메모" style="width:150px"><button class="btn pri" id="msgo">상계하고 전표 초안 만들기</button></div><div id="msp" class="foot" style="margin-top:6px"></div></div>` : '')
+      + `<h3 style="margin:16px 0 6px">상계 내역</h3>` + table([{ h: '상계일', k: 'sdate' }, { h: '물건', f: r => esc(`${r.units.dong}-${r.units.ho} ${r.units.members?.name || ''}`) }, { h: '방식', f: r => MVG[r.target] }, { h: '분담금·청산금', k: 'target_amount', n: 1 }, { h: '원금', k: 'principal_offset', n: 1 }, { h: '대납 이자', k: 'adv_offset', n: 1 }, { h: '미수이자', k: 'recv_offset', n: 1 },
+        { h: '최종 금액', n: 1, f: r => { const o = +r.principal_offset + +r.adv_offset + +r.recv_offset; return `<b>${fmt(r.target === 'levy' ? +r.target_amount + o : +r.target_amount - o)}</b> <span class="mute">${r.target === 'levy' ? '청구' : '지급'}</span>`; } }, { h: '의결 번호', f: r => r.resolution_no ? esc(r.resolution_no) : (r.target === 'levy' ? '' : '<b class="c-bad">없음</b>') }, { h: '전표', f: r => r.header_id ? '초안 만듦' : '<span class="mute">없음</span>' }, { h: '', f: r => W ? `<button class="btn sm msun" data-id="${r.id}">취소</button>` : '' }], sts, { empty: '아직 상계한 내역이 없습니다.' });
+    const prev = () => { const uid = pre.unit && $('#msu').value === pre.label ? pre.unit : uByLab[$('#msu').value.trim()] || sum.find(r => `${r.dong}-${r.ho} ${r.member}` === $('#msu').value.trim())?.unit_id, r = sum.find(x => x.unit_id === uid), t = $('#mst').value, a = toNum($('#msa').value);
+      if (!r) { $('#msp').innerHTML = uid ? '이 물건에는 이주비 대여가 없습니다.' : ''; return null; }
+      let p = +r.principal_a, ad = Math.max(0, r.int_adv - r.off_adv), rc = Math.max(0, r.int_recv - r.off_recv);
+      if (t !== 'levy') { let c = a; p = Math.min(p, c); c -= p; ad = Math.min(ad, c); c -= ad; rc = Math.min(rc, c); }
+      const o = p + ad + rc; $('#msp').innerHTML = `기준 달(${S.month}) 말 기준: 원금 <b>${fmt(p)}</b> + 대납 이자 <b>${fmt(ad)}</b> + 미수이자 <b>${fmt(rc)}</b> = <b>${fmt(o)}</b>원을 상계합니다. → ${t === 'levy' ? `청구할 금액 <b>${fmt(a + o)}</b>원` : `지급할 금액 <b>${fmt(a - o)}</b>원${+r.remain > o ? ` · 못 뺀 <b class="c-bad">${fmt(r.remain - o)}</b>원은 미수로 남습니다` : ''}`}${+r.principal_b ? ` · 조합원 직접 대출 원금 ${fmt(r.principal_b)}원은 조합 장부 밖이라 상계하지 않습니다(잔금 대출 전환·상환 여부 확인)` : ''}. 실제 금액은 상계일까지 계산된 이자로 정해집니다.`; return uid; };
+    if ($('#msgo')) { numIn($('#msa')); ['#msu', '#mst', '#msa'].forEach(s => $(s).addEventListener('change', prev)); $('#msa').addEventListener('input', prev); prev();
+      const ins = ['#msu', '#msd', '#mst', '#msa', '#msr', '#msn'].map(s => $(s)); ins.forEach((i, k) => i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (ins[k + 1] || $('#msgo')).focus(); } });
+      $('#msgo').onclick = async () => { const uid = prev(); if (!uid) return toast('물건을 목록에서 고릅니다.', true); const t = $('#mst').value;
+        if (t !== 'levy' && !$('#msr').value.trim() && !confirm('의결 번호가 없습니다. 청산금에서 빼려면 정관이나 총회 결의에 근거가 있어야 합니다. 그대로 상계할까요? 월 마감 점검에 빨강으로 나옵니다.')) return;
+        await call('move_settle', { p_union: S.U, p_unit: uid, p_date: $('#msd').value, p_target: t, p_target_amount: toNum($('#msa').value), p_res_no: $('#msr').value, p_note: $('#msn').value }); S.mvSet = null; toast('상계했습니다. 전표 화면에서 초안을 확인하고 조합장 결재를 받습니다.'); vMove(); }; }
+    B.querySelectorAll('.msun').forEach(b => b.onclick = async () => { if (!confirm('이 상계를 취소할까요? 결재 전 전표 초안도 함께 지워집니다.')) return; await call('move_settle_undo', { p_id: b.dataset.id }); toast('상계를 취소했습니다.'); vMove(); });
+  }
+
+  if (tab === 'recon') {
+    const rc = await call('move_recon', { p_union: S.U, p_to: asof });
+    B.innerHTML = table([{ h: '맞춰 볼 것', k: 'item' }, { h: '장부 계정', k: 'account' }, { h: '원장 금액', k: 'ledger', n: 1 }, { h: '장부 잔액', k: 'book', n: 1 }, { h: '차이', n: 1, f: r => Math.abs(r.diff) >= 1 ? `<b class="c-bad">${fmt(r.diff)}</b>` : '<b class="c-ok">맞음</b>' }, { h: '설명', f: r => `<span class="mute" style="white-space:normal">${esc(r.note)}</span>` }], rc)
+      + `<ul class="foot"><li>원장 금액은 이 화면에 넣은 대출·이자·상계로 계산한 금액이고, 장부 잔액은 전표로 잡힌 금액입니다(${S.month} 말).</li><li>차이가 있으면 월 마감 점검에 노랑으로 나옵니다. 통장 확인에서 이자 출금을 다른 계정으로 잡았는지, 이자 계산을 빠뜨린 달이 있는지 봅니다.</li><li>조합원이 은행에서 직접 빌린 원금은 조합 장부에 없으므로 맞춰 보지 않습니다. 분기마다 은행 대출 잔액 확인서와 [대출]의 잔액을 따로 맞춰 봅니다.</li><li>준공 때 사업비를 분양원가로 넘긴 전표는 181 잔액에서 빼지 않고 봅니다.</li></ul><div class="bar"><span class="sp"></span><button class="btn" id="mvx">엑셀</button></div>`;
+    $('#mvx').onclick = () => xlsxDownload(`이주비 장부 대사_${S.uname}_${S.month}.xlsx`, { 대사: rc.map(r => ({ '맞춰 볼 것': r.item, '장부 계정': r.account, '원장 금액': +r.ledger, '장부 잔액': +r.book, 차이: +r.diff, 설명: r.note })) });
+  }
 }
 
 /* ===== 기성 ===== */
