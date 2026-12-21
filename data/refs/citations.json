@@ -1014,6 +1014,12 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 87,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 계산사례: 세입자 주거 보상비 추정",
+    "in_check_box": false
+   },
+   {
     "file": "docs/redev/index.md",
     "line": 28,
     "section": "재건축과 무엇이 다른가",
@@ -1027,7 +1033,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -1049,6 +1055,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 87,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 계산사례: 세입자 주거 보상비 추정",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/redev/index.md",
     "line": 28,
     "section": "재건축과 무엇이 다른가",
@@ -1063,7 +1076,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -1114,7 +1127,7 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 60,
+    "line": 62,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
     "in_check_box": false
    },
@@ -2126,8 +2139,15 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 59,
+    "line": 61,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 104,
+    "section": "2. 실무: 조합이 할 일 > 2-6. 계산사례: 현금청산 지연이자",
     "in_check_box": false,
     "law_inferred": "default"
    }
@@ -2142,7 +2162,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 8,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -2224,9 +2244,16 @@
    },
    {
     "file": "docs/redev/02-추진위원회.md",
-    "line": 46,
+    "line": 51,
     "section": "2. 실무: 조합이 할 일 > 2-1. 추정 분담금에 임대주택을 반영하는 법",
     "in_check_box": true,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/02-추진위원회.md",
+    "line": 70,
+    "section": "2. 실무: 조합이 할 일 > 2-2. 계산사례: 의무 임대주택 매각 수입",
+    "in_check_box": false,
     "law_inferred": "default"
    },
    {
@@ -2238,7 +2265,7 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 138,
+    "line": 181,
     "section": "7. 쟁점 문답 > Q5-3. 임대주택은 표준건축비로 넘기는 거 아닌가요?",
     "in_check_box": false,
     "law_inferred": "default"
@@ -2258,7 +2285,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 5,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -3724,7 +3751,7 @@
   "occurrences": [
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 103,
+    "line": 125,
     "section": "6. 예규·판례",
     "in_check_box": false,
     "law_inferred": "default"
@@ -4828,7 +4855,13 @@
    },
    {
     "file": "docs/redev/01-정비구역-지정.md",
-    "line": 100,
+    "line": 84,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 계산사례: 서울 공공재개발의 공급 비율과 용적률",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 130,
     "section": "7. 쟁점 문답 > Q1-1. 재개발 구역에 빈 땅만 가지고 있습니다. 새 집을 받을 수 있나요?",
     "in_check_box": false
    },
@@ -4841,14 +4874,14 @@
    },
    {
     "file": "docs/redev/02-추진위원회.md",
-    "line": 71,
+    "line": 113,
     "section": "7. 쟁점 문답 > Q2-1. 재개발도 재건축부담금을 걱정해야 하나요?",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 110,
+    "line": 132,
     "section": "7. 쟁점 문답 > Q13-1. 재개발에도 재건축부담금이 있나요?",
     "in_check_box": false,
     "law_inferred": "default"
@@ -4871,7 +4904,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -5517,7 +5550,7 @@
    },
    {
     "file": "docs/redev/03-조합설립.md",
-    "line": 54,
+    "line": 82,
     "section": "4. 조합의 세금",
     "in_check_box": false
    },
@@ -5588,7 +5621,7 @@
    },
    {
     "file": "docs/redev/01-정비구역-지정.md",
-    "line": 100,
+    "line": 130,
     "section": "7. 쟁점 문답 > Q1-1. 재개발 구역에 빈 땅만 가지고 있습니다. 새 집을 받을 수 있나요?",
     "in_check_box": false,
     "law_inferred": "line"
@@ -5602,7 +5635,7 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 50,
+    "line": 52,
     "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
     "in_check_box": true,
     "law_inferred": "section"
@@ -5990,7 +6023,7 @@
    },
    {
     "file": "docs/redev/01-정비구역-지정.md",
-    "line": 100,
+    "line": 130,
     "section": "7. 쟁점 문답 > Q1-1. 재개발 구역에 빈 땅만 가지고 있습니다. 새 집을 받을 수 있나요?",
     "in_check_box": false,
     "law_inferred": "line"
@@ -6024,7 +6057,7 @@
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 92,
+    "line": 119,
     "section": "7. 쟁점 문답 > Q7-2. 재개발은 관리처분 뒤에도 입주권을 살 수 있나요?",
     "in_check_box": false,
     "law_inferred": "default"
@@ -6913,7 +6946,7 @@
    },
    {
     "file": "docs/redev/02-추진위원회.md",
-    "line": 43,
+    "line": 48,
     "section": "2. 실무: 조합이 할 일 > 2-1. 추정 분담금에 임대주택을 반영하는 법",
     "in_check_box": false,
     "law_inferred": "default"
@@ -7020,7 +7053,7 @@
    },
    {
     "file": "docs/redev/02-추진위원회.md",
-    "line": 43,
+    "line": 48,
     "section": "2. 실무: 조합이 할 일 > 2-1. 추정 분담금에 임대주택을 반영하는 법",
     "in_check_box": false,
     "law_inferred": "default"
@@ -7041,7 +7074,7 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 138,
+    "line": 181,
     "section": "7. 쟁점 문답 > Q5-3. 임대주택은 표준건축비로 넘기는 거 아닌가요?",
     "in_check_box": false,
     "law_inferred": "default"
@@ -7052,12 +7085,20 @@
     "section": "2. 실무: 조합이 할 일 > 2-1. 주거이전비·이사비(토지보상법 시행규칙§54·§55)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/09-일반분양.md",
+    "line": 47,
+    "section": "2. 실무: 조합이 할 일 > 2-1. 계산사례: 임대주택 1세대 인수가격",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/redev/02-추진위원회.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/09-일반분양.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md"
@@ -7066,7 +7107,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 11,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -7539,7 +7580,7 @@
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 69,
+    "line": 73,
     "section": "5. 조합원의 세금 > 5-1. 공익사업용 토지 등 양도세 감면(조특법§77)",
     "in_check_box": true
    },
@@ -8140,21 +8181,21 @@
    },
    {
     "file": "docs/redev/03-조합설립.md",
-    "line": 71,
+    "line": 99,
     "section": "7. 쟁점 문답 > Q3-1. 동의하지 않은 사람도 조합원이면, 분담금도 내야 하나요?",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 55,
+    "line": 57,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 58,
+    "line": 60,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
     "in_check_box": false,
     "law_inferred": "default"
@@ -8207,14 +8248,14 @@
   "occurrences": [
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 90,
+    "line": 128,
     "section": "6. 예규·판례",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 107,
+    "line": 156,
     "section": "8. 체크리스트",
     "in_check_box": false,
     "law_inferred": "default"
@@ -8533,14 +8574,14 @@
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 79,
+    "line": 106,
     "section": "6. 예규·판례",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 94,
+    "line": 111,
     "section": "7. 쟁점 문답 > Q11-2. 청산금을 내고 넓은 집을 받았습니다. 청산금 부분도 감면되나요?",
     "in_check_box": false,
     "law_inferred": "default"
@@ -8766,6 +8807,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/01-정비구역-지정.md",
+    "line": 113,
+    "section": "5. 조합원의 세금 > 5-3. 실무 사례: 기준일 다음 날 이후 다세대로 바꾼 경우",
+    "in_check_box": false
+   },
+   {
     "file": "docs/guide/사업-한눈에.md",
     "line": 62,
     "section": "1. 큰 흐름 — 14단계 > 1-2. 단계별 큰 흐름표",
@@ -8788,7 +8835,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 9,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -9015,7 +9062,7 @@
   "occurrences": [
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 85,
+    "line": 102,
     "section": "6. 예규·판례",
     "in_check_box": false,
     "law_inferred": "default"
@@ -9753,14 +9800,14 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 63,
+    "line": 64,
     "section": "2. 실무: 조합이 할 일 > 2-3. 정비기반시설(도정법§96·§97)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 122,
+    "line": 165,
     "section": "6. 예규·판례",
     "in_check_box": false,
     "law_inferred": "default"
@@ -10567,7 +10614,7 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 78,
+    "line": 93,
     "section": "3. 회계: 장부에 이렇게 적는다",
     "in_check_box": false
    },
@@ -12252,20 +12299,20 @@
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 46,
+    "line": 62,
     "section": "4. 조합의 세금 > 4-1. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 52,
+    "line": 68,
     "section": "4. 조합의 세금 > 4-1. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 75,
-    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "line": 113,
+    "section": "4. 조합의 세금 > 4-4. 부가가치세",
     "in_check_box": false
    },
    {
@@ -12476,7 +12523,13 @@
    },
    {
     "file": "docs/redev/04-시공자-선정.md",
-    "line": 58,
+    "line": 49,
+    "section": "4. 조합의 세금 > 4-1. 실무 사례: 공사비 항목별 매입세액 구분",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 70,
     "section": "7. 쟁점 문답 > Q4-1. 정비기반시설 공사비도 매입세액을 공제받나요?",
     "in_check_box": false
    },
@@ -12509,7 +12562,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 19,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -12911,7 +12964,7 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 63,
+    "line": 78,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false,
     "law_inferred": "section"
@@ -13059,15 +13112,15 @@
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 69,
+    "line": 84,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 75,
-    "section": "5. 조합원의 세금 > 5-2. 입주와 비과세",
+    "line": 92,
+    "section": "5. 조합원의 세금 > 5-3. 입주와 비과세",
     "in_check_box": false
    },
    {
@@ -13280,20 +13333,20 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 88,
+    "line": 132,
     "section": "5. 조합원의 세금 > 5-2. 양도시기",
     "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 91,
+    "line": 135,
     "section": "5. 조합원의 세금 > 5-2. 양도시기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 110,
+    "line": 154,
     "section": "7. 쟁점 문답 > Q6-2. 현금청산금이 재결로 정해지면 양도일은 언제인가요?",
     "in_check_box": false
    },
@@ -13373,8 +13426,8 @@
   "occurrences": [
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 86,
-    "section": "5. 조합원의 세금 > 5-3. 감면이 안 되는 경우",
+    "line": 108,
+    "section": "5. 조합원의 세금 > 5-4. 감면이 안 되는 경우",
     "in_check_box": false
    }
   ],
@@ -13994,19 +14047,19 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 92,
+    "line": 107,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 132,
+    "line": 175,
     "section": "7. 쟁점 문답 > Q5-1. 상가 세입자에게 준 영업손실보상금도 22% 떼나요?",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 91,
+    "line": 121,
     "section": "5. 조합원의 세금(세입자 포함) > 5-2. 상가 세입자가 받는 영업손실보상",
     "in_check_box": false
    }
@@ -14373,25 +14426,25 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 94,
+    "line": 109,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 135,
+    "line": 178,
     "section": "7. 쟁점 문답 > Q5-2. 조합원에게 이사비를 주면 원천징수하나요?",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 75,
+    "line": 93,
     "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 77,
+    "line": 95,
     "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
     "in_check_box": false
    },
@@ -14882,7 +14935,7 @@
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 61,
+    "line": 76,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    },
@@ -14929,7 +14982,7 @@
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 52,
+    "line": 67,
     "section": "5. 조합원의 세금 > 5-1. 입주권 장기보유특별공제",
     "in_check_box": false
    }
@@ -15830,7 +15883,7 @@
    },
    {
     "file": "docs/redev/03-조합설립.md",
-    "line": 54,
+    "line": 82,
     "section": "4. 조합의 세금",
     "in_check_box": false
    },
@@ -15999,13 +16052,13 @@
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 46,
+    "line": 62,
     "section": "4. 조합의 세금 > 4-1. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 51,
+    "line": 67,
     "section": "4. 조합의 세금 > 4-1. 부가가치세",
     "in_check_box": false
    },
@@ -16274,7 +16327,7 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 116,
+    "line": 159,
     "section": "5. 조합원의 세금 > 5-2. 현금청산자 양도세 감면의 준비",
     "in_check_box": false
    },
@@ -16286,7 +16339,7 @@
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 69,
+    "line": 73,
     "section": "5. 조합원의 세금 > 5-1. 공익사업용 토지 등 양도세 감면(조특법§77)",
     "in_check_box": true,
     "law_inferred": "section"
@@ -16925,7 +16978,7 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 98,
+    "line": 114,
     "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
     "in_check_box": false
    }
@@ -17835,13 +17888,13 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 100,
+    "line": 118,
     "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 105,
+    "line": 123,
     "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
     "in_check_box": true,
     "law_inferred": "line"
@@ -17860,7 +17913,7 @@
    },
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 91,
+    "line": 108,
     "section": "7. 쟁점 문답 > Q11-1. 재건축 조합원도 이 감면을 받나요?",
     "in_check_box": false
    },
@@ -17868,6 +17921,12 @@
     "file": "docs/redev/12-이전고시.md",
     "line": 41,
     "section": "2. 실무: 조합이 할 일",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 87,
+    "section": "4. 조합의 세금 > 4-2. 계산사례: 폐지 시설 무상취득과 재편입 면적",
     "in_check_box": false
    },
    {
@@ -17895,7 +17954,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 18,
+  "count": 19,
   "verification": {
    "status": "미대조"
   }
@@ -18381,7 +18440,13 @@
    },
    {
     "file": "docs/redev/04-시공자-선정.md",
-    "line": 51,
+    "line": 49,
+    "section": "4. 조합의 세금 > 4-1. 실무 사례: 공사비 항목별 매입세액 구분",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/04-시공자-선정.md",
+    "line": 63,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -18394,6 +18459,12 @@
    {
     "file": "docs/redev/10-공사기간-조합운영.md",
     "line": 56,
+    "section": "4. 조합의 세금 > 4-1. 계산사례: 보상금 증액분과 소송비",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/10-공사기간-조합운영.md",
+    "line": 85,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -18405,7 +18476,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 4,
+  "count": 6,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "조심2009서4079(2010.10.29.) — 재개발조합 철거비·감정평가비·소송비·측량비는 토지 관련 매입세액 — ",
@@ -18427,7 +18498,7 @@
   "occurrences": [
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 91,
+    "line": 121,
     "section": "5. 조합원의 세금(세입자 포함) > 5-2. 상가 세입자가 받는 영업손실보상",
     "in_check_box": false
    }
@@ -18460,25 +18531,25 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 91,
+    "line": 106,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 126,
+    "line": 169,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 87,
+    "line": 117,
     "section": "5. 조합원의 세금(세입자 포함) > 5-1. 세입자가 받는 주거이전비",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 104,
+    "line": 134,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -18518,7 +18589,7 @@
    },
    {
     "file": "docs/redev/04-시공자-선정.md",
-    "line": 52,
+    "line": 64,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -18727,13 +18798,13 @@
   "occurrences": [
    {
     "file": "docs/redev/03-조합설립.md",
-    "line": 54,
+    "line": 82,
     "section": "4. 조합의 세금",
     "in_check_box": false
    },
    {
     "file": "docs/redev/03-조합설립.md",
-    "line": 65,
+    "line": 93,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -18806,7 +18877,7 @@
   "occurrences": [
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 55,
+    "line": 71,
     "section": "4. 조합의 세금 > 4-1. 부가가치세",
     "in_check_box": false
    }
@@ -19304,7 +19375,7 @@
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 93,
+    "line": 131,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -19848,7 +19919,7 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 80,
+    "line": 95,
     "section": "3. 회계: 장부에 이렇게 적는다",
     "in_check_box": false
    },
@@ -19995,13 +20066,13 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 100,
+    "line": 118,
     "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 124,
+    "line": 167,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -20013,7 +20084,7 @@
    },
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 81,
+    "line": 98,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -20059,7 +20130,7 @@
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 87,
+    "line": 125,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -20094,7 +20165,7 @@
   "occurrences": [
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 83,
+    "line": 100,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -20133,7 +20204,7 @@
    },
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 82,
+    "line": 99,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -20544,7 +20615,7 @@
   "occurrences": [
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 65,
+    "line": 83,
     "section": "3. 회계: 장부에 이렇게 적는다",
     "in_check_box": false
    },
@@ -20556,7 +20627,7 @@
    },
    {
     "file": "docs/redev/10-공사기간-조합운영.md",
-    "line": 58,
+    "line": 87,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -20843,7 +20914,7 @@
    },
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 84,
+    "line": 101,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -21082,13 +21153,13 @@
   "occurrences": [
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 61,
+    "line": 77,
     "section": "4. 조합의 세금 > 4-2. 취득세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 73,
+    "line": 89,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -21127,7 +21198,13 @@
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 89,
+    "line": 84,
+    "section": "4. 조합의 세금 > 4-2. 계산사례: 폐지 시설 무상취득과 재편입 면적",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 127,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -21138,7 +21215,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "조심2025지0760(2026.5.26.) — 재편입 정비기반시설 비과세, 국민주택 부속토지 농특세 비과세 — ",
@@ -21160,19 +21237,19 @@
   "occurrences": [
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 60,
+    "line": 76,
     "section": "4. 조합의 세금 > 4-2. 취득세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 72,
+    "line": 88,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 90,
+    "line": 128,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -21206,13 +21283,19 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 98,
+    "line": 116,
     "section": "4. 조합의 세금 > 4-2. 청산자 주택 취득세(지방세법§13의2)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 123,
+    "line": 144,
+    "section": "4. 조합의 세금 > 4-4. 실무 사례: 청산자 주택의 3년 멸실 기한",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/05-사업시행계획인가.md",
+    "line": 166,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -21223,7 +21306,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 53,
@@ -21386,7 +21469,7 @@
    },
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 85,
+    "line": 102,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -21482,7 +21565,7 @@
   "occurrences": [
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 61,
+    "line": 77,
     "section": "4. 조합의 세금 > 4-2. 취득세",
     "in_check_box": false
    },
@@ -21494,7 +21577,13 @@
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 88,
+    "line": 84,
+    "section": "4. 조합의 세금 > 4-2. 계산사례: 폐지 시설 무상취득과 재편입 면적",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/12-이전고시.md",
+    "line": 126,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -21506,7 +21595,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "조심2025지2350(olta 2026.3.19.) — 무상양여분을 신설 시설로 재기부채납하면 비과세, 임대주택은 체비지 아님, 국민주택 부속토지 농특세 비과세 — ",
@@ -21741,13 +21830,13 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 91,
+    "line": 106,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 87,
+    "line": 117,
     "section": "5. 조합원의 세금(세입자 포함) > 5-1. 세입자가 받는 주거이전비",
     "in_check_box": false
    }
@@ -21865,7 +21954,7 @@
   "occurrences": [
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 102,
+    "line": 124,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -22706,7 +22795,7 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 72,
+    "line": 116,
     "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
     "in_check_box": false
    },
@@ -23221,7 +23310,7 @@
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 69,
+    "line": 73,
     "section": "5. 조합원의 세금 > 5-1. 공익사업용 토지 등 양도세 감면(조특법§77)",
     "in_check_box": true
    }
@@ -23481,13 +23570,13 @@
   "occurrences": [
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 75,
-    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "line": 113,
+    "section": "4. 조합의 세금 > 4-4. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 92,
+    "line": 130,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -23520,7 +23609,7 @@
   "occurrences": [
    {
     "file": "docs/redev/04-시공자-선정.md",
-    "line": 58,
+    "line": 70,
     "section": "7. 쟁점 문답 > Q4-1. 정비기반시설 공사비도 매입세액을 공제받나요?",
     "in_check_box": false
    },
@@ -23532,13 +23621,13 @@
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 75,
-    "section": "4. 조합의 세금 > 4-2. 부가가치세",
+    "line": 113,
+    "section": "4. 조합의 세금 > 4-4. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 91,
+    "line": 129,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -23692,7 +23781,7 @@
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 99,
+    "line": 121,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -23741,19 +23830,19 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 135,
+    "line": 178,
     "section": "7. 쟁점 문답 > Q5-2. 조합원에게 이사비를 주면 원천징수하나요?",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 73,
+    "line": 91,
     "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 101,
+    "line": 131,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -23944,13 +24033,13 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 80,
+    "line": 124,
     "section": "5. 조합원의 세금 > 5-1. 분양신청을 하지 않으면",
     "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 99,
+    "line": 143,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -24026,7 +24115,7 @@
   "occurrences": [
    {
     "file": "docs/redev/01-정비구역-지정.md",
-    "line": 108,
+    "line": 138,
     "section": "7. 쟁점 문답 > Q1-2. 공공재개발이면 세금이 달라지나요?",
     "in_check_box": false
    }
@@ -24059,25 +24148,25 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 93,
+    "line": 108,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 127,
+    "line": 170,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 81,
+    "line": 99,
     "section": "4. 조합의 세금 > 4-2. 영업손실보상과 명도 합의금",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 105,
+    "line": 135,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -24414,13 +24503,13 @@
   "occurrences": [
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 86,
-    "section": "5. 조합원의 세금 > 5-3. 감면이 안 되는 경우",
+    "line": 108,
+    "section": "5. 조합원의 세금 > 5-4. 감면이 안 되는 경우",
     "in_check_box": false
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 101,
+    "line": 123,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -24465,13 +24554,13 @@
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 84,
-    "section": "5. 조합원의 세금 > 5-3. 감면이 안 되는 경우",
+    "line": 106,
+    "section": "5. 조합원의 세금 > 5-4. 감면이 안 되는 경우",
     "in_check_box": false
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 100,
+    "line": 122,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -24526,13 +24615,13 @@
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 46,
+    "line": 61,
     "section": "4. 조합의 세금",
     "in_check_box": false
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 84,
+    "line": 111,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -24620,19 +24709,19 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 90,
+    "line": 134,
     "section": "5. 조합원의 세금 > 5-2. 양도시기",
     "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 100,
+    "line": 144,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 113,
+    "line": 135,
     "section": "7. 쟁점 문답 > Q13-2. 보상금을 공탁으로 받았습니다. 양도일은 언제인가요?",
     "in_check_box": false
    }
@@ -25033,7 +25122,7 @@
   "occurrences": [
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 103,
+    "line": 125,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -25066,8 +25155,8 @@
   "occurrences": [
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 92,
-    "section": "5. 조합원의 세금 > 5-4. 청산금을 낸 조합원",
+    "line": 114,
+    "section": "5. 조합원의 세금 > 5-5. 청산금을 낸 조합원",
     "in_check_box": false
    }
   ],
@@ -25099,7 +25188,7 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 112,
+    "line": 155,
     "section": "5. 조합원의 세금 > 5-1. 대체주택 특례 기준일",
     "in_check_box": false
    }
@@ -25133,8 +25222,8 @@
   "occurrences": [
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 91,
-    "section": "5. 조합원의 세금 > 5-4. 청산금을 낸 조합원",
+    "line": 113,
+    "section": "5. 조합원의 세금 > 5-5. 청산금을 낸 조합원",
     "in_check_box": false
    }
   ],
@@ -25209,13 +25298,13 @@
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 73,
+    "line": 91,
     "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 103,
+    "line": 133,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -25282,13 +25371,13 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 78,
+    "line": 122,
     "section": "5. 조합원의 세금 > 5-1. 분양신청을 하지 않으면",
     "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 98,
+    "line": 142,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -25638,13 +25727,13 @@
   "occurrences": [
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 75,
-    "section": "5. 조합원의 세금 > 5-2. 입주와 비과세",
+    "line": 92,
+    "section": "5. 조합원의 세금 > 5-3. 입주와 비과세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/11-준공-입주.md",
-    "line": 86,
+    "line": 103,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -25869,7 +25958,7 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 52,
+    "line": 67,
     "section": "5. 조합원의 세금 > 5-1. 입주권 장기보유특별공제",
     "in_check_box": false
    }
@@ -26024,7 +26113,7 @@
    },
    {
     "file": "docs/redev/04-시공자-선정.md",
-    "line": 53,
+    "line": 65,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -26075,19 +26164,19 @@
   "occurrences": [
    {
     "file": "docs/redev/01-정비구역-지정.md",
-    "line": 84,
+    "line": 100,
     "section": "5. 조합원의 세금 > 5-1. 기준일 뒤 지분 쪼개기",
     "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 78,
+    "line": 122,
     "section": "5. 조합원의 세금 > 5-1. 분양신청을 하지 않으면",
     "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 97,
+    "line": 141,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -26294,7 +26383,7 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 78,
+    "line": 93,
     "section": "3. 회계: 장부에 이렇게 적는다",
     "in_check_box": false
    },
@@ -26306,7 +26395,13 @@
    },
    {
     "file": "docs/redev/10-공사기간-조합운영.md",
-    "line": 57,
+    "line": 73,
+    "section": "4. 조합의 세금 > 4-2. 계산사례: 공통손금 안분 비율이 바뀐 경우",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/10-공사기간-조합운영.md",
+    "line": 86,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -26318,7 +26413,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "상자 대조에서 확인: 못 찾음",
    "box_id": 43,
@@ -26498,19 +26593,25 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 60,
+    "line": 75,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 81,
+    "line": 98,
+    "section": "5. 조합원의 세금 > 5-3. 계산사례: 상가를 내고 받은 아파트의 보유기간",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/07-관리처분계획인가.md",
+    "line": 108,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 89,
+    "line": 116,
     "section": "7. 쟁점 문답 > Q7-1. 상가를 내고 아파트를 받았습니다. 아파트 보유기간은 언제부터인가요?",
     "in_check_box": false
    }
@@ -26521,7 +26622,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 77,
@@ -26659,13 +26760,13 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 63,
+    "line": 78,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 83,
+    "line": 110,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -26921,7 +27022,7 @@
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 51,
+    "line": 67,
     "section": "4. 조합의 세금 > 4-1. 부가가치세",
     "in_check_box": false
    }
@@ -26963,7 +27064,7 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 89,
+    "line": 133,
     "section": "5. 조합원의 세금 > 5-2. 양도시기",
     "in_check_box": false
    }
@@ -27081,8 +27182,8 @@
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 85,
-    "section": "5. 조합원의 세금 > 5-3. 감면이 안 되는 경우",
+    "line": 107,
+    "section": "5. 조합원의 세금 > 5-4. 감면이 안 되는 경우",
     "in_check_box": false
    }
   ],
@@ -27118,7 +27219,7 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 69,
+    "line": 84,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    }
@@ -27145,25 +27246,25 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 94,
+    "line": 109,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 135,
+    "line": 178,
     "section": "7. 쟁점 문답 > Q5-2. 조합원에게 이사비를 주면 원천징수하나요?",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 73,
+    "line": 91,
     "section": "4. 조합의 세금 > 4-1. 조합원 이사비(배당소득)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 102,
+    "line": 132,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -27410,13 +27511,13 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 60,
+    "line": 75,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 82,
+    "line": 109,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -27516,7 +27617,7 @@
   "occurrences": [
    {
     "file": "docs/redev/01-정비구역-지정.md",
-    "line": 109,
+    "line": 139,
     "section": "7. 쟁점 문답 > Q1-2. 공공재개발이면 세금이 달라지나요?",
     "in_check_box": false
    }
@@ -27694,19 +27795,19 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 62,
+    "line": 77,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 93,
-    "section": "5. 조합원의 세금 > 5-4. 청산금을 낸 조합원",
+    "line": 115,
+    "section": "5. 조합원의 세금 > 5-5. 청산금을 낸 조합원",
     "in_check_box": false
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 105,
+    "line": 127,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -27839,7 +27940,7 @@
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 68,
+    "line": 83,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    },
@@ -28008,19 +28109,19 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 92,
+    "line": 107,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 91,
+    "line": 121,
     "section": "5. 조합원의 세금(세입자 포함) > 5-2. 상가 세입자가 받는 영업손실보상",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 106,
+    "line": 136,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -28825,7 +28926,7 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 69,
+    "line": 84,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    }
@@ -29300,19 +29401,19 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 92,
+    "line": 107,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 93,
+    "line": 108,
     "section": "4. 조합의 세금 > 4-1. 원천세 — 보상금을 줄 때",
     "in_check_box": false
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 81,
+    "line": 99,
     "section": "4. 조합의 세금 > 4-2. 영업손실보상과 명도 합의금",
     "in_check_box": false
    },
@@ -29393,7 +29494,7 @@
   "occurrences": [
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 91,
+    "line": 121,
     "section": "5. 조합원의 세금(세입자 포함) > 5-2. 상가 세입자가 받는 영업손실보상",
     "in_check_box": false
    }
@@ -29978,13 +30079,13 @@
   "occurrences": [
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 112,
+    "line": 155,
     "section": "5. 조합원의 세금 > 5-1. 대체주택 특례 기준일",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 125,
+    "line": 168,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -30661,7 +30762,7 @@
   "occurrences": [
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 75,
+    "line": 91,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -31257,7 +31358,7 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 67,
+    "line": 82,
     "section": "5. 조합원의 세금 > 5-2. 재개발에서 따로 보는 조합원",
     "in_check_box": false
    }
@@ -31505,7 +31606,7 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 80,
+    "line": 95,
     "section": "3. 회계: 장부에 이렇게 적는다",
     "in_check_box": false
    },
@@ -32111,7 +32212,7 @@
   "occurrences": [
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 108,
+    "line": 138,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -33147,7 +33248,7 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 101,
+    "line": 145,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -33180,7 +33281,7 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 62,
+    "line": 64,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
     "in_check_box": false
    }
@@ -33642,13 +33743,13 @@
   "occurrences": [
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 52,
+    "line": 67,
     "section": "5. 조합원의 세금 > 5-1. 입주권 장기보유특별공제",
     "in_check_box": false
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 80,
+    "line": 107,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -33694,13 +33795,13 @@
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 85,
+    "line": 123,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 98,
+    "line": 136,
     "section": "7. 쟁점 문답 > Q12-1. 옛 도로를 공짜로 받았는데 취득세를 내나요?",
     "in_check_box": false
    }
@@ -33852,13 +33953,13 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 60,
+    "line": 62,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 62,
+    "line": 64,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
     "in_check_box": false
    }
@@ -34103,7 +34204,7 @@
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 107,
+    "line": 137,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -34242,7 +34343,13 @@
    },
    {
     "file": "docs/redev/03-조합설립.md",
-    "line": 64,
+    "line": 61,
+    "section": "2. 실무: 조합이 할 일 > 2-3. 계산사례: 극소 지분이 섞인 동의율",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/03-조합설립.md",
+    "line": 92,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -34253,7 +34360,7 @@
   "tracks": [
    "재개발"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "재개발 조합설립 동의율을 맞추려고 극소 지분을 넘겨 늘린 토지등소유자는 전체 수와 동의자 수에서 모두 뺌(성북구 사건, 인가 취소 유지)",
@@ -34422,7 +34529,7 @@
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 67,
+    "line": 85,
     "section": "3. 회계: 장부에 이렇게 적는다",
     "in_check_box": false
    },
@@ -34700,7 +34807,7 @@
   "occurrences": [
    {
     "file": "docs/redev/01-정비구역-지정.md",
-    "line": 94,
+    "line": 124,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -34712,7 +34819,7 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 102,
+    "line": 146,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -34946,13 +35053,13 @@
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 90,
-    "section": "5. 조합원의 세금 > 5-4. 청산금을 낸 조합원",
+    "line": 112,
+    "section": "5. 조합원의 세금 > 5-5. 청산금을 낸 조합원",
     "in_check_box": false
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 104,
+    "line": 126,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -34988,19 +35095,19 @@
   "occurrences": [
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 55,
+    "line": 71,
     "section": "4. 조합의 세금 > 4-1. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 62,
+    "line": 78,
     "section": "4. 조합의 세금 > 4-2. 취득세",
     "in_check_box": false
    },
    {
     "file": "docs/redev/09-일반분양.md",
-    "line": 74,
+    "line": 90,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -35039,13 +35146,13 @@
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 63,
+    "line": 65,
     "section": "2. 실무: 조합이 할 일 > 2-3. 정비기반시설(도정법§96·§97)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
-    "line": 122,
+    "line": 165,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
@@ -35057,7 +35164,7 @@
    },
    {
     "file": "docs/redev/12-이전고시.md",
-    "line": 86,
+    "line": 124,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -35352,7 +35459,7 @@
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
-    "line": 79,
+    "line": 106,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -35385,13 +35492,13 @@
   "occurrences": [
    {
     "file": "docs/redev/01-정비구역-지정.md",
-    "line": 95,
+    "line": 125,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
    {
     "file": "docs/redev/03-조합설립.md",
-    "line": 66,
+    "line": 94,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
@@ -35480,13 +35587,13 @@
   "occurrences": [
    {
     "file": "docs/redev/02-추진위원회.md",
-    "line": 66,
+    "line": 108,
     "section": "6. 예규·판례",
     "in_check_box": false
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
-    "line": 110,
+    "line": 132,
     "section": "7. 쟁점 문답 > Q13-1. 재개발에도 재건축부담금이 있나요?",
     "in_check_box": false
    }
@@ -35526,7 +35633,7 @@
    },
    {
     "file": "docs/redev/08-이주-철거-착공.md",
-    "line": 109,
+    "line": 139,
     "section": "6. 예규·판례",
     "in_check_box": false
    }
