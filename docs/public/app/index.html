@@ -1824,32 +1824,90 @@ async function vPlan() {
   }
 
   if (planView === 'year') {
-    const buds = await q(sb.from('budgets').select('*').eq('union_id', S.U).eq('fiscal_year', Y));
-    const codes = [...new Set(S.accounts.map(a => a.budget_code).filter(Boolean))].sort((a, b) => (a.includes('수입') ? 0 : 1) - (b.includes('수입') ? 0 : 1) || a.localeCompare(b));
+    const [buds, tree, docs, trs, rsv, rules] = await Promise.all([q(sb.from('budgets').select('*').eq('union_id', S.U).eq('fiscal_year', Y)), call('budget_tree', { p_union: S.U }),
+      q(sb.from('budget_docs').select('*').eq('union_id', S.U).eq('fiscal_year', Y).order('seq')), q(sb.from('budget_transfers').select('*').eq('union_id', S.U).eq('fiscal_year', Y).order('tdate')),
+      q(sb.from('reserve_uses').select('*').eq('union_id', S.U).eq('fiscal_year', Y).order('udate')), call('rule_list', { p_union: S.U })]);
+    const R = k => { const r = rules.find(x => x.key === k) || {}; return (r.unit ? r.num : r.txt) ?? '—'; };
+    const BK = { income: '수입', project: '사업비', operating: '운영비', other_out: '기타지출' }, kf = S.budKind || 'operating';
+    const items = tree.filter(i => i.active || buds.some(x => x.budget_code === i.code)), show = items.filter(i => i.kind === kf);
     const b = c => buds.find(x => x.budget_code === c) || {};
-    const parts = c => { const p = c.split('-'); return [p[0] || '', p[1] || '', p.slice(2).join('-')]; };
-    el.innerHTML = `<ul class="foot" style="margin-top:0"><li>정기총회에서 의결한 ${Y}년 예산을 서울 표준 예산과목(관-항-목)별로 넣습니다.</li><li>의결 번호를 함께 적습니다. 추경·전용도 같은 칸에 금액을 고치고 의결 번호를 바꿉니다.</li><li>예산이 없거나 넘는 지출은 '점검'에 빨강으로 올라오고, 의결 번호로 해소해야 마감됩니다.</li></ul>
-    <div class="bkbar"><span class="sp"></span><span class="mute" id="ysum"></span><button class="btn" onclick="window.print()">인쇄·PDF</button></div>
-    <div class="scroll"><table class="ledger"><thead><tr><th>관</th><th>항</th><th>목</th><th class="n">예산액</th><th>구분</th><th>의결 번호</th></tr></thead><tbody>
-    ${codes.map(c => { const [g, h, m] = parts(c), r = b(c); return `<tr><td>${esc(g)}</td><td>${esc(h)}</td><td>${esc(m)}</td>
-      <td class="n">${W ? `<input class="mn ya n" data-c="${esc(c)}" value="${money(r.amount)}" inputmode="numeric" style="width:150px">` : fmt(r.amount || 0)}</td>
-      <td>${W ? `<select class="yk" data-c="${esc(c)}">${['본예산', '추경', '전용', '준예산'].map(k => `<option ${r.kind === k ? 'selected' : ''}>${k}</option>`).join('')}</select>` : esc(r.kind || '')}</td>
-      <td>${W ? `<input class="yr" data-c="${esc(c)}" value="${esc(r.resolution_no || '')}" placeholder="예: 2026 정기총회 제3호" style="width:180px">` : esc(r.resolution_no || '')}</td></tr>`; }).join('')}</tbody></table></div>`;
+    const tot = k => buds.filter(x => (tree.find(i => i.code === x.budget_code) || {}).kind === k).reduce((a, x) => a + +x.amount, 0);
+    const DK = { main: '본예산', supp: '추경', quasi: '준예산' }, DS = { draft: '의결 전', resolved: '의결', void: '지움' }, SC = { all: '전체', operating: '운영비', project: '사업비' };
+    const NEED = { report: '이사회 보고', resolution: '의결 필요', forbidden: '전용할 수 없는 과목' };
+    const spend = items.filter(i => i.kind === 'project' || i.kind === 'operating');
+    const dl = (id, arr) => `<datalist id="${id}">${arr.map(i => `<option value="${esc(i.code)}">`).join('')}</datalist>`;
+    el.innerHTML = `<ul class="foot" style="margin-top:0"><li>${Y}년 예산을 표준 예산과목(관·항·목)별로 넣습니다. 금액은 부가가치세를 포함한 총액입니다(규정 제12조③, 제15조①).</li><li>회계연도가 시작한 뒤 ${R('budget_resolve_months')}개월 안에 총회 의결을 받습니다. 방법: ${esc(R('budget_resolution') || '')}.</li><li>예비비는 예비비를 뺀 사업비·운영비 각 예산의 ${R('reserve_pct')}% 안에서 편성합니다.</li><li>기한과 한도는 설정·등록의 "지역·규정 값"에서 읽습니다.</li></ul>
+    <h3>예산서 의결 기록</h3>
+    ${table([{ h: '차수', k: 'seq' }, { h: '종류', f: d => DK[d.kind] }, { h: '범위', f: d => SC[d.scope] }, { h: '상태', f: d => `<span class="chip ${d.status === 'resolved' ? 'c-ok' : d.status === 'void' ? 'c-mute' : 'c-warn'}">${DS[d.status]}</span>` }, { h: '의결 기관', k: 'body' }, { h: '의결 번호', k: 'resolution_no' }, { h: '의결일', k: 'resolved_on' },
+      { h: '준예산', f: d => d.kind === 'quasi' ? `${d.quasi_from}부터 · 사전 의결 ${esc(d.quasi_pre_no || '없음')}` : '' }, { h: '메모', k: 'note' }, { h: '', f: d => can.tax() && d.status !== 'void' ? `<button class="btn sm bdv" data-id="${d.id}">지우기</button>` : '' }], docs, { empty: '의결 기록이 없습니다.' })}
+    ${W ? `<div class="bar" style="margin-top:8px"><select id="dk">${Object.entries(DK).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select><select id="dsc">${Object.entries(SC).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select><input id="dbd" placeholder="의결 기관(예: 정기총회)" style="width:160px"><input id="drn" placeholder="의결 번호" style="width:170px"><input type="date" id="ddt" title="의결일"><input type="date" id="dqf" title="준예산 시작일" style="display:none"><input id="dqp" placeholder="준예산 사전 의결 번호" style="width:180px;display:none"><input id="dnt" placeholder="메모" style="width:160px"><button class="btn pri" id="dsv">기록</button></div>
+    <ul class="foot"><li>의결 번호와 의결일을 넣어 기록하면 그때의 예산 줄이 사본으로 남고, 아래 표의 의결 번호가 채워집니다.</li><li>의결 전이면 번호와 날짜를 비우고 기록합니다. 총회를 열지 못했으면 준예산을 고르고 시작일과 사전 의결 번호를 넣습니다.</li><li>경기 조합은 운영비 예산서와 사업비 예산서를 각각 기록합니다.</li></ul>` : ''}
+    <h3 style="margin-top:22px">예산 편성</h3>
+    <div class="bkbar">${Object.entries(BK).map(([k, v]) => `<button class="btn sm bkk ${kf === k ? 'pri' : ''}" data-k="${k}">${v} ${fmt(tot(k))}</button>`).join('')}<span class="sp"></span><button class="btn sm" id="yxl">엑셀</button><button class="btn" onclick="window.print()">인쇄·PDF</button></div>
+    <div class="scroll"><table class="ledger"><thead><tr><th>관</th><th>항</th><th>목·세목</th>${kf === 'operating' ? '<th class="n">월 예산</th>' : ''}<th class="n">${kf === 'operating' ? '연간 예산' : '예산액'}</th>${kf === 'income' ? '<th>차입 방법</th><th>이율</th><th>상환방법</th>' : ''}<th>내역·산출 근거</th><th>의결 번호</th></tr></thead><tbody>
+    ${show.map(i => { const r = b(i.code), c = esc(i.code), loan = i.gwan === '차입금수입'; return `<tr><td>${esc(i.gwan)}</td><td>${esc(i.hang || '')}</td><td>${esc([i.mok, i.semok].filter(Boolean).join(' · '))}${i.is_standard ? '' : ' <span class="chip c-warn">자체</span>'}</td>
+      ${kf === 'operating' ? `<td class="n">${W ? `<input class="mn ym n" data-c="${c}" value="${money(r.monthly)}" inputmode="numeric" style="width:120px">` : fmt(r.monthly || 0)}</td>` : ''}
+      <td class="n">${W ? `<input class="mn ya n" data-c="${c}" value="${money(r.amount)}" inputmode="numeric" style="width:150px">` : fmt(r.amount || 0)}</td>
+      ${kf === 'income' ? (loan ? ['loan_method', 'loan_rate', 'loan_repay'].map(k => `<td>${W ? `<input class="yl" data-c="${c}" data-f="${k}" value="${esc(r[k] || '')}" style="width:130px">` : esc(r[k] || '')}</td>`).join('') : '<td></td><td></td><td></td>') : ''}
+      <td>${W ? `<input class="yb" data-c="${c}" value="${esc(r.basis || '')}" style="width:220px">` : esc(r.basis || '')}</td><td>${esc(r.resolution_no || '')}</td></tr>`; }).join('')}</tbody></table></div>
+    <ul class="foot"><li>Enter로 다음 칸으로 갑니다. 칸을 고치면 바로 저장됩니다.</li>${kf === 'operating' ? '<li>월 예산을 넣으면 연간 예산이 비어 있을 때 12배로 채웁니다.</li>' : ''}${kf === 'income' ? '<li>차입금은 차입 방법·이율·상환방법을 함께 적습니다(규정 제15조① 2호). 비어 있으면 점검에 노랑으로 나옵니다.</li>' : ''}<li>의결을 기록한 뒤 금액을 고치면 추경 기록을 새로 넣습니다.</li></ul>
+    <h3 style="margin-top:22px">예산 전용</h3>
+    <ul class="foot" style="margin-top:0"><li>전용 의결: ${esc(R('transfer_resolution') || '')}. 운영비 같은 항 안의 목 사이는 ${esc(R('transfer_same_hang') || '')}.</li><li>전용할 수 없는 과목: ${esc(R('no_transfer_items') || '없음')}.</li><li>필요한 절차는 과목을 보고 자동으로 정합니다. 의결 번호나 보고일이 비어 있으면 점검에 빨강으로 나옵니다.</li></ul>
+    ${table([{ h: '일자', k: 'tdate' }, { h: '보내는 과목', k: 'from_code' }, { h: '받는 과목', k: 'to_code' }, { h: '금액', k: 'amount', n: 1 }, { h: '사유', k: 'reason' }, { h: '절차', f: t => `<span class="chip ${t.need === 'forbidden' ? 'c-bad' : 'c-mute'}">${NEED[t.need]}</span>` },
+      { h: '의결 번호·보고일', f: t => t.need === 'forbidden' ? '' : W ? (t.need === 'report' ? `<input type="date" class="trp" data-id="${t.id}" value="${t.report_on || ''}">` : `<input class="trn" data-id="${t.id}" value="${esc(t.resolution_no || '')}" placeholder="의결 번호" style="width:160px">`) : esc(t.report_on || t.resolution_no || '') },
+      { h: '', f: t => W ? `<button class="btn sm trd" data-id="${t.id}">삭제</button>` : '' }], trs, { empty: '전용한 예산이 없습니다.' })}
+    ${W ? `<div class="bar" style="margin-top:8px"><input type="date" id="td" value="${monthRange(S.month)[1] < new Date().toISOString().slice(0, 10) ? monthRange(S.month)[1] : new Date().toISOString().slice(0, 10)}"><input id="tf" list="tfl" placeholder="보내는 과목" style="min-width:240px">${dl('tfl', spend)}<input id="tt" list="tfl" placeholder="받는 과목" style="min-width:240px"><input id="ta" class="mn n" placeholder="금액" inputmode="numeric" style="width:130px"><input id="tr" placeholder="사유" style="width:180px"><button class="btn pri" id="tsv">전용 기록</button></div>` : ''}
+    <h3 style="margin-top:22px">예비비 사용</h3>
+    <ul class="foot" style="margin-top:0"><li>예비비로 쓸 수 없는 과목: ${esc(R('reserve_ban_items') || '')}.</li><li>쓰기 전 의결: ${esc(R('reserve_use_resolution') || '')}.</li><li>여기 적은 내용이 결산 때 예비비 명세서(세칙 별지 제9호)가 됩니다.</li></ul>
+    ${table([{ h: '일자', k: 'udate' }, { h: '구분', f: u => BK[u.side] }, { h: '쓴 과목', f: u => esc(u.to_code) + (u.banned ? ' <span class="chip c-bad">쓸 수 없는 과목</span>' : '') }, { h: '금액', k: 'amount', n: 1 }, { h: '내용', k: 'memo' },
+      { h: '의결 번호', f: u => W ? `<input class="rvn" data-id="${u.id}" value="${esc(u.resolution_no || '')}" style="width:160px">` : esc(u.resolution_no || '') }, { h: '', f: u => W ? `<button class="btn sm rvd" data-id="${u.id}">삭제</button>` : '' }], rsv, { empty: '예비비를 쓴 기록이 없습니다.' })}
+    ${W ? `<div class="bar" style="margin-top:8px"><input type="date" id="ud" value="${monthRange(S.month)[1] < new Date().toISOString().slice(0, 10) ? monthRange(S.month)[1] : new Date().toISOString().slice(0, 10)}"><select id="us"><option value="operating">운영비 예비비</option><option value="project">사업비 예비비</option></select><input id="ut" list="tfl" placeholder="쓴 과목" style="min-width:240px"><input id="ua" class="mn n" placeholder="금액" inputmode="numeric" style="width:130px"><input id="um" placeholder="내용" style="width:180px"><input id="ur2" placeholder="의결 번호" style="width:140px"><button class="btn pri" id="usv">예비비 기록</button></div>` : ''}`;
     commaInputs(el);
-    const sum = () => { const ins = [...el.querySelectorAll('input.ya')]; const exp = ins.filter(i => !i.dataset.c.includes('수입')).reduce((a, i) => a + toNum(i.value), 0), inc = ins.filter(i => i.dataset.c.includes('수입')).reduce((a, i) => a + toNum(i.value), 0); $('#ysum').textContent = `수입 예산 ${fmt(inc)} · 지출 예산 ${fmt(exp)}`; };
-    sum();
-    const save = async c => { await q(sb.from('budgets').upsert({ union_id: S.U, fiscal_year: Y, budget_code: c, amount: toNum(el.querySelector(`input.ya[data-c="${c}"]`).value), kind: el.querySelector(`select.yk[data-c="${c}"]`).value, resolution_no: el.querySelector(`input.yr[data-c="${c}"]`).value || null })); sum(); };
-    const ins = [...el.querySelectorAll('input.ya, input.yr')];
-    ins.forEach((i, k) => { i.onchange = () => save(i.dataset.c); i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const nx = ins[k + 1]; if (nx) { nx.focus(); nx.select(); } } }; });
-    el.querySelectorAll('select.yk').forEach(s2 => s2.onchange = () => save(s2.dataset.c));
+    const re = () => vPlan();
+    el.querySelectorAll('.bkk').forEach(x => x.onclick = () => { S.budKind = x.dataset.k; re(); });
+    const row = c => ({ union_id: S.U, fiscal_year: Y, budget_code: c, amount: toNum(el.querySelector(`input.ya[data-c="${c}"]`).value), basis: el.querySelector(`input.yb[data-c="${c}"]`).value || null });
+    const save = async (c, i) => { const r = row(c); const m = el.querySelector(`input.ym[data-c="${c}"]`);
+      if (m) { r.monthly = toNum(m.value) || null; if (i === m && r.monthly && !r.amount) { r.amount = r.monthly * 12; el.querySelector(`input.ya[data-c="${c}"]`).value = money(r.amount); } }
+      el.querySelectorAll(`input.yl[data-c="${c}"]`).forEach(x => { r[x.dataset.f] = x.value || null; });
+      await q(sb.from('budgets').upsert(r)); const o = buds.find(x => x.budget_code === c); if (o) Object.assign(o, r); else buds.push(r);
+      el.querySelectorAll('.bkk').forEach(x => { x.textContent = `${BK[x.dataset.k]} ${fmt(tot(x.dataset.k))}`; }); };
+    const ins = [...el.querySelectorAll('input.ym, input.ya, input.yl, input.yb')];
+    ins.forEach((i, k) => { i.onchange = () => save(i.dataset.c, i); i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); const nx = ins[k + 1]; if (nx) { nx.focus(); nx.select(); } } }; });
+    $('#yxl').onclick = () => xlsxDownload(`${Y}년 예산서_${S.uname}.xlsx`, { 수입예산서: items.filter(i => i.kind === 'income').map(i => ({ 관: i.gwan, 항: i.hang || '', 목: i.mok || '', 금액: +b(i.code).amount || 0, 차입방법: b(i.code).loan_method || '', 이율: b(i.code).loan_rate || '', 상환방법: b(i.code).loan_repay || '', 세부내용: b(i.code).basis || '' })),
+      운영비예산서: items.filter(i => i.kind === 'operating').map(i => ({ 관: i.gwan, 항: i.hang || '', 목: i.mok || '', 세목: i.semok || '', 월예산: +b(i.code).monthly || 0, 연간예산: +b(i.code).amount || 0, 내역및산출근거: b(i.code).basis || '' })),
+      사업비예산서: items.filter(i => i.kind === 'project').map(i => ({ 관: i.gwan, 항: i.hang || '', 목: i.mok || '', 세목: i.semok || '', 예산액: +b(i.code).amount || 0, 내역및산출근거: b(i.code).basis || '' })),
+      기타지출: items.filter(i => i.kind === 'other_out').map(i => ({ 관: i.gwan, 항: i.hang || '', 목: i.mok || '', 금액: +b(i.code).amount || 0 })),
+      전용: trs.map(t => ({ 일자: t.tdate, 보내는과목: t.from_code, 받는과목: t.to_code, 금액: +t.amount, 사유: t.reason || '', 절차: NEED[t.need], 의결번호: t.resolution_no || '', 보고일: t.report_on || '' })),
+      예비비사용: rsv.map(u => ({ 구분: BK[u.side], 일자: u.udate, 과목: u.to_code, 내용: u.memo || '', 금액: +u.amount, 의결번호: u.resolution_no || '' })) });
+    if ($('#dk')) { const tg = () => { const qz = $('#dk').value === 'quasi'; $('#dqf').style.display = $('#dqp').style.display = qz ? '' : 'none'; $('#drn').style.display = $('#ddt').style.display = $('#dbd').style.display = qz ? 'none' : ''; }; $('#dk').onchange = tg; tg();
+      $('#dsv').onclick = async () => { await call('budget_doc_save', { p_union: S.U, p_year: Y, p_kind: $('#dk').value, p_scope: $('#dsc').value, p_body: $('#dbd').value, p_res_no: $('#drn').value, p_resolved_on: $('#ddt').value || null, p_quasi_from: $('#dqf').value || null, p_quasi_pre_no: $('#dqp').value, p_note: $('#dnt').value }); toast('예산서 기록을 넣었습니다.'); re(); }; }
+    el.querySelectorAll('.bdv').forEach(x => x.onclick = async () => { if (!confirm('이 예산서 기록을 지웁니다. 예산 금액은 그대로 남습니다.')) return; await call('budget_doc_void', { p_doc: x.dataset.id }); toast('예산서 기록을 지웠습니다.'); re(); });
+    if ($('#tsv')) { $('#tsv').onclick = async () => { const n = await call('budget_transfer_add', { p_union: S.U, p_date: $('#td').value, p_from: $('#tf').value.trim(), p_to: $('#tt').value.trim(), p_amount: toNum($('#ta').value), p_reason: $('#tr').value, p_res_no: '', p_report_on: null }); toast(`전용을 기록했습니다. 절차: ${NEED[n]}`, n === 'forbidden'); re(); };
+      const tb = ['#td', '#tf', '#tt', '#ta', '#tr'].map(x => $(x)); tb.forEach((x, k) => x.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); tb[k + 1] ? tb[k + 1].focus() : $('#tsv').click(); } }); }
+    el.querySelectorAll('.trn').forEach(x => x.onchange = async () => { await q(sb.from('budget_transfers').update({ resolution_no: x.value || null }).eq('id', x.dataset.id)); toast('의결 번호를 넣었습니다.'); });
+    el.querySelectorAll('.trp').forEach(x => x.onchange = async () => { await q(sb.from('budget_transfers').update({ report_on: x.value || null }).eq('id', x.dataset.id)); toast('보고일을 넣었습니다.'); });
+    el.querySelectorAll('.trd').forEach(x => x.onclick = async () => { await q(sb.from('budget_transfers').delete().eq('id', x.dataset.id)); toast('전용 기록을 지웠습니다.'); re(); });
+    if ($('#usv')) { $('#usv').onclick = async () => { const bn = await call('reserve_use_add', { p_union: S.U, p_date: $('#ud').value, p_side: $('#us').value, p_to: $('#ut').value.trim(), p_amount: toNum($('#ua').value), p_memo: $('#um').value, p_res_no: $('#ur2').value }); toast(bn ? '기록했습니다. 예비비로 쓸 수 없는 과목이라 점검에 빨강으로 나옵니다.' : '예비비 사용을 기록했습니다.', bn); re(); };
+      const ub = ['#ud', '#us', '#ut', '#ua', '#um', '#ur2'].map(x => $(x)); ub.forEach((x, k) => x.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); ub[k + 1] ? ub[k + 1].focus() : $('#usv').click(); } }); }
+    el.querySelectorAll('.rvn').forEach(x => x.onchange = async () => { await q(sb.from('reserve_uses').update({ resolution_no: x.value || null }).eq('id', x.dataset.id)); toast('의결 번호를 넣었습니다.'); });
+    el.querySelectorAll('.rvd').forEach(x => x.onclick = async () => { await q(sb.from('reserve_uses').delete().eq('id', x.dataset.id)); toast('예비비 기록을 지웠습니다.'); re(); });
     return;
   }
 
   if (planView === 'bva') {
-    const r = await call('budget_vs_actual', { p_union: S.U, p_year: Y, p_from: `${Y}-01-01`, p_to: monthRange(S.month)[1] });
-    el.innerHTML = `<ul class="foot" style="margin-top:0"><li>${Y}년 1월 1일부터 ${monthRange(S.month)[1]}까지의 집행입니다. ${S.showDraft ? '결재 대기 전표도 포함합니다(가결산).' : '결재된 전표만 반영합니다.'}</li><li>막대가 빨갛게 바뀐 과목은 예산을 넘었습니다.</li></ul>
-    ${table([{ h: '예산과목', k: 'budget_code' }, { h: '예산', k: 'budget', n: 1 }, { h: '집행', k: 'actual', n: 1 }, { h: '잔액', f: x => `<span class="${x.remain < 0 ? 'neg' : ''}">${fmt(x.remain)}</span>`, n: 1 },
-      { h: '집행률', f: x => { const p = x.rate === null ? (x.actual > 0 ? 100 : 0) : +x.rate; return `<div style="display:flex;align-items:center;gap:8px"><div style="flex:1;background:var(--line2);height:8px;border-radius:4px;min-width:90px"><div style="width:${Math.min(p, 100)}%;height:8px;border-radius:4px;background:${p > 100 || (x.rate === null && x.actual > 0) ? 'var(--red)' : p > 90 ? 'var(--amber)' : 'var(--blue)'}"></div></div><span style="width:52px;text-align:right">${x.rate === null ? (x.actual > 0 ? '예산 없음' : '') : x.rate + '%'}</span></div>`; } }], r, { empty: '예산과 집행이 없습니다.' })}`;
+    const to = monthRange(S.month)[1]; const r = await call('budget_exec', { p_union: S.U, p_year: Y, p_to: to });
+    const BK = { income: '수입', project: '사업비', operating: '운영비', other_out: '기타지출' }, kf = S.bvaKind || 'all';
+    const rows = r.filter(x => kf === 'all' || x.kind === kf), unk = r.filter(x => String(x.code).startsWith('('));
+    const sumk = (k, f) => r.filter(x => x.kind === k).reduce((a, x) => a + +x[f], 0);
+    const bar = x => { const p = x.rate === null ? (+x.exec_cash > 0 ? 100 : 0) : +x.rate, inc = x.kind === 'income'; return `<div style="display:flex;align-items:center;gap:8px"><div style="flex:1;background:var(--line2);height:8px;border-radius:4px;min-width:80px"><div style="width:${Math.max(0, Math.min(p, 100))}%;height:8px;border-radius:4px;background:${!inc && (p > 100 || (x.rate === null && +x.exec_cash > 0)) ? 'var(--red)' : !inc && p > 90 ? 'var(--amber)' : 'var(--blue)'}"></div></div><span style="width:64px;text-align:right">${x.rate === null ? (+x.exec_cash > 0 ? '예산 없음' : '') : x.rate + '%'}</span></div>`; };
+    el.innerHTML = `<ul class="foot" style="margin-top:0"><li>${Y}년 1월 1일부터 ${to}까지입니다. ${S.showDraft ? '결재 대기 전표도 포함합니다(가결산).' : '결재된 전표만 반영합니다.'}</li><li><b>현금 집행</b>은 실제로 나간 돈입니다. 부가가치세를 포함하고, 미지급금으로 잡았다가 나중에 준 돈은 원래 과목에 붙입니다. 규정의 예산결산대비표가 이 기준입니다.</li><li><b>장부 실적</b>은 전표에 잡힌 금액(부가가치세 제외, 미지급 포함)입니다. 둘의 차이는 미지급금·선급금과 부가가치세입니다.</li><li>최종 예산 = 편성 + 전용 + 예비비 사용입니다. 잔액과 집행률은 현금 집행 기준입니다.</li></ul>
+    ${unk.length ? `<div class="panel" style="padding:10px 12px;border-left:4px solid var(--amber)"><b>과목을 알 수 없는 돈 ${fmt(unk.reduce((a, x) => a + +x.exec_cash, 0))}원</b><ul class="foot" style="margin:4px 0 0"><li>미지급금을 갚은 전표에 거래처가 없거나, 예산과목이 없는 계정으로 돈이 나간 경우입니다.</li><li>전표에 거래처를 넣거나 계정과목에 예산과목을 붙이면 제 과목으로 들어갑니다.</li></ul></div>` : ''}
+    <div class="bkbar">${[['all', '전체'], ...Object.entries(BK)].map(([k, v]) => `<button class="btn sm bvk ${kf === k ? 'pri' : ''}" data-k="${k}">${v}${k === 'all' ? '' : ` ${fmt(sumk(k, 'exec_cash'))} / ${fmt(sumk(k, 'budget'))}`}</button>`).join('')}<span class="sp"></span><button class="btn sm" id="bvxl">엑셀</button></div>
+    ${table([{ h: '구분', f: x => BK[x.kind] }, { h: '예산과목', f: x => esc(x.code) }, { h: '편성', k: 'orig', n: 1 }, { h: '전용', f: x => +x.transfer ? fmt(x.transfer) : '', n: 1 }, { h: '예비비', f: x => +x.reserve ? fmt(x.reserve) : '', n: 1 }, { h: '최종 예산', k: 'budget', n: 1 }, { h: '현금 집행', k: 'exec_cash', n: 1 }, { h: '장부 실적', k: 'exec_book', n: 1 },
+      { h: '잔액', f: x => `<span class="${x.kind !== 'income' && x.remain < 0 ? 'neg' : ''}">${fmt(x.remain)}</span>`, n: 1 }, { h: '집행률', f: bar }], rows, { empty: '예산과 집행이 없습니다.' })}`;
+    el.querySelectorAll('.bvk').forEach(x => x.onclick = () => { S.bvaKind = x.dataset.k; vPlan(); });
+    $('#bvxl').onclick = () => { const m = k => r.filter(x => x.kind === k).map(x => ({ 관: x.gwan, 항: x.hang || '', 목: x.mok || '', 세목: x.semok || '', 과목: x.code, 편성: +x.orig, 전용: +x.transfer, 예비비: +x.reserve, 예산액: +x.budget, 결산액_현금집행: +x.exec_cash, '증(감)액': +x.budget - +x.exec_cash, 장부실적: +x.exec_book }));
+      xlsxDownload(`${Y}년 예산 집행_${S.uname}_${to}.xlsx`, { 사업비: m('project'), 운영비: m('operating'), 수입: m('income'), 기타지출: m('other_out') }); };
     return;
   }
 
