@@ -602,7 +602,12 @@ async function vJournal() {
       ${can.approve() && h.status === 'draft' ? `<button class="btn sm ap" data-id="${h.id}">결재</button>` : ''}
       ${can.write() && h.status === 'draft' ? `<button class="btn sm del" data-id="${h.id}">삭제</button>` : ''}
       ${can.write() && h.status === 'approved' && h.source !== 'reverse' ? `<button class="btn sm rv" data-id="${h.id}">취소 전표</button>` : ''}
-      ${can.write() ? `<label class="btn sm">증빙 첨부<input type="file" hidden class="ev" data-id="${h.id}"></label>` : ''}</div>
+      ${can.write() ? `<label class="btn sm">증빙 첨부<input type="file" hidden class="ev" data-id="${h.id}"></label>` : ''}
+      <button class="btn sm jmi" data-id="${h.id}" title="지급일·결제수단·현금 사유·업무추진비 상대방">지급 정보${h.pay_method || h.pay_date || h.cash_reason || h.counterpart ? ' ●' : ''}</button><button class="btn sm jpr" data-id="${h.id}">결의서</button></div>
+      <div class="bar jmeta" data-id="${h.id}" style="display:none;margin:6px 0;flex-wrap:wrap"><label class="f">지급(입금)일<input type="date" class="jm" data-k="pay_date" value="${h.pay_date || ''}" ${can.write() ? '' : 'disabled'}></label>
+        <label class="f">결제수단<select class="jm" data-k="pay_method" ${can.write() ? '' : 'disabled'}>${[['', '자동(전표에서 판단)'], ['transfer', '계좌이체'], ['card', '카드'], ['cash', '현금']].map(([k, v]) => `<option value="${k}" ${(h.pay_method || '') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+        <label class="f">현금으로 낸 사유<input class="jm" data-k="cash_reason" value="${esc(h.cash_reason || '')}" style="width:200px" ${can.write() ? '' : 'disabled'}></label>
+        <label class="f">주된 상대방 소속·성명(업무추진비)<input class="jm" data-k="counterpart" value="${esc(h.counterpart || '')}" style="width:240px" ${can.write() ? '' : 'disabled'}></label></div>
       <table><tbody>${h.journal_lines.sort((a, b) => a.line_no - b.line_no).map(l => `<tr><td>${l.account_code} ${esc(acctName(l.account_code))}</td><td>${esc((S.partners.find(p => p.id === l.partner_id) || {}).name || '')}</td><td class="mute">${esc(l.budget_code || '')}</td><td>${tagBtn(l.tax_tags, 'line', l.id, h.status === 'draft' ? can.write() : can.tax())}</td><td class="n">${l.debit > 0 ? fmt(l.debit) : ''}</td><td class="n">${l.credit > 0 ? fmt(l.credit) : ''}</td><td class="lmemo">${esc(l.memo || '')}</td></tr>`).join('')}</tbody></table></div>`;
     }).join('') || '<p class="mute">이달 전표가 없습니다.</p>'}`;
   const done = m => { toast(m); go('journal'); };
@@ -619,7 +624,30 @@ async function vJournal() {
     계정코드: l.account_code, 계정: acctName(l.account_code), 거래처: (S.partners.find(p => p.id === l.partner_id) || {}).name || '', 예산과목: l.budget_code || '', 차변: +l.debit, 대변: +l.credit, 줄적요: l.memo || '', 꼬리표: tagText(l.tax_tags || {}).txt }))) });
   document.querySelectorAll('.rv').forEach(b => b.onclick = async () => { const d = prompt('취소 전표 날짜(YYYY-MM-DD)', today()); if (!d) return; await call('reverse_header', { p_header: b.dataset.id, p_date: d }); done('취소 전표를 만들었습니다. 결재를 받으세요.'); });
   document.querySelectorAll('.ev').forEach(i => i.onchange = async () => { const f = i.files[0]; if (!f) return; const path = `${S.U}/${i.dataset.id}/${Date.now()}_${f.name.replace(/[^\w.\-가-힣]/g, '_')}`; const { error } = await sb.storage.from('evidence').upload(path, f); if (error) toast(error.message, true); else toast('증빙을 올렸습니다.'); });
+  document.querySelectorAll('.jmi').forEach(b => b.onclick = () => { const m = document.querySelector(`.jmeta[data-id="${b.dataset.id}"]`); m.style.display = m.style.display === 'none' ? '' : 'none'; });
+  document.querySelectorAll('.jmeta').forEach(m => m.querySelectorAll('.jm').forEach(x => x.onchange = async () => { const r = {}; m.querySelectorAll('.jm').forEach(i => { r[i.dataset.k] = i.value || null; }); const { error } = await sb.from('journal_headers').update(r).eq('id', m.dataset.id); if (error) return toast(error.message.includes('마감') ? '마감된 달입니다. 재무책임자가 마감을 풀어야 고칠 수 있습니다.' : error.message, true); Object.assign(hs.find(h => h.id === m.dataset.id), r); toast('지급 정보를 저장했습니다.'); }));
+  document.querySelectorAll('.jpr').forEach(b => b.onclick = async () => { const h = hs.find(x => x.id === b.dataset.id); const al = await q(sb.from('approval_line').select('*').eq('union_id', S.U).order('step')); printVoucher(h, al); });
   if ($('#nw')) $('#nw').onclick = () => journalForm();
+}
+/* 결의서(전표) 인쇄: 규정 별지 제6~8호. 현금·예금이 들어오면 수입, 나가면 지출, 둘 다 아니면 대체 */
+function printVoucher(h, al) {
+  const ls = [...h.journal_lines].sort((a, b) => a.line_no - b.line_no), isCash = l => l.account_code >= '101' && l.account_code <= '107';
+  const cin = ls.filter(l => isCash(l) && +l.debit > 0).length, cout = ls.filter(l => isCash(l) && +l.credit > 0).length;
+  const kind = cin && !cout ? '수입' : cout && !cin ? '지출' : '대체', pn = id => (S.partners.find(p => p.id === id) || {}).name || '';
+  const sp = c => { const p = String(c || '').split('-'); return [p[0] || '', p[1] || '', p.slice(2).join('-')]; };
+  const titles = (al.length ? al : [{ title: '담당' }, { title: '사무장' }, { title: '이사' }, { title: '조합장(위원장)' }]);
+  const rows = (kind === '대체' ? ls : ls.filter(l => !isCash(l))).map(l => { const [g, hg, m] = sp(l.budget_code); return `<tr><td>${l.account_code} ${esc(acctName(l.account_code))}</td><td>${esc(g)}</td><td>${esc(hg)}</td><td>${esc(m)}</td><td>${esc(l.memo || h.memo || '')}</td><td>${esc(pn(l.partner_id))}</td>${kind === '대체' ? `<td class="n">${+l.debit ? fmt(l.debit) : ''}</td><td class="n">${+l.credit ? fmt(l.credit) : ''}</td>` : `<td class="n">${fmt(+l.debit || +l.credit)}</td>`}</tr>`; }).join('');
+  const total = kind === '대체' ? ls.reduce((a, l) => a + +l.debit, 0) : ls.filter(isCash).reduce((a, l) => a + (+l.debit || +l.credit), 0);
+  const PM = { transfer: '계좌이체', card: '카드', cash: '현금' };
+  const w = window.open('', '_blank'); if (!w) return toast('팝업이 막혀 있습니다. 이 사이트의 팝업을 허용합니다.', true);
+  w.document.write(`<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>${kind}결의서 ${h.jdate}</title><style>body{font-family:'Malgun Gothic',sans-serif;font-size:13px;margin:24px;color:#111}h1{text-align:center;font-size:22px;letter-spacing:8px;margin:0 0 14px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #333;padding:6px 8px;vertical-align:top}th{background:#f2f2f2;font-weight:600}.n{text-align:right}.top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:10px}.ap td{height:52px;width:84px}.ap th{width:84px}.box{min-height:90px}.s{font-size:12px;color:#444;margin-top:10px;line-height:1.6}@media print{button{display:none}}</style></head><body>
+    <div class="top"><div><b>${esc(S.uname)}</b><br>전표 번호: ${h.id.slice(0, 8)}</div><table class="ap" style="width:auto"><tr><th rowspan="2" style="width:28px">결<br>재</th>${titles.map(t => `<th>${esc(t.title)}</th>`).join('')}</tr><tr>${titles.map(t => `<td>${esc(t.person || '')}</td>`).join('')}</tr></table></div>
+    <h1>${kind}결의서</h1>
+    <table><tr><th style="width:110px">발생일자</th><td>${h.jdate}</td><th style="width:110px">${kind === '수입' ? '입금일자' : kind === '지출' ? '지급일자' : '지급·입금일자'}</th><td>${h.pay_date || (kind === '대체' ? '' : h.jdate)}</td><th style="width:90px">결제수단</th><td>${PM[h.pay_method] || (kind === '대체' ? '' : ls.some(l => l.account_code === '101') ? '현금' : '계좌이체')}</td></tr></table>
+    <table style="margin-top:8px"><thead><tr><th>계정과목</th><th>관</th><th>항</th><th>목(세목)</th><th>거래 내용</th><th>거래처</th>${kind === '대체' ? '<th>차변</th><th>대변</th>' : '<th>거래 금액</th>'}</tr></thead><tbody>${rows}<tr><th colspan="6">합계</th>${kind === '대체' ? `<th class="n">${fmt(total)}</th><th class="n">${fmt(ls.reduce((a, l) => a + +l.credit, 0))}</th>` : `<th class="n">${fmt(total)}</th>`}</tr></tbody></table>
+    <table style="margin-top:8px"><tr><th style="width:110px">증빙 첨부란</th><td class="box">세금계산서, 계산서, 카드전표, 영수증, 입금표, 계약서 사본, 거래명세서 등을 붙입니다.</td></tr><tr><th>증빙 관련 사유</th><td class="box">${esc([h.cash_reason ? '현금 지출 사유: ' + h.cash_reason : '', h.counterpart ? '주된 상대방: ' + h.counterpart : ''].filter(Boolean).join(' / '))}</td></tr></table>
+    <div class="s">1. 모든 거래는 발생일자에 결의서(전표)를 작성하고 결재합니다. 2. 과거에 생긴 미수·미지급금을 받거나 줄 때는 발생일자를 함께 적습니다. 3. 증빙이 없거나 틀리면 세법상 경비로 인정되지 않거나 가산세를 낼 수 있습니다.<br>상태: ${{ approved: '결재', draft: '결재 대기', cancelled: '취소' }[h.status]} · 전표 적요: ${esc(h.memo || '')}</div>
+    <p><button onclick="window.print()">인쇄</button></p></body></html>`); w.document.close();
 }
 const JTPL = [
   ['세무·회계 용역비 미지급', [['185', 'd'], ['253', 'c']], '○월 기장료'],
@@ -677,7 +705,7 @@ function journalForm() {
 let bookView = 'tb';
 async function vBooks() {
   const [s, e] = monthRange(S.month); const [pr0] = await call('period_range', { p_union: S.U, p_date: e }); const y0 = pr0?.p_from || S.month.slice(0, 4) + '-01-01';
-  const NAMES = { tb: '합계잔액시산표', acct: '계정별원장', ptn: '거래처원장', pbal: '거래처별 잔액' };
+  const NAMES = { tb: '합계잔액시산표', acct: '계정별원장', ptn: '거래처원장', pbal: '거래처별 잔액', cb: '금전출납부' };
   $('#main').innerHTML = `<div class="sub-nav noprint">${Object.entries(NAMES).map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${bookView === k}">${l}</button>`).join('')}
    <span class="sp" style="flex:1"></span><label class="f">시작<input type="date" id="bf" value="${y0}"></label><label class="f">끝<input type="date" id="bt" value="${e}"></label></div>
    <div class="bkbar noprint"><div id="bksel"></div><span class="sp"></span><button class="btn" id="bxl">엑셀</button><button class="btn" id="bpr">인쇄·PDF</button></div>
@@ -717,6 +745,15 @@ async function vBooks() {
         el.innerHTML = grid([{ h: '날짜', k: 'jdate' }, { h: '계정', k: 'account' }, { h: '적요', k: 'memo' }, { h: '차변', k: 'debit', n: 1, z: 1 }, { h: '대변', k: 'credit', n: 1, z: 1 }, { h: '잔액(대-차)', k: 'balance', n: 1 }], r, '이 거래처의 거래가 없습니다.');
         xl = () => xlsxDownload(`거래처원장_${nm}_${T()}.xlsx`, { 거래처원장: r.map(x => ({ 날짜: x.jdate || '', 계정: x.account || '', 적요: x.memo || '', 차변: +x.debit || 0, 대변: +x.credit || 0, 잔액: +x.balance })) }); };
       $('#bpt').onchange = show; show();
+    } else if (bookView === 'cb') {
+      $('#bksel').innerHTML = `<select id="bck"><option value="bank">예금출납부</option><option value="cash" ${S.bookCb === 'cash' ? 'selected' : ''}>현금출납부</option></select><span class="mute" style="margin-left:8px">규정 제32조③ · 달마다 게시·공개하는 조합은 엑셀이나 인쇄로 냅니다</span>`;
+      const show = async () => { S.bookCb = $('#bck').value; const nm = S.bookCb === 'cash' ? '현금출납부' : '예금출납부'; head(nm);
+        const r = await call('cashbook', { p_union: S.U, p_from: F(), p_to: T(), p_kind: S.bookCb });
+        const ti = r.reduce((a2, x) => a2 + (+x.inflow || 0), 0), to = r.reduce((a2, x) => a2 + (+x.outflow || 0), 0);
+        el.innerHTML = grid([{ h: '날짜', k: 'jdate' }, { h: '통장(계정)', k: 'account' }, { h: '적요', k: 'memo' }, { h: '거래처', k: 'partner' }, { h: '상대 계정', k: 'counter' }, { h: '입금', k: 'inflow', n: 1, z: 1 }, { h: '출금', k: 'outflow', n: 1, z: 1 }, { h: '잔액', k: 'balance', n: 1 }],
+          [...r, { memo: '합계', inflow: ti, outflow: to, balance: r.length ? r[r.length - 1].balance : 0, _t: 1 }], '거래가 없습니다.');
+        xl = () => xlsxDownload(`${nm}_${S.uname}_${F()}_${T()}.xlsx`, { [nm]: r.map(x => ({ 날짜: x.jdate || '', 통장: x.account || '', 적요: x.memo || '', 거래처: x.partner || '', 상대계정: x.counter || '', 입금: +x.inflow || 0, 출금: +x.outflow || 0, 잔액: +x.balance })) }); };
+      $('#bck').onchange = show; show();
     } else {
       $('#bksel').innerHTML = `<select id="bac">${acctOpts(S.bookBal || '253')}</select>`;
       const show = async () => { S.bookBal = $('#bac').value; const nm = `${$('#bac').value} ${acctName($('#bac').value)}`; head(nm);
@@ -1580,7 +1617,7 @@ async function vRebuild() {
 /* ===== 공개 자료 (블록 8) ===== */
 async function vDisclose() {
   const Y = +S.month.slice(0, 4), W = can.write(), dv = S.discView || 'pack';
-  const nav = `<div class="sub-nav">${[['pack', '공개용 엑셀'], ['qr', '분기 자금수지보고서'], ['ent', '업무추진비 집행내역'], ['mon', '월별 자금 입출금(표준항목)'], ['yplan', '연간 자금운용계획']].map(([k, l]) => `<button class="btn sm" data-dv="${k}" aria-pressed="${dv === k}">${l}</button>`).join('')}</div>`;
+  const nav = `<div class="sub-nav">${[['pack', '공개용 엑셀'], ['qr', '분기 자금수지보고서'], ['ent', '업무추진비 집행내역'], ['cardchk', '카드 점검 보고서'], ['mon', '월별 자금 입출금(표준항목)'], ['yplan', '연간 자금운용계획']].map(([k, l]) => `<button class="btn sm" data-dv="${k}" aria-pressed="${dv === k}">${l}</button>`).join('')}</div>`;
   const bind = () => $('#main').querySelectorAll('[data-dv]').forEach(b => b.onclick = () => { S.discView = b.dataset.dv; vDisclose(); });
   const BK = { income: '수입', project: '사업비', operating: '운영비', other_out: '기타지출' };
   const recBar = (kind, ref, rec, labels) => `<div class="bar" style="flex-wrap:wrap">${labels.map(([k, l]) => `<label class="f">${l}<input type="date" class="prc" data-k="${k}" value="${rec[k] || ''}" ${W ? '' : 'disabled'}></label>`).join('')}<label class="f">메모<input class="prc" data-k="note" value="${esc(rec.note || '')}" style="width:220px" ${W ? '' : 'disabled'}></label></div>`;
@@ -1615,6 +1652,16 @@ async function vDisclose() {
         [...rows, ...(rows.length ? [{ memo: '계', amount: tot, _t: 1, purpose_ok: true, jdate: '', partner: '', method: '' }] : [])], { rowClass: r => r._t ? 'tot' : '', empty: '이 달에 쓴 업무추진비가 없습니다.' })}`;
     bind(); recBind('ent', ref);
     $('#exl').onclick = () => xlsxDownload(`업무추진비 집행내역_${S.uname}_${ref}.xlsx`, { 업무추진비: rows.map((r, i) => ({ 연번: i + 1, 사용일자: r.jdate, '집행내역(목적)': r.memo || '', 사용처: r.partner || '', 집행금액: Math.round(r.amount), 결제방법: r.method })) });
+    return;
+  }
+  if (dv === 'cardchk') {
+    const [mf, me] = monthRange(S.month), ref = S.month.slice(0, 7);
+    const [rows, recs] = await Promise.all([call('card_audit', { p_union: S.U, p_from: mf, p_to: me }), q(sb.from('periodic_reports').select('*').eq('union_id', S.U).eq('kind', 'card_check').eq('ref', ref))]);
+    $('#main').innerHTML = nav + footList([`${ref}에 쓴 법인카드 가운데 감사가 확인할 건입니다(규정 제42조①): 휴일·심야 사용, 휴가 중 사용, 같은 날 같은 곳 반복(분할 결제), 상품권 구매.`, '감사는 점검 결과를 작성한 날부터 15일 안에 공개합니다. 서울은 추진위원회 또는 대의원회에도 보고합니다.', '휴일은 토요일·일요일만 봅니다. 공휴일과 자택 인근 사용은 감사가 직접 확인합니다. 휴가는 설정·등록에 적은 것을 씁니다.', '여기 나온다고 잘못 쓴 것은 아닙니다. 사유를 확인하라는 표시입니다.'])
+      + `<div class="bar"><span class="mute">월은 화면 왼쪽 위에서 바꿉니다.</span><span class="sp"></span><button class="btn" onclick="window.print()">인쇄</button><button class="btn pri" id="cxl">엑셀</button></div>${recBar('card_check', ref, recs[0] || {}, [['made_on', '점검일'], ['disclosed_on', '공개일'], ['notified_on', '대의원회(추진위) 보고일']])}
+      ${table([{ h: '사용일', k: 'tx_date' }, { h: '시각', k: 'tx_time' }, { h: '카드', f: r => esc((r.card_last4 || '') + (r.holder ? ' · ' + r.holder : '')) }, { h: '사용처', k: 'merchant' }, { h: '금액', k: 'amount', n: 1 }, { h: '적어 둔 목적', k: 'purpose' }, { h: '확인할 점', f: r => `<span class="chip c-warn">${esc(r.flag)}</span>` }], rows, { empty: '이 달에는 확인할 카드 사용이 없습니다.' })}`;
+    bind(); recBind('card_check', ref);
+    $('#cxl').onclick = () => xlsxDownload(`카드 점검 보고서_${S.uname}_${ref}.xlsx`, { 카드점검: rows.map(r => ({ 사용일: r.tx_date, 시각: r.tx_time || '', 카드: r.card_last4 || '', 사용자: r.holder || '', 사용처: r.merchant || '', 금액: +r.amount, 목적: r.purpose || '', 확인할점: r.flag })) });
     return;
   }
   if (dv === 'mon' || dv === 'yplan') {
@@ -2096,7 +2143,7 @@ async function vPlan() {
 async function vSetup() {
   const [banks, mems, buds] = await Promise.all([q(sb.from('bank_accounts').select('*').eq('union_id', S.U)), (can.admin() ? call('union_members', { p_union: S.U }) : q(sb.from('memberships').select('*').eq('union_id', S.U))), q(sb.from('budgets').select('*').eq('union_id', S.U).eq('fiscal_year', +S.month.slice(0, 4)).order('budget_code'))]);
   const W = can.write();
-  $('#main').innerHTML = `<div class="sub-nav" style="position:sticky;top:0;background:var(--bg);z-index:5;padding:6px 0">${[['s-bank', '통장'], ['s-user', '사용자·역할'], ['s-card', '카드'], ['s-calc', '정산 방식'], ['s-ptn', '거래처'], ['s-bud', '예산'], ['s-acct', '계정과목'], ['s-rule', '지역·규정 값'], ['s-bitem', '예산과목']].map(([k, t]) => `<button class="btn sm" onclick="document.getElementById('${k}').scrollIntoView({behavior:'smooth'})">${t}</button>`).join('')}</div>
+  $('#main').innerHTML = `<div class="sub-nav" style="position:sticky;top:0;background:var(--bg);z-index:5;padding:6px 0">${[['s-bank', '통장'], ['s-user', '사용자·역할'], ['s-card', '카드'], ['s-calc', '정산 방식'], ['s-ptn', '거래처'], ['s-bud', '예산'], ['s-acct', '계정과목'], ['s-rule', '지역·규정 값'], ['s-bitem', '예산과목'], ['s-ctl', '결재란·카드 대장·인계인수']].map(([k, t]) => `<button class="btn sm" onclick="document.getElementById('${k}').scrollIntoView({behavior:'smooth'})">${t}</button>`).join('')}</div>
   <ul class="foot" style="margin-top:0"><li>조합을 처음 쓸 때 위에서부터 차례로 등록합니다.</li><li>통장 → 사용자·역할 → 카드 → 거래처 → 예산. 계정과목은 표준이 이미 들어가 있습니다.</li></ul>
   <div class="grid2">
   <div><h2 id="s-bank">통장</h2>${table([{ h: '은행', k: 'bank_name' }, { h: '계좌번호', k: 'account_no' }, { h: '계정', f: b => `${b.account_code} ${esc(acctName(b.account_code))}` }, { h: '용도', k: 'purpose' }, { h: '명의', f: b => b.owner_type === 'joint' ? '시공자 공동' : '조합 단독' },
@@ -2137,7 +2184,13 @@ async function vSetup() {
    <div class="bar" style="margin-top:8px"><button class="btn sm" id="cdl">계정표·자동분류 규칙 엑셀 내려받기</button>${can.tax() ? `<button class="btn sm" id="rch">표준 계정표·규칙을 최신으로 맞추기</button>` : ''}</div>
    <ul class="foot"><li>조합을 만들 때 표준 계정표와 적요 자동분류 규칙이 이미 들어가 있습니다.</li><li>"최신으로 맞추기"는 표준이 바뀌었을 때만 누릅니다.</li><li>아직 안 쓴 계정과 기본 규칙만 새로 맞추고, 이미 쓴 계정과 거래처에서 배운 규칙은 그대로 둡니다.</li><li>내려받기는 계정표·자동분류 규칙·거래처에서 배운 규칙 세 장으로 나갑니다.</li></ul></div></div>
   <h2 style="margin-top:28px" id="s-rule">지역·규정 값</h2><div id="rulebox"></div>
-  <h2 style="margin-top:28px" id="s-bitem">예산과목(관·항·목)</h2><div id="bitembox"></div>`;
+  <h2 style="margin-top:28px" id="s-bitem">예산과목(관·항·목)</h2><div id="bitembox"></div>
+  <h2 style="margin-top:28px" id="s-ctl">결재란·카드 대장·인계인수</h2>
+  <ul class="foot" style="margin-top:0"><li>결의서(전표)를 인쇄할 때 결재란에 나오는 직책입니다. 비워 두면 담당·사무장·이사·조합장(위원장) 네 칸이 나옵니다.</li><li>프로그램 안의 결재는 지금처럼 조합장이 한 번에 합니다. 여기 직책은 인쇄한 결의서에 도장을 받는 칸입니다.</li></ul>
+  <h3>결의서 결재란</h3><div id="alb"></div>
+  <h3 style="margin-top:16px">법인카드 출납(인수인계) 대장</h3><ul class="foot" style="margin-top:0"><li>카드를 넘겨주고 받을 때마다 한 줄씩 적습니다(규정 제40조④).</li></ul><div id="chb"></div>
+  <h3 style="margin-top:16px">임직원 휴가</h3><ul class="foot" style="margin-top:0"><li>카드 점검에만 씁니다. 휴가 기간에 그 사람이 가진 카드가 쓰였으면 카드 점검 보고서에 나옵니다(규정 제42조①).</li><li>이름은 카드의 "사용자"와 같게 적습니다.</li></ul><div id="slb"></div>
+  <h3 style="margin-top:16px">자금·회계업무 인계인수</h3><ul class="foot" style="margin-top:0"><li>인계자가 만든 문서를 감사가 입회한 자리에서 확인하고 기명날인합니다(규정 제8조). 회계책임자가 바뀌면 감사와 금융기관에 알립니다(제7조①).</li></ul><div id="dhb"></div>`;
   const re = async () => { await loadMaster(); vSetup(); };
   const drawRules = async () => {
     const T = can.tax(); const [u, rules] = await Promise.all([q(sb.from('unions').select('region, own_rule_date, revenue_method').eq('id', S.U)), call('rule_list', { p_union: S.U })]); const un = u[0] || {};
@@ -2183,6 +2236,14 @@ async function vSetup() {
       $('#bip').onkeydown = e => { if (e.key === 'Enter') $('#bin').focus(); }; $('#bin').onkeydown = e => { if (e.key === 'Enter') $('#bia').click(); }; }
   };
   drawRules(); drawItems();
+  crud($('#alb'), { table: 'approval_line', order: ['step'], addLabel: '결재 칸 추가', defaults: rs => ({ step: Math.min(6, rs.length + 1), title: ['담당', '사무장', '이사', '조합장(위원장)', '감사', '기타'][Math.min(5, rs.length)] }), empty: '정한 결재란이 없습니다. 기본 네 칸으로 인쇄합니다.',
+    cols: [{ k: 'step', h: '순서', t: 'num', w: 60 }, { k: 'title', h: '직책', w: 160 }, { k: 'person', h: '이름(선택)', w: 160 }] });
+  crud($('#chb'), { table: 'card_handovers', order: ['hdate'], addLabel: '인수인계 추가', defaults: () => ({ card_last4: '0000', hdate: today(), to_name: '받는 사람' }), empty: '적은 인수인계가 없습니다.',
+    cols: [{ k: 'hdate', h: '일자', t: 'date' }, { k: 'card_last4', h: '카드 뒤 4자리', w: 100 }, { k: 'from_name', h: '넘긴 사람', w: 130 }, { k: 'to_name', h: '받은 사람', w: 130 }, { k: 'note', h: '메모', w: 220 }] });
+  crud($('#slb'), { table: 'staff_leaves', order: ['from_on'], addLabel: '휴가 추가', defaults: () => ({ person: '이름', from_on: today(), to_on: today() }), empty: '적은 휴가가 없습니다.',
+    cols: [{ k: 'person', h: '이름', w: 130 }, { k: 'from_on', h: '시작', t: 'date' }, { k: 'to_on', h: '끝', t: 'date' }, { k: 'note', h: '메모', w: 220 }] });
+  crud($('#dhb'), { table: 'duty_handovers', order: ['hdate'], addLabel: '인계인수 추가', defaults: () => ({ hdate: today(), from_name: '인계자', to_name: '인수자' }), empty: '적은 인계인수가 없습니다.',
+    cols: [{ k: 'hdate', h: '일자', t: 'date' }, { k: 'from_name', h: '인계자', w: 120 }, { k: 'to_name', h: '인수자', w: 120 }, { k: 'auditor', h: '입회 감사', w: 120 }, { k: 'doc', h: '인계 문서', w: 200 }, { k: 'bank_notified_on', h: '금융기관 통보일', t: 'date' }, { k: 'note', h: '메모', w: 160 }] });
   { const cards = await q(sb.from('cards').select('*').eq('union_id', S.U).order('last4')); const cos = S.partners.filter(p => p.kind === 'card');
     $('#cardbox').innerHTML = table([{ h: '카드 뒤 4자리', k: 'last4' }, { h: '사용자', k: 'holder' }, { h: '종류', f: c => c.kind === 'check' ? '체크카드' : '신용카드' }, { h: '카드사', f: c => esc(S.partners.find(p => p.id === c.partner_id)?.name || '') }, { h: '', f: c => W ? `<button class="btn sm cdel" data-id="${c.id}">삭제</button>` : '' }], cards, { empty: '등록한 카드가 없습니다.' })
       + (W ? `<div class="bar" style="margin-top:8px"><input id="c4" placeholder="뒤 4자리" style="width:100px" inputmode="numeric" maxlength="4"><input id="ch" placeholder="사용자(예: 조합장)"><select id="ck"><option value="credit">신용카드</option><option value="check">체크카드</option></select><input id="cco" list="ccol" placeholder="카드사(예: 신한카드)" style="width:180px"><datalist id="ccol">${cos.map(p => `<option value="${esc(p.name)}">`).join('')}</datalist><button class="btn pri" id="cad">카드 등록</button></div>
