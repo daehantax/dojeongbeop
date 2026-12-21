@@ -658,6 +658,7 @@ const JTPL = [
   ['급여 지급(원천세·4대보험 떼고)', [['802', 'd'], ['254', 'c'], ['103', 'c']], '○월 급여'],
   ['4대보험 조합 부담분', [['821', 'd'], ['254', 'c']], '○월 4대보험 조합 부담분'],
   ['예금이자(원천세 떼고)', [['103', 'd'], ['136', 'd'], ['901', 'c']], '예금이자'],
+  ['종전자산 계상(관리처분인가, 권리가액)', [['170', 'd'], ['259', 'c']], '관리처분계획인가 종전자산 계상(권리가액)'],
   ['미지급비용 계상(결산)', [['836', 'd'], ['262', 'c']], '결산 미지급비용'],
   ['감가상각(결산)', [['818', 'd'], ['213', 'c']], '비품 감가상각']];
 const NEED_MEMO = ['813', '834'];
@@ -2354,13 +2355,13 @@ async function vSetup() {
     $('#rulebox').innerHTML = `<ul class="foot" style="margin-top:0"><li>서울·경기 「정비사업 조합 등 표준 예산·회계규정」의 숫자와 의결 기관을 모아 둔 표입니다.</li><li>지역을 고르면 그 지역 표준안 값이 기본값으로 들어갑니다. 그 밖의 지역은 서울 값으로 시작합니다.</li><li>조합이 총회에서 채택한 자체 규정이 표준안과 다르면 재무책임자가 값을 고칩니다. 고칠 때는 근거를 적습니다.</li><li>월 마감 점검과 결산·공개 기한은 이 표의 값을 읽습니다.</li></ul>
       <div class="bar"><label class="f">지역<select id="rg" ${T ? '' : 'disabled'}>${[['seoul', '서울'], ['gyeonggi', '경기'], ['etc', '그 밖']].map(([k, v]) => `<option value="${k}" ${un.region === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
       <label class="f">자체 규정 총회 의결일<input type="date" id="rod" value="${un.own_rule_date || ''}" ${T ? '' : 'disabled'}></label>
-      <label class="f">수익 인식 방법<select id="rvm" ${T ? '' : 'disabled'}>${[['', '아직 정하지 않음'], ['progress', '진행기준'], ['completed', '완성기준'], ['due', '납입기일 도래 비율']].map(([k, v]) => `<option value="${k}" ${(un.revenue_method || '') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+      <span class="mute">수익 인식: 진행기준(공사진행률)</span>
       ${T ? '<button class="btn pri" id="rsv">저장</button>' : ''}<button class="btn sm" id="rxl">엑셀</button></div>
-      <ul class="foot"><li>지역을 바꾸면 고치지 않은 값은 새 지역의 기본값으로 바뀝니다. 고친 값은 그대로 남습니다.</li><li>지자체 차입금 과목 이름(서울시·경기도)도 함께 바뀝니다. 이미 쓴 과목은 지우지 않습니다.</li><li>수익 인식 방법은 세칙 제15조③의 세 가지 가운데 조합이 정한 것을 고릅니다. 정하기 전에는 비워 둡니다.</li></ul>
+      <ul class="foot"><li>지역을 바꾸면 고치지 않은 값은 새 지역의 기본값으로 바뀝니다. 고친 값은 그대로 남습니다.</li><li>지자체 차입금 과목 이름(서울시·경기도)도 함께 바뀝니다. 이미 쓴 과목은 지우지 않습니다.</li><li>수익은 진행기준 하나로 인식합니다(세칙 제15조③ 본문). 누적 공사진행률에 따른 누적 수익에서 전기까지 인식한 수익을 뺀 금액이 그 해 수익입니다.</li><li>조합원 권리가액(종전재산평가액 × 비례율)은 분담금과 함께 조합원 분양선수금(259)에 잡습니다(세칙 제14조⑤).</li></ul>
       ${table([{ h: '묶음', k: 'grp' }, { h: '규칙', k: 'label' }, { h: '값', f: r => `${val(r)}${r.edited ? ' <span class="chip c-warn">고침</span>' : ''}` }, { h: '근거', f: r => esc(r.basis) + (r.edited ? `<br><span class="mute">고친 근거: ${esc(r.note || '')} · 표준안: ${esc(dval(r))}</span>` : '') },
         { h: '', f: r => T ? `<button class="btn sm red" data-k="${r.key}">고치기</button>${r.edited ? ` <button class="btn sm rrs" data-k="${r.key}">표준안으로</button>` : ''}` : '' }], rules)}
       ${T ? `<div class="panel" id="redit" style="display:none;margin-top:8px;padding:10px 12px"><div id="rel" style="font-weight:600;margin-bottom:6px"></div><div class="bar"><input id="rev" placeholder="값" style="min-width:260px"><input id="ren" placeholder="고친 근거(예: 2026-03-20 총회 의결, 자체 규정 제23조)" style="min-width:320px"><button class="btn pri" id="res">저장</button><button class="btn" id="rec">닫기</button></div><div class="mute" id="reh" style="font-size:13px"></div></div>` : ''}`;
-    if ($('#rsv')) $('#rsv').onclick = async () => { await call('set_union_rules', { p_union: S.U, p_region: $('#rg').value, p_own_date: $('#rod').value || null, p_method: $('#rvm').value }); toast('지역과 규정 설정을 저장했습니다.'); drawRules(); drawItems(); };
+    if ($('#rsv')) $('#rsv').onclick = async () => { await call('set_union_rules', { p_union: S.U, p_region: $('#rg').value, p_own_date: $('#rod').value || null, p_method: 'progress' }); toast('지역과 규정 설정을 저장했습니다.'); drawRules(); drawItems(); };
     $('#rxl').onclick = () => xlsxDownload(`규정 값_${S.uname}.xlsx`, { 규정값: rules.map(r => ({ 묶음: r.grp, 규칙: r.label, 값: r.unit ? r.num : r.txt, 단위: r.unit || '', 근거: r.basis, 고침: r.edited ? '고침' : '', 고친근거: r.note || '', 표준안: r.unit ? r.def_num : r.def_txt })) });
     let cur = null;
     document.querySelectorAll('#rulebox .red').forEach(b => b.onclick = () => { cur = rules.find(r => r.key === b.dataset.k); $('#redit').style.display = ''; $('#rel').textContent = `${cur.grp} · ${cur.label}`; $('#rev').value = cur.unit ? (cur.num == null ? '' : fmt(cur.num)) : (cur.txt || ''); $('#rev').inputMode = cur.unit ? 'numeric' : 'text'; $('#ren').value = cur.note || ''; $('#reh').textContent = `표준안: ${dval(cur)} · 근거 ${cur.basis}${cur.unit ? ` · 단위 ${cur.unit}. 정함이 없으면 비워 둡니다.` : ''}`; $('#rev').focus(); $('#redit').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
