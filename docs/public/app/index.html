@@ -733,13 +733,14 @@ async function vBooks() {
 async function vReport() {
   const y = S.month.slice(0, 4), [, e] = monthRange(S.month);
   const [pr] = await call('period_range', { p_union: S.U, p_date: e }); const f = pr?.p_from || `${y}-01-01`; S.periodLabel = pr?.label || '';
-  const repNav = `<div class="sub-nav">${[['all', '전체 결산서'], ['seg', '구분경리(일반분양·조합원)']].map(([k, l]) => `<button class="btn sm" data-rv="${k}" aria-pressed="${(S.repView || 'all') === k}">${l}</button>`).join('')}</div>`;
+  const repNav = `<div class="sub-nav">${[['all', '전체 결산서'], ['seg', '구분경리(일반분양·조합원)'], ['reg', '규정 서식(표준 예산·회계규정)']].map(([k, l]) => `<button class="btn sm" data-rv="${k}" aria-pressed="${(S.repView || 'all') === k}">${l}</button>`).join('')}</div>`;
   const bindNav = () => $('#main').querySelectorAll('[data-rv]').forEach(b => b.onclick = () => { S.repView = b.dataset.rv; vReport(); });
   const [gapRows, stRows] = await Promise.all([call('stage_gap', { p_union: S.U }), q(sb.from('stages').select('seq,kind,start_on,opening_header').eq('union_id', S.U).order('seq'))]);
   const gapN = gapRows.length, noOpen = stRows.filter(x => x.seq > 1 && !x.opening_header && x.start_on <= e);
   const openWarn = noOpen.length ? `<p class="card" style="border-color:var(--acc)"><b class="c-bad">${noOpen.map(x => SKIND[x.kind]).join(', ')} 단계에 기초 금액 전표가 없습니다.</b> 앞 단계의 잔액이 이 단계 장부에 들어오지 않은 상태입니다. 관리 > 단계·기수에서 [넘겨오기] 또는 [직접 넣기]를 합니다.</p>` : '';
   const gapWarn = openWarn + (gapN ? `<p class="card" style="border-color:var(--acc)"><b class="c-bad">기초 금액을 넘겨온 뒤 앞 단계 장부가 바뀌었습니다(${gapN}건).</b> 관리 > 단계·기수에서 [보정 전표 만들기]를 누릅니다. 그 전에는 이 결산서의 기초 금액이 앞 단계 끝 잔액과 다릅니다.</p>` : '');
   if (S.repView === 'seg') return vSegment(f, e, repNav + gapWarn, bindNav);
+  if (S.repView === 'reg') return vRegForms(f, e, pr, repNav + gapWarn, bindNav);
   const [bs, is, cf, ss, bva] = await Promise.all([
     call('balance_sheet', { p_union: S.U, p_to: e }), call('income_statement', { p_union: S.U, p_from: f, p_to: e }),
     call('cash_flow', { p_union: S.U, p_from: f, p_to: e }), call('supporting_schedule', { p_union: S.U, p_to: e }),
@@ -764,6 +765,99 @@ async function vReport() {
     자금수지표: cf.map(r => ({ 구분: r.section.slice(2), 과목: r.name, 금액: +r.amount })),
     예산대비실적: bva.map(r => ({ 예산과목: r.budget_code, 예산: +r.budget, 실적: +r.actual, 잔액: +r.remain, 집행률: r.rate })),
     부속명세서: ss.map(r => ({ 계정: r.account, 거래처: r.partner, 사업자번호: r.biz_no || '', 잔액: +r.amount })) });
+}
+
+/* ===== 규정 서식: 표준 예산·회계규정 세칙 별지 1~9호, 주석, 결산 절차 ===== */
+async function vRegForms(f, e, pr, repNav, bindNav) {
+  const W = can.write(), y = +e.slice(0, 4), pe = pr?.p_to && pr.p_to !== 'infinity' ? pr.p_to : `${y}-12-31`;
+  const fps = await call('fiscal_periods', { p_union: S.U }); const ix = fps.findIndex(x => x.p_from <= e && e <= x.p_to);
+  const pv = ix > 0 ? fps[ix - 1] : (ix < 0 ? { label: `${y - 1}년`, p_from: `${y - 1}-01-01`, p_to: `${y - 1}-12-31` } : null);
+  const P = (fn, a) => call(fn, { p_union: S.U, ...a }), none = Promise.resolve([]);
+  const [cf, cf0, bs, bs0, op, op0, ct, ct0, pj, ss, bx, rsv, notes, drafts, steps, rules] = await Promise.all([
+    P('fs_cash', { p_from: f, p_to: e }), pv ? P('fs_cash', { p_from: pv.p_from, p_to: pv.p_to }) : none, P('fs_bs', { p_to: e }), pv ? P('fs_bs', { p_to: pv.p_to }) : none,
+    P('fs_op', { p_from: f, p_to: e }), pv ? P('fs_op', { p_from: pv.p_from, p_to: pv.p_to }) : none, P('fs_cost', { p_from: f, p_to: e }), pv ? P('fs_cost', { p_from: pv.p_from, p_to: pv.p_to }) : none,
+    P('fs_proj', { p_from: f, p_to: e }), P('supporting_schedule', { p_to: e }), P('budget_exec', { p_year: y, p_to: e }),
+    q(sb.from('reserve_uses').select('*').eq('union_id', S.U).gte('udate', f).lte('udate', e).order('udate')), q(sb.from('fs_notes').select('*').eq('union_id', S.U).eq('p_to', pe)),
+    P('fs_note_draft', { p_from: f, p_to: e }), q(sb.from('closing_steps').select('*').eq('union_id', S.U).eq('p_to', pe)), P('rule_list', {})]);
+  const R = k => { const r = rules.find(x => x.key === k) || {}; return r.unit ? r.num : r.txt; };
+  const N = v => +v || 0, key = r => `${r.ord}|${r.grp || ''}|${r.item || ''}`;
+  // 당기·전기 합치기
+  const cmp = (a, b) => { const m = new Map(); a.forEach(r => m.set(key(r), { ...r, cur: N(r.amount), prev: 0 })); b.forEach(r => { const k = key(r), o = m.get(k); if (o) o.prev = N(r.amount); else m.set(k, { ...r, cur: 0, prev: N(r.amount) }); });
+    return [...m.values()].sort((x, z) => x.ord - z.ord || String(x.item || '').localeCompare(String(z.item || ''))); };
+  const sum = (rows, fn) => rows.filter(fn).reduce((a, r) => [a[0] + r.cur, a[1] + r.prev], [0, 0]);
+  const T = (name, v, lv) => ({ item: name, cur: v[0], prev: v[1], _t: lv || 1 });
+  // 묶음 머리와 소계를 끼워 넣기
+  const lay = rows => { const out = []; let g = null, acc = [0, 0]; const fl = () => { if (g !== null && g) out.push({ item: g + ' 계', cur: acc[0], prev: acc[1], _t: 2 }); };
+    rows.forEach(r => { const rg = r.grp || ''; if (rg !== g) { fl(); g = rg; acc = [0, 0]; if (g) out.push({ item: g, _s: 1 }); } out.push(r); acc[0] += r.cur; acc[1] += r.prev; }); fl(); return out; };
+  const two = rows => `<div class="scroll"><table class="ledger"><thead><tr><th>과목</th><th class="n">당기 ${esc(S.periodLabel || '')}</th><th class="n">전기 ${esc(pv?.label || '')}</th></tr></thead><tbody>${rows.map(r => r._s ? `<tr class="sec"><td colspan="3"><b>${esc(r.item)}</b></td></tr>` :
+    `<tr class="${r._t ? 'tot' : ''}"><td style="padding-left:${r._t ? 8 : 24}px">${r._t === 1 ? '<b>' : ''}${esc(r.item || '')}${r._t === 1 ? '</b>' : ''}</td><td class="n">${fmt(r.cur)}</td><td class="n">${pv ? fmt(r.prev) : ''}</td></tr>`).join('')}</tbody></table></div>`;
+  const flat = rows => rows.filter(r => !r._s).map(r => ({ 과목: r.item || '', 당기: r.cur, 전기: r.prev }));
+  // 자금수지계산서
+  const C = cmp(cf, cf0), cin = sum(C, r => r.sec === 'Ⅰ.수입'), cout = sum(C, r => r.sec === 'Ⅱ.지출'), cop = sum(C, r => r.ord === 400), ced = sum(C, r => r.ord === 500);
+  const cfRows = [T('Ⅰ. 수입총계', cin), ...lay(C.filter(r => r.sec === 'Ⅰ.수입')), T('Ⅱ. 지출총계', cout), ...lay(C.filter(r => r.sec === 'Ⅱ.지출')), T('Ⅲ. 수지차액(Ⅰ-Ⅱ)', [cin[0] - cout[0], cin[1] - cout[1]]), T('Ⅳ. 기초현금과 예금', cop), T('Ⅴ. 기말현금과 예금(Ⅲ+Ⅳ)', ced)];
+  // 재무상태표
+  const B = cmp(bs, bs0), ba = sum(B, r => r.sec === '1.자산'), bl = sum(B, r => r.sec === '2.부채'), bq = sum(B, r => r.sec === '3.자본');
+  const bsRows = [{ item: '자산', _s: 1 }, ...lay(B.filter(r => r.sec === '1.자산')), T('자산총계', ba), { item: '부채', _s: 1 }, ...lay(B.filter(r => r.sec === '2.부채')), T('부채총계', bl), { item: '자본', _s: 1 }, ...lay(B.filter(r => r.sec === '3.자본')), T('자본총계', bq), T('부채와 자본 총계', [bl[0] + bq[0], bl[1] + bq[1]])];
+  // 운영계산서
+  const O = cmp(op, op0), orv = sum(O, r => r.sec === '1.수익'), oex = sum(O, r => r.sec === '2.비용');
+  const opRows = [{ item: '수익', _s: 1 }, ...lay(O.filter(r => r.sec === '1.수익')), T('수익총계', orv), { item: '비용', _s: 1 }, ...lay(O.filter(r => r.sec === '2.비용')), T('비용총계', oex), T('당기운영차액', [orv[0] - oex[0], orv[1] - oex[1]])];
+  // 공사원가명세서
+  const K = cmp(ct, ct0), kl = sum(K, r => r.ord < 200), kp = sum(K, r => r.ord === 210), k4 = sum(K, r => r.ord === 400), k6 = sum(K, r => r.ord === 600), k7 = sum(K, r => r.ord === 700);
+  const k3 = [kl[0] + kp[0], kl[1] + kp[1]], k5 = [k3[0] + k4[0], k3[1] + k4[1]], k8 = [k5[0] + k6[0] + k7[0], k5[1] + k6[1] + k7[1]];
+  const ctRows = [T('Ⅰ. 건설용지(기초 + 매입 - 기말)', kl), ...K.filter(r => r.ord < 200), T('Ⅱ. 경비', kp), { item: '1. 사업비', _s: 1 }, ...K.filter(r => r.ord === 210), { item: '2. 조합운영비', cur: 0, prev: 0 }, T('Ⅲ. 당기총공사원가(Ⅰ+Ⅱ)', k3), T('Ⅳ. 기초미완성건물', k4), T('Ⅴ. 합계(Ⅲ+Ⅳ)', k5), T('Ⅵ. 타계정에서대체', k6), T('Ⅶ. 기말미완성건물', k7), T('Ⅷ. 당기공사원가(Ⅴ+Ⅵ-Ⅶ)', k8)];
+  // 사업비명세서
+  const pjs = k => pj.reduce((a, r) => a + N(r[k]), 0), pjAcc = pj.filter(r => !r.is_land).reduce((a, r) => a + N(r.accrued), 0), pjLand = pj.filter(r => r.is_land).reduce((a, r) => a + N(r.accrued), 0);
+  // 예산결산대비표
+  const bud = k => { const rows = bx.filter(r => r.kind === k), out = []; let h = null, a = [0, 0]; const fl = () => { if (h !== null) out.push({ code: (h || '') + ' 소계', budget: a[0], exec_cash: a[1], _t: 1 }); };
+    rows.forEach(r => { const rh = r.hang || r.gwan; if (rh !== h) { fl(); h = rh; a = [0, 0]; } out.push(r); a[0] += N(r.budget); a[1] += N(r.exec_cash); }); fl();
+    out.push({ code: '합계', budget: rows.reduce((x, r) => x + N(r.budget), 0), exec_cash: rows.reduce((x, r) => x + N(r.exec_cash), 0), _t: 1 }); return out; };
+  const budTab = rows => table([{ h: '관·항·목', f: r => r._t ? `<b>${esc(r.code)}</b>` : esc(r.code) }, { h: '예산액', k: 'budget', n: 1 }, { h: '결산액', k: 'exec_cash', n: 1 }, { h: '증(감)액', f: r => `<span class="${N(r.budget) - N(r.exec_cash) < 0 ? 'neg' : ''}">${fmt(N(r.budget) - N(r.exec_cash))}</span>`, n: 1 },
+    { h: '비고(사유)', f: r => r._t ? '' : [N(r.transfer) ? `전용 ${fmt(r.transfer)}` : '', N(r.reserve) ? `예비비 ${fmt(r.reserve)}` : ''].filter(Boolean).join(', ') }], rows, { rowClass: r => r._t ? 'tot' : '', empty: '예산과 집행이 없습니다.' });
+  // 검산
+  const bxs = k => bx.filter(r => r.kind === k).reduce((a, r) => a + N(r.exec_cash), 0), cfs = g => C.filter(r => r.grp === g).reduce((a, r) => a + r.cur, 0), sameYear = f.slice(0, 4) === String(y) && f.slice(5) === '01-01';
+  const chk = [['재무상태표: 자산 = 부채 + 자본', ba[0], bl[0] + bq[0]], ['자금수지계산서 기말 현금·예금 = 재무상태표 현금및현금성자산', ced[0], B.filter(r => r.item === '현금및현금성자산').reduce((a, r) => a + r.cur, 0)],
+    ['자금수지계산서: 기초 + 수지차액 = 기말', cop[0] + cin[0] - cout[0], ced[0]], ['사업비명세서 집행액 합계 = 자금수지계산서 사업비', pjs('executed'), cfs('1.사업비')], ['사업비명세서 발생액 합계(건설용지 제외) = 공사원가명세서 사업비', pjAcc, kp[0]],
+    ['공사원가명세서 당기공사원가 = 운영계산서 분양원가', k8[0], O.filter(r => r.grp === '1.분양원가').reduce((a, r) => a + r.cur, 0)],
+    ...(sameYear ? [['사업비 예산결산대비표 결산액 = 자금수지계산서 사업비', bxs('project'), cfs('1.사업비')], ['운영비 예산결산대비표 결산액 = 자금수지계산서 조합운영비', bxs('operating'), cfs('2.조합운영비')]] : [])];
+  const bad = chk.filter(c => Math.round(c[1]) !== Math.round(c[2]));
+  const TABS = [['cf', '자금수지계산서'], ['bs', '재무상태표'], ['op', '운영계산서'], ['cost', '공사원가명세서'], ['ab', '자산부채명세서'], ['proj', '사업비명세서'], ['bud', '예산결산대비표'], ['rsv', '예비비명세서'], ['note', '주석'], ['step', '결산 절차']], tab = S.regTab || 'cf';
+  const st = steps[0] || {}, mo = N(R('settle_months')), due = (() => { const d = new Date(pe + 'T00:00:00Z'); d.setUTCMonth(d.getUTCMonth() + mo + (st.extended ? N(R('settle_extend_months')) : 0)); return d.toISOString().slice(0, 10); })();
+  const nb = n => notes.find(x => x.no === n) || {};
+  const body = {
+    cf: () => `<h2>자금수지계산서 <span class="mute">세칙 별지 제1호 · 현금주의</span></h2>${two(cfRows)}<ul class="foot"><li>사업비와 조합운영비는 거래처에 실제로 준 총액(부가가치세 포함)입니다.</li><li>미지급금으로 잡았다가 나중에 준 돈은 원래 과목에 붙였습니다. 거래처 없이 갚은 돈은 "과목 미상"으로 나옵니다.</li><li>원천징수한 세금과 4대보험은 기타수입(예수금)으로, 낸 돈은 기타지출(예수금납부)로 나옵니다.</li></ul>`,
+    bs: () => `<h2>재무상태표 <span class="mute">세칙 별지 제2호</span></h2>${two(bsRows)}<ul class="foot"><li>사업비 누계는 건설용지와 미완성건물로 나눠 보여 줍니다. 분양선수금은 조합원과 일반으로 나눕니다.</li><li>조합원 권리가액은 아직 분양선수금에 넣지 않았습니다(세칙 제14조⑤ — 정할 것).</li><li>표시 과목은 계정코드로 정해지며, 재무책임자가 계정마다 바꿀 수 있습니다.</li></ul>`,
+    op: () => `<h2>운영계산서 <span class="mute">세칙 별지 제3호</span></h2>${two(opRows)}<ul class="foot"><li>조합운영비는 발생한 회계연도의 비용으로 처리했습니다.</li><li>분양금수익은 전표로 인식한 금액입니다. 수익 인식 방법은 설정·등록의 "지역·규정 값"에서 고릅니다.</li></ul>`,
+    cost: () => `<h2>공사원가명세서 <span class="mute">세칙 별지 제4호</span></h2>${two(ctRows)}<ul class="foot"><li>사업비는 미완성건물로 쌓았다가, 분양원가로 돌린 만큼이 당기공사원가가 됩니다.</li><li>조합운영비는 공사원가에 넣지 않고 운영계산서에 바로 비용으로 보여 줍니다. 규정 서식에는 경비 아래 조합운영비 줄이 있어 0으로 두었습니다(확인 필요).</li></ul>`,
+    ab: () => `<h2>자산부채명세서 <span class="mute">세칙 별지 제5호 · ${e} 현재</span></h2>${table([{ h: '과목', f: r => esc(r.account) }, { h: '내역(거래처)', k: 'partner' }, { h: '사업자번호', k: 'biz_no' }, { h: '금액', k: 'amount', n: 1 }], ss, { empty: '잔액이 없습니다.' })}`,
+    proj: () => `<h2>사업비명세서 <span class="mute">세칙 별지 제6호</span></h2>${table([{ h: '항', k: 'hang' }, { h: '과목', f: r => esc(r.item || r.code) + (r.is_land ? ' <span class="chip c-mute">건설용지</span>' : '') }, { h: '발생액', k: 'accrued', n: 1 }, { h: '기초 미지급(+)', k: 'ap_begin', n: 1 }, { h: '기말 미지급(-)', k: 'ap_end', n: 1 }, { h: '부가세·선급 등', k: 'adj', n: 1 }, { h: '집행액', k: 'executed', n: 1 }],
+      [...pj, { hang: '', item: '합계', accrued: pjs('accrued'), ap_begin: pjs('ap_begin'), ap_end: pjs('ap_end'), adj: pjs('adj'), executed: pjs('executed'), _t: 1 }], { rowClass: r => r._t ? 'tot' : '', empty: '사업비가 없습니다.' })}
+      <ul class="foot"><li>집행액 = 발생액 + 기초 미지급 - 기말 미지급 + 부가세·선급 등입니다.</li><li>발생액은 장부에 잡힌 금액(부가가치세 제외), 집행액은 실제로 준 돈(부가가치세 포함)입니다.</li><li>집행액 합계는 자금수지계산서 사업비와, 발생액 합계(건설용지 ${fmt(pjLand)} 제외)는 공사원가명세서 사업비와 맞아야 합니다.</li></ul>`,
+    bud: () => `<h2>사업비 예산결산대비표 <span class="mute">세칙 별지 제7호 · ${y}년</span></h2>${budTab(bud('project'))}<h2 style="margin-top:22px">운영비 예산결산대비표 <span class="mute">세칙 별지 제8호 · ${y}년</span></h2>${budTab(bud('operating'))}<ul class="foot"><li>예산액은 전용과 예비비 사용을 반영한 최종 예산입니다. 결산액은 자금수지계산서의 금액입니다.</li></ul>`,
+    rsv: () => `<h2>예비비명세서 <span class="mute">세칙 별지 제9호</span></h2>${table([{ h: '구분', f: u => u.side === 'project' ? '사업비' : '운영비' }, { h: '일자', k: 'udate' }, { h: '과목', k: 'to_code' }, { h: '내용', k: 'memo' }, { h: '금액', k: 'amount', n: 1 }, { h: '비고', f: u => esc(u.resolution_no || '') }], rsv, { empty: '예비비를 쓴 기록이 없습니다. 사업비·예산 > 예산에서 기록합니다.' })}`,
+    note: () => `<h2>주석 <span class="mute">세칙 제17조 · ${pe} 기수</span></h2><ul class="foot" style="margin-top:0"><li>회계감사를 받는 재무제표에는 주석을 붙입니다. 그 밖의 결산에서는 생략할 수 있습니다(규정 제11조①).</li><li>[초안 넣기]를 누르면 장부에서 뽑을 수 있는 내용을 채웁니다. 고친 뒤 "확정"에 표시합니다.</li></ul>
+      ${drafts.map(d => { const n = nb(d.no); return `<div class="panel" style="padding:10px 12px;margin-bottom:8px"><div class="bar" style="margin:0 0 6px"><b>${d.no}. ${esc(d.title)}</b><span class="sp"></span>${W && d.draft ? `<button class="btn sm ndr" data-n="${d.no}">초안 넣기</button>` : ''}<label style="display:flex;gap:4px;align-items:center"><input type="checkbox" class="ncf" data-n="${d.no}" ${n.confirmed ? 'checked' : ''} ${W ? '' : 'disabled'}> 확정</label></div><textarea class="nbd" data-n="${d.no}" rows="${Math.max(2, String(n.body || '').split('\n').length)}" style="width:100%" ${W ? '' : 'disabled'} placeholder="${d.draft ? '초안이 있습니다' : '해당 사항이 없으면 "해당 없음"이라고 적습니다'}">${esc(n.body || '')}</textarea></div>`; }).join('')}`,
+    step: () => `<h2>결산 절차 <span class="mute">세칙 제20조 · ${pe} 기수</span></h2><ul class="foot" style="margin-top:0"><li>회계연도가 끝난 뒤 ${mo}개월 안에 재무제표와 부속명세서를 만들고, 감사 의견서를 붙여 대의원회(추진위원회) 승인을 받습니다. 이 기수의 기한은 <b>${due}</b>입니다.</li><li>조합원 10분의 1 이상이 감사를 요청하면 ${N(R('settle_extend_months'))}개월 늘릴 수 있습니다.</li><li>승인 뒤 ${N(R('written_report_months'))}개월 안에 정기총회를 열지 못하면 조합원에게 서면으로 보고합니다.</li><li>기한이 지나도록 승인일이 비어 있으면 월 마감 점검에 빨강으로 나옵니다.</li></ul>
+      <div class="bar" style="flex-wrap:wrap">${[['settled_on', '결산 완료일'], ['audit_opinion_on', '감사 의견서 받은 날'], ['council_on', '대의원회 승인일'], ['general_on', '총회 보고일'], ['written_on', '서면 보고일']].map(([k, l]) => `<label class="f">${l}<input type="date" class="cst" data-k="${k}" value="${st[k] || ''}" ${W ? '' : 'disabled'}></label>`).join('')}
+      <label class="f">승인 의결 번호<input class="cst" data-k="council_no" value="${esc(st.council_no || '')}" ${W ? '' : 'disabled'}></label><label class="f">메모<input class="cst" data-k="note" value="${esc(st.note || '')}" style="width:220px" ${W ? '' : 'disabled'}></label>
+      <label style="display:flex;gap:4px;align-items:center"><input type="checkbox" class="cst" data-k="extended" ${st.extended ? 'checked' : ''} ${W ? '' : 'disabled'}> 감사 요청으로 기한 연장</label></div>`,
+  };
+  $('#main').innerHTML = `${repNav}<div class="bar"><span class="mute">${S.periodLabel ? '<b>' + esc(S.periodLabel) + '</b> · ' : ''}${f} ~ ${e} · 전기 ${pv ? esc(pv.label) + ' ' + pv.p_from + ' ~ ' + pv.p_to : '없음'} · ${S.showDraft ? '결재 대기 포함(가결산)' : '결재된 전표만 반영'}</span><span class="sp"></span><button class="btn" id="pr">인쇄</button><button class="btn pri" id="dl">규정 서식 엑셀</button></div>
+    <div class="panel" style="padding:10px 12px;border-left:4px solid var(--${bad.length ? 'red' : 'green'})"><b>${bad.length ? `서식끼리 맞지 않는 숫자가 ${bad.length}가지 있습니다.` : `서식끼리 맞아야 하는 숫자 ${chk.length}가지가 모두 맞습니다.`}</b>
+      <details ${bad.length ? 'open' : ''}><summary>검산 내용 보기</summary>${table([{ h: '검산', f: c => esc(c[0]) }, { h: '왼쪽', f: c => fmt(c[1]), n: 1 }, { h: '오른쪽', f: c => fmt(c[2]), n: 1 }, { h: '결과', f: c => Math.round(c[1]) === Math.round(c[2]) ? '<span class="chip c-ok">일치</span>' : `<span class="chip c-bad">차이 ${fmt(c[1] - c[2])}</span>` }], chk)}</details></div>
+    <div class="sub-nav" style="margin-top:10px">${TABS.map(([k, l]) => `<button class="btn sm" data-rt="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div><div id="regbody">${body[tab]()}</div>`;
+  bindNav();
+  $('#main').querySelectorAll('[data-rt]').forEach(b => b.onclick = () => { S.regTab = b.dataset.rt; vReport(); });
+  $('#pr').onclick = () => print();
+  $('#dl').onclick = () => xlsxDownload(`규정서식_${S.uname}_${e}.xlsx`, { 자금수지계산서: flat(cfRows), 재무상태표: flat(bsRows), 운영계산서: flat(opRows), 공사원가명세서: flat(ctRows),
+    자산부채명세서: ss.map(r => ({ 과목: r.account, 거래처: r.partner, 사업자번호: r.biz_no || '', 금액: +r.amount })),
+    사업비명세서: pj.map(r => ({ 항: r.hang, 과목: r.item || r.code, 발생액: +r.accrued, 기초미지급: +r.ap_begin, 기말미지급: +r.ap_end, 부가세선급등: +r.adj, 집행액: +r.executed })),
+    사업비예산결산대비표: bud('project').map(r => ({ 과목: r.code, 예산액: N(r.budget), 결산액: N(r.exec_cash), '증(감)액': N(r.budget) - N(r.exec_cash) })), 운영비예산결산대비표: bud('operating').map(r => ({ 과목: r.code, 예산액: N(r.budget), 결산액: N(r.exec_cash), '증(감)액': N(r.budget) - N(r.exec_cash) })),
+    예비비명세서: rsv.map(u => ({ 구분: u.side === 'project' ? '사업비' : '운영비', 일자: u.udate, 과목: u.to_code, 내용: u.memo || '', 금액: +u.amount, 비고: u.resolution_no || '' })),
+    주석: drafts.map(d => ({ 번호: d.no, 항목: d.title, 내용: nb(d.no).body || '', 확정: nb(d.no).confirmed ? '확정' : '' })), 검산: chk.map(c => ({ 검산: c[0], 왼쪽: c[1], 오른쪽: c[2], 차이: c[1] - c[2] })) });
+  const saveNote = async n => { await q(sb.from('fs_notes').upsert({ union_id: S.U, p_to: pe, no: n, body: $(`.nbd[data-n="${n}"]`).value || null, confirmed: $(`.ncf[data-n="${n}"]`).checked })); toast('주석을 저장했습니다.'); };
+  document.querySelectorAll('.nbd').forEach(x => x.onchange = () => saveNote(+x.dataset.n)); document.querySelectorAll('.ncf').forEach(x => x.onchange = () => saveNote(+x.dataset.n));
+  document.querySelectorAll('.ndr').forEach(x => x.onclick = () => { const t = $(`.nbd[data-n="${x.dataset.n}"]`); if (t.value && !confirm('적어 둔 내용을 초안으로 바꿉니다.')) return; t.value = drafts.find(d => d.no === +x.dataset.n).draft; t.rows = t.value.split('\n').length + 1; saveNote(+x.dataset.n); });
+  document.querySelectorAll('.cst').forEach(x => x.onchange = async () => { const r = { union_id: S.U, p_to: pe }; document.querySelectorAll('.cst').forEach(i => { r[i.dataset.k] = i.type === 'checkbox' ? i.checked : (i.value || null); }); await q(sb.from('closing_steps').upsert(r)); toast('결산 절차를 저장했습니다.'); if (x.dataset.k === 'extended') vReport(); });
 }
 
 /* ===== 구분경리: 일반분양(수익사업) / 조합원분 세 칸 결산서 ===== */
