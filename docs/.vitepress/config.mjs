@@ -102,6 +102,7 @@ export default defineConfig({
     config: (md) => { md.use(bookStyle) },
   },
   cleanUrls: true,
+  srcExclude: ['_design/**'],
   themeConfig: {
     nav: [
       { text: '이 책 보는 법', link: '/guide/이-책을-보는-법' },
