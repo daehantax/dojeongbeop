@@ -361,7 +361,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금', [['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -392,7 +392,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report', 'brief'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -590,6 +590,7 @@ async function vJournal() {
   const [s, e] = monthRange(S.month);
   const hs = await q(sb.from('journal_headers').select('*, journal_lines(*)').eq('union_id', S.U).gte('jdate', s).lte('jdate', e).order('jdate').order('created_at'));
   const drafts = hs.filter(h => h.status === 'draft');
+  const cons = await q(sb.from('contracts').select('id,title').eq('union_id', S.U).order('signed_on'));
   $('#main').innerHTML = `<div class="bar"><span class="mute">${S.month} 전표 ${hs.length}건 · 결재 대기 ${drafts.length}건</span><span class="sp"></span>
     ${can.approve() && drafts.length ? `<button class="btn pri" id="apAll">결재 대기 ${drafts.length}건 모두 결재</button>` : ''}
     <button class="btn" id="jx">이번 달 전표 엑셀</button>
@@ -603,11 +604,12 @@ async function vJournal() {
       ${can.write() && h.status === 'draft' ? `<button class="btn sm del" data-id="${h.id}">삭제</button>` : ''}
       ${can.write() && h.status === 'approved' && h.source !== 'reverse' ? `<button class="btn sm rv" data-id="${h.id}">취소 전표</button>` : ''}
       ${can.write() ? `<label class="btn sm">증빙 첨부<input type="file" hidden class="ev" data-id="${h.id}"></label>` : ''}
-      <button class="btn sm jmi" data-id="${h.id}" title="지급일·결제수단·현금 사유·업무추진비 상대방">지급 정보${h.pay_method || h.pay_date || h.cash_reason || h.counterpart ? ' ●' : ''}</button><button class="btn sm jpr" data-id="${h.id}">결의서</button></div>
+      <button class="btn sm jmi" data-id="${h.id}" title="지급일·결제수단·현금 사유·업무추진비 상대방">지급 정보${h.pay_method || h.pay_date || h.cash_reason || h.counterpart || h.contract_id ? ' ●' : ''}</button><button class="btn sm jpr" data-id="${h.id}">결의서</button></div>
       <div class="bar jmeta" data-id="${h.id}" style="display:none;margin:6px 0;flex-wrap:wrap"><label class="f">지급(입금)일<input type="date" class="jm" data-k="pay_date" value="${h.pay_date || ''}" ${can.write() ? '' : 'disabled'}></label>
         <label class="f">결제수단<select class="jm" data-k="pay_method" ${can.write() ? '' : 'disabled'}>${[['', '자동(전표에서 판단)'], ['transfer', '계좌이체'], ['card', '카드'], ['cash', '현금']].map(([k, v]) => `<option value="${k}" ${(h.pay_method || '') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
         <label class="f">현금으로 낸 사유<input class="jm" data-k="cash_reason" value="${esc(h.cash_reason || '')}" style="width:200px" ${can.write() ? '' : 'disabled'}></label>
-        <label class="f">주된 상대방 소속·성명(업무추진비)<input class="jm" data-k="counterpart" value="${esc(h.counterpart || '')}" style="width:240px" ${can.write() ? '' : 'disabled'}></label></div>
+        <label class="f">주된 상대방 소속·성명(업무추진비)<input class="jm" data-k="counterpart" value="${esc(h.counterpart || '')}" style="width:240px" ${can.write() ? '' : 'disabled'}></label>
+        ${cons.length ? `<label class="f">계약<select class="jm" data-k="contract_id" ${can.write() ? '' : 'disabled'}><option value="">계약 없음</option>${cons.map(c => `<option value="${c.id}" ${h.contract_id === c.id ? 'selected' : ''}>${esc(c.title)}</option>`).join('')}</select></label>` : ''}</div>
       <table><tbody>${h.journal_lines.sort((a, b) => a.line_no - b.line_no).map(l => `<tr><td>${l.account_code} ${esc(acctName(l.account_code))}</td><td>${esc((S.partners.find(p => p.id === l.partner_id) || {}).name || '')}</td><td class="mute">${esc(l.budget_code || '')}</td><td>${tagBtn(l.tax_tags, 'line', l.id, h.status === 'draft' ? can.write() : can.tax())}</td><td class="n">${l.debit > 0 ? fmt(l.debit) : ''}</td><td class="n">${l.credit > 0 ? fmt(l.credit) : ''}</td><td class="lmemo">${esc(l.memo || '')}</td></tr>`).join('')}</tbody></table></div>`;
     }).join('') || '<p class="mute">이달 전표가 없습니다.</p>'}`;
   const done = m => { toast(m); go('journal'); };
@@ -1376,6 +1378,44 @@ async function vGiseong() {
   await crud($('#gl'), { table: 'giseong', order: ['seq'], addLabel: '회차 추가', defaults: rs => ({ seq: rs.length + 1 }),
     cols: [{ k: 'seq', h: '회차', t: 'num', w: 60 }, { k: 'period_to', h: '기성 기준일', t: 'date' }, { k: 'progress_pct', h: '누적 공정률(%)', t: 'num', w: 90 }, { k: 'claimed', h: '청구액', t: 'num', w: 150 }, { k: 'approved', h: '승인액(감리)', t: 'num', w: 150 }, { k: 'paid', h: '지급액', t: 'num', w: 150 }, { k: 'paid_on', h: '지급일', t: 'date' }, { k: 'memo', h: '메모', w: 160 }],
     after: vGiseong });
+}
+
+/* ===== 계약 대장 (5단계 사) ===== */
+const CKD = { construction: '공사', service: '용역', goods: '물품' }, CMT = { open: '일반경쟁', nominated: '지명경쟁', private: '수의계약' }, CPK = { down: '계약금', progress: '기성금', final: '준공금(잔금)' };
+async function vContract() {
+  const W = can.write(), Y = +S.month.slice(0, 4);
+  const [list, tree, rules] = await Promise.all([call('contract_list', { p_union: S.U }), call('budget_tree', { p_union: S.U }), call('rule_list', { p_union: S.U })]);
+  const R = k => { const r = rules.find(x => x.key === k) || {}; return (r.unit ? r.num : r.txt) ?? '—'; };
+  const cur = list.find(c => c.id === S.conId) || null;
+  const bopts = Object.fromEntries([['', '예산과목 선택'], ...tree.filter(i => i.active && (i.kind === 'project' || i.kind === 'operating')).map(i => [i.code, i.code])]);
+  const popts = Object.fromEntries([['', '거래처 선택'], ...S.partners.filter(p => p.kind === 'business' || p.kind === 'person').map(p => [p.id, p.name])]);
+  $('#main').innerHTML = footList(['공사·용역·물품 계약을 한 건씩 적고, 견적·지급 계획·검수를 계약 아래에 붙입니다.', `수의계약은 ${R('quote_min')}곳 이상에서 견적을 받습니다. 계약금액 ${fmt(R('quote_single_under'))}원 이하는 1곳이면 됩니다(규정 제27조①).`, `그 해 예산에 없는 공사·용역 계약은 ${esc(String(R('unbudgeted_contract')))}가 있어야 합니다(규정 제24조). 의결 번호를 적습니다.`, `대가는 검수한 뒤에 지급합니다. 공사·용역이 시작되기 전에는 지급할 수 없고, 계약금은 개시 ${R('advance_days')}일 전부터 줄 수 있습니다(규정 제31조, 제38조).`, '규정에 어긋나도 저장은 됩니다. 월 마감 점검에 빨강·노랑으로 나옵니다. 계약금액은 부가가치세를 포함한 총액입니다.'])
+    + `<div class="bar"><span class="mute">계약 ${list.length}건 · 계약금액 합계 ${fmt(list.reduce((a, c) => a + +c.amount, 0))} · 지급 ${fmt(list.reduce((a, c) => a + +c.paid, 0))}</span><span class="sp"></span><button class="btn" id="kpl">${Y}년 사업비 예산계획서 엑셀</button></div><div id="kl"></div><div id="kd"></div>`;
+  await crud($('#kl'), { table: 'contracts', order: ['signed_on', 'created_at'], addLabel: '계약 추가', defaults: () => ({ title: '새 계약', signed_on: today() }), empty: '아직 적은 계약이 없습니다.',
+    cols: [{ k: 'title', h: '계약 이름', w: 170 }, { k: 'partner_id', h: '거래처', t: 'sel', opts: popts, w: 150 }, { k: 'kind', h: '종류', t: 'sel', opts: CKD, w: 70 }, { k: 'method', h: '계약 방법', t: 'sel', opts: CMT, w: 100 }, { k: 'amount', h: '계약금액(부가세 포함)', t: 'num', w: 140 },
+      { k: 'budget_code', h: '예산과목', t: 'sel', opts: bopts, w: 200 }, { k: 'signed_on', h: '계약일', t: 'date' }, { k: 'start_on', h: '개시일', t: 'date' }, { k: 'end_on', h: '이행 끝', t: 'date' }, { k: 'resolution_no', h: '의결 번호', w: 130 }],
+    extra: r => { const c = list.find(x => x.id === r.id) || {}; return `<button class="btn sm kop ${S.conId === r.id ? 'pri' : ''}" data-id="${r.id}">견적 ${c.quotes || 0} · 지급 ${fmt(c.paid || 0)}${c.issues ? ` · <span class="c-bad">점검 ${c.issues}</span>` : ''}</button>`; },
+    bind: el => el.querySelectorAll('.kop').forEach(b => b.onclick = () => { S.conId = S.conId === b.dataset.id ? null : b.dataset.id; vContract(); }) });
+  $('#kpl').onclick = async () => { const pl = await call('contract_plan', { p_union: S.U, p_year: Y });
+    const ids = [...new Set(pl.map(r => r.contract_id))];
+    xlsxDownload(`사업비 예산계획서_${S.uname}_${Y}.xlsx`, { 용역개요: ids.map(id => { const r = pl.find(x => x.contract_id === id); return { 사업명: r.title, 예산과목: r.budget_code || '', 용역기간: `${r.start_on || ''} ~ ${r.end_on || ''}`, 계약일자: r.signed_on || '', 계약금액: +r.amount, 용역업체: r.partner || '', 용역범위: r.scope || '' }; }),
+      자금집행내역: pl.filter(r => r.kind).map(r => ({ 사업명: r.title, 구분: CPK[r.kind], 회차: r.seq, '비율(%)': r.pct == null ? '' : +r.pct, 지급시기: r.due_on || '', 금액: +r.pay_amount, 지급일: r.paid_on || '', [`${Y}년 집행계획`]: String(r.due_on || r.paid_on || '').startsWith(String(Y)) ? +r.pay_amount : 0 })) }); };
+  if (!cur) { $('#kd').innerHTML = list.length ? '<p class="mute" style="margin-top:12px">계약 줄 오른쪽 단추를 누르면 견적·지급 계획·검수를 적는 칸이 열립니다.</p>' : ''; return; }
+  const full = (await q(sb.from('contracts').select('*').eq('id', cur.id)))[0] || {};
+  $('#kd').innerHTML = `<div class="panel" style="margin-top:14px;padding:12px 14px"><h2 style="margin-top:0">${esc(cur.title)} <span class="mute">${esc(cur.partner || '')} · ${CKD[cur.kind]} · ${CMT[cur.method]} · ${fmt(cur.amount)}원</span></h2>
+    <div class="bar" style="flex-wrap:wrap"><label class="f">의결 기관<input class="kx" data-k="resolution_body" value="${esc(full.resolution_body || '')}" ${W ? '' : 'disabled'}></label><label class="f">용역 범위<input class="kx" data-k="scope" value="${esc(full.scope || '')}" style="width:260px" ${W ? '' : 'disabled'}></label>
+      <label class="f">완료일<input type="date" class="kx" data-k="completed_on" value="${full.completed_on || ''}" ${W ? '' : 'disabled'}></label><label class="f">결과물 받은 날<input type="date" class="kx" data-k="deliverable_on" value="${full.deliverable_on || ''}" ${W ? '' : 'disabled'}></label>
+      <label style="display:flex;gap:4px;align-items:center"><input type="checkbox" class="kx" data-k="deliverable_required" ${full.deliverable_required ? 'checked' : ''} ${W ? '' : 'disabled'}> 결과물 제출 약정</label><label class="f">메모<input class="kx" data-k="note" value="${esc(full.note || '')}" style="width:200px" ${W ? '' : 'disabled'}></label></div>
+    <p class="foot">지급 계획 ${fmt(cur.planned)} / 계약금액 ${fmt(cur.amount)}${Math.round(cur.planned) !== Math.round(cur.amount) && +cur.planned ? ' · <b class="c-bad">지급 계획 합계가 계약금액과 다릅니다</b>' : ''} · 지급 ${fmt(cur.paid)} · 전표에 건 지급 ${fmt(cur.booked)}</p>
+    <h3>견적</h3><div id="kq"></div><h3 style="margin-top:14px">지급 계획과 지급</h3><div id="kp"></div><h3 style="margin-top:14px">검수</h3><div id="ki"></div>
+    <ul class="foot"><li>전표를 이 계약에 걸려면 전표 화면의 [지급 정보]에서 계약을 고릅니다.</li><li>검수는 계약서·설계서와 관계 서류로 확인합니다. 경기 조합은 용역 직원의 일일 활동일지도 확인 서류에 적습니다(규정 제30조②).</li></ul></div>`;
+  document.querySelectorAll('.kx').forEach(x => x.onchange = async () => { await q(sb.from('contracts').update({ [x.dataset.k]: x.type === 'checkbox' ? x.checked : (x.value || null) }).eq('id', cur.id)); toast('저장했습니다.'); });
+  const m = { contract_id: cur.id };
+  crud($('#kq'), { table: 'contract_quotes', match: m, order: ['amount'], addLabel: '견적 추가', defaults: () => m, empty: '받은 견적이 없습니다.', cols: [{ k: 'vendor', h: '업체', w: 180 }, { k: 'amount', h: '견적 금액', t: 'num', w: 150 }, { k: 'selected', h: '선정', t: 'bool' }, { k: 'reason', h: '선정 사유·비교 내용', w: 320 }] });
+  crud($('#kp'), { table: 'contract_payments', match: m, order: ['seq'], addLabel: '지급 회차 추가', defaults: rs => ({ ...m, seq: rs.length + 1, kind: rs.length ? 'progress' : 'down' }), empty: '지급 계획이 없습니다.',
+    cols: [{ k: 'seq', h: '회차', t: 'num', w: 60 }, { k: 'kind', h: '구분', t: 'sel', opts: CPK, w: 110 }, { k: 'pct', h: '비율(%)', t: 'num', w: 70 }, { k: 'due_on', h: '지급 예정일', t: 'date' }, { k: 'amount', h: '금액', t: 'num', w: 150 }, { k: 'paid_on', h: '지급일', t: 'date' }, { k: 'note', h: '메모', w: 200 }] });
+  crud($('#ki'), { table: 'contract_inspections', match: m, order: ['inspected_on'], addLabel: '검수 추가', defaults: () => ({ ...m, inspected_on: today() }), empty: '검수 기록이 없습니다.',
+    cols: [{ k: 'inspected_on', h: '검수일', t: 'date' }, { k: 'inspector', h: '검수자', w: 120 }, { k: 'docs', h: '확인 서류', w: 280 }, { k: 'result', h: '결과', w: 220 }] });
 }
 
 /* ===== 임대 ===== */
