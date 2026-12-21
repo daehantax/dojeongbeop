@@ -70,6 +70,10 @@ begin
   end if;
   if p_type = 'garo' then perform seed_accounts_garo(p_union); end if;
   if p_type = 'remodel' then perform seed_accounts_remodel(p_union); end if;
+  -- 도시개발 SQL이 먼저 적용돼 있어도 도시개발 줄이 지워지지 않게 함께 둠(함수가 있을 때만)
+  if p_type = 'urban' and to_regprocedure('public.seed_accounts_urban(uuid)') is not null then
+    execute 'select public.seed_accounts_urban($1)' using p_union;
+  end if;
 end $function$;
 
 create or replace function public.refresh_chart(p_union uuid)
@@ -94,6 +98,16 @@ begin
   perform seed_card_rules(p_union);
   -- seed_rules 뒤에 넣어야 기본 규칙과 겹치지 않음. 공사원가 계정 꼬리표도 위의 일괄 갱신 뒤에 맞춤
   if v_type = 'remodel' then perform seed_accounts_remodel(p_union); end if;
+  -- 도시개발 SQL이 먼저 적용돼 있으면 그 줄도 그대로 둠(도시개발 꼬리표 다시 맞추기 포함)
+  if v_type = 'urban' and to_regprocedure('public.seed_accounts_urban(uuid)') is not null then
+    execute 'select public.seed_accounts_urban($1)' using p_union;
+    update accounts a set tax_tags = '{"t1":"common","t2":"land","t3":"nd_land","t4":"in","t5":"out","t6":"no","t7":"none"}'::jsonb
+      where a.union_id = p_union and a.code = '159' and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+    update accounts a set tax_tags = '{"t1":"general","t2":"none","t3":"na"}'::jsonb
+      where a.union_id = p_union and a.code in ('408', '454') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+    update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '141' then '118' when '143' then '118' when '158' then '190' when '275' then '263' when '409' then '259' end)
+      where a.union_id = p_union and a.code in ('144', '141', '143', '158', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+  end if;
   return '완료';
 end $function$;
 
@@ -113,6 +127,10 @@ begin
       execute 'select public.seed_accounts_housing($1)' using p_union;
     end if;
     perform seed_accounts_remodel(p_union);
+  end if;
+  -- 도시개발 SQL이 먼저 적용돼 있어도 도시개발 줄이 지워지지 않게 함께 둠(함수가 있을 때만)
+  if p_v = 'urban' and to_regprocedure('public.seed_accounts_urban(uuid)') is not null then
+    execute 'select public.seed_accounts_urban($1)' using p_union;
   end if;
 end $function$;
 

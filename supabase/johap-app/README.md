@@ -21,7 +21,9 @@
 - 시험: `node supabase/johap-app/remodel-calc.test.mjs` (11개, 책 계산사례 숫자와 맞춤).
 - 추가분담금 기능은 건드리지 않았습니다.
 
-도시개발 SQL도 순서는 같습니다. ① `20261221_도시개발_유형.sql`을 johap-test에 적용 → ② 도시개발 화면이 든 브랜치를 main에 합치기. 거꾸로 하면 도시개발을 고를 때 "허용되지 않는 사업 유형" 오류가 나고, "환지·체비지·청산금" 화면이 표를 찾지 못합니다. 이 SQL은 가로주택·주택조합 SQL을 적용한 지금 함수(init_union·refresh_chart·set_project_type·consent_status)를 그대로 옮기고 도시개발 줄만 더했습니다. 계정 번호는 기존·주택조합·가로주택 번호와 겹치지 않습니다.
+도시개발 SQL도 순서는 같습니다. ① `20261221_도시개발_유형.sql`을 johap-test에 적용 → ② 도시개발 화면이 든 브랜치를 main에 합치기. 거꾸로 하면 도시개발을 고를 때 "허용되지 않는 사업 유형" 오류가 나고, "환지·체비지·청산금" 화면이 표를 찾지 못합니다. 이 SQL은 가로주택·주택조합 SQL을 적용한 지금 함수(init_union·refresh_chart·set_project_type·consent_status)를 그대로 옮기고 도시개발 줄만 더했습니다. 계정 번호(141~144·158·159·274·275·408·409·454·907)는 기존·주택조합·가로주택·리모델링 번호와 겹치지 않습니다.
+
+도시개발 SQL과 리모델링 SQL은 같은 세 함수를 다시 정의하므로, 어느 순서로 적용해도 서로의 줄이 지워지지 않게 두 파일 모두 상대 유형 줄을 "상대 seed 함수가 있을 때만 부르는" 꼴로 넣었습니다(2026-12-21, 리모델링 SQL에도 도시개발 줄을 더함). 로컬 PostgreSQL 16에서 가로주택 → 도시개발 → 리모델링, 가로주택 → 리모델링 → 도시개발 두 순서 모두 시험해 도시개발 계정 12개와 리모델링 계정 6개가 각각 들어가는 것을 확인했습니다.
 
 참고(가로주택 SQL): 가로주택 계정 중 `197 개발부담금`은 표준 계정 `197 앞 단계 승계 사업비`와 번호가 같아서, 표준 계정이 이미 있는 조합에는 들어가지 않습니다(on conflict do nothing). 도시개발은 개발부담금을 `158`에 두었습니다. 가로주택 쪽 번호는 바꾸지 않았습니다.
 
@@ -31,6 +33,7 @@
 psql -d <db> -f supabase/johap-app/시험/urban_stub.sql
 psql -d <db> -f supabase/johap-app/20261221_가로주택_유형.sql
 psql -d <db> -f supabase/johap-app/20261221_도시개발_유형.sql
+psql -d <db> -f supabase/johap-app/20261221_리모델링_계정.sql   # 순서를 바꿔도 됨(리모델링 시험에는 posting_rules 표가 더 필요)
 psql -d <db> -f supabase/johap-app/시험/urban_test.sql    # ERROR 두 줄(다른 조합 회차 차단, seed 직접 호출 차단)은 막혀야 맞는 것
 node supabase/johap-app/시험/urban_calc_test.mjs           # 계산식 24개(이북 6장 계산사례 포함)와 화면 5개
 ```

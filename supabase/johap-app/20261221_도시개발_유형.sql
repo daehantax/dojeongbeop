@@ -10,7 +10,8 @@
 --            ⑤ 새 표 4개: urban_info(환지 날짜·비례율), urban_parcels(환지 대장), urban_chebi(체비지·보류지 대장), urban_settle_pay(청산금 회차)
 -- 건드리지 않는 것: 추가분담금, 기존 청산금 표(settlements), 기존 계정·규칙, 이미 쓴 계정, 다른 유형의 동의율
 -- 근거: docs/urban/ 2·3·6·9·12·13장, research/2026-12-20-도시개발-자료대조/
--- 계정 번호는 기존 표준 계정·주택조합(106·107·138·139·198·199·270~272)·가로주택(107·197·407·839)과 겹치지 않게 골랐습니다.
+-- 계정 번호는 기존 표준 계정·주택조합(106·107·138·139·198·199·270~272)·가로주택(107·197·407·839)·리모델링(140·175·176·178·184·273)과 겹치지 않게 골랐습니다.
+-- 리모델링 SQL(20261221_리모델링_계정.sql, 승인 대기)과 어느 순서로 적용해도 되게, 세 함수에 리모델링 줄을 "함수가 있을 때만" 부르는 꼴로 함께 넣었습니다.
 -- 모든 비율은 기본값입니다. 조합이 설정 화면에서 바꿀 수 있습니다(urban_land_pct, urban_owner_pct).
 
 begin;
@@ -28,14 +29,14 @@ as $function$
 begin
   insert into accounts(union_id, code, name, kind, budget_code, tax_tags, grp, sort)
   select p_union, c, n, k, nullif(b, ''), t, g, s from (values
-    ('140', '체비지(준공 뒤 남은 재고)', 'asset', '', tag_default('170'), '사업비', 45),
+    ('144', '체비지(준공 뒤 남은 재고)', 'asset', '', tag_default('170'), '사업비', 45),
     ('141', '청산금 선급금(환지처분 전 지급)', 'asset', '', tag_default('118'), '채권·대여금', 17),
     ('142', '체비지 매각 미수금', 'asset', '', tag_default('142'), '채권·대여금', 17),
     ('143', '조합원 부과금 미수금', 'asset', '', tag_default('118'), '채권·대여금', 17),
     ('158', '개발부담금', 'asset', '사업비-각종부담금-기타부담금', tag_default('190'), '사업비', 39),
     ('159', '부지조성·기반시설 공사비', 'asset', '사업비-공사비-정비기반시설공사비',
        '{"t1":"common","t2":"land","t3":"nd_land","t4":"in","t5":"out","t6":"no","t7":"none"}'::jsonb, '사업비', 24),
-    ('273', '체비지 매각선수금', 'liability', '', tag_default('263'), '부채', 64),
+    ('275', '체비지 매각선수금', 'liability', '', tag_default('263'), '부채', 64),
     ('274', '미지급 부담금(개발·광역교통 등)', 'liability', '', tag_default('274'), '부채', 64),
     ('408', '체비지 매각수입', 'revenue', '', '{"t1":"general","t2":"none","t3":"na"}'::jsonb, '수익', 74),
     ('409', '조합원 부과금 수입(비수익)', 'revenue', '', tag_default('259'), '수익', 74),
@@ -70,6 +71,9 @@ begin
     execute 'select public.seed_accounts_housing($1)' using p_union;
   end if;
   if p_type = 'garo' then perform seed_accounts_garo(p_union); end if;
+  if p_type = 'remodel' and to_regprocedure('public.seed_accounts_remodel(uuid)') is not null then
+    execute 'select public.seed_accounts_remodel($1)' using p_union;
+  end if;
   if p_type = 'urban' then perform seed_accounts_urban(p_union); end if;
 end $function$;
 
@@ -98,11 +102,15 @@ begin
       where a.union_id = p_union and a.code = '159' and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
     update accounts a set tax_tags = '{"t1":"general","t2":"none","t3":"na"}'::jsonb
       where a.union_id = p_union and a.code in ('408', '454') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
-    update accounts a set tax_tags = tag_default(case a.code when '140' then '170' when '141' then '118' when '143' then '118' when '158' then '190' when '273' then '263' when '409' then '259' end)
-      where a.union_id = p_union and a.code in ('140', '141', '143', '158', '273', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+    update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '141' then '118' when '143' then '118' when '158' then '190' when '275' then '263' when '409' then '259' end)
+      where a.union_id = p_union and a.code in ('144', '141', '143', '158', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
   end if;
   perform seed_rules(p_union);
   perform seed_card_rules(p_union);
+  -- 리모델링 줄(리모델링 SQL과 같음): seed_rules 뒤에 넣어야 기본 규칙과 겹치지 않음
+  if v_type = 'remodel' and to_regprocedure('public.seed_accounts_remodel(uuid)') is not null then
+    execute 'select public.seed_accounts_remodel($1)' using p_union;
+  end if;
   return '완료';
 end $function$;
 
@@ -117,6 +125,12 @@ begin
   if my_role(p_union) is distinct from 'tax' and my_role(p_union) is distinct from 'chair' then raise exception '조합장·재무책임자만 바꿀 수 있습니다.'; end if;
   update unions set project_type = p_v where id = p_union;
   if p_v = 'garo' then perform seed_accounts_garo(p_union); end if;
+  if p_v = 'remodel' and to_regprocedure('public.seed_accounts_remodel(uuid)') is not null then
+    if to_regprocedure('public.seed_accounts_housing(uuid)') is not null then
+      execute 'select public.seed_accounts_housing($1)' using p_union;
+    end if;
+    execute 'select public.seed_accounts_remodel($1)' using p_union;
+  end if;
   if p_v = 'urban' then perform seed_accounts_urban(p_union); end if;
 end $function$;
 
