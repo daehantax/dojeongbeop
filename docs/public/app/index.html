@@ -1887,7 +1887,7 @@ async function vPlan() {
 async function vSetup() {
   const [banks, mems, buds] = await Promise.all([q(sb.from('bank_accounts').select('*').eq('union_id', S.U)), (can.admin() ? call('union_members', { p_union: S.U }) : q(sb.from('memberships').select('*').eq('union_id', S.U))), q(sb.from('budgets').select('*').eq('union_id', S.U).eq('fiscal_year', +S.month.slice(0, 4)).order('budget_code'))]);
   const W = can.write();
-  $('#main').innerHTML = `<div class="sub-nav" style="position:sticky;top:0;background:var(--bg);z-index:5;padding:6px 0">${[['s-bank', '통장'], ['s-user', '사용자·역할'], ['s-card', '카드'], ['s-calc', '정산 방식'], ['s-ptn', '거래처'], ['s-bud', '예산'], ['s-acct', '계정과목']].map(([k, t]) => `<button class="btn sm" onclick="document.getElementById('${k}').scrollIntoView({behavior:'smooth'})">${t}</button>`).join('')}</div>
+  $('#main').innerHTML = `<div class="sub-nav" style="position:sticky;top:0;background:var(--bg);z-index:5;padding:6px 0">${[['s-bank', '통장'], ['s-user', '사용자·역할'], ['s-card', '카드'], ['s-calc', '정산 방식'], ['s-ptn', '거래처'], ['s-bud', '예산'], ['s-acct', '계정과목'], ['s-rule', '지역·규정 값'], ['s-bitem', '예산과목']].map(([k, t]) => `<button class="btn sm" onclick="document.getElementById('${k}').scrollIntoView({behavior:'smooth'})">${t}</button>`).join('')}</div>
   <ul class="foot" style="margin-top:0"><li>조합을 처음 쓸 때 위에서부터 차례로 등록합니다.</li><li>통장 → 사용자·역할 → 카드 → 거래처 → 예산. 계정과목은 표준이 이미 들어가 있습니다.</li></ul>
   <div class="grid2">
   <div><h2 id="s-bank">통장</h2>${table([{ h: '계좌번호', k: 'account_no' }, { h: '계정', f: b => `${b.account_code} ${esc(acctName(b.account_code))}` }, { h: '용도', k: 'purpose' }], banks)}
@@ -1923,8 +1923,54 @@ async function vSetup() {
    ${can.tax() ? `<div class="bar" style="margin-top:8px"><select id="ag"><option value="">묶음 선택</option>${[...new Set(S.accounts.map(a => a.grp).filter(Boolean))].map(g => `<option>${esc(g)}</option>`).join('')}</select><input id="acn" placeholder="코드 3자리" style="width:100px" inputmode="numeric"><input id="an" placeholder="계정 이름"><input id="ab" placeholder="예산과목(비우면 묶음 기본)"><button class="btn" id="aad">추가</button></div>
    <ul class="foot"><li>계정 추가는 재무책임자만 합니다.</li><li>묶음을 먼저 고릅니다.</li><li>코드는 그 묶음의 번호대(예: 사업비 100번대)에서 비어 있는 3자리를 씁니다.</li><li>꼬리표·예산과목은 같은 묶음의 가장 가까운 계정에서 가져옵니다.</li><li>이미 쓴 계정은 지울 수 없습니다.</li></ul>` : ''}
    <div class="bar" style="margin-top:8px"><button class="btn sm" id="cdl">계정표·자동분류 규칙 엑셀 내려받기</button>${can.tax() ? `<button class="btn sm" id="rch">표준 계정표·규칙을 최신으로 맞추기</button>` : ''}</div>
-   <ul class="foot"><li>조합을 만들 때 표준 계정표와 적요 자동분류 규칙이 이미 들어가 있습니다.</li><li>"최신으로 맞추기"는 표준이 바뀌었을 때만 누릅니다.</li><li>아직 안 쓴 계정과 기본 규칙만 새로 맞추고, 이미 쓴 계정과 거래처에서 배운 규칙은 그대로 둡니다.</li><li>내려받기는 계정표·자동분류 규칙·거래처에서 배운 규칙 세 장으로 나갑니다.</li></ul></div></div>`;
+   <ul class="foot"><li>조합을 만들 때 표준 계정표와 적요 자동분류 규칙이 이미 들어가 있습니다.</li><li>"최신으로 맞추기"는 표준이 바뀌었을 때만 누릅니다.</li><li>아직 안 쓴 계정과 기본 규칙만 새로 맞추고, 이미 쓴 계정과 거래처에서 배운 규칙은 그대로 둡니다.</li><li>내려받기는 계정표·자동분류 규칙·거래처에서 배운 규칙 세 장으로 나갑니다.</li></ul></div></div>
+  <h2 style="margin-top:28px" id="s-rule">지역·규정 값</h2><div id="rulebox"></div>
+  <h2 style="margin-top:28px" id="s-bitem">예산과목(관·항·목)</h2><div id="bitembox"></div>`;
   const re = async () => { await loadMaster(); vSetup(); };
+  const drawRules = async () => {
+    const T = can.tax(); const [u, rules] = await Promise.all([q(sb.from('unions').select('region, own_rule_date, revenue_method').eq('id', S.U)), call('rule_list', { p_union: S.U })]); const un = u[0] || {};
+    const val = r => r.unit ? (r.num == null ? '정함 없음' : fmt(r.num) + ' ' + r.unit) : esc(r.txt || '');
+    const dval = r => r.unit ? (r.def_num == null ? '정함 없음' : fmt(r.def_num) + ' ' + r.unit) : (r.def_txt || '');
+    $('#rulebox').innerHTML = `<ul class="foot" style="margin-top:0"><li>서울·경기 「정비사업 조합 등 표준 예산·회계규정」의 숫자와 의결 기관을 모아 둔 표입니다.</li><li>지역을 고르면 그 지역 표준안 값이 기본값으로 들어갑니다. 그 밖의 지역은 서울 값으로 시작합니다.</li><li>조합이 총회에서 채택한 자체 규정이 표준안과 다르면 재무책임자가 값을 고칩니다. 고칠 때는 근거를 적습니다.</li><li>월 마감 점검과 결산·공개 기한은 이 표의 값을 읽습니다.</li></ul>
+      <div class="bar"><label class="f">지역<select id="rg" ${T ? '' : 'disabled'}>${[['seoul', '서울'], ['gyeonggi', '경기'], ['etc', '그 밖']].map(([k, v]) => `<option value="${k}" ${un.region === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+      <label class="f">자체 규정 총회 의결일<input type="date" id="rod" value="${un.own_rule_date || ''}" ${T ? '' : 'disabled'}></label>
+      <label class="f">수익 인식 방법<select id="rvm" ${T ? '' : 'disabled'}>${[['', '아직 정하지 않음'], ['progress', '진행기준'], ['completed', '완성기준'], ['due', '납입기일 도래 비율']].map(([k, v]) => `<option value="${k}" ${(un.revenue_method || '') === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+      ${T ? '<button class="btn pri" id="rsv">저장</button>' : ''}<button class="btn sm" id="rxl">엑셀</button></div>
+      <ul class="foot"><li>지역을 바꾸면 고치지 않은 값은 새 지역의 기본값으로 바뀝니다. 고친 값은 그대로 남습니다.</li><li>지자체 차입금 과목 이름(서울시·경기도)도 함께 바뀝니다. 이미 쓴 과목은 지우지 않습니다.</li><li>수익 인식 방법은 세칙 제15조③의 세 가지 가운데 조합이 정한 것을 고릅니다. 정하기 전에는 비워 둡니다.</li></ul>
+      ${table([{ h: '묶음', k: 'grp' }, { h: '규칙', k: 'label' }, { h: '값', f: r => `${val(r)}${r.edited ? ' <span class="chip c-warn">고침</span>' : ''}` }, { h: '근거', f: r => esc(r.basis) + (r.edited ? `<br><span class="mute">고친 근거: ${esc(r.note || '')} · 표준안: ${esc(dval(r))}</span>` : '') },
+        { h: '', f: r => T ? `<button class="btn sm red" data-k="${r.key}">고치기</button>${r.edited ? ` <button class="btn sm rrs" data-k="${r.key}">표준안으로</button>` : ''}` : '' }], rules)}
+      ${T ? `<div class="panel" id="redit" style="display:none;margin-top:8px;padding:10px 12px"><div id="rel" style="font-weight:600;margin-bottom:6px"></div><div class="bar"><input id="rev" placeholder="값" style="min-width:260px"><input id="ren" placeholder="고친 근거(예: 2026-03-20 총회 의결, 자체 규정 제23조)" style="min-width:320px"><button class="btn pri" id="res">저장</button><button class="btn" id="rec">닫기</button></div><div class="mute" id="reh" style="font-size:13px"></div></div>` : ''}`;
+    if ($('#rsv')) $('#rsv').onclick = async () => { await call('set_union_rules', { p_union: S.U, p_region: $('#rg').value, p_own_date: $('#rod').value || null, p_method: $('#rvm').value }); toast('지역과 규정 설정을 저장했습니다.'); drawRules(); drawItems(); };
+    $('#rxl').onclick = () => xlsxDownload(`규정 값_${S.uname}.xlsx`, { 규정값: rules.map(r => ({ 묶음: r.grp, 규칙: r.label, 값: r.unit ? r.num : r.txt, 단위: r.unit || '', 근거: r.basis, 고침: r.edited ? '고침' : '', 고친근거: r.note || '', 표준안: r.unit ? r.def_num : r.def_txt })) });
+    let cur = null;
+    document.querySelectorAll('#rulebox .red').forEach(b => b.onclick = () => { cur = rules.find(r => r.key === b.dataset.k); $('#redit').style.display = ''; $('#rel').textContent = `${cur.grp} · ${cur.label}`; $('#rev').value = cur.unit ? (cur.num == null ? '' : fmt(cur.num)) : (cur.txt || ''); $('#rev').inputMode = cur.unit ? 'numeric' : 'text'; $('#ren').value = cur.note || ''; $('#reh').textContent = `표준안: ${dval(cur)} · 근거 ${cur.basis}${cur.unit ? ` · 단위 ${cur.unit}. 정함이 없으면 비워 둡니다.` : ''}`; $('#rev').focus(); $('#redit').scrollIntoView({ behavior: 'smooth', block: 'center' }); });
+    document.querySelectorAll('#rulebox .rrs').forEach(b => b.onclick = async () => { await call('rule_reset', { p_union: S.U, p_key: b.dataset.k }); toast('표준안 값으로 되돌렸습니다.'); drawRules(); });
+    if ($('#res')) { $('#res').onclick = async () => { if (!cur) return; const v = $('#rev').value.trim(); await call('rule_set', { p_union: S.U, p_key: cur.key, p_num: cur.unit ? (v === '' ? null : toNum(v)) : null, p_txt: cur.unit ? null : v, p_note: $('#ren').value }); toast('규정 값을 고쳤습니다.'); drawRules(); };
+      $('#rec').onclick = () => { $('#redit').style.display = 'none'; };
+      $('#rev').onkeydown = e => { if (e.key === 'Enter') $('#ren').focus(); }; $('#ren').onkeydown = e => { if (e.key === 'Enter') $('#res').click(); }; }
+  };
+  const BK = { income: '수입', project: '사업비', operating: '운영비', other_out: '기타지출' };
+  const drawItems = async () => {
+    const T = can.tax(); const items = await call('budget_tree', { p_union: S.U }); const kf = S.bitemKind || 'all';
+    const show = items.filter(i => kf === 'all' || i.kind === kf); const std = items.filter(i => i.is_standard);
+    const loose = items.filter(i => !i.is_standard && !i.parent_code);
+    $('#bitembox').innerHTML = `<ul class="foot" style="margin-top:0"><li>표준 과목은 서울 정보몽땅과 경기 별지 제10호·제11호의 과목입니다. 표준 과목은 지우거나 숨길 수 없습니다.</li><li>조합 자체 세부 과목은 표준 과목 아래에만 둡니다. 공개 서식에는 표준 과목으로 합쳐 나갑니다.</li><li>업무추진비는 하나로 씁니다. 판공비·기밀비 같은 비슷한 과목을 따로 둘 수 없습니다(규정 제12조②).</li></ul>
+      ${loose.length ? `<div class="panel" style="padding:10px 12px;border-left:4px solid var(--warn, #c77700)"><b>표준 과목에 연결되지 않은 과목 ${loose.length}개</b><ul class="foot" style="margin:4px 0 0"><li>${loose.map(i => esc(i.code)).join(', ')}</li><li>계정과목이나 전표가 쓰고 있어 그대로 두었습니다. 공개 서식에서는 관·항 아래 "기타"로 나갑니다.</li><li>계정과목의 예산과목을 표준 과목으로 바꾸면 이 목록에서 빠집니다.</li></ul></div>` : ''}
+      <div class="bar">${[['all', '전체'], ...Object.entries(BK)].map(([k, v]) => `<button class="btn sm bkf ${kf === k ? 'pri' : ''}" data-k="${k}">${v} ${k === 'all' ? items.length : items.filter(i => i.kind === k).length}</button>`).join('')}<input id="bif" placeholder="과목 이름으로 찾기" style="max-width:240px"><button class="btn sm" id="bixl">엑셀</button></div>
+      <details ${kf === 'all' ? '' : 'open'} id="bifold"><summary class="btn sm" style="display:inline-block">예산과목 ${show.length}개 펼쳐 보기</summary>
+      ${table([{ h: '구분', f: i => BK[i.kind] }, { h: '관', k: 'gwan' }, { h: '항', k: 'hang' }, { h: '목', k: 'mok' }, { h: '세목', k: 'semok' },
+        { h: '종류', f: i => i.is_standard ? '표준' : `<span class="chip c-warn">자체</span>${i.active ? '' : ' <span class="chip c-mute">숨김</span>'}` }, { h: '쓰는 중', f: i => i.used ? '예' : '' },
+        { h: '', f: i => T && !i.is_standard ? `<button class="btn sm bit" data-c="${esc(i.code)}" data-on="${i.active ? 0 : 1}">${i.active ? (i.used ? '숨기기' : '지우기') : '되살리기'}</button>` : '' }], show)}</details>
+      ${T ? `<div class="bar" style="margin-top:8px"><input id="bip" list="bipl" placeholder="표준 과목을 쳐서 찾기" style="min-width:320px"><datalist id="bipl">${std.map(i => `<option value="${esc(i.code)}">`).join('')}</datalist><input id="bin" placeholder="세부 과목 이름"><button class="btn pri" id="bia">세부 과목 더하기</button></div>
+      <ul class="foot"><li>표준 과목을 고르고 세부 과목 이름을 넣습니다. Enter로 다음 칸, 마지막 칸에서 Enter로 저장합니다.</li><li>쓴 적이 없는 세부 과목은 지워지고, 쓴 적이 있으면 숨기기만 됩니다.</li></ul>` : ''}`;
+    document.querySelectorAll('.bkf').forEach(b => b.onclick = () => { S.bitemKind = b.dataset.k; drawItems(); });
+    $('#bif').oninput = e => { const w = e.target.value.trim().toLowerCase(); $('#bifold').open = true; $('#bifold').querySelectorAll('tbody tr').forEach(tr => tr.style.display = !w || tr.textContent.toLowerCase().includes(w) ? '' : 'none'); };
+    $('#bixl').onclick = () => xlsxDownload(`예산과목_${S.uname}.xlsx`, { 예산과목: items.map(i => ({ 구분: BK[i.kind], 관: i.gwan, 항: i.hang || '', 목: i.mok || '', 세목: i.semok || '', 종류: i.is_standard ? '표준' : '자체', 표준과목: i.parent_code || '', 상태: i.active ? '' : '숨김', 과목코드: i.code })) });
+    document.querySelectorAll('.bit').forEach(b => b.onclick = async () => { const r = await call('budget_item_toggle', { p_union: S.U, p_code: b.dataset.c, p_on: b.dataset.on === '1' }); toast(r === 'deleted' ? '세부 과목을 지웠습니다.' : r === 'off' ? '세부 과목을 숨겼습니다.' : '세부 과목을 되살렸습니다.'); drawItems(); });
+    if ($('#bia')) { $('#bia').onclick = async () => { const c = await call('budget_item_add', { p_union: S.U, p_parent: $('#bip').value.trim(), p_name: $('#bin').value }); toast(`${c} 과목을 더했습니다.`); S.bitemKind = 'all'; await drawItems(); $('#bifold').open = true; };
+      $('#bip').onkeydown = e => { if (e.key === 'Enter') $('#bin').focus(); }; $('#bin').onkeydown = e => { if (e.key === 'Enter') $('#bia').click(); }; }
+  };
+  drawRules(); drawItems();
   { const cards = await q(sb.from('cards').select('*').eq('union_id', S.U).order('last4')); const cos = S.partners.filter(p => p.kind === 'card');
     $('#cardbox').innerHTML = table([{ h: '카드 뒤 4자리', k: 'last4' }, { h: '사용자', k: 'holder' }, { h: '종류', f: c => c.kind === 'check' ? '체크카드' : '신용카드' }, { h: '카드사', f: c => esc(S.partners.find(p => p.id === c.partner_id)?.name || '') }, { h: '', f: c => W ? `<button class="btn sm cdel" data-id="${c.id}">삭제</button>` : '' }], cards, { empty: '등록한 카드가 없습니다.' })
       + (W ? `<div class="bar" style="margin-top:8px"><input id="c4" placeholder="뒤 4자리" style="width:100px" inputmode="numeric" maxlength="4"><input id="ch" placeholder="사용자(예: 조합장)"><select id="ck"><option value="credit">신용카드</option><option value="check">체크카드</option></select><input id="cco" list="ccol" placeholder="카드사(예: 신한카드)" style="width:180px"><datalist id="ccol">${cos.map(p => `<option value="${esc(p.name)}">`).join('')}</datalist><button class="btn pri" id="cad">카드 등록</button></div>
