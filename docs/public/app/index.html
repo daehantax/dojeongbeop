@@ -202,7 +202,7 @@ const toNum = v => Number(String(v ?? '').replace(/[^0-9.\-]/g, '')) || 0;
 
 /* ===== 상태 ===== */
 const S = { user: null, unions: [], U: null, role: null, uname: '', tab: 'close', month: today().slice(0,7), accounts: [], partners: [] };
-const can = { write: () => ['staff','tax'].includes(S.role), approve: () => S.role === 'chair', tax: () => S.role === 'tax', admin: () => ['chair','tax'].includes(S.role) };
+const can = { write: () => ['staff','tax'].includes(S.role), approve: () => ['chair','tax'].includes(S.role), tax: () => S.role === 'tax', admin: () => ['chair','tax'].includes(S.role) };
 const acctName = c => (S.accounts.find(a => a.code === c) || {}).name || '';
 const acctOpts = sel => { const g = {}; S.accounts.forEach(a => (g[a.grp || '기타'] ||= []).push(a));
   return `<option value="">계정 선택</option>` + Object.entries(g).map(([k, list]) => `<optgroup label="${esc(k)}">${list.map(a => `<option value="${a.code}" ${a.code === sel ? 'selected' : ''}>${a.code} ${esc(a.name)}</option>`).join('')}</optgroup>`).join(''); };
