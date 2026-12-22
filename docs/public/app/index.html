@@ -361,7 +361,7 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금·분양대금', [['sale', '수납대장'], ['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['move', '이주비 원장'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금·분양대금', [['roster', '조합원 명부'], ['sale', '수납대장'], ['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['move', '이주비 원장'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
@@ -392,7 +392,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report', 'brief'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, sale: vSale, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, move: vMove, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, roster: vRoster, sale: vSale, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, move: vMove, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -1086,6 +1086,84 @@ async function levyRoster() {
   };
 }
 
+/* ===== 6-1. 조합원 명부(3층: 물건·사람·지분) ===== */
+function rosterRows(head, rows) {
+  const c = re => col(head, re), g = (r, i) => i >= 0 ? String(r[i] ?? '').trim() : '', gn = (r, i) => i >= 0 && String(r[i] ?? '').trim() !== '' ? String(toNum(r[i])) : '';
+  const all = (re, no) => head.map((h, i) => re.test(String(h).replace(/\s/g, '')) && !(no && no.test(String(h))) ? i : -1).filter(i => i >= 0);
+  const C = { dh: c(/동호수|동·호|동-호/), dong: c(/^동/), ho: c(/^호/), birth: all(/생년|주민|생일/), phone: all(/전화|휴대|연락처|핸드폰/), addr: c(/주소|거주지/), acct: c(/환급|계좌/), share: all(/지분/),
+    rep: c(/대표/), kind: c(/^구분|용도/), area: c(/전용|종전면적/), land: c(/대지지분|대지/), pv: c(/종전자산|평가액|감정가/), price: c(/분양가/), apply: c(/평형|분양신청|타입/), state: c(/상태|현금청산/),
+    loan: c(/이주비|대출액|대출금/), lender: c(/대출은행|금융기관|은행/), rate: c(/금리|이율/), lon: c(/대출일|실행일/) };
+  const names = all(/성명|이름|조합원명|소유자|공유자/, /대표/);
+  if (C.dh >= 0 && C.dong === C.dh) { C.dong = -1; }
+  const out = [], rec = [];
+  for (const [k, v] of Object.entries({ '동·호': C.dh >= 0 ? [C.dh] : [C.dong, C.ho], 이름: names, 생년월일: C.birth, 연락처: C.phone, 지분: C.share, 대표: [C.rep], 평가액: [C.pv], 이주비: [C.loan] })) rec.push(`${k}: ${v.filter(i => i >= 0).map(i => head[i]).join(', ') || '없음'}`);
+  for (const r of rows) {
+    let dong = g(r, C.dong), ho = g(r, C.ho);
+    if (C.dh >= 0 && (!dong || !ho)) { const m = g(r, C.dh).match(/^(.+?)\s*[-–동]\s*(\S+?)호?$/); if (m) { dong = m[1]; ho = m[2]; } }
+    if (!dong && !ho && !names.some(i => g(r, i))) continue;
+    const base = { dong, ho, phone: '', address: g(r, C.addr), account: g(r, C.acct), kind: g(r, C.kind), prior_area: gn(r, C.area), land_share: gn(r, C.land), prior_value: gn(r, C.pv), price: gn(r, C.price), apply_type: g(r, C.apply), state: g(r, C.state),
+      loan_amount: gn(r, C.loan), lender: C.lender !== C.loan ? g(r, C.lender) : '', loan_rate: C.rate >= 0 ? String(r[C.rate] ?? '').replace(/[^0-9.]/g, '') : '', loan_on: C.lon >= 0 && r[C.lon] !== '' ? (toDate(r[C.lon]) || '') : '' };
+    const repv = g(r, C.rep), owners = names.filter(i => g(r, i));
+    owners.forEach((ni, k) => {
+      const nm = g(r, ni), multi = names.length > 1;
+      out.push({ ...base, ...(k ? { address: '', account: '', loan_amount: '' } : {}), name: nm, birth: g(r, C.birth[multi ? k : 0] ?? -1), phone: g(r, C.phone[multi ? k : 0] ?? -1), share: g(r, C.share[multi ? k : 0] ?? -1),
+        rep: multi ? (repv && (repv === nm || (k === 0 && /^(o|y|○|●|대표|1|v)/i.test(repv))) ? '대표' : '') : repv });
+    });
+  }
+  return { out, rec };
+}
+async function vRoster() {
+  const W = can.write(), tab = S.roTab || 'unit';
+  const nav = `<div class="sub-nav">${[['unit', '물건 대장'], ['people', '사람 대장'], ['share', '지분 표'], ['up', '엑셀 올리기']].map(([k, l]) => `<button class="btn sm" data-ro="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>`;
+  $('#main').innerHTML = footList(['명부를 물건 대장, 사람 대장, 지분 표 세 층으로 나눠 둡니다.', '물건은 동·호 하나입니다. 한 사람이 물건 두 개를 가져도 사람 대장에는 한 번만 들어갑니다.', '부부 공동명의 같은 공유 물건은 지분 표에 사람마다 한 줄씩 들어갑니다. 지분 합은 100%여야 합니다.', '매매·상속으로 사람이 바뀌면 지분 표의 옛 줄을 지우지 않고 끝일을 찍습니다.', '대표조합원이 바뀌는 승계는 추가분담금 > 조합원 변동에서 처리합니다.']) + nav + '<div id="rob"></div>';
+  document.querySelectorAll('[data-ro]').forEach(b => b.onclick = () => { S.roTab = b.dataset.ro; vRoster(); });
+  const B = $('#rob'), pct = v => (+v).toFixed(2).replace(/\.?0+$/, '') + '%';
+  if (tab === 'unit') {
+    const r = await call('roster_units', { p_union: S.U });
+    B.innerHTML = `<div class="bar"><span class="mute">물건 ${r.length}건 · 공유 ${r.filter(x => x.owners > 1).length}건 · 현금청산 ${r.filter(x => x.state === 'cash').length}건</span><span class="sp"></span><button class="btn" id="bxl">엑셀</button></div>`
+      + table([{ h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '구분', f: x => x.kind === 'store' ? '상가' : '아파트' }, { h: '대표조합원', k: 'rep' }, { h: '소유자 수', k: 'owners', n: 1 }, { h: '지분 합', n: 1, f: x => pct(x.share_sum) }, { h: '전용면적', k: 'prior_area', n: 1 }, { h: '대지지분', k: 'land_share', n: 1 },
+        { h: '종전자산 평가액', n: 1, f: x => x.prior_value == null ? '' : fmt(x.prior_value) }, { h: '권리가액', n: 1, f: x => x.rights_value == null ? '' : fmt(x.rights_value) }, { h: '분양신청', k: 'apply_type' }, { h: '상태', f: x => x.state === 'cash' ? '<span class="chip c-warn">현금청산</span>' : '분양신청' }, { h: '확인', f: x => x.flag ? `<b class="c-bad" style="background:none">${esc(x.flag)}</b>` : '' }], r.slice(0, 1000), { empty: '물건이 없습니다. [엑셀 올리기]에서 명부를 올립니다.' });
+    $("#bxl").onclick = () => xlsxDownload(`물건 대장_${S.uname}.xlsx`, { 물건대장: r.map(x => ({ 동: x.dong, 호: x.ho, 구분: x.kind === 'store' ? '상가' : '아파트', 대표조합원: x.rep, '소유자 수': x.owners, '지분 합(%)': +x.share_sum, 전용면적: x.prior_area, 대지지분: x.land_share, '종전자산 평가액': x.prior_value == null ? '' : +x.prior_value, 권리가액: x.rights_value == null ? '' : +x.rights_value, 분양신청: x.apply_type || '', 상태: x.state === 'cash' ? '현금청산' : '분양신청', 확인: x.flag || '' })) });
+  }
+  if (tab === 'people') {
+    const r = await call('roster_people', { p_union: S.U });
+    B.innerHTML = `<div class="bar"><span class="mute">사람 ${r.length}명 · 물건을 둘 이상 가진 사람 ${r.filter(x => x.n_units > 1).length}명</span><span class="sp"></span><button class="btn" id="bxl">엑셀</button></div>`
+      + table([{ h: '이름', k: 'name' }, { h: '생년월일', k: 'birth' }, { h: '연락처', k: 'phone' }, { h: '주소', k: 'address' }, { h: '환급 계좌', k: 'refund_account' }, { h: '물건 수', k: 'n_units', n: 1 }, { h: '가진 물건', f: x => `<span style="white-space:normal">${esc(x.units)}</span>` }], r.slice(0, 1000), { empty: '사람이 없습니다.' })
+      + footList(['주민등록번호는 이 표에 나오지 않습니다. 암호화해 따로 보관하고, 화면에는 생년월일 6자리만 보입니다.']);
+    $("#bxl").onclick = () => xlsxDownload(`사람 대장_${S.uname}.xlsx`, { 사람대장: r.map(x => ({ 이름: x.name, 생년월일: x.birth || '', 연락처: x.phone || '', 주소: x.address || '', '환급 계좌': x.refund_account || '', '물건 수': x.n_units, '가진 물건': x.units })) });
+  }
+  if (tab === 'share') {
+    const allv = !!S.roAll, r = await call('roster_shares', { p_union: S.U, p_all: allv }), CA = { initial: '처음', sale: '매매', inherit: '상속', gift: '증여', etc: '변경' };
+    B.innerHTML = `<div class="bar"><label><input type="checkbox" id="roall" ${allv ? 'checked' : ''}> 끝난 줄(지난 소유자)도 보기</label><span class="mute">${r.length}줄</span><span class="sp"></span><button class="btn" id="bxl">엑셀</button></div>`
+      + table([{ h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '이름', k: 'name' }, { h: '지분율', n: 1, f: x => pct(x.share_pct) }, { h: '대표', f: x => x.is_rep ? '<span class="chip c-blue">대표</span>' : '' }, { h: '시작일', k: 'start_on' }, { h: '끝일', f: x => x.end_on ? `<span class="mute">${x.end_on}</span>` : '' }, { h: '원인', f: x => CA[x.cause] || x.cause }], r.slice(0, 1000), { empty: '지분 표가 비어 있습니다. 지분 표에 줄이 없는 물건은 대표조합원 단독 100%로 봅니다.' });
+    $('#roall').onchange = e => { S.roAll = e.target.checked; vRoster(); };
+    $("#bxl").onclick = () => xlsxDownload(`지분 표_${S.uname}.xlsx`, { 지분표: r.map(x => ({ 동: x.dong, 호: x.ho, 이름: x.name, '지분율(%)': +x.share_pct, 대표: x.is_rep ? '대표' : '', 시작일: x.start_on, 끝일: x.end_on || '', 원인: CA[x.cause] || x.cause })) });
+  }
+  if (tab === 'up') {
+    B.innerHTML = W ? `<div class="card"><h2>명부 엑셀 올리기</h2><div class="bar"><input type="file" id="rof" accept=".xlsx,.xls,.csv"><label class="f">기준일(바뀐 날)<input type="date" id="rod" value="${today()}"></label><button class="btn" id="ropv">미리 보기</button><button class="btn pri" id="rook" disabled>명부에 넣기</button><button class="btn" id="roform">양식 내려받기</button></div>
+      <ul class="foot"><li>쓰던 엑셀을 그대로 올립니다. 제목 줄의 글자로 칸을 찾습니다.</li><li>한 줄에 한 소유자를 적는 모양과, 한 줄에 소유자1·소유자2를 옆으로 적는 모양을 모두 읽습니다.</li><li>지분은 1/2, 50%, 0.5 가운데 어느 쪽으로 적어도 됩니다. 혼자 가진 물건은 비워 둡니다.</li><li>대표조합원은 "대표" 칸에 ○나 "대표"라고 적습니다. 옆으로 적는 모양에서는 대표 칸에 이름을 적어도 됩니다.</li><li>먼저 [미리 보기]로 확인합니다. 빨강이 있으면 넣을 수 없습니다.</li><li>이주비 칸(대출액)이 있으면 이주비 원장에 대출을 만듭니다. 이미 대출이 있는 물건은 건드리지 않습니다.</li><li>다시 올리면 바뀐 것만 반영합니다. 엑셀에서 빠진 물건은 지우지 않습니다.</li><li>주민등록번호 칸이 있어도 앞 6자리만 읽습니다.</li></ul><div id="rores"></div></div>` : '<p class="mute">명부는 경리실무자와 재무책임자가 올립니다.</p>';
+    if (!W) return;
+    let parsed = null;
+    $('#roform').onclick = () => xlsxDownload('조합원 명부 양식.xlsx', { 명부: [{ 동: '101', 호: '1203', 성명: '김갑동', 생년월일: '650315', 연락처: '010-1234-5678', 지분: '1/2', 대표: '○', 주소: '', '환급 계좌': '', 구분: '아파트', 전용면적: 84.9, 대지지분: 42.5, '종전자산 평가액': 800000000, '분양신청 평형': '84A', 상태: '', 이주비: 400000000, 대출은행: '가은행', '금리(%)': 4.5, 대출일: '2027-03-02' }, { 동: '101', 호: '1203', 성명: '이을순', 생년월일: '670101', 연락처: '', 지분: '1/2', 대표: '', 주소: '', '환급 계좌': '', 구분: '', 전용면적: '', 대지지분: '', '종전자산 평가액': 800000000, '분양신청 평형': '', 상태: '', 이주비: '', 대출은행: '', '금리(%)': '', 대출일: '' }] });
+    $('#ropv').onclick = async () => {
+      const f = $('#rof').files[0]; if (!f) return toast('파일을 고르세요', true);
+      const { head, rows } = await readSheet(f, /동/); const { out, rec } = rosterRows(head, rows);
+      if (!out.length) return toast('읽은 줄이 없습니다. 제목 줄에 동, 호, 성명이 있는지 확인합니다.', true);
+      const pv = await call('roster_preview', { p_union: S.U, p_rows: out }), I = pv.info, red = +pv.red; parsed = out;
+      $('#rores').innerHTML = `<div class="panel" style="margin-top:10px"><b>찾은 칸</b> <span class="mute">${rec.map(esc).join(' · ')}</span></div>
+        <div class="kpi"><div><span>물건</span><b>${I.units}건</b><span style="display:block">새 물건 ${I.new_units}</span></div><div><span>사람</span><b>${I.people}명</b><span style="display:block">새 사람 ${I.new_people}</span></div><div><span>공유 물건</span><b>${I.shared}건</b></div><div><span>물건을 둘 이상 가진 사람</span><b>${I.multi}명</b></div><div><span>빨강</span><b class="${red ? 'c-bad' : 'c-ok'}" style="background:none">${red}건</b><span style="display:block">${red ? '고친 뒤 다시 올립니다' : '넣을 수 있습니다'}</span></div></div>`
+        + table([{ h: '등급', f: x => x.lv === 'red' ? '<span class="chip c-bad">빨강</span>' : '<span class="chip c-warn">노랑</span>' }, { h: '줄', f: x => x.row ?? '' }, { h: '동-호', k: 'key' }, { h: '내용', f: x => `<span style="white-space:normal">${esc(x.msg)}</span>` }], pv.issues, { empty: '확인할 것이 없습니다.' });
+      $('#rook').disabled = red > 0;
+    };
+    $('#rook').onclick = async () => {
+      if (!parsed) return; const res = await call('roster_apply', { p_union: S.U, p_rows: parsed, p_date: $('#rod').value });
+      toast(`넣었습니다. 새 사람 ${res.people_new}, 새 물건 ${res.units_new}, 지분 변경 ${res.share_changes}, 이주비 대출 ${res.loans_new}${res.skipped.length ? `, 건너뜀 ${res.skipped.length}` : ''}`, res.skipped.length > 0);
+      $('#rores').innerHTML = (res.skipped.length ? '<p class="c-warn" style="background:none;margin:10px 0 4px">건너뛴 물건</p>' + table([{ h: '동-호', k: 'row' }, { h: '까닭', k: 'why' }], res.skipped) : '<p class="c-ok" style="background:none;margin-top:10px">모두 넣었습니다.</p>');
+      $('#rook').disabled = true; parsed = null;
+    };
+  }
+}
+
 /* ===== 6-2. 수납대장 ===== */
 const SALE_SEG = { member: '조합원', member_store: '조합원 상가', general: '일반분양', general_store: '일반분양 상가', reserve: '보류지' };
 const SALE_ST = { done: ['c-ok', '완납'], partial: ['c-blue', '납부 중'], none: ['c-mute', '납부 전'], overdue: ['c-bad', '연체'], unsold: ['c-mute', '미분양'], cancelled: ['c-mute', '해약'] };
@@ -1097,7 +1175,7 @@ async function vSale() {
   const sum = (a, k) => a.reduce((x, r) => x + +r[k], 0);
   const box = (l, a) => { const sold = a.filter(r => r.status === 'normal'); return `<div><span>${l}</span><b>${sold.length} / ${a.length}세대</b><span style="display:block">청구 ${fmt(sum(sold, 'claim'))}</span><span style="display:block">받은 돈 ${fmt(sum(sold, 'paid'))}</span>${sum(sold, 'overdue_amt') ? `<span style="display:block;color:var(--red)">연체 ${fmt(sum(sold, 'overdue_amt'))}</span>` : ''}</div>`; };
   const gen = live.filter(r => !isM(r)), genSold = gen.filter(r => r.status === 'normal');
-  const nav = `<div class="sub-nav">${[['unit', '물건별 원장'], ['grid', '호수 배치표'], ['contract', '계약 대장 넣기'], ['late', `미납·연체 ${live.filter(r => r.state === 'overdue').length}`], ['recon', '장부 대사']].map(([k, l]) => `<button class="btn sm" data-sl="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>`;
+  const nav = `<div class="sub-nav">${[['unit', '물건별 원장'], ['grid', '호수 배치표'], ['contract', '계약 대장 넣기'], ['late', `미납·연체 ${live.filter(r => r.state === 'overdue').length}`], ['stock', `미분양 재고 ${live.filter(r => r.status === 'unsold').length}`], ['recon', '장부 대사']].map(([k, l]) => `<button class="btn sm" data-sl="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>`;
   $('#main').innerHTML = footList(['동·호 하나를 한 줄로 보고, 분양가에서 받은 돈까지 잇는 대장입니다.', '조합원 물건의 회차와 입금은 추가분담금 화면에서 넣은 것을 그대로 읽습니다.', '일반분양·상가·보류지의 계약, 납부 일정, 입금은 이 화면에서 넣습니다.', '수납대장은 전표를 만들지 않습니다. 돈이 들어온 전표는 통장 확인에서 만들고, [장부 대사]에서 두 금액이 같은지 봅니다.', `위쪽 기준 달(${S.month}) 말일까지의 금액입니다.`])
     + `<div class="kpi">${box('조합원(아파트·상가)', live.filter(isM))}${box('일반분양', live.filter(r => r.seg === 'general'))}${box('일반분양 상가·보류지', live.filter(r => r.seg === 'general_store' || r.seg === 'reserve'))}<div><span>일반분양 분양률</span><b>${gen.length ? (genSold.length / gen.length * 100).toFixed(1) + '%' : '-'}</b><span style="display:block">계약 ${genSold.length} · 미분양 ${gen.length - genSold.length}</span></div></div>` + nav + '<div id="slb"></div><div id="sld"></div>';
   document.querySelectorAll('[data-sl]').forEach(b => b.onclick = () => { S.saleTab = b.dataset.sl; vSale(); });
@@ -1114,6 +1192,7 @@ async function vSale() {
       <div class="grid2"><div><b>납부 일정</b>${table([{ h: '회차', k: 'seq' }, { h: '구분', f: b => esc(SALE_KIND[b.kind] || b.kind) + (b.payer === 'loan' ? ' <span class="mute">(대출 은행)</span>' : '') }, { h: '납기', k: 'due_date' }, { h: '금액', k: 'amount', n: 1 }, { h: '납부', k: 'paid', n: 1 }, { h: '미납', n: 1, f: b => +b.amount - +b.paid > 0 ? `<b class="${b.due_date < asof ? 'c-bad' : ''}" style="background:none">${fmt(+b.amount - +b.paid)}</b>` : '' }, { h: '연체료', n: 1, f: b => +b.penalty ? fmt(b.penalty) : '' },
           { h: '', f: b => W && !mem && c.status === 'normal' ? `<button class="btn sm slbd" data-id="${b.id}">지우기</button>` : '' }], d.bills, { empty: mem ? '회차가 없습니다. 추가분담금 > 부과·회차에서 넣습니다.' : '일정이 없습니다. 아래에서 만듭니다.' })}</div>
       <div><b>입금</b>${table([{ h: '입금일', k: 'paid_on' }, { h: '금액', k: 'amount', n: 1 }, { h: '입금자', k: 'depositor' }, { h: '메모', k: 'memo' }, { h: '', f: x => W && !mem ? `<button class="btn sm slrd" data-id="${x.id}">지우기</button>` : '' }], d.receipts, { empty: mem ? '확정한 입금이 없습니다. 추가분담금 > 입금 매칭에서 확정합니다.' : '입금이 없습니다.' })}</div></div>
+      <div class="bar" style="margin-top:10px"><button class="btn sm" id="sdp1">납부 확인서 인쇄</button>${d.bills.some(b => +b.amount - +b.paid > 0 && b.due_date < asof) ? '<button class="btn sm" id="sdp2">미납 안내문 인쇄</button>' : ''}</div>
       ${c.status === 'normal' ? `<div class="panel" style="margin-top:10px"><b>입주 때 정산 미리 보기</b><table class="ledger"><tbody>
         <tr><td>분양가</td><td class="n">${fmt(c.price)}</td><td class="mute"></td></tr>${mem ? `<tr><td>− 권리가액</td><td class="n">${fmt(c.rights_value)}</td><td class="mute">관리처분계획인가 때 금액. 비례율이 바뀌어도 그대로 둡니다</td></tr>` : ''}
         <tr><td>− 받은 돈</td><td class="n">${fmt(st.paid)}</td><td class="mute"></td></tr><tr><td>+ 연체료</td><td class="n">${fmt(st.penalty)}</td><td class="mute">${mem ? '정관·부과 결의의 이율' : `계약 대장의 연체율 ${(+c.penalty_rate * 100).toFixed(1)}%, 지금 미납액 기준 어림`}</td></tr>
@@ -1123,6 +1202,19 @@ async function vSale() {
         <div class="panel"><b>납부 일정 한 번에 만들기</b><div class="bar"><label class="f">계약금 %<input id="sbd" value="10" style="width:60px"></label><label class="f">중도금 횟수<input id="sbn" value="6" style="width:60px"></label><label class="f">잔금 %<input id="sbf" value="30" style="width:60px"></label><label class="f">계약금 납기<input type="date" id="sb1" value="${c.contract_on || today()}"></label><label class="f">중도금 간격(개월)<input id="sbg" value="4" style="width:60px"></label><label class="f">잔금 납기<input type="date" id="sb2"></label><button class="btn" id="sbok">만들기</button></div><p class="foot" style="margin:4px 0 0">이미 있는 일정은 지우고 다시 만듭니다. 입금이 있으면 만들 수 없습니다.</p></div></div>
         <div class="panel" style="margin-top:10px"><b>해약</b><div class="bar"><label class="f">해약일<input type="date" id="scd" value="${today()}"></label><label class="f">위약금(조합 수입)<input id="scf" inputmode="numeric" style="width:140px"></label><label class="f" style="flex:1">사유<input id="scn"></label><button class="btn" id="scok">해약 처리</button></div><ul class="foot" style="margin:4px 0 0"><li>줄은 지우지 않고 상태만 바꿉니다. 같은 동·호는 미분양으로 돌아옵니다.</li><li>환불한 돈은 입금에 음수로 적습니다. 받은 돈에서 환불을 뺀 금액이 위약금과 같아야 정리가 끝납니다.</li><li>환불 순서: 중도금 대출 상환 → 위약금 공제 → 나머지 환불.</li></ul></div>` : ''}</div>`;
     D.scrollIntoView({ block: 'nearest' });
+    const doc = late => {
+      const w = window.open('', '_blank'); if (!w) return toast('팝업이 막혀 있습니다. 이 사이트의 팝업을 허용합니다.', true);
+      const bl = late ? d.bills.filter(b => +b.amount - +b.paid > 0 && b.due_date < asof) : d.bills, tot = k => bl.reduce((a, b) => a + (k === 'un' ? +b.amount - +b.paid : +b[k]), 0);
+      w.document.write(`<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>${late ? '미납 안내문' : '납부 확인서'} ${esc(c.dong)}-${esc(c.ho)}</title><style>body{font-family:'Malgun Gothic',sans-serif;font-size:14px;margin:36px;color:#111;line-height:1.7}h1{text-align:center;font-size:24px;letter-spacing:6px;margin:0 0 22px}table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #333;padding:6px 9px}th{background:#f2f2f2}.n{text-align:right}.sg{margin-top:40px;text-align:center;font-size:16px}@media print{button{display:none}}</style></head><body>
+        <h1>${late ? '분양대금 미납 안내' : '납부 확인서'}</h1>
+        <table><tr><th style="width:120px">물건</th><td>${esc(c.dong)}동 ${esc(c.ho)}호 (${SALE_SEG[c.seg]})</td><th style="width:120px">${mem ? '조합원' : '계약자'}</th><td>${esc(d.name || '')}</td></tr><tr><th>분양가</th><td class="n">${fmt(c.price)}원</td><th>기준일</th><td>${asof}</td></tr></table>
+        <p>${late ? '아래 금액의 납부기일이 지났습니다. 확인하시고 납부해 주시기 바랍니다. 이미 납부하셨다면 조합 사무실로 알려 주십시오.' : '위 물건에 대하여 아래와 같이 납부하였음을 확인합니다.'}</p>
+        <table><thead><tr><th>회차</th><th>구분</th><th>납부기일</th><th>청구 금액</th><th>납부 금액</th><th>미납 금액</th>${late ? '<th>연체료</th>' : ''}</tr></thead><tbody>${bl.map(b => `<tr><td>${b.seq}</td><td>${esc(SALE_KIND[b.kind] || b.kind)}</td><td>${b.due_date}</td><td class="n">${fmt(b.amount)}</td><td class="n">${fmt(b.paid)}</td><td class="n">${fmt(+b.amount - +b.paid)}</td>${late ? `<td class="n">${+b.penalty ? fmt(b.penalty) : ''}</td>` : ''}</tr>`).join('')}
+        <tr><th colspan="3">합계</th><th class="n">${fmt(tot('amount'))}</th><th class="n">${fmt(tot('paid'))}</th><th class="n">${fmt(tot('un'))}</th>${late ? `<th class="n">${fmt(st.penalty)}</th>` : ''}</tr></tbody></table>
+        ${late && !mem ? '<p style="font-size:12px;color:#444">연체료는 기준일의 미납액으로 어림한 금액입니다. 실제 금액은 분양계약서에 따라 납부일 기준으로 계산합니다.</p>' : ''}
+        <p class="sg">${asof.slice(0, 4)}년 ${+asof.slice(5, 7)}월 ${+asof.slice(8, 10)}일<br><br><b>${esc(S.uname)}</b> (직인)</p><p><button onclick="window.print()">인쇄</button></p></body></html>`); w.document.close();
+    };
+    $('#sdp1').onclick = () => doc(false); if ($('#sdp2')) $('#sdp2').onclick = () => doc(true);
     if ($('#srok')) {
       numIn($('#scf')); const sv = async () => { const a = Number($('#sra').value.replace(/[^0-9\-]/g, '')) || 0; if (!$('#srd').value || !a) return toast('입금일과 금액을 넣습니다.', true);
         await q(sb.from('sale_receipts').insert({ union_id: S.U, contract_id: id, paid_on: $('#srd').value, amount: a, depositor: $('#srn').value || null, memo: $('#srm').value || null })); toast('입금을 넣었습니다.'); await vSale(); detail(id); };
@@ -1162,14 +1254,22 @@ async function vSale() {
   }
   if (tab === 'contract') {
     B.innerHTML = W ? `<div class="grid2"><div class="card"><h2>1. 조합원 물건 불러오기</h2><p class="foot" style="margin:0 0 8px">조합원 명부(동·호)에서 계약 대장에 없는 물건을 만듭니다. 분양가와 권리가액은 부담금·청산 > 청산금의 금액과 확정 비례율로 채웁니다. 금액은 엑셀로 다시 올려 고칠 수 있습니다.</p><button class="btn pri" id="slsync">조합원 물건 불러오기</button></div>
-      <div class="card"><h2>2. 엑셀로 올리기</h2><div class="bar"><select id="slk"><option value="contract">계약 대장</option><option value="bill">납부 일정(일반분양)</option><option value="receipt">입금(일반분양)</option></select><input type="file" id="slf" accept=".xlsx,.xls,.csv"><button class="btn pri" id="slup">올리기</button><button class="btn" id="slform">양식 내려받기</button></div>
-      <ul class="foot" style="margin:6px 0 0"><li>계약 대장 열: 구분, 동, 호, 계약자, 평형, 면적, 분양가, 토지분, 부가세, 권리가액, 계약일, 상태, 연체율(%).</li><li>구분은 조합원, 조합원 상가, 일반분양, 일반분양 상가, 보류지 중 하나입니다. 비어 있으면 올리지 않습니다.</li><li>팔리지 않은 물건은 상태에 "미분양"이라고 적습니다. 계약자는 비워 둡니다.</li><li>납부 일정 열: 동, 호, 회차, 구분(계약금·중도금·잔금), 납기, 금액, 납부 주체(본인·대출).</li><li>입금 열: 동, 호, 입금일, 금액, 입금자, 메모. 같은 줄을 두 번 올려도 한 번만 들어갑니다.</li><li>같은 동·호를 다시 올리면 그 줄을 고칩니다.</li></ul><div id="slres"></div></div></div>` : '<p class="mute">계약 대장은 경리실무자와 재무책임자가 넣습니다.</p>';
+      <div class="card"><h2>2. 엑셀로 올리기</h2><div class="bar"><select id="slk"><option value="contract">계약 대장</option><option value="bill">납부 일정(일반분양)</option><option value="receipt">입금(일반분양)</option><option value="match">은행 입금 내역(동·호 없이, 이름으로 맞춤)</option></select><input type="file" id="slf" accept=".xlsx,.xls,.csv"><button class="btn pri" id="slup">올리기</button><button class="btn" id="slform">양식 내려받기</button></div>
+      <ul class="foot" style="margin:6px 0 0"><li>계약 대장 열: 구분, 동, 호, 계약자, 평형, 면적, 분양가, 토지분, 부가세, 권리가액, 계약일, 상태, 연체율(%).</li><li>구분은 조합원, 조합원 상가, 일반분양, 일반분양 상가, 보류지 중 하나입니다. 비어 있으면 올리지 않습니다.</li><li>팔리지 않은 물건은 상태에 "미분양"이라고 적습니다. 계약자는 비워 둡니다.</li><li>납부 일정 열: 동, 호, 회차, 구분(계약금·중도금·잔금), 납기, 금액, 납부 주체(본인·대출).</li><li>입금 열: 동, 호, 입금일, 금액, 입금자, 메모. 같은 줄을 두 번 올려도 한 번만 들어갑니다.</li><li>같은 동·호를 다시 올리면 그 줄을 고칩니다.</li><li>은행 입금 내역은 입금일, 금액, 입금자 칸만 있으면 됩니다. 입금자 이름이 계약자와 같거나 이름에 동·호가 들어 있으면 넣고, 못 맞춘 줄은 아래에 보여 줍니다.</li></ul><div id="slres"></div></div></div>` : '<p class="mute">계약 대장은 경리실무자와 재무책임자가 넣습니다.</p>';
     if (W) {
       $('#slsync').onclick = async () => { const n = await call('sale_sync_members', { p_union: S.U }); toast(n ? `조합원 물건 ${n}건을 만들었습니다.` : '새로 만들 물건이 없습니다.'); S.saleTab = 'unit'; vSale(); };
       $('#slform').onclick = () => xlsxDownload('수납대장 올리기 양식.xlsx', { 계약대장: [{ 구분: '일반분양', 동: '201', 호: '301', 계약자: '홍길동', 평형: '84A', 면적: 84.9, 분양가: 1000000000, 토지분: 400000000, 부가세: 0, 권리가액: '', 계약일: '2027-09-01', 상태: '', '연체율(%)': 10 }, { 구분: '일반분양', 동: '201', 호: '302', 계약자: '', 평형: '84A', 면적: 84.9, 분양가: 1000000000, 토지분: 400000000, 부가세: 0, 권리가액: '', 계약일: '', 상태: '미분양', '연체율(%)': 10 }],
         납부일정: [{ 동: '201', 호: '301', 회차: 1, 구분: '계약금', 납기: '2027-09-01', 금액: 100000000, '납부 주체': '본인' }], 입금: [{ 동: '201', 호: '301', 입금일: '2027-09-01', 금액: 100000000, 입금자: '홍길동', 메모: '' }] });
       $('#slup').onclick = async () => {
         const f = $('#slf').files[0], kind = $('#slk').value; if (!f) return toast('파일을 고르세요', true);
+        if (kind === 'match') {
+          const { head, rows } = await readSheet(f, /입금|거래일|날짜/); const cp = col(head, /입금일|거래일|날짜|일자/), ca = col(head, /입금액|^금액|맡기신|입금/), cn = col(head, /입금자|의뢰인|적요|내용|보낸/);
+          if (cp < 0 || ca < 0 || cn < 0) return toast('입금일, 금액, 입금자 칸을 찾지 못했습니다: ' + head.join(', '), true);
+          const res = await call('sale_match', { p_union: S.U, p_rows: rows.map((r, i) => ({ paid_on: toDate(r[cp]) || '', amount: String(toNum(r[ca])), depositor: String(r[cn] ?? '').trim(), seq: String(i) })).filter(x => x.paid_on && +x.amount > 0) });
+          toast(`${res.ok}줄을 맞춰 넣었습니다.${res.unmatched.length ? ` 못 맞춘 줄 ${res.unmatched.length}건` : ''}`, res.unmatched.length > 0);
+          $('#slres').innerHTML = res.unmatched.length ? '<p class="c-warn" style="background:none;margin:10px 0 4px">못 맞춘 줄(물건별 원장에서 물건을 열어 손으로 넣습니다)</p>' + table([{ h: '입금일', k: 'paid_on' }, { h: '금액', n: 1, f: x => fmt(x.amount) }, { h: '입금자', k: 'depositor' }, { h: '까닭', k: 'why' }], res.unmatched) : '<p class="c-ok" style="background:none;margin-top:10px">모든 줄을 맞췄습니다.</p>';
+          return;
+        }
         const { head, rows } = await readSheet(f, /^동/); const c = re => col(head, re), g = (r, i) => i >= 0 ? String(r[i] ?? '').trim() : '', gn = (r, i) => i >= 0 && String(r[i] ?? '').trim() !== '' ? String(toNum(r[i])) : '', gd = (r, i) => i >= 0 && r[i] !== '' ? (toDate(r[i]) || '') : '';
         const C = { dong: c(/^동/), ho: c(/^호/), seg: c(/구분/), buyer: c(/계약자|성명|이름/), type_name: c(/평형|타입/), area: c(/면적/), price: c(/^분양가|분양금액/), price_land: c(/토지/), vat: c(/부가세/), rights: c(/권리가액/), con: c(/계약일/), status: c(/상태/), pen: c(/연체율/), seq: c(/회차/), due: c(/납기/), amt: c(/^금액|입금액/), payer: c(/납부주체|주체/), paid: c(/입금일|거래일|날짜/), dep: c(/입금자|의뢰인/), memo: c(/메모|적요|비고/) };
         if (C.dong < 0 || C.ho < 0) return toast('동·호 열을 찾지 못했습니다: ' + head.join(', '), true);
@@ -1181,6 +1281,16 @@ async function vSale() {
         $('#slres').innerHTML = res.skipped.length ? `<p class="c-warn" style="background:none;margin:10px 0 4px">넘어간 줄</p>` + table([{ h: '동-호', k: 'row' }, { h: '까닭', k: 'why' }], res.skipped) : '<p class="c-ok" style="background:none;margin-top:10px">모든 줄을 넣었습니다.</p>';
       };
     }
+  }
+  if (tab === 'stock') {
+    const rows = live.filter(r => r.status === 'unsold'), log = rows.length ? await q(sb.from('sale_price_log').select('*, sale_contracts(dong, ho)').eq('union_id', S.U).order('created_at', { ascending: false }).limit(200)) : [];
+    B.innerHTML = footList(['팔리지 않은 물건과 해약 뒤 돌아온 물건입니다.', '분양가를 고치면 바꾼 날과 앞뒤 금액이 아래 이력에 남습니다.', '다시 팔리면 [계약 대장 넣기]에서 같은 동·호로 계약자와 계약일을 올립니다. 상태 칸은 비워 둡니다.'])
+      + `<div class="bar"><span class="mute">${rows.length}건 · 분양가 합계 ${fmt(sum(rows, 'price'))}</span><span class="sp"></span><button class="btn" id="slx">엑셀</button></div>`
+      + table([{ h: '구분', f: r => SALE_SEG[r.seg] }, { h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '평형', k: 'type_name' }, { h: '면적', k: 'area', n: 1 }, { h: '분양가', n: 1, f: r => W ? `<input class="slpr" data-id="${r.contract_id}" value="${(+r.price).toLocaleString('ko-KR')}" inputmode="numeric" style="width:150px;text-align:right" aria-label="분양가">` : fmt(r.price) }], rows, { empty: '미분양 물건이 없습니다.' })
+      + `<h3 style="margin:16px 0 4px">분양가 변경 이력</h3>` + table([{ h: '바꾼 날', k: 'changed_on' }, { h: '동-호', f: x => x.sale_contracts ? `${esc(x.sale_contracts.dong)}-${esc(x.sale_contracts.ho)}` : '' }, { h: '앞 금액', k: 'old_price', n: 1 }, { h: '뒤 금액', k: 'new_price', n: 1 }, { h: '차이', n: 1, f: x => fmt(+x.new_price - +x.old_price) }], log, { empty: '바꾼 적이 없습니다.' });
+    $('#slx').onclick = () => xlsxDownload(`미분양 재고_${S.uname}_${S.month}.xlsx`, { 미분양: xlRows(rows), 가격이력: log.map(x => ({ '바꾼 날': x.changed_on, 동: x.sale_contracts?.dong, 호: x.sale_contracts?.ho, '앞 금액': +x.old_price, '뒤 금액': +x.new_price })) });
+    B.querySelectorAll('.slpr').forEach(el => { numIn(el); el.onchange = async () => { const v = toNum(el.value); if (!(v > 0)) return toast('분양가를 넣습니다.', true); await q(sb.from('sale_contracts').update({ price: v }).eq('id', el.dataset.id)); toast('분양가를 고쳤습니다. 이력에 남겼습니다.'); vSale(); };
+      el.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); el.blur(); } }; });
   }
   if (tab === 'recon') {
     const r = await call('sale_recon', { p_union: S.U, p_to: asof });
@@ -1485,12 +1595,12 @@ async function vMove() {
     q(sb.from('move_sources').select('*').eq('union_id', S.U).order('created_at')), q(sb.from('units').select('id,dong,ho,active,members(name)').eq('union_id', S.U).eq('active', true).order('dong').order('ho'))]);
   const T = k => sum.reduce((a, r) => a + +r[k], 0), ulab = u => `${u.dong}-${u.ho} ${u.members?.name || ''}`.trim(), uByLab = Object.fromEntries(units.map(u => [ulab(u), u.id]));
   const card = (l, v, s) => `<div><div class="mute">${l}</div><b style="font-size:18px">${v}</b>${s ? `<div class="mute" style="font-size:12px">${s}</div>` : ''}</div>`;
-  const nav = `<div class="sub-nav">${[['unit', '물건별 원장'], ['loan', `대출 ${led.length}`], ['src', `대출 원천 ${src.length}`], ['int', '이자 내역'], ['settle', '상계·정산'], ['recon', '장부 대사']].map(([k, l]) => `<button class="btn sm" data-mv="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>`;
+  const nav = `<div class="sub-nav">${[['unit', '물건별 원장'], ['loan', `대출 ${led.length}`], ['src', `대출 원천 ${src.length}`], ['int', '이자 내역'], ['settle', '상계·정산'], ['recon', '장부 대사'], ['split', '공유자 배분'], ['bank', '은행 자료 대조']].map(([k, l]) => `<button class="btn sm" data-mv="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>`;
   $('#main').innerHTML = footList(['조합원 한 사람(한 물건)의 이주비를 빌린 날부터 분담금·청산금과 상계할 때까지 잇는 원장입니다.', '은행이 조합원에게 바로 빌려준 원금은 조합 장부에 잡지 않습니다. 조합이 대신 낸 이자만 장부에 잡습니다.', '조합이 빌려 조합원에게 다시 빌려준 돈은 원금도 장부(114 이주비대여금)에 잡습니다.', '돈이 나간 전표(이자 지급, 대여 실행)는 통장 확인에서 만듭니다. 원장은 그 금액이 장부와 맞는지 [장부 대사]에서 보여 줍니다.', '돈이 움직이지 않는 전표(미수이자, 상계)만 이 화면에서 초안을 만듭니다.', `위쪽 기준 달(${S.month}) 말일까지의 금액입니다.`])
     + `<div class="panel" style="display:flex;gap:26px;flex-wrap:wrap">${card('대출 물건', sum.filter(r => r.active).length + '건')}${card('조합이 빌려준 원금', fmt(T('principal_a')), '장부 114')}${card('조합원 직접 대출 원금', fmt(T('principal_b')), '장부 밖')}${card('사업비로 처리한 이자', fmt(T('int_project')), '장부 181')}${card('조합원 부담 대납 이자', fmt(T('int_adv')), '장부 119')}${card('상계 예정액', fmt(T('remain')), '원금 + 대납 이자 + 미수이자')}</div>` + nav + '<div id="mvb"></div>';
   document.querySelectorAll('[data-mv]').forEach(b => b.onclick = () => { S.mvTab = b.dataset.mv; vMove(); });
   const B = $('#mvb'), ulist = `<datalist id="mvul">${units.map(u => `<option value="${esc(ulab(u))}">`).join('')}</datalist>`;
-  const noUnits = units.length ? '' : '<p class="c-warn">조합원 명부(동·호)가 아직 없습니다. 분담금 > 추가분담금 화면에서 명부 엑셀을 먼저 올립니다.</p>';
+  const noUnits = units.length ? '' : '<p class="c-warn">조합원 명부(동·호)가 아직 없습니다. 분담금·분양대금 > 조합원 명부에서 명부 엑셀을 먼저 올립니다.</p>';
   const numIn = el => el.addEventListener('input', () => { const n = toNum(el.value); el.value = n ? n.toLocaleString('ko-KR') : ''; });
   const enterNext = sel => { const ins = [...B.querySelectorAll(sel)]; ins.forEach((i, k) => i.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); (ins[k + 1] || ins[0]).focus(); } }); };
 
@@ -1581,6 +1691,25 @@ async function vMove() {
     B.querySelectorAll('.msun').forEach(b => b.onclick = async () => { if (!confirm('이 상계를 취소할까요? 결재 전 전표 초안도 함께 지워집니다.')) return; await call('move_settle_undo', { p_id: b.dataset.id }); toast('상계를 취소했습니다.'); vMove(); });
   }
 
+  if (tab === 'split') {
+    const r = await call('move_share_split', { p_union: S.U, p_to: asof });
+    B.innerHTML = footList(['공유 물건의 이주비를 지분율대로 사람마다 나눠 보여 줍니다.', '지분율은 조합원 명부 > 지분 표의 값입니다. 지분 표에 줄이 없는 물건은 대표조합원 100%로 봅니다.', '상계·정산은 물건 단위로 합니다. 이 표는 사람별 몫을 알려 주는 용도입니다.'])
+      + `<div class="bar"><span class="mute">${r.length}줄</span><span class="sp"></span><button class="btn" id="bxl">엑셀</button></div>`
+      + table([{ h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '이름', k: 'name' }, { h: '지분율', n: 1, f: x => (+x.share_pct).toFixed(2).replace(/\.?0+$/, '') + '%' }, { h: '대표', f: x => x.is_rep ? '<span class="chip c-blue">대표</span>' : '' }, { h: '원금 몫', k: 'principal', n: 1 }, { h: '조합 대납 이자 몫', k: 'interest_adv', n: 1 }, { h: '미수이자 몫', k: 'interest_recv', n: 1 }, { h: '상계할 금액 몫', k: 'remain', n: 1 }], r, { empty: '이주비 대출이 없습니다.' });
+    $("#bxl").onclick = () => xlsxDownload(`이주비 공유자 배분_${S.uname}_${S.month}.xlsx`, { 공유자배분: r.map(x => ({ 동: x.dong, 호: x.ho, 이름: x.name, '지분율(%)': +x.share_pct, 대표: x.is_rep ? '대표' : '', '원금 몫': +x.principal, '조합 대납 이자 몫': +x.interest_adv, '미수이자 몫': +x.interest_recv, '상계할 금액 몫': +x.remain })) });
+  }
+  if (tab === 'bank') {
+    B.innerHTML = footList(['은행이 보내 준 대출 잔액 명세를 올려 원장과 견줍니다.', '엑셀에는 동, 호, 잔액(대출잔액) 칸이 있어야 합니다.', '올린 자료는 저장하지 않습니다. 견주기만 합니다.'])
+      + `<div class="bar"><input type="file" id="mvbf" accept=".xlsx,.xls,.csv"><button class="btn pri" id="mvbu">견주기</button></div><div id="mvbr"></div>`;
+    $('#mvbu').onclick = async () => {
+      const f = $('#mvbf').files[0]; if (!f) return toast('파일을 고르세요', true);
+      const { head, rows } = await readSheet(f, /동/); const cd = col(head, /^동/), ch = col(head, /^호/), cb = col(head, /잔액|대출금|대출액|원금/);
+      if (cd < 0 || ch < 0 || cb < 0) return toast('동, 호, 잔액 칸을 찾지 못했습니다: ' + head.join(', '), true);
+      const r = await call('move_bank_compare', { p_union: S.U, p_to: asof, p_rows: rows.filter(x => String(x[cd] ?? '').trim()).map(x => ({ dong: String(x[cd]).trim(), ho: String(x[ch]).trim(), balance: String(toNum(x[cb])) })) });
+      const bad = r.filter(x => +x.diff !== 0);
+      $('#mvbr').innerHTML = `<p style="margin:10px 0 4px">${r.length}건 가운데 다른 것 <b class="${bad.length ? 'c-bad' : 'c-ok'}" style="background:none">${bad.length}건</b></p>` + table([{ h: '동', k: 'dong' }, { h: '호', k: 'ho' }, { h: '조합원', k: 'name' }, { h: '원장 잔액', k: 'ledger', n: 1 }, { h: '은행 잔액', k: 'bank', n: 1 }, { h: '차이', n: 1, f: x => +x.diff ? `<b class="c-bad" style="background:none">${fmt(x.diff)}</b>` : '0' }, { h: '결과', k: 'note' }], bad.concat(r.filter(x => +x.diff === 0)));
+    };
+  }
   if (tab === 'recon') {
     const rc = await call('move_recon', { p_union: S.U, p_to: asof });
     B.innerHTML = table([{ h: '맞춰 볼 것', k: 'item' }, { h: '장부 계정', k: 'account' }, { h: '원장 금액', k: 'ledger', n: 1 }, { h: '장부 잔액', k: 'book', n: 1 }, { h: '차이', n: 1, f: r => Math.abs(r.diff) >= 1 ? `<b class="c-bad">${fmt(r.diff)}</b>` : '<b class="c-ok">맞음</b>' }, { h: '설명', f: r => `<span class="mute" style="white-space:normal">${esc(r.note)}</span>` }], rc)
