@@ -134,6 +134,40 @@ b[class^="c-"],b[class*=" c-"],li[class^="c-"],span[class^="c-"]{background:none
 .side{gap:10px}.side nav button{padding:6px 10px;font-size:14.5px}.side .grp{margin:10px 8px 3px}
 .ledger input:not([type=checkbox]),.ledger select{min-height:32px;padding:4px 8px}
 .sub-nav{position:sticky;top:0;background:var(--bg,#f4f5f7);padding:6px 0;z-index:5}
+
+/* 색: 이북 녹색은 '지금 있는 곳' 표시에만 쓴다. 누르는 단추는 파랑 그대로 */
+:root{--brand:#0f7f5c;--brandbg:#eaf5f0;--brandline:#b9dccd}
+.side nav button[aria-selected=true]{background:var(--brandbg);color:var(--brand);box-shadow:inset 3px 0 0 var(--brand)}
+.side nav button b{background:var(--brand)}
+.ptitle h1{position:relative;padding-left:14px}.ptitle h1::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:4px;border-radius:2px;background:var(--brand)}
+.sub-nav button[aria-pressed=true]{background:var(--brandbg);border-color:var(--brandline);color:var(--brand)}
+.kpi div{border-top:3px solid var(--brandline)}
+thead th{box-shadow:inset 0 -2px 0 var(--brandline)}
+.booklink{font-size:13px;color:var(--brand);text-decoration:none;border:1px solid var(--brandline);background:var(--brandbg);border-radius:14px;padding:3px 11px;white-space:nowrap}.booklink:hover{border-color:var(--brand)}
+/* 왼쪽 메뉴: 묶음을 접고 편다 */
+.side .g{display:block}
+.side button.grp{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:6px;width:100%;font-size:13px;color:var(--ink);font-weight:800;margin:8px 0 2px;padding:6px 8px;border-left:3px solid var(--gc,var(--blue));line-height:1.2;border-radius:0 6px 6px 0}
+.side button.grp:hover{background:var(--head)}.side button.grp:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.side button.grp[data-g='4']{--gc:#7c5cc4}
+.side button.grp .gn{margin-left:auto;font-size:12px;font-weight:600;color:var(--mute)}
+.side button.grp .gc{font-size:11px;font-weight:700;background:var(--brand);color:#fff;border-radius:10px;padding:0 7px;line-height:18px}
+.side button.grp::after{content:"▾";font-size:11px;color:var(--mute);transition:transform .12s}.side .g.shut button.grp::after{transform:rotate(-90deg)}
+.side .g.shut nav{display:none}
+.findbtn{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:8px;width:100%;border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:14px;color:var(--mute);background:var(--bg)}
+.findbtn:hover{border-color:var(--brandline);color:var(--ink2)}.findbtn .kbd{margin-left:auto}.findbtn:focus-visible{outline:2px solid var(--blue)}
+/* 찾기 창 */
+.pal{position:fixed;inset:0;background:rgba(20,28,38,.38);z-index:60;display:flex;justify-content:center;align-items:flex-start;padding:9vh 16px 16px}
+.pal .box{background:var(--surface);border-radius:12px;width:min(680px,100%);max-height:78vh;display:flex;flex-direction:column;box-shadow:0 18px 50px rgba(0,0,0,.25);overflow:hidden}
+.pal input{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:15px 18px;font-size:17px;min-height:0;outline:none;width:100%}
+.pal .res{overflow:auto;padding:6px}
+.pal .it{display:flex;gap:10px;align-items:baseline;padding:8px 12px;border-radius:8px;cursor:pointer}
+.pal .it[aria-selected=true]{background:var(--brandbg)}
+.pal .it .k{flex:none;font-size:12px;font-weight:700;border-radius:10px;padding:1px 9px;background:var(--head);color:var(--ink2);min-width:4.6em;text-align:center}
+.pal .it .k.m{background:var(--bluebg);color:var(--blue2)}.pal .it .k.a{background:#fdf3df;color:#9a6200}.pal .it .k.t{background:#efe9fb;color:#5b3fa8}.pal .it .k.b{background:var(--brandbg);color:var(--brand)}
+.pal .it .d{color:var(--mute);font-size:13px;margin-left:auto;text-align:right}
+.pal .hint{padding:8px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--mute);display:flex;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){.side .g.shut nav{display:flex}.side button.grp{display:none}.findbtn{width:auto}}
+@media print{.pal{display:none!important}}
 </style>
 </head>
 <body>
@@ -363,18 +397,81 @@ function renderNoUnion() {
 
 const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금·분양대금', [['roster', '조합원 명부'], ['sale', '수납대장'], ['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['move', '이주비 원장'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
+/* ===== 왼쪽 메뉴 접기, 이북 연결, 찾기 ===== */
+const NAV_KEY = 'johap.nav.open';
+function navState() { try { return JSON.parse(localStorage.getItem(NAV_KEY) || 'null'); } catch (e) { return null; } }
+function navOpen(gi) { const st = navState(), cur = MENU.findIndex(([, l]) => l.some(([k]) => k === S.tab)); return gi === cur || (st ? st.includes(gi) : gi === 0); }
+function navSave() { try { localStorage.setItem(NAV_KEY, JSON.stringify([...document.querySelectorAll('.side .g')].filter(g => !g.classList.contains('shut')).map(g => +g.dataset.gi))); } catch (e) { /* 저장이 안 되는 환경에서는 그냥 둡니다 */ } }
+// 화면마다 이어지는 이북 쪽
+const BOOK = {
+  close: ['accounting/회계처리-기준#_8-1-결산-순서', '결산 순서'], upload: ['accounting/회계처리-기준#_2-2-세-겹-꼬리표의-구성', '꼬리표'], card: ['stages/10-공사기간-조합운영', '조합 운영비'],
+  invoice: ['accounting/회계처리-기준#규칙-7-토지-관련-매입세액-불공제와-공통매입세액-안분-부가법§39', '매입세액'], journal: ['accounting/회계처리-기준#_5-대표-분개-모음', '대표 분개 모음'],
+  books: ['accounting/회계처리-기준#_6-계정과목과-세무태그', '계정과목'], report: ['accounting/회계처리-기준#_8-결산과-감사', '결산과 감사'], brief: ['stages/10-공사기간-조합운영', '공사기간 조합 운영'],
+  tax: ['accounting/회계처리-기준#규칙-5-진행기준에-따른-수익·원가-인식-법인령§69', '진행기준'], plan: ['stages/07-관리처분계획인가', '관리처분계획'], disclose: ['accounting/회계처리-기준#_8-3-정보공개-도정법§124', '정보공개'],
+  export: ['accounting/회계처리-기준#규칙-10-신고-자료-내보내기', '신고 자료 내보내기'], roster: ['stages/06-분양신청-종전자산평가', '분양신청·종전자산'], sale: ['stages/09-일반분양', '일반분양'],
+  levy: ['accounting/회계처리-기준#_7-분담금-수납과-연체-관리', '분담금 수납'], late: ['accounting/회계처리-기준#_7-3-연체료-계산', '연체료'], consent: ['stages/03-조합설립', '조합설립'], meeting: ['stages/03-조합설립', '총회'],
+  transfer: ['stages/06-분양신청-종전자산평가', '조합원 지위'], reloc: ['stages/08-이주-철거-착공', '이주·철거'], move: ['accounting/회계처리-기준#규칙-4-이자비용과-조합원부담이자', '이주비 이자'],
+  contract: ['stages/04-시공자-선정', '계약'], giseong: ['stages/10-공사기간-조합운영', '기성'], rental: ['stages/11-준공-입주', '준공·입주'], sim: ['guide/사업-한눈에', '사업 한눈에'],
+  rebuild: ['stages/13-청산금-재건축부담금', '청산금·재건축부담금'], wizard: ['guide/이-책을-보는-법', '이 책을 보는 법'], stage: ['stages/14-해산-청산', '해산·청산'], setup: ['accounting/회계처리-기준#_2-장부의-기준', '장부의 기준'] };
+const BOOKS = [['사업 한눈에 보기', 'guide/사업-한눈에'], ['회계처리 기준(규칙 10개)', 'accounting/회계처리-기준'], ['대표 분개 모음', 'accounting/회계처리-기준#_5-대표-분개-모음'], ['용어 풀이', 'reference/용어-풀이'], ['예규·판례', 'reference/예규-판례'], ['쟁점 문답 찾아보기', '문답-찾기'],
+  ['1. 정비구역 지정', 'stages/01-정비구역-지정'], ['2. 추진위원회', 'stages/02-추진위원회'], ['3. 조합설립', 'stages/03-조합설립'], ['4. 시공자 선정', 'stages/04-시공자-선정'], ['5. 사업시행계획인가', 'stages/05-사업시행계획인가'], ['6. 분양신청·종전자산평가', 'stages/06-분양신청-종전자산평가'],
+  ['7. 관리처분계획인가', 'stages/07-관리처분계획인가'], ['8. 이주·철거·착공', 'stages/08-이주-철거-착공'], ['9. 일반분양', 'stages/09-일반분양'], ['10. 공사기간 조합 운영', 'stages/10-공사기간-조합운영'], ['11. 준공·입주', 'stages/11-준공-입주'], ['12. 이전고시', 'stages/12-이전고시'],
+  ['13. 청산금·재건축부담금', 'stages/13-청산금-재건축부담금'], ['14. 해산·청산', 'stages/14-해산-청산']];
+// 메뉴 안에 든 기능 낱말(찾기용)
+const MENU_KEYS = { close: '마감 점검 잠금 결산 분개 빨강 노랑', upload: '통장 은행 거래내역 엑셀 올리기 분류 꼬리표', card: '법인카드 카드 사용내역 업무추진비', invoice: '세금계산서 계산서 매입 매출 부가세',
+  journal: '전표 결의서 대체전표 분개 결재 취소전표 자주 쓰는 분개', books: '시산표 계정별원장 거래처원장 금전출납부 잔액', report: '재무상태표 운영계산서 자금수지계산서 공사원가명세서 사업비명세서 예산결산대비표 구분경리 주석',
+  brief: '조합장 총회 보고서 요약', tax: '부가세 안분 원천세 수익 원가 인식 진행기준 진행률 법정 기한 취득세 설정값', plan: '사업비 계획 예산 편성 전용 예비비 준예산 비례율', disclose: '정보공개 분기 자금수지보고서 업무추진비 공개',
+  export: '더존 내보내기 신고 자료', roster: '명부 조합원 물건 지분 공유 대표조합원 엑셀', sale: '수납대장 분양대금 계약 중도금 잔금 미분양 해약 납부 확인서 미납 안내문', levy: '분담금 추가분담금 가상계좌 입금 충당',
+  late: '연체 연체료 미납', consent: '동의서 동의율', meeting: '총회 의결 정족수', transfer: '조합원 변동 승계 매매 상속 증여 명의변경', reloc: '이주 이주 현황 세입자', move: '이주비 대출 이자 대납 상계 정산 공유자 배분 은행 대조',
+  contract: '계약 대장 용역 공사 견적 입찰', giseong: '기성 공사비', rental: '임대주택 임대', sim: '사업성 비례율 시뮬레이터 추정', rebuild: '부담금 청산금 재건축부담금 확정 비례율', wizard: '조합 개설 처음 준비', stage: '단계 기수 추진위 조합 청산 넘겨오기 기초 금액',
+  setup: '설정 거래처 계정과목 통장 사용자 권한 규정 값', multi: '여러 조합 현황' };
+function findItems() {
+  const out = [];
+  MENU.forEach(([g, l]) => l.forEach(([k, t]) => { if (k !== 'multi' || S.unions.some(u => u.role === 'tax')) out.push({ k: 'm', kl: '메뉴', t, d: g, key: t + ' ' + g + ' ' + (MENU_KEYS[k] || ''), run: () => go(k) }); }));
+  JTPL.forEach((x, i) => out.push({ k: 't', kl: '분개', t: x[0], d: x[1].map(([a, dc]) => (dc === 'd' ? '차 ' : '대 ') + a).join(' · '), key: x[0] + ' ' + (x[3] || '') + ' ' + x[1].map(([a]) => a + acctName(a)).join(' ') + ' ' + x[2], run: () => { S.pendingTpl = i; go('journal'); } }));
+  (S.accounts || []).filter(a => a.active !== false).forEach(a => out.push({ k: 'a', kl: '계정', t: `${a.code} ${a.name}`, d: a.grp || '', key: `${a.code} ${a.name} ${a.grp || ''} ${a.budget_code || ''}`, run: () => { bookView = 'acct'; S.bookAcct = a.code; go('books'); } }));
+  BOOKS.forEach(([t, u]) => out.push({ k: 'b', kl: '이북', t, d: '새 창', key: t + ' 이북 책', run: () => window.open('../' + u, '_blank', 'noopener') }));
+  return out;
+}
+function openFind() {
+  if ($('#pal')) return; const items = findItems(), norm = x => x.toLowerCase().replace(/\s+/g, '');
+  const el = document.createElement('div'); el.className = 'pal'; el.id = 'pal';
+  el.innerHTML = `<div class="box" role="dialog" aria-label="찾기"><input id="palq" placeholder="메뉴, 계정과목, 분개, 이북 쪽을 찾습니다. 예: 이주비, 253, 해약, 시산표" autocomplete="off" aria-label="찾을 낱말"><div class="res" id="palr" role="listbox"></div><div class="hint"><span><span class="kbd">↑</span> <span class="kbd">↓</span> 고르기</span><span><span class="kbd">Enter</span> 열기</span><span><span class="kbd">Esc</span> 닫기</span></div></div>`;
+  document.body.appendChild(el); let cur = 0, shown = [];
+  const close = () => el.remove();
+  const draw = () => {
+    const ws = $('#palq').value.trim().split(/\s+/).filter(Boolean).map(norm);
+    const numFirst = /^\d/.test(ws[0] || ''), rank = it => (numFirst ? { a: 0, t: 1, m: 2, b: 3 } : { m: 0, t: 1, a: 2, b: 3 })[it.k] + (ws.length && norm(it.t).startsWith(ws[0]) ? -0.5 : 0);
+    shown = (ws.length ? items.filter(it => { const h = norm(it.key); return ws.every(w => h.includes(w)); }).sort((x, y) => rank(x) - rank(y)) : items.filter(it => it.k === 'm')).slice(0, 40);
+    cur = Math.min(cur, Math.max(shown.length - 1, 0));
+    $('#palr').innerHTML = shown.length ? shown.map((it, i) => `<div class="it" role="option" data-i="${i}" aria-selected="${i === cur}"><span class="k ${it.k}">${it.kl}</span><span>${esc(it.t)}</span><span class="d">${esc(it.d)}</span></div>`).join('')
+      : '<p class="mute" style="padding:14px 16px">찾은 것이 없습니다. 낱말을 줄여 봅니다. 이북의 쟁점 문답은 "문답"으로 찾습니다.</p>';
+    const c = $('#palr [aria-selected=true]'); if (c) c.scrollIntoView({ block: 'nearest' });
+  };
+  const pick = i => { const it = shown[i]; if (!it) return; close(); it.run(); };
+  $('#palq').oninput = () => { cur = 0; draw(); };
+  $('#palq').onkeydown = e => { if (e.key === 'ArrowDown') { e.preventDefault(); cur = Math.min(cur + 1, shown.length - 1); draw(); } else if (e.key === 'ArrowUp') { e.preventDefault(); cur = Math.max(cur - 1, 0); draw(); } else if (e.key === 'Enter') { e.preventDefault(); pick(cur); } else if (e.key === 'Escape') close(); };
+  $('#palr').onclick = e => { const it = e.target.closest('.it'); if (it) pick(+it.dataset.i); };
+  el.onclick = e => { if (e.target === el) close(); };
+  draw(); $('#palq').focus();
+}
+document.addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k' && S.U && $('#findbtn')) { e.preventDefault(); openFind(); } });
+
 function renderShell() {
   $('#app').innerHTML = `<div class="layout"><aside class="side">
     <div class="brand"><i></i>조합 통합관리</div>
     <select id="usel" aria-label="조합">${S.unions.map(u => `<option value="${u.id}" ${u.id === S.U ? 'selected' : ''}>${esc(u.name)}</option>`).join('')}</select>
     <input type="month" id="mon" value="${S.month}" aria-label="기준 월">
-    ${MENU.map(([g, l], gi) => `<div><div class="grp" data-g="${gi}">${g}</div><nav>${l.filter(([k]) => k !== 'multi' || S.unions.some(u => u.role === 'tax')).map(([k, t]) => `<button data-t="${k}" aria-selected="${k === S.tab}">${t}<b hidden id="cnt-${k}"></b></button>`).join('')}</nav></div>`).join('')}
+    <button class="findbtn" id="findbtn" type="button">메뉴·계정·분개 찾기<span class="kbd">Ctrl K</span></button>
+    ${MENU.map(([g, l], gi) => { const items = l.filter(([k]) => k !== 'multi' || S.unions.some(u => u.role === 'tax')); return `<div class="g${navOpen(gi) ? '' : ' shut'}" data-gi="${gi}"><button class="grp" type="button" data-g="${gi}" aria-expanded="${navOpen(gi)}">${g}<b class="gc" hidden></b><span class="gn">${items.length}</span></button><nav>${items.map(([k, t]) => `<button data-t="${k}" aria-selected="${k === S.tab}">${t}<b hidden id="cnt-${k}"></b></button>`).join('')}</nav></div>`; }).join('')}
     <div class="me">${esc(S.user.email)}<br>${ROLE[S.role]} · <a href="#" id="out">로그아웃</a><br><a href="../">회계·세무 이북 보기</a><br><span style="color:var(--amber)">시험판 · 실제 조합원 정보 금지</span></div>
-  </aside><div class="main"><div class="ptitle"><h1 id="ptitle"></h1><span class="sp"></span><span class="mute" id="pmonth"></span></div><section id="main"></section></div></div>`;
+  </aside><div class="main"><div class="ptitle"><h1 id="ptitle"></h1><span id="pbook"></span><span class="sp"></span><span class="mute" id="pmonth"></span></div><section id="main"></section></div></div>`;
   $('#out').onclick = e => { e.preventDefault(); sb.auth.signOut(); };
   $('#usel').onchange = e => pickUnion(e.target.value);
   $('#mon').onchange = e => { S.month = e.target.value; go(S.tab); };
   document.querySelectorAll('.side nav button').forEach(b => b.onclick = () => go(b.dataset.t));
+  document.querySelectorAll('.side button.grp').forEach(b => b.onclick = () => { const g = b.parentElement, open = g.classList.toggle('shut') === false; b.setAttribute('aria-expanded', open); navSave(); });
+  $('#findbtn').onclick = () => openFind();
   badge();
   go(S.tab);
 }
@@ -383,12 +480,15 @@ async function badge() {
     const { count } = await sb.from('draft_rows').select('id', { count: 'exact', head: true }).eq('union_id', S.U).eq('source', src).is('posted_header', null);
     const el = $('#cnt-' + k); if (el) { el.hidden = !count; el.textContent = count; }
   }
+  document.querySelectorAll('.side .g').forEach(g => { const n = [...g.querySelectorAll('nav b')].reduce((a, b) => a + (b.hidden ? 0 : +b.textContent || 0), 0), c = g.querySelector('.gc'); c.hidden = !n; c.textContent = n; });
 }
 function go(t) {
   S.tab = t;
   document.querySelectorAll('.side nav button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t));
-  const cur = document.querySelector('.side nav button[aria-selected=true]'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' });
-  if ($('#ptitle')) { $('#ptitle').textContent = TITLE[t]; $('#pmonth').textContent = S.month.replace('-', '년 ') + '월'; }
+  const cur = document.querySelector('.side nav button[aria-selected=true]');
+  if (cur) { const g = cur.closest('.g'); if (g && g.classList.contains('shut')) { g.classList.remove('shut'); g.querySelector('.grp').setAttribute('aria-expanded', 'true'); navSave(); } if (cur.scrollIntoView) cur.scrollIntoView({ block: 'nearest' }); }
+  if ($('#ptitle')) { $('#ptitle').textContent = TITLE[t]; $('#pmonth').textContent = S.month.replace('-', '년 ') + '월';
+    const bk = BOOK[t]; $('#pbook').innerHTML = bk ? `<a class="booklink noprint" target="_blank" rel="noopener" href="../${bk[0]}" title="이 화면과 이어지는 이북 쪽을 새 창으로 엽니다">이북 · ${esc(bk[1])}</a>` : ''; }
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report', 'brief'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
@@ -630,6 +730,7 @@ async function vJournal() {
   document.querySelectorAll('.jmeta').forEach(m => m.querySelectorAll('.jm').forEach(x => x.onchange = async () => { const r = {}; m.querySelectorAll('.jm').forEach(i => { r[i.dataset.k] = i.value || null; }); const { error } = await sb.from('journal_headers').update(r).eq('id', m.dataset.id); if (error) return toast(error.message.includes('마감') ? '마감된 달입니다. 재무책임자가 마감을 풀어야 고칠 수 있습니다.' : error.message, true); Object.assign(hs.find(h => h.id === m.dataset.id), r); toast('지급 정보를 저장했습니다.'); }));
   document.querySelectorAll('.jpr').forEach(b => b.onclick = async () => { const h = hs.find(x => x.id === b.dataset.id); const al = await q(sb.from('approval_line').select('*').eq('union_id', S.U).order('step')); printVoucher(h, al); });
   if ($('#nw')) $('#nw').onclick = () => journalForm();
+  if (S.pendingTpl != null && can.write()) { const ti = S.pendingTpl; S.pendingTpl = null; journalForm(); const sel = $('#jtpl'); if (sel) { sel.value = String(ti); sel.dispatchEvent(new Event('change')); } } else S.pendingTpl = null;
 }
 /* 결의서(전표) 인쇄: 규정 별지 제6~8호. 현금·예금이 들어오면 수입, 나가면 지출, 둘 다 아니면 대체 */
 function printVoucher(h, al) {
@@ -652,20 +753,43 @@ function printVoucher(h, al) {
     <p><button onclick="window.print()">인쇄</button></p></body></html>`); w.document.close();
 }
 const JTPL = [
-  ['세무·회계 용역비 미지급', [['185', 'd'], ['253', 'c']], '○월 기장료'],
-  ['용역비 미지급(세금계산서, 부가세 포함)', [['183', 'd'], ['135', 'd'], ['253', 'c']], '용역비 세금계산서'],
-  ['공사비 기성 미지급(부가세 포함)', [['169', 'd'], ['135', 'd'], ['253', 'c']], '○회 기성'],
-  ['급여 지급(원천세·4대보험 떼고)', [['802', 'd'], ['254', 'c'], ['103', 'c']], '○월 급여'],
-  ['4대보험 조합 부담분', [['821', 'd'], ['254', 'c']], '○월 4대보험 조합 부담분'],
-  ['예금이자(원천세 떼고)', [['103', 'd'], ['136', 'd'], ['901', 'c']], '예금이자'],
-  ['종전자산 계상(관리처분인가, 권리가액)', [['170', 'd'], ['259', 'c']], '관리처분계획인가 종전자산 계상(권리가액)'],
-  ['미지급비용 계상(결산)', [['836', 'd'], ['262', 'c']], '결산 미지급비용'],
-  ['감가상각(결산)', [['818', 'd'], ['213', 'c']], '비품 감가상각']];
+  ['세무·회계 용역비 미지급', [['185', 'd'], ['253', 'c']], '○월 기장료', '운영'],
+  ['용역비 미지급(세금계산서, 부가세 포함)', [['183', 'd'], ['135', 'd'], ['253', 'c']], '용역비 세금계산서', '운영'],
+  ['급여 지급(원천세·4대보험 떼고)', [['802', 'd'], ['254', 'c'], ['103', 'c']], '○월 급여', '운영'],
+  ['4대보험 조합 부담분', [['821', 'd'], ['254', 'c']], '○월 4대보험 조합 부담분', '운영'],
+  ['예금이자(원천세 떼고)', [['103', 'd'], ['136', 'd'], ['901', 'c']], '예금이자', '운영'],
+  ['원천세·4대보험 납부', [['254', 'd'], ['103', 'c']], '○월분 원천세 납부', '운영'],
+  ['정비업체 운영자금 차입', [['103', 'd'], ['266', 'c']], '정비업체 대여금 입금', '추진위·조합설립'],
+  ['시공자 사업비 대여금 차입', [['103', 'd'], ['265', 'c']], '시공자 대여금 입금', '추진위·조합설립'],
+  ['차입금 이자 지급(원천세 27.5% 떼고)', [['193', 'd'], ['254', 'c'], ['103', 'c']], '○월 차입금 이자', '추진위·조합설립'],
+  ['종전자산 계상(관리처분인가, 권리가액)', [['170', 'd'], ['259', 'c']], '관리처분계획인가 종전자산 계상(권리가액)', '관리처분·이주'],
+  ['현금청산자로 변경(권리가액을 청산금 미지급금으로)', [['259', 'd'], ['269', 'c']], '○동 ○호 현금청산 대상 변경', '관리처분·이주'],
+  ['현금청산금 지급', [['269', 'd'], ['103', 'c']], '○동 ○호 현금청산금 지급', '관리처분·이주'],
+  ['이주비 차입(조합이 빌려 올 때)', [['103', 'd'], ['264', 'c']], '이주비 차입', '관리처분·이주'],
+  ['이주비 대여(조합이 조합원에게)', [['114', 'd'], ['103', 'c']], '○동 ○호 이주비 대여', '관리처분·이주'],
+  ['이주비 이자 대납(조합원 부담, 입주 때 정산)', [['119', 'd'], ['103', 'c']], '○월 이주비 이자 대납', '관리처분·이주'],
+  ['이주비 이자(사업비로 부담)', [['181', 'd'], ['103', 'c']], '○월 이주비 이자', '관리처분·이주'],
+  ['철거비 미지급(토지 관련, 매입세액 불공제)', [['174', 'd'], ['253', 'c']], '철거 공사 ○회', '관리처분·이주'],
+  ['공사비 기성 미지급(부가세 포함)', [['169', 'd'], ['135', 'd'], ['253', 'c']], '○회 기성', '착공·분양·공사'],
+  ['일반분양 계약금·중도금 입금(과세분은 부가세 나눔)', [['106', 'd'], ['263', 'c'], ['255', 'c']], '일반분양 ○회차 입금', '착공·분양·공사'],
+  ['조합원 분담금 입금', [['106', 'd'], ['259', 'c']], '조합원 분담금 ○회차 입금', '착공·분양·공사'],
+  ['분양 해약: 위약금 몰취하고 나머지 환불', [['263', 'd'], ['930', 'c'], ['103', 'c']], '○동 ○호 분양 해약 정산', '착공·분양·공사'],
+  ['분양보증 수수료', [['194', 'd'], ['103', 'c']], '분양보증 수수료', '착공·분양·공사'],
+  ['지체상금을 공사비에서 차감', [['253', 'd'], ['169', 'c']], '지체상금 공사비 차감', '착공·분양·공사'],
+  ['분담금 연체료 확정', [['108', 'd'], ['904', 'c']], '○동 ○호 연체료', '착공·분양·공사'],
+  ['미지급비용 계상(결산)', [['836', 'd'], ['262', 'c']], '결산 미지급비용', '결산'],
+  ['감가상각(결산)', [['818', 'd'], ['213', 'c']], '비품 감가상각', '결산'],
+  ['보존등기비·채권매입비', [['191', 'd'], ['103', 'c']], '보존등기 비용', '준공·청산'],
+  ['입주 정산: 대납한 이주비 이자 회수', [['103', 'd'], ['119', 'c']], '○동 ○호 입주 정산', '준공·청산'],
+  ['청산금 징수 확정(더 받을 조합원)', [['118', 'd'], ['259', 'c']], '청산금 징수 확정', '준공·청산'],
+  ['청산금 환급 확정(돌려줄 조합원)', [['259', 'd'], ['269', 'c']], '청산금 환급 확정', '준공·청산'],
+  ['청산금 지급(원천세 떼고)', [['269', 'd'], ['254', 'c'], ['103', 'c']], '○동 ○호 청산금 지급', '준공·청산'],
+  ['잔여재산 분배 확정', [['375', 'd'], ['269', 'c'], ['254', 'c']], '잔여재산 분배 확정', '준공·청산']];
 const NEED_MEMO = ['813', '834'];
 function journalForm() {
   const line = (a = '') => `<tr><td><select class="la">${acctOpts(a)}</select></td><td><select class="lp">${partnerOpts()}</select></td><td><input class="ld n" inputmode="numeric" autocomplete="off"></td><td><input class="lc n" inputmode="numeric" autocomplete="off"></td><td><input class="lm" autocomplete="off"></td></tr>`;
   $('#form').innerHTML = `<div class="card" style="margin-bottom:16px;border-left:4px solid #7c5cc4"><div class="bar"><span class="srcchip manual">대체전표</span><label class="f">날짜<input type="date" id="jd" value="${today()}"></label><label class="f" style="flex:1">적요<input id="jm" autocomplete="off"></label>
-    <select id="jtpl" style="max-width:260px"><option value="">자주 쓰는 분개 불러오기</option>${JTPL.map((t, i) => `<option value="${i}">${t[0]}</option>`).join('')}</select></div>
+    <select id="jtpl" style="max-width:260px"><option value="">자주 쓰는 분개 불러오기(${JTPL.length}가지)</option>${[...new Set(JTPL.map(t => t[3]))].map(g => `<optgroup label="${g}">${JTPL.map((t, i) => t[3] === g ? `<option value="${i}">${t[0]}</option>` : '').join('')}</optgroup>`).join('')}</select></div>
   <div class="scroll"><table><thead><tr><th style="width:26%">계정</th><th style="width:22%">거래처</th><th class="n">차변</th><th class="n">대변</th><th>줄 적요</th></tr></thead><tbody id="jl">${line()}${line()}</tbody></table></div>
   <div class="bar" style="margin-top:8px"><button class="btn sm" id="addl">줄 추가</button><span id="jsum" class="mute"></span><span class="sp"></span><span class="mute"><span class="kbd">Enter</span> 다음 칸 · <span class="kbd">Ctrl</span>+<span class="kbd">Enter</span> 저장</span><button class="btn" id="jcx">닫기</button><button class="btn pri" id="jsv">저장</button></div>
   <ul class="foot" style="margin:6px 0 0"><li>통장에 없는 거래(미지급 계상, 급여·4대보험 나누기, 결산 정리)를 넣습니다.</li><li>금액 칸에 들어가면 차변·대변 차이가 미리 채워집니다.</li><li>업무추진비·회의비는 적요에 목적을 적어 두기를 권합니다(조합 설정에서 필수로 바꿀 수 있습니다).</li></ul></div>`;
@@ -1549,7 +1673,7 @@ async function vTransfer() {
     <div id="tf"></div><h3 style="margin:18px 0 6px">변동 이력</h3>
     ${table([{ h: '처리일', f: x => x.created_at.slice(0, 10) }, { h: '동-호', f: x => esc(x.dong + '-' + x.ho) }, { h: '종전', k: 'from_name' }, { h: '새 조합원', k: 'to_name' }, { h: '사유', k: 'kind' }, { h: '계약일', k: 'contract_on' }, { h: '등기일', k: 'registered_on' }, { h: '넘긴 회차', k: 'moved_bills', n: 1 }, { h: '주의', f: x => x.warning ? `<span class="c-bad" style="white-space:normal">${esc(x.warning)}</span>` : '' }], hist, { empty: '변동 이력이 없습니다.' })}`;
   $('#tq').onchange = e => { S.tFind = e.target.value; vTransfer(); };
-  $('#tsz').onchange = async e => { await q(sb.from('unions').update({ speculative_zone: e.target.checked }).eq('id', S.U)); };
+  $('#tsz').onchange = async e => { await call('set_speculative_zone', { p_union: S.U, p_on: e.target.checked }); toast('저장했습니다.'); };
   $('#main').querySelectorAll('[data-tu]').forEach(b => b.onclick = () => { const x = units.find(y => y.id === b.dataset.tu);
     $('#tf').innerHTML = `<div class="panel"><b>${esc(x.dong)}-${esc(x.ho)} ${esc(x.members?.name || '')} → 새 조합원</b><div class="bar" style="margin:8px 0 0"><input id="tn" placeholder="새 조합원 이름" style="width:140px"><select id="tk"><option>매매</option><option>상속</option><option>증여</option><option>기타</option></select>
       <label class="f">계약일<input type="date" id="tc"></label><label class="f">등기일<input type="date" id="tr"></label><input id="tv" placeholder="새 가상계좌(선택)" style="width:160px"><input id="tb" placeholder="은행" style="width:90px"><button class="btn pri" id="tgo">처리</button></div></div>`;
@@ -1998,7 +2122,7 @@ async function vRebuild() {
     + `<div class="bar"><label class="f">이전고시일<input type="date" id="tnd" value="${t0 || ''}" ${W ? '' : 'disabled'}></label></div>`
     + table([{ h: '순서', f: (x, i) => '' }, { h: '할 일', f: x => esc(x[1]) }, { h: '기한', f: x => esc(x[2]) }, { h: '근거', f: x => `<span class="mute">${esc(x[3])}</span>` }, { h: '상태', f: x => isD(x[0]) ? '<b class="c-ok">완료</b>' : '<span class="mute">남음</span>' }, { h: '', f: x => W ? `<button class="btn sm cdn" data-c="${x[0]}" data-d="${isD(x[0]) ? 0 : 1}">${isD(x[0]) ? '완료 취소' : '완료'}</button>` : '' }], STEPS);
   el.querySelectorAll('tbody tr').forEach((tr, i) => { tr.firstElementChild.textContent = i + 1; });
-  if ($('#tnd')) $('#tnd').onchange = async e => { await q(sb.from('unions').update({ transfer_notice_date: e.target.value || null }).eq('id', S.U)); vRebuild(); };
+  if ($('#tnd')) $('#tnd').onchange = async e => { await call('set_transfer_notice', { p_union: S.U, p_date: e.target.value || null }); toast('이전고시일을 저장했습니다. 세무 > 법정 기한에 해산 총회와 취득세 기한이 나옵니다.'); vRebuild(); };
   el.querySelectorAll('.cdn').forEach(b => b.onclick = async () => { await call('mark_legal', { p_union: S.U, p_code: b.dataset.c, p_ref: 'x', p_done: b.dataset.d === '1' }); vRebuild(); });
 }
 
@@ -2161,7 +2285,7 @@ const TPARAMS = [
   ['general_pct', '일반분양 비율(%)', '법인세·취득세에서 일반분양분 몫을 나누는 비율입니다. 보통 일반분양 면적(또는 가액) ÷ 전체입니다.'],
   ['apt_over85_pct', '일반분양 아파트 중 85㎡ 초과 비율(%)', '국민주택규모(85㎡) 이하는 부가세 면세, 초과분만 과세입니다. 분양가액 기준 비율을 넣습니다.'],
   ['apt_bldg_pct', '분양가 중 건물분 비율(%)', '토지분은 면세이므로 건물분만 과세합니다. 감정가액 등 기준 비율입니다.'],
-  ['sale_rate_pct', '일반분양 분양률(%)', '진행기준 수익은 계약된 분양분에만 인식합니다.'],
+  ['sale_rate_pct', '일반분양 분양률(%)', '수납대장에 일반분양 계약이 있으면 그 계약금액을 쓰고 이 값은 쓰지 않습니다. 수납대장을 쓰지 않는 조합만 넣습니다. 비워 두면 0%로 보아 일반분양 수익을 인식하지 않습니다.'],
   ['progress_total_cost', '총예정원가(원, 비우면 사업비 계획)', '진행률 분모입니다. 비우면 최신 사업비 계획에서 T4 "포함" 과목을 더합니다.'],
   ['prior_opex', '프로그램 도입 전 운영비 누계(원)', '기초 금액을 직접 넣고 시작한 조합만 씁니다. 장부에 없는 과거 운영비를 회계감사 기준 누계(3.5억·7억·14억)에 더합니다. 과거 사업비(공사비 등)는 기초 금액 전표의 자산 잔액으로 들어갑니다.'],
   ['acq_rate_pct', '취득세 세율 합계(%)', '원시취득 2.8% + 농특세 0.2% + 지방교육세 0.16% = 3.16%가 기본값입니다.'],
