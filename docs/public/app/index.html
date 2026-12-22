@@ -2340,6 +2340,7 @@ async function vSetup() {
    <div class="bar" style="margin-top:8px"><button class="btn sm" id="cdl">계정표·자동분류 규칙 엑셀 내려받기</button>${can.tax() ? `<button class="btn sm" id="rch">표준 계정표·규칙을 최신으로 맞추기</button>` : ''}</div>
    <ul class="foot"><li>조합을 만들 때 표준 계정표와 적요 자동분류 규칙이 이미 들어가 있습니다.</li><li>"최신으로 맞추기"는 표준이 바뀌었을 때만 누릅니다.</li><li>아직 안 쓴 계정과 기본 규칙만 새로 맞추고, 이미 쓴 계정과 거래처에서 배운 규칙은 그대로 둡니다.</li><li>내려받기는 계정표·자동분류 규칙·거래처에서 배운 규칙 세 장으로 나갑니다.</li></ul></div></div>
   <h2 style="margin-top:28px" id="s-rule">지역·규정 값</h2><div id="rulebox"></div>
+  <h2 style="margin-top:28px" id="s-prog">진행률 원가 구분</h2><div id="pgbox"></div>
   <h2 style="margin-top:28px" id="s-bitem">예산과목(관·항·목)</h2><div id="bitembox"></div>
   <h2 style="margin-top:28px" id="s-ctl">결재란·카드 대장·인계인수</h2>
   <ul class="foot" style="margin-top:0"><li>결의서(전표)를 인쇄할 때 결재란에 나오는 직책입니다. 비워 두면 담당·사무장·이사·조합장(위원장) 네 칸이 나옵니다.</li><li>프로그램 안의 결재는 지금처럼 조합장이 한 번에 합니다. 여기 직책은 인쇄한 결의서에 도장을 받는 칸입니다.</li></ul>
@@ -2355,9 +2356,9 @@ async function vSetup() {
     $('#rulebox').innerHTML = `<ul class="foot" style="margin-top:0"><li>서울·경기 「정비사업 조합 등 표준 예산·회계규정」의 숫자와 의결 기관을 모아 둔 표입니다.</li><li>지역을 고르면 그 지역 표준안 값이 기본값으로 들어갑니다. 그 밖의 지역은 서울 값으로 시작합니다.</li><li>조합이 총회에서 채택한 자체 규정이 표준안과 다르면 재무책임자가 값을 고칩니다. 고칠 때는 근거를 적습니다.</li><li>월 마감 점검과 결산·공개 기한은 이 표의 값을 읽습니다.</li></ul>
       <div class="bar"><label class="f">지역<select id="rg" ${T ? '' : 'disabled'}>${[['seoul', '서울'], ['gyeonggi', '경기'], ['etc', '그 밖']].map(([k, v]) => `<option value="${k}" ${un.region === k ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
       <label class="f">자체 규정 총회 의결일<input type="date" id="rod" value="${un.own_rule_date || ''}" ${T ? '' : 'disabled'}></label>
-      <span class="mute">수익 인식: 진행기준(공사진행률)</span>
+      <span class="mute">수익 인식: 일반분양은 진행기준, 조합원분은 납입기일 도래 비율</span>
       ${T ? '<button class="btn pri" id="rsv">저장</button>' : ''}<button class="btn sm" id="rxl">엑셀</button></div>
-      <ul class="foot"><li>지역을 바꾸면 고치지 않은 값은 새 지역의 기본값으로 바뀝니다. 고친 값은 그대로 남습니다.</li><li>지자체 차입금 과목 이름(서울시·경기도)도 함께 바뀝니다. 이미 쓴 과목은 지우지 않습니다.</li><li>수익은 진행기준 하나로 인식합니다(세칙 제15조③ 본문). 누적 공사진행률에 따른 누적 수익에서 전기까지 인식한 수익을 뺀 금액이 그 해 수익입니다.</li><li>조합원 권리가액(종전재산평가액 × 비례율)은 분담금과 함께 조합원 분양선수금(259)에 잡습니다(세칙 제14조⑤).</li></ul>
+      <ul class="foot"><li>지역을 바꾸면 고치지 않은 값은 새 지역의 기본값으로 바뀝니다. 고친 값은 그대로 남습니다.</li><li>지자체 차입금 과목 이름(서울시·경기도)도 함께 바뀝니다. 이미 쓴 과목은 지우지 않습니다.</li><li>일반분양 수익은 진행기준으로 연말에 한 번 대체전표로 인식합니다. 조합원분 수익은 분양대금 납입기일이 도래한 금액의 비율로 인식합니다(세칙 제15조③).</li><li>조합원 권리가액(관리처분계획인가 때의 종전재산평가액 × 비례율)은 분담금과 함께 조합원 분양선수금(259)에 잡습니다(세칙 제14조⑤). 그 뒤 비례율이 바뀌어도 장부 금액은 고치지 않습니다.</li></ul>
       ${table([{ h: '묶음', k: 'grp' }, { h: '규칙', k: 'label' }, { h: '값', f: r => `${val(r)}${r.edited ? ' <span class="chip c-warn">고침</span>' : ''}` }, { h: '근거', f: r => esc(r.basis) + (r.edited ? `<br><span class="mute">고친 근거: ${esc(r.note || '')} · 표준안: ${esc(dval(r))}</span>` : '') },
         { h: '', f: r => T ? `<button class="btn sm red" data-k="${r.key}">고치기</button>${r.edited ? ` <button class="btn sm rrs" data-k="${r.key}">표준안으로</button>` : ''}` : '' }], rules)}
       ${T ? `<div class="panel" id="redit" style="display:none;margin-top:8px;padding:10px 12px"><div id="rel" style="font-weight:600;margin-bottom:6px"></div><div class="bar"><input id="rev" placeholder="값" style="min-width:260px"><input id="ren" placeholder="고친 근거(예: 2026-03-20 총회 의결, 자체 규정 제23조)" style="min-width:320px"><button class="btn pri" id="res">저장</button><button class="btn" id="rec">닫기</button></div><div class="mute" id="reh" style="font-size:13px"></div></div>` : ''}`;
@@ -2371,6 +2372,21 @@ async function vSetup() {
       $('#rev').onkeydown = e => { if (e.key === 'Enter') $('#ren').focus(); }; $('#ren').onkeydown = e => { if (e.key === 'Enter') $('#res').click(); }; }
   };
   const BK = { income: '수입', project: '사업비', operating: '운영비', other_out: '기타지출' };
+  const drawProg = async () => {
+    const T = can.tax(), to = monthRange(S.month)[1], rows = await call('progress_basis', { p_union: S.U, p_to: to });
+    const L = { in: '포함', out: '제외', review: '검토' }, sum = (f, k) => rows.filter(f).reduce((a, r) => a + +r[k], 0);
+    const planIn = sum(r => r.t4 === 'in', 'plan_amount'), cumIn = rows.reduce((a, r) => a + +r.cum_in, 0), rv = rows.filter(r => r.t4 === 'review'), df = rows.reduce((a, r) => a + +r.diff_lines, 0);
+    const grp = [...new Set(rows.map(r => r.grp || '기타'))];
+    $('#pgbox').innerHTML = `<ul class="foot" style="margin-top:0"><li>일반분양 수익을 진행기준으로 인식할 때 쓰는 작업진행률은 <b>총공사비 누적액 ÷ 총공사예정비</b>입니다(법인세법 시행령 제69조, 시행규칙 제34조).</li><li>이 표에서 계정마다 그 원가를 진행률 계산에 넣는지 정합니다. 여기서 정한 값이 새 전표 줄의 꼬리표(T4) 기본값이 됩니다.</li><li>포함: 공사·설계·감리처럼 공사가 진행되면서 늘어나는 원가입니다. 제외: 토지 원가, 조합 운영비, 이자, 분양 판매비처럼 공사 진행과 따로 움직이는 지출입니다. 토지(170·178)는 포함으로 바꿀 수 없습니다.</li><li>검토로 둔 계정은 결산 전에 포함이나 제외로 정합니다. 검토인 금액은 진행률 계산에 들어가지 않습니다.</li><li>통장은 돈이 나간 곳을 보여 줄 뿐입니다. 같은 사업비 통장에서 토지비와 공사비가 함께 나가므로, 진행률은 통장이 아니라 계정으로 나눕니다.</li></ul>
+      <div class="panel" style="display:flex;gap:26px;flex-wrap:wrap"><div><div class="mute">총공사예정비(포함 계정의 사업비 계획)</div><b style="font-size:18px">${fmt(planIn)}</b></div><div><div class="mute">총공사비 누적액(${S.month} 말)</div><b style="font-size:18px">${fmt(cumIn)}</b></div><div><div class="mute">작업진행률</div><b style="font-size:18px">${planIn > 0 ? Math.min(100, cumIn / planIn * 100).toFixed(2) + '%' : '—'}</b></div><div><div class="mute">검토로 남은 계정</div><b style="font-size:18px" class="${rv.length ? 'c-warn' : ''}">${rv.length}개</b></div><div><div class="mute">기본값과 다르게 붙은 전표 줄</div><b style="font-size:18px">${df}줄</b></div></div>
+      <div class="bar"><label style="display:flex;gap:4px;align-items:center"><input type="checkbox" id="pgap" checked ${T ? '' : 'disabled'}> 고칠 때 이미 넣은 전표 줄에도 반영(손으로 바꾼 줄은 그대로 둡니다)</label><span class="sp"></span><button class="btn sm" id="pgxl">엑셀</button></div>
+      <div class="scroll"><table class="ledger"><thead><tr><th>묶음</th><th>계정</th><th>예산과목</th><th>진행률 원가</th><th class="n">사업비 계획</th><th class="n">장부 누계</th><th class="n">그중 포함된 금액</th><th class="n">다르게 붙은 줄</th></tr></thead><tbody>
+      ${grp.map(g => rows.filter(r => (r.grp || '기타') === g).map(r => `<tr data-c="${r.code}" class="${r.t4 === 'review' ? 'rv' : ''}"><td>${esc(g)}</td><td>${r.code} ${esc(r.name)}</td><td><span class="mute">${esc(r.budget_code || '')}</span></td><td><select class="pgs" ${T ? '' : 'disabled'}>${Object.entries(L).map(([k, v]) => `<option value="${k}" ${r.t4 === k ? 'selected' : ''} ${k === 'in' && (r.code === '170' || r.code === '178') ? 'disabled' : ''}>${v}</option>`).join('')}</select></td><td class="n">${+r.plan_amount ? fmt(r.plan_amount) : ''}</td><td class="n">${+r.cum_amount ? fmt(r.cum_amount) : ''}</td><td class="n">${+r.cum_in ? fmt(r.cum_in) : ''}</td><td class="n">${+r.diff_lines ? r.diff_lines : ''}</td></tr>`).join('')).join('')}</tbody></table></div>
+      <p class="foot">총공사예정비를 따로 정했으면 세무 > 세무 설정의 "총예정원가"에 넣습니다. 비워 두면 위의 사업비 계획 합계를 씁니다. 전표 한 줄만 다르게 하려면 전표 화면에서 그 줄의 꼬리표를 고칩니다.</p>`;
+    document.querySelectorAll('#pgbox .pgs').forEach(x => x.onchange = async () => { const n = await call('set_account_t4', { p_union: S.U, p_code: x.closest('tr').dataset.c, p_t4: x.value, p_apply: $('#pgap').checked });
+      const a = S.accounts.find(k => k.code === x.closest('tr').dataset.c); if (a) a.tax_tags = { ...(a.tax_tags || {}), t4: x.value }; toast(`저장했습니다.${n ? ` 전표 ${n}줄에도 반영했습니다.` : ''}`); drawProg(); });
+    $('#pgxl').onclick = () => xlsxDownload(`진행률 원가 구분_${S.uname}_${S.month}.xlsx`, { 진행률원가: rows.map(r => ({ 묶음: r.grp || '', 코드: r.code, 계정: r.name, 예산과목: r.budget_code || '', '진행률 원가': L[r.t4] || '', '사업비 계획': +r.plan_amount, '장부 누계': +r.cum_amount, '그중 포함된 금액': +r.cum_in, '다르게 붙은 줄': +r.diff_lines })) });
+  };
   const drawItems = async () => {
     const T = can.tax(); const items = await call('budget_tree', { p_union: S.U }); const kf = S.bitemKind || 'all';
     const show = items.filter(i => kf === 'all' || i.kind === kf); const std = items.filter(i => i.is_standard);
@@ -2391,7 +2407,7 @@ async function vSetup() {
     if ($('#bia')) { $('#bia').onclick = async () => { const c = await call('budget_item_add', { p_union: S.U, p_parent: $('#bip').value.trim(), p_name: $('#bin').value }); toast(`${c} 과목을 더했습니다.`); S.bitemKind = 'all'; await drawItems(); $('#bifold').open = true; };
       $('#bip').onkeydown = e => { if (e.key === 'Enter') $('#bin').focus(); }; $('#bin').onkeydown = e => { if (e.key === 'Enter') $('#bia').click(); }; }
   };
-  drawRules(); drawItems();
+  drawRules(); drawItems(); drawProg();
   crud($('#alb'), { table: 'approval_line', order: ['step'], addLabel: '결재 칸 추가', defaults: rs => ({ step: Math.min(6, rs.length + 1), title: ['담당', '사무장', '이사', '조합장(위원장)', '감사', '기타'][Math.min(5, rs.length)] }), empty: '정한 결재란이 없습니다. 기본 네 칸으로 인쇄합니다.',
     cols: [{ k: 'step', h: '순서', t: 'num', w: 60 }, { k: 'title', h: '직책', w: 160 }, { k: 'person', h: '이름(선택)', w: 160 }] });
   crud($('#chb'), { table: 'card_handovers', order: ['hdate'], addLabel: '인수인계 추가', defaults: () => ({ card_last4: '0000', hdate: today(), to_name: '받는 사람' }), empty: '적은 인수인계가 없습니다.',
