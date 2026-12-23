@@ -399,10 +399,12 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금·분양대금', [['roster', '조합원 명부'], ['sale', '수납대장'], ['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['comp', '보상 대장'], ['move', '이주비 원장'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금·분양대금', [['roster', '조합원 명부'], ['sale', '수납대장'], ['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['comp', '보상 대장'], ['remodel', '리모델링 계산'], ['sell', '매도청구 대장'], ['move', '이주비 원장'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 /* ===== 사업 유형: 메뉴를 켜고 끄고 이름을 바꾼다 ===== */
-const TYPE_ONLY = { comp: 'comp' };   // 메뉴 → 그 유형 기능이 있어야 보임
+const TYPE_ONLY = { comp: 'comp', remodel: 'remodel', sell: 'sell' };
+const TPL_TYPE = { '재개발': 'redevelop', '리모델링': 'remodel' };   // 분개 틀 묶음 → 그 유형 조합에서만 보임
+const tplShown = g => !TPL_TYPE[g] || (S.tp && S.tp.type === TPL_TYPE[g]);   // 메뉴 → 그 유형 기능이 있어야 보임
 function menuShown(k) {
   const tp = S.tp || { features: [], hide: [] };
   if (k === 'multi') return S.unions.some(u => u.role === 'tax');
@@ -423,7 +425,7 @@ const BOOK = {
   tax: ['accounting/회계처리-기준#규칙-5-진행기준에-따른-수익·원가-인식-법인령§69', '진행기준'], plan: ['stages/07-관리처분계획인가', '관리처분계획'], disclose: ['accounting/회계처리-기준#_8-3-정보공개-도정법§124', '정보공개'],
   export: ['accounting/회계처리-기준#규칙-10-신고-자료-내보내기', '신고 자료 내보내기'], roster: ['stages/06-분양신청-종전자산평가', '분양신청·종전자산'], sale: ['stages/09-일반분양', '일반분양'],
   levy: ['accounting/회계처리-기준#_7-분담금-수납과-연체-관리', '분담금 수납'], late: ['accounting/회계처리-기준#_7-3-연체료-계산', '연체료'], consent: ['stages/03-조합설립', '조합설립'], meeting: ['stages/03-조합설립', '총회'],
-  transfer: ['stages/06-분양신청-종전자산평가', '조합원 지위'], reloc: ['stages/08-이주-철거-착공', '이주·철거'], comp: ['redev/08-이주-철거-착공', '재개발 보상'], move: ['accounting/회계처리-기준#규칙-4-이자비용과-조합원부담이자', '이주비 이자'],
+  transfer: ['stages/06-분양신청-종전자산평가', '조합원 지위'], reloc: ['stages/08-이주-철거-착공', '이주·철거'], comp: ['redev/08-이주-철거-착공', '재개발 보상'], remodel: ['remodel/07-권리변동계획-허가', '리모델링 권리변동계획'], sell: ['remodel/08-매도청구', '리모델링 매도청구'], move: ['accounting/회계처리-기준#규칙-4-이자비용과-조합원부담이자', '이주비 이자'],
   contract: ['stages/04-시공자-선정', '계약'], giseong: ['stages/10-공사기간-조합운영', '기성'], rental: ['stages/11-준공-입주', '준공·입주'], sim: ['guide/사업-한눈에', '사업 한눈에'],
   rebuild: ['stages/13-청산금-재건축부담금', '청산금·재건축부담금'], wizard: ['guide/이-책을-보는-법', '이 책을 보는 법'], stage: ['stages/14-해산-청산', '해산·청산'], setup: ['accounting/회계처리-기준#_2-장부의-기준', '장부의 기준'] };
 const BOOKS = [['사업 한눈에 보기', 'guide/사업-한눈에'], ['회계처리 기준(규칙 10개)', 'accounting/회계처리-기준'], ['대표 분개 모음', 'accounting/회계처리-기준#_5-대표-분개-모음'], ['용어 풀이', 'reference/용어-풀이'], ['예규·판례', 'reference/예규-판례'], ['쟁점 문답 찾아보기', '문답-찾기'],
@@ -435,13 +437,13 @@ const MENU_KEYS = { close: '마감 점검 잠금 결산 분개 빨강 노랑', u
   journal: '전표 결의서 대체전표 분개 결재 취소전표 자주 쓰는 분개', books: '시산표 계정별원장 거래처원장 금전출납부 잔액', report: '재무상태표 운영계산서 자금수지계산서 공사원가명세서 사업비명세서 예산결산대비표 구분경리 주석',
   brief: '조합장 총회 보고서 요약', tax: '부가세 안분 원천세 수익 원가 인식 진행기준 진행률 법정 기한 취득세 설정값 미분양 대체 완성주택', plan: '사업비 계획 예산 편성 전용 예비비 준예산 비례율', disclose: '정보공개 분기 자금수지보고서 업무추진비 공개',
   export: '더존 내보내기 신고 자료', roster: '명부 조합원 물건 지분 공유 대표조합원 엑셀', sale: '수납대장 분양대금 계약 중도금 잔금 미분양 해약 납부 확인서 미납 안내문', levy: '분담금 추가분담금 가상계좌 입금 충당 비례율 변경 차액 부과',
-  late: '연체 연체료 미납', consent: '동의서 동의율', meeting: '총회 의결 정족수', transfer: '조합원 변동 승계 매매 상속 증여 명의변경', reloc: '이주 이주 현황 세입자', comp: '보상 세입자 주거이전비 이사비 영업손실보상 명도 합의금 현금청산 수용재결 공탁 지연가산금', move: '이주비 대출 이자 대납 상계 정산 공유자 배분 은행 대조',
+  late: '연체 연체료 미납', consent: '동의서 동의율', meeting: '총회 의결 정족수', transfer: '조합원 변동 승계 매매 상속 증여 명의변경', reloc: '이주 이주 현황 세입자', comp: '보상 세입자 주거이전비 이사비 영업손실보상 명도 합의금 현금청산 수용재결 공탁 지연가산금', remodel: '리모델링 전후 면적 분담금 배분 권리변동계획 공사원가 배부 증축 개수 공통 취득세 부가세 면세', sell: '매도청구 촉구 회답 공탁 반대 소유자 시가', move: '이주비 대출 이자 대납 상계 정산 공유자 배분 은행 대조',
   contract: '계약 대장 용역 공사 견적 입찰', giseong: '기성 공사비', rental: '임대주택 임대', sim: '사업성 비례율 시뮬레이터 추정', rebuild: '부담금 청산금 재건축부담금 확정 비례율', wizard: '조합 개설 처음 준비', stage: '단계 기수 추진위 조합 청산 넘겨오기 기초 금액',
   setup: '설정 거래처 계정과목 통장 사용자 권한 규정 값', multi: '여러 조합 현황' };
 function findItems() {
   const out = [];
   MENU.forEach(([g, l]) => l.forEach(([k, t0]) => { const t = menuLabel(k, t0); if (menuShown(k)) out.push({ k: 'm', kl: '메뉴', t, d: g, key: t + ' ' + g + ' ' + (MENU_KEYS[k] || ''), run: () => go(k) }); }));
-  JTPL.forEach((x, i) => (x[3] !== '재개발' || (S.tp && S.tp.type === 'redevelop')) && out.push({ k: 't', kl: '분개', t: x[0], d: x[1].map(([a, dc]) => (dc === 'd' ? '차 ' : '대 ') + a).join(' · '), key: x[0] + ' ' + (x[3] || '') + ' ' + x[1].map(([a]) => a + acctName(a)).join(' ') + ' ' + x[2], run: () => { S.pendingTpl = i; go('journal'); } }));
+  JTPL.forEach((x, i) => tplShown(x[3]) && out.push({ k: 't', kl: '분개', t: x[0], d: x[1].map(([a, dc]) => (dc === 'd' ? '차 ' : '대 ') + a).join(' · '), key: x[0] + ' ' + (x[3] || '') + ' ' + x[1].map(([a]) => a + acctName(a)).join(' ') + ' ' + x[2], run: () => { S.pendingTpl = i; go('journal'); } }));
   (S.accounts || []).filter(a => a.active !== false).forEach(a => out.push({ k: 'a', kl: '계정', t: `${a.code} ${a.name}`, d: a.grp || '', key: `${a.code} ${a.name} ${a.grp || ''} ${a.budget_code || ''}`, run: () => { bookView = 'acct'; S.bookAcct = a.code; go('books'); } }));
   BOOKS.forEach(([t, u]) => out.push({ k: 'b', kl: '이북', t, d: '새 창', key: t + ' 이북 책', run: () => window.open('../' + u, '_blank', 'noopener') }));
   return out;
@@ -506,7 +508,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report', 'brief'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, roster: vRoster, sale: vSale, comp: vComp, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, move: vMove, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, roster: vRoster, sale: vSale, comp: vComp, remodel: vRemodel, sell: vSell, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, move: vMove, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -798,6 +800,14 @@ const JTPL = [
   ['정비기반시설 공사비(토지 관련, 매입세액 불공제)', [['175', 'd'], ['253', 'c']], '정비기반시설 공사 ○회', '재개발'],
   ['현금청산 지연가산금', [['196', 'd'], ['103', 'c']], '현금청산 지연가산금', '재개발'],
   ['의무 임대주택 매각 대금 입금', [['106', 'd'], ['263', 'c']], '임대주택 매각 대금 ○회', '재개발'],
+  ['증축 공사 기성(면세 계산서)', [['160', 'd'], ['253', 'c']], '증축 공사 기성 ○회', '리모델링'],
+  ['개수 공사 기성(세금계산서, 과세 세대분)', [['161', 'd'], ['135', 'd'], ['253', 'c']], '개수 공사 기성 ○회', '리모델링'],
+  ['감리비·설계비 등 공통 공사원가', [['162', 'd'], ['135', 'd'], ['253', 'c']], '감리비 ○월', '리모델링'],
+  ['안전진단·안전성 검토비', [['187', 'd'], ['135', 'd'], ['103', 'c']], '안전성 검토 수수료', '리모델링'],
+  ['매도청구 감정평가 수수료', [['162', 'd'], ['135', 'd'], ['103', 'c']], '매도청구 감정평가', '리모델링'],
+  ['매도청구 주택 취득세', [['140', 'd'], ['103', 'c']], '매도청구 주택 취득세', '리모델링'],
+  ['세대별 취득세 모아 받기(조합 대리 신고)', [['103', 'd'], ['273', 'c']], '세대별 취득세 수납', '리모델링'],
+  ['세대별 취득세 납부(조합 대리 신고)', [['273', 'd'], ['103', 'c']], '세대별 취득세 납부', '리모델링'],
   ['미지급비용 계상(결산)', [['836', 'd'], ['262', 'c']], '결산 미지급비용', '결산'],
   ['감가상각(결산)', [['818', 'd'], ['213', 'c']], '비품 감가상각', '결산'],
   ['보존등기비·채권매입비', [['191', 'd'], ['103', 'c']], '보존등기 비용', '준공·청산'],
@@ -811,7 +821,7 @@ const NEED_MEMO = ['813', '834'];
 function journalForm() {
   const line = (a = '') => `<tr><td><select class="la">${acctOpts(a)}</select></td><td><select class="lp">${partnerOpts()}</select></td><td><input class="ld n" inputmode="numeric" autocomplete="off"></td><td><input class="lc n" inputmode="numeric" autocomplete="off"></td><td><input class="lm" autocomplete="off"></td></tr>`;
   $('#form').innerHTML = `<div class="card" style="margin-bottom:16px;border-left:4px solid #7c5cc4"><div class="bar"><span class="srcchip manual">대체전표</span><label class="f">날짜<input type="date" id="jd" value="${today()}"></label><label class="f" style="flex:1">적요<input id="jm" autocomplete="off"></label>
-    <select id="jtpl" style="max-width:260px"><option value="">자주 쓰는 분개 불러오기(${JTPL.length}가지)</option>${[...new Set(JTPL.map(t => t[3]))].filter(g => g !== '재개발' || (S.tp && S.tp.type === 'redevelop')).map(g => `<optgroup label="${g}">${JTPL.map((t, i) => t[3] === g ? `<option value="${i}">${t[0]}</option>` : '').join('')}</optgroup>`).join('')}</select></div>
+    <select id="jtpl" style="max-width:260px"><option value="">자주 쓰는 분개 불러오기(${JTPL.length}가지)</option>${[...new Set(JTPL.map(t => t[3]))].filter(tplShown).map(g => `<optgroup label="${g}">${JTPL.map((t, i) => t[3] === g ? `<option value="${i}">${t[0]}</option>` : '').join('')}</optgroup>`).join('')}</select></div>
   <div class="scroll"><table><thead><tr><th style="width:26%">계정</th><th style="width:22%">거래처</th><th class="n">차변</th><th class="n">대변</th><th>줄 적요</th></tr></thead><tbody id="jl">${line()}${line()}</tbody></table></div>
   <div class="bar" style="margin-top:8px"><button class="btn sm" id="addl">줄 추가</button><span id="jsum" class="mute"></span><span class="sp"></span><span class="mute"><span class="kbd">Enter</span> 다음 칸 · <span class="kbd">Ctrl</span>+<span class="kbd">Enter</span> 저장</span><button class="btn" id="jcx">닫기</button><button class="btn pri" id="jsv">저장</button></div>
   <ul class="foot" style="margin:6px 0 0"><li>통장에 없는 거래(미지급 계상, 급여·4대보험 나누기, 결산 정리)를 넣습니다.</li><li>금액 칸에 들어가면 차변·대변 차이가 미리 채워집니다.</li><li>업무추진비·회의비는 적요에 목적을 적어 두기를 권합니다(조합 설정에서 필수로 바꿀 수 있습니다).</li></ul></div>`;
@@ -1330,6 +1340,168 @@ async function vRoster() {
       $('#rook').disabled = true; parsed = null;
     };
   }
+}
+
+/* ===== 6-4. 리모델링 계산·매도청구 대장(리모델링주택조합) ===== */
+let _rc; const remodelCalc = async () => (_rc ||= await import('./remodel-calc.js'));
+async function remodelRoster() {
+  const [units, sales] = await Promise.all([
+    q(sb.from('units').select('id, dong, ho, prior_area, new_area, state, members(name)').eq('union_id', S.U).eq('active', true)),
+    q(sb.from('sale_contracts').select('dong, ho, buyer, area, seg, status').eq('union_id', S.U).in('seg', ['general', 'reserve']).neq('status', 'cancelled'))]);
+  const mem = units.filter(u => u.state !== 'cash').map(u => ({ id: u.id, dong: u.dong, ho: u.ho, owner: u.members?.name || '', before: +u.prior_area || 0, after: +(u.new_area ?? u.prior_area) || 0, noArea: u.new_area == null || u.prior_area == null, sale: false }));
+  const sal = sales.map(s => ({ dong: s.dong, ho: s.ho, owner: s.buyer || '(미계약)', before: 0, after: +s.area || 0, sale: true }));
+  mem.sort((a, b) => (a.dong + '').localeCompare(b.dong + '', 'ko', { numeric: true }) || (a.ho + '').localeCompare(b.ho + '', 'ko', { numeric: true }));
+  return { mem, sal, all: [...mem, ...sal] };
+}
+async function vRemodel() {
+  const W = can.write(), tab = S.rmTab || 'area', RC = await remodelCalc(), R = await remodelRoster();
+  const sum = (a, f) => a.reduce((t, x) => t + (+f(x) || 0), 0), m2 = v => (+v || 0).toLocaleString('ko-KR', { maximumFractionDigits: 2 });
+  const numIn = el => el && el.addEventListener('input', () => { const n = toNum(el.value); el.value = el.value.trim() === '' ? '' : n.toLocaleString('ko-KR'); });
+  const KEY = 'johap.remodel.' + S.U; let P = {}; try { P = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { P = {}; }
+  const keep = o => { P = { ...P, ...o }; try { localStorage.setItem(KEY, JSON.stringify(P)); } catch (e) { /* 저장이 막힌 브라우저에서는 이번 화면에서만 씁니다 */ } };
+  const hoOf = r => `${esc(r.dong || '')}-${esc(r.ho || '')}`, yEnd = (S.month || today()).slice(0, 4) + '-12-31';
+  const nav = `<div class="sub-nav">${[['area', '면적·분담금'], ['cost', '공사원가 배부'], ['acq', '세대별 취득세'], ['vat', '부가세 면세 판정']].map(([k, l]) => `<button class="btn sm" data-rm="${k}" aria-pressed="${tab === k}">${l}</button>`).join('')}</div>`;
+  const noArea = R.mem.filter(r => r.noArea).length;
+  $('#main').innerHTML = footList(['리모델링 전후 전용면적을 세대마다 넣으면 분담금, 공사원가 배부, 취득세, 부가세 면세를 같은 면적으로 계산합니다.', '조합원 세대는 조합원 명부의 물건 대장에서, 늘어나는 일반분양 세대는 수납대장의 일반분양 계약에서 가져옵니다.', '계산 기준은 모두 기본값입니다. 조합의 권리변동계획과 지자체 안내에 맞게 바꿔 씁니다.', '명부 없이 빠르게 계산만 해 보려면 <a href="./remodel.html">리모델링 계산 화면(붙여 넣기)</a>을 씁니다.'])
+    + `<div class="kpi"><div><span>조합원 세대</span><b>${R.mem.length}세대</b><span style="display:block">전 ${m2(sum(R.mem, r => r.before))}㎡</span></div><div><span>늘어나는 면적</span><b>${m2(sum(R.mem, r => Math.max(0, r.after - r.before)) + sum(R.sal, r => r.after))}㎡</span><span style="display:block">일반분양 ${R.sal.length}세대 ${m2(sum(R.sal, r => r.after))}㎡</span></div><div><span>면적 안 넣은 세대</span><b style="${noArea ? 'color:var(--amber)' : ''}">${noArea}세대</b></div></div>` + nav + '<div id="rmb"></div>';
+  document.querySelectorAll('[data-rm]').forEach(b => b.onclick = () => { S.rmTab = b.dataset.rm; vRemodel(); });
+  const B = $('#rmb');
+  if (!R.mem.length) { B.innerHTML = '<p class="mute">세대가 없습니다. 먼저 조합원 명부에서 세대를 넣습니다.</p>'; return; }
+
+  if (tab === 'area') {
+    const cost = +P.cost || 0, inc = +P.saleIncome || 0, basis = P.basis || 'after';
+    const pl = RC.rightsPlan(R.all, { cost, saleIncome: inc, basis });
+    B.innerHTML = (W ? `<div class="card"><h2>1. 전후 면적 올리기</h2><div class="bar"><input type="file" id="rmf" accept=".xlsx,.xls,.csv"><button class="btn" id="rmup">엑셀 올리기</button><button class="btn" id="rmtp">양식 받기</button></div>
+        <ul class="foot"><li>엑셀 열: 동, 호, 전 전용면적, 후 전용면적.</li><li>동·호가 명부와 같은 세대만 고칩니다. 없는 동·호는 알려 줍니다.</li></ul></div>` : '')
+      + `<div class="card"><h2>2. 분담금 배분</h2><div class="bar">
+        <label class="f">총사업비<input id="rmc" inputmode="numeric" style="width:170px;text-align:right" value="${cost ? cost.toLocaleString('ko-KR') : ''}"></label>
+        <label class="f">일반분양 수입<input id="rms" inputmode="numeric" style="width:170px;text-align:right" value="${inc ? inc.toLocaleString('ko-KR') : ''}"></label>
+        <label class="f">나누는 기준<select id="rmbs"><option value="after">리모델링 후 전용면적</option><option value="before">리모델링 전 전용면적</option><option value="inc">늘어난 면적</option></select></label>
+        <button class="btn" id="rmcalc">계산</button><span class="sp"></span><button class="btn" id="rmx">엑셀</button></div>
+        <div class="kpi"><div><span>조합원 몫(사업비 − 분양 수입)</span><b>${fmt(pl.share)}</b></div><div><span>㎡당 분담금</span><b>${fmt(Math.round(pl.perM2))}</b></div>
+        <div><span>세대수 증가(한도 15%)</span><b style="${pl.countOk ? '' : 'color:var(--amber)'}">${pl.newCount} / ${pl.capCount}세대</b></div><div><span>증축 한도 넘는 세대</span><b style="${pl.overCount ? 'color:var(--amber)' : ''}">${pl.overCount}세대</b></div></div>
+        <ul class="foot"><li>증축 한도는 전용 85㎡ 미만 40%, 85㎡ 이상 30%입니다(주택법 제2조 제25호).</li><li>감정평가액 차이로 나누는 조합은 여기서 계산하지 않고, 부과·회차 화면에서 엑셀로 올립니다.</li><li>총사업비와 분양 수입은 이 컴퓨터에만 기억합니다.</li></ul></div>`
+      + table([{ h: '동-호', f: hoOf }, { h: '소유자', k: 'owner' }, { h: '전(㎡)', n: 1, f: r => m2(r.before) }, { h: '후(㎡)', n: 1, f: r => r.noArea ? '<span class="chip c-warn">안 넣음</span>' : m2(r.after) }, { h: '증가(㎡)', n: 1, f: r => m2(r.inc) }, { h: '증가율', n: 1, f: r => (r.incPct * 100).toFixed(1) + '%' },
+        { h: '한도', n: 1, f: r => r.over ? `<span class="chip c-bad">${(r.limit * 100).toFixed(0)}% 넘음</span>` : (r.limit * 100).toFixed(0) + '%' }, { h: '분담금', n: 1, f: r => fmt(r.charge) }], pl.rows, { empty: '세대가 없습니다.' })
+      + (W ? `<div class="card"><h2>3. 이 금액으로 부과 만들기</h2><div class="bar"><label class="f">부과 이름<input id="rln" value="리모델링 분담금" style="width:160px"></label><label class="f" style="flex:1">근거<input id="rlb" placeholder="2027년 정기총회 권리변동계획 의결"></label><label class="f">연체이율(%)<input id="rlp" value="12" style="width:70px;text-align:right"></label></div>
+        <div class="bar">${[1, 2, 3, 4].map(i => `<label class="f">${i}회 납기<input type="date" id="rld${i}"></label><label class="f">비율(%)<input id="rlq${i}" style="width:60px;text-align:right" value="${[10, 40, 50, ''][i - 1]}"></label>`).join('')}<button class="btn pri" id="rlmk">부과 만들기</button></div>
+        <ul class="foot"><li>납기를 넣은 회차만 만듭니다. 비율의 합은 100이어야 합니다.</li><li>원 단위 끝수는 마지막 회차에 붙여 세대별 합계를 맞춥니다.</li><li>만든 부과는 부과·회차 화면과 연체 화면에서 그대로 관리합니다.</li></ul></div>` : '');
+    $('#rmbs').value = basis; numIn($('#rmc')); numIn($('#rms'));
+    const recalc = () => { keep({ cost: toNum($('#rmc').value) || 0, saleIncome: toNum($('#rms').value) || 0, basis: $('#rmbs').value }); vRemodel(); };
+    $('#rmcalc').onclick = recalc; $('#rmbs').onchange = recalc; ['rmc', 'rms'].forEach(id => $('#' + id).onkeydown = e => { if (e.key === 'Enter') recalc(); });
+    $('#rmx').onclick = () => xlsxDownload(`리모델링 분담금 배분_${S.uname}.xlsx`, { 분담금: pl.rows.map(r => ({ 동: r.dong, 호: r.ho, 소유자: r.owner, '전 전용면적': r.before, '후 전용면적': r.after, 증가면적: +r.inc.toFixed(2), 분담금: r.charge })) });
+    if (!W) return;
+    $('#rmtp').onclick = () => xlsxDownload(`리모델링 전후 면적 양식_${S.uname}.xlsx`, { 면적: R.mem.map(r => ({ 동: r.dong, 호: r.ho, '전 전용면적': r.before || '', '후 전용면적': r.noArea ? '' : r.after })) });
+    $('#rmup').onclick = async () => {
+      const f = $('#rmf').files[0]; if (!f) return toast('파일을 고르세요', true);
+      const { head, rows } = await readSheet(f, /후.*면적|리모델링 후/); const c = re => col(head, re), C = { d: c(/^동/), h: c(/^호/), b: c(/전.*면적|리모델링 전/), a: c(/후.*면적|리모델링 후/) };
+      if (C.d < 0 || C.h < 0 || C.a < 0) return toast('동, 호, 후 전용면적 칸을 찾지 못했습니다: ' + head.join(', '), true);
+      const send = rows.map(r => ({ dong: String(r[C.d] ?? '').trim(), ho: String(r[C.h] ?? '').trim(), before: C.b >= 0 ? String(r[C.b] ?? '') : '', after: String(r[C.a] ?? '') })).filter(r => r.dong || r.ho);
+      if (!send.length) return toast('넣을 줄이 없습니다.', true);
+      const res = await call('remodel_set_areas', { p_union: S.U, p_rows: send });
+      toast(`${res.n}세대 면적을 넣었습니다.${res.miss.length ? ` 명부에 없는 동·호 ${res.miss.length}건: ${res.miss.slice(0, 6).join(', ')}` : ''}`, res.miss.length > 0); vRemodel();
+    };
+    $('#rlmk').onclick = async () => {
+      if (!(pl.share > 0)) return toast('총사업비를 넣고 계산을 먼저 합니다.', true);
+      if (noArea) return toast(`면적을 안 넣은 세대가 ${noArea}세대 있습니다. 면적을 먼저 넣습니다.`, true);
+      const bills = [1, 2, 3, 4].filter(i => $('#rld' + i).value).map(i => ({ seq: i, due: $('#rld' + i).value, pct: toNum($('#rlq' + i).value) || 0 }));
+      if (!bills.length) return toast('회차 납기를 넣습니다.', true);
+      const res = await call('remodel_levy_make', { p_union: S.U, p_name: $('#rln').value.trim(), p_basis: $('#rlb').value.trim(), p_rows: pl.rows.filter(r => r.charge > 0).map(r => ({ unit_id: r.id, amount: r.charge })), p_bills: bills, p_penalty_pct: toNum($('#rlp').value) || 12 });
+      toast(`${res.n}세대, ${res.bills}회차, 합계 ${fmt(res.total)}을 부과했습니다. 부과·회차 화면에서 확인합니다.`);
+    };
+    return;
+  }
+
+  const day = S.rmDay || yEnd, ov = S.rmOv || {};
+  const A = await call('remodel_cost_alloc', { p_union: S.U, p_day: day, p_base: ov.base ?? null, p_inc: ov.inc ?? null });
+  const dayBar = `<label class="f">기준일<input type="date" id="rmd" value="${day}"></label><label class="f">기존 면적(㎡)<input id="rmba" style="width:110px;text-align:right" value="${+A.base}"></label><label class="f">늘어난 면적(㎡)<input id="rmia" style="width:110px;text-align:right" value="${+A.inc}"></label><button class="btn" id="rmre">다시 계산</button>${ov.base != null || ov.inc != null ? '<button class="btn" id="rmrs">명부 면적으로 되돌리기</button>' : ''}`;
+  const bindBar = () => { $('#rmre').onclick = () => { S.rmDay = $('#rmd').value || yEnd; S.rmOv = { base: toNum($('#rmba').value) || 0, inc: toNum($('#rmia').value) || 0 }; vRemodel(); }; if ($('#rmrs')) $('#rmrs').onclick = () => { S.rmOv = {}; vRemodel(); }; $('#rmd').onchange = () => { S.rmDay = $('#rmd').value || yEnd; vRemodel(); }; };
+
+  if (tab === 'cost') {
+    B.innerHTML = `<div class="card"><h2>공사원가 공통분 배부</h2><div class="bar">${dayBar}</div>`
+      + table([{ h: '계정', k: 'n' }, { h: '지금 잔액', k: 'b', n: 1 }, { h: '공통분 배부', k: 'a', n: 1 }, { h: '배부 뒤', k: 't', n: 1 }], [
+        { n: '160 공사원가-증축분', b: +A.b160, a: +A.to_ext, t: +A.ext_total }, { n: '161 공사원가-개수분', b: +A.b161, a: +A.to_rep, t: +A.rep_total }, { n: '162 공사원가-공통분', b: +A.b162, a: -A.b162, t: 0 }], {})
+      + `<ul class="foot"><li>공통분을 늘어난 면적 ${m2(A.inc)}㎡ : 기존 면적 ${m2(A.base)}㎡ 비율로 나눕니다(지방세운영과-401).</li><li>늘어난 면적에는 일반분양 세대 ${m2(A.sale_area)}㎡가 들어 있습니다.</li><li>배부 뒤 금액이 세대별 취득세 과세표준의 바탕이 됩니다.</li><li>결재 전 초안 전표도 잔액에 넣어 계산합니다.</li>${+A.no_area ? `<li><b>면적을 안 넣은 세대가 ${A.no_area}세대 있습니다. 면적·분담금 탭에서 먼저 넣습니다.</b></li>` : ''}</ul>
+      ${W ? `<div class="bar"><button class="btn pri" id="rmdr" ${+A.b162 > 0 ? '' : 'disabled'}>배부 전표 초안 만들기</button><span class="mute">(차) 160 ${fmt(A.to_ext)} · 161 ${fmt(A.to_rep)} / (대) 162 ${fmt(A.b162)}</span></div>` : ''}</div>`;
+    bindBar();
+    if (W && $('#rmdr')) $('#rmdr').onclick = async () => { await call('remodel_cost_alloc_draft', { p_union: S.U, p_day: day, p_base: ov.base ?? null, p_inc: ov.inc ?? null }); toast('배부 전표 초안을 만들었습니다. 전표 화면에서 확인하고 결재를 받습니다.'); vRemodel(); };
+    return;
+  }
+  if (tab === 'acq') {
+    const rt = { ...RC.ACQ_RATES, ...(P.rates || {}) };
+    const t = RC.acqTax(R.all, { extTotal: +A.ext_total, repTotal: +A.rep_total, baseArea: +A.base, incArea: +A.inc, rates: rt });
+    B.innerHTML = `<div class="card"><h2>세대별 취득세 계산표</h2><div class="bar">${dayBar}</div><div class="bar">
+        <label class="f">증축 세율(%)<input id="ra1" style="width:70px;text-align:right" value="${rt.ext}"></label><label class="f">증축·85㎡ 이하(%)<input id="ra2" style="width:70px;text-align:right" value="${rt.extSmall}"></label>
+        <label class="f">개수 세율(%)<input id="ra3" style="width:70px;text-align:right" value="${rt.rep}"></label><label class="f">개수·85㎡ 이하(%)<input id="ra4" style="width:70px;text-align:right" value="${rt.repSmall}"></label><button class="btn" id="rasv">세율 바꾸기</button><span class="sp"></span><button class="btn" id="rax">엑셀</button></div>
+        <div class="kpi"><div><span>증축분 과세표준</span><b>${fmt(t.extBase)}</b><span style="display:block">㎡당 ${fmt(Math.round(t.extPer))}</span></div><div><span>개수분 과세표준</span><b>${fmt(t.repBase)}</b><span style="display:block">㎡당 ${fmt(Math.round(t.repPer))}</span></div><div><span>취득세 합계(조합원분)</span><b>${fmt(t.tax)}</b></div></div>
+        <ul class="foot"><li>증축분은 늘어난 면적에, 개수분은 기존 면적에 비례해 세대에 나눕니다(행심2006-332 산식).</li><li>공통분 배부 뒤 금액으로 계산합니다. 배부 전표를 아직 안 만들었어도 배부한 것으로 보고 계산합니다.</li><li>세율은 지방교육세와 농어촌특별세를 더한 기본값입니다. 신고 전에 관할 구청 안내로 확인합니다.</li><li>조합이 세대 취득세를 모아 대신 내면 273 세대별 취득세 미지급금 계정을 씁니다.</li></ul></div>`
+      + table([{ h: '동-호', f: hoOf }, { h: '소유자', k: 'owner' }, { h: '기존(㎡)', n: 1, f: r => m2(r.before) }, { h: '증가(㎡)', n: 1, f: r => m2(r.inc) }, { h: '증축 과표', k: 'extBase', n: 1 }, { h: '세율', n: 1, f: r => r.extRate + '%' }, { h: '증축 세액', k: 'extTax', n: 1 },
+        { h: '개수 과표', k: 'repBase', n: 1 }, { h: '세율', n: 1, f: r => r.repRate + '%' }, { h: '개수 세액', k: 'repTax', n: 1 }, { h: '합계', k: 'total', n: 1 }], t.rows, { empty: '세대가 없습니다.' });
+    bindBar();
+    $('#rasv').onclick = () => { keep({ rates: { ext: +$('#ra1').value || 0, extSmall: +$('#ra2').value || 0, rep: +$('#ra3').value || 0, repSmall: +$('#ra4').value || 0 } }); vRemodel(); };
+    $('#rax').onclick = () => xlsxDownload(`세대별 취득세 계산표_${S.uname}_${day}.xlsx`, { 취득세: t.rows.map(r => ({ 동: r.dong, 호: r.ho, 소유자: r.owner, 기존면적: r.before, 증가면적: +r.inc.toFixed(2), '증축 과세표준': r.extBase, '증축 세율(%)': r.extRate, '증축 세액': r.extTax, '개수 과세표준': r.repBase, '개수 세율(%)': r.repRate, '개수 세액': r.repTax, 합계: r.total })) });
+    return;
+  }
+  const v = RC.vatJudge(R.all, { rural: !!P.rural, cost: +A.b160 + +A.b161 + +A.b162, costBasis: 'after' });
+  B.innerHTML = `<div class="card"><h2>부가세 면세 판정</h2><div class="bar"><label class="f"><span>수도권 밖 읍·면 지역(100㎡ 기준)</span><input type="checkbox" id="rvr" ${P.rural ? 'checked' : ''}></label><span class="sp"></span><button class="btn" id="rvx">엑셀</button></div>
+      <div class="kpi"><div><span>조합원 면세 세대</span><b>${v.exemptUnits}세대</b></div><div><span>조합원 과세 세대</span><b>${v.taxUnits}세대</b></div><div><span>일반분양 면세 / 과세</span><b>${v.saleExempt} / ${v.saleTax}세대</b></div></div>
+      <ul class="foot"><li>리모델링 전 전용 ${v.limit}㎡ 이하 세대의 리모델링 용역은 면세입니다(조특법 제106조 제1항 제4호).</li><li>리모델링 뒤 ${v.limit}㎡를 넘어도 전 면적의 130% 이내면 면세입니다(서면-2016-부가-6225).</li><li>일반분양 세대는 ${v.limit}㎡ 이하 면세, 초과는 건물분 과세입니다.</li><li>시공사가 계산서와 세금계산서를 나눠 끊을 때 이 표를 줍니다.</li></ul></div>`
+    + table([{ h: '동-호', f: hoOf }, { h: '소유자', k: 'owner' }, { h: '구분', f: r => r.sale ? '일반분양' : '조합원' }, { h: '전(㎡)', n: 1, f: r => r.sale ? '' : m2(r.before) }, { h: '후(㎡)', n: 1, f: r => m2(r.after) }, { h: '판정', f: r => r.exempt ? '<span class="chip c-ok">면세</span>' : '<span class="chip c-warn">과세</span>' }, { h: '사유', k: 'why' }], v.rows, { empty: '세대가 없습니다.' });
+  $('#rvr').onchange = e => { keep({ rural: e.target.checked }); vRemodel(); };
+  $('#rvx').onclick = () => xlsxDownload(`부가세 면세 판정_${S.uname}.xlsx`, { 면세판정: v.rows.map(r => ({ 동: r.dong, 호: r.ho, 소유자: r.owner, 구분: r.sale ? '일반분양' : '조합원', '전 전용면적': r.before, '후 전용면적': r.after, 판정: r.exempt ? '면세' : '과세', 사유: r.why })) });
+}
+
+const SELL_ST = { urge: ['c-mute', '촉구'], claim: ['c-blue', '매도청구'], suit: ['c-warn', '소송'], deposit: ['c-warn', '공탁'], done: ['c-ok', '이전 완료'], joined: ['c-ok', '참가'], dropped: ['c-mute', '그만둠'] };
+async function vSell() {
+  const W = can.write(), rows = await q(sb.from('sell_claims').select('*').eq('union_id', S.U).order('created_at'));
+  const sum = (a, k) => a.reduce((t, x) => t + (+x[k] || 0), 0), numIn = el => el.addEventListener('input', () => { const n = toNum(el.value); el.value = el.value.trim() === '' ? '' : n.toLocaleString('ko-KR'); });
+  const addM = (d, n) => { if (!d) return ''; const [y, m, dd] = d.split('-').map(Number), last = new Date(y, m - 1 + n + 1, 0).getDate(), x = new Date(y, m - 1 + n, Math.min(dd, last)); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; };
+  const banks = S.accounts.filter(a => a.code >= '101' && a.code <= '107' && a.active !== false), T = today();
+  const open = rows.filter(r => !['done', 'joined', 'dropped'].includes(r.state)), live = r => !['done', 'joined', 'dropped'].includes(r.state);
+  const due = r => { if (r.state !== 'urge' || !r.urged_on || r.claimed_on) return ''; const d1 = addM(r.urged_on, 2), d2 = addM(d1, 2);
+    return T > d2 ? `<span class="chip c-bad">청구 기한 ${d2} 지남</span>` : T > d1 ? `<span class="chip c-warn">${d2}까지 청구</span>` : `<span class="mute">회답 기한 ${d1}</span>`; };
+  $('#main').innerHTML = footList(['리모델링 결의에 찬성하지 않은 소유자에게 하는 매도청구를 한 사람 한 줄로 관리합니다.', '순서는 참가 여부 촉구, 2개월 회답 기간, 그 기간이 끝난 날부터 2개월 안에 매도청구입니다(주택법 제22조, 집합건물법 제48조 준용).', '[공탁]과 [이전]을 누르면 전표 초안을 만듭니다. 전표 화면에서 확인하고 결재를 받습니다.', '청구 기한이 가까워지거나 지나면 감사 점검과 이 화면에 표시합니다.'])
+    + `<div class="kpi"><div><span>대상</span><b>${rows.length}건</b></div><div><span>진행 중</span><b>${open.length}건</b><span style="display:block">시가 ${fmt(sum(open, 'price'))}</span></div><div><span>공탁 중</span><b>${fmt(sum(rows.filter(r => r.state === 'deposit'), 'deposit_amount'))}</b></div><div><span>이전 완료</span><b>${rows.filter(r => r.state === 'done').length}건</b><span style="display:block">${fmt(sum(rows.filter(r => r.state === 'done'), 'price'))}</span></div></div>`
+    + (W ? `<div class="card"><h2>대상 넣기</h2><div class="bar"><label class="f">동<input id="sld" style="width:80px"></label><label class="f">호<input id="slh" style="width:80px"></label><label class="f">소유자<input id="sln" style="width:130px"></label><label class="f">촉구서 보낸 날<input type="date" id="slu"></label>
+        <label class="f">시가(감정)<input id="slp" inputmode="numeric" style="width:150px;text-align:right"></label><label class="f" style="flex:1">시가 근거<input id="slb" placeholder="감정평가법인, 평가일"></label><button class="btn pri" id="sladd">넣기</button></div>
+        <ul class="foot"><li>Enter로 다음 칸, Ctrl+Enter로 넣습니다.</li><li>촉구서가 도달한 날을 넣어야 기한을 정확히 계산합니다.</li></ul></div>` : '')
+    + `<div class="bar"><span class="mute">${rows.length}건</span><span class="sp"></span>${W ? `<label class="f">처리일<input type="date" id="slday" value="${T}"></label><label class="f">지급 통장<select id="slbank">${banks.map(a => `<option value="${a.code}" ${a.code === '103' ? 'selected' : ''}>${a.code} ${esc(a.name)}</option>`).join('')}</select></label>` : ''}<button class="btn" id="slx">엑셀</button></div>`
+    + table([{ h: '동-호', f: r => `<span style="white-space:nowrap">${[r.dong, r.ho].filter(Boolean).map(esc).join('-')}</span>` }, { h: '소유자', f: r => `<span style="white-space:nowrap">${esc(r.owner)}</span>` },
+      { h: '촉구일 · 기한', f: r => (W && live(r) ? `<input type="date" class="slf" data-id="${r.id}" data-k="urged_on" value="${r.urged_on || ''}" style="width:132px" aria-label="촉구일">` : r.urged_on || '') + (due(r) ? '<br>' + due(r) : '') },
+      { h: '회답', f: r => W && r.state === 'urge' ? `<select class="slf" data-id="${r.id}" data-k="reply" style="width:104px" aria-label="회답"><option value="">기다리는 중</option><option value="none" ${r.reply === 'none' ? 'selected' : ''}>회답 없음</option><option value="refuse" ${r.reply === 'refuse' ? 'selected' : ''}>불참</option><option value="join" ${r.reply === 'join' ? 'selected' : ''}>참가</option></select>` : ({ none: '회답 없음', refuse: '불참', join: '참가' })[r.reply] || '' },
+      { h: '청구일', f: r => W && live(r) ? `<input type="date" class="slf" data-id="${r.id}" data-k="claimed_on" value="${r.claimed_on || ''}" style="width:132px" aria-label="매도청구일">` : r.claimed_on || '' },
+      { h: '소 제기일', f: r => W && live(r) ? `<input type="date" class="slf" data-id="${r.id}" data-k="suit_on" value="${r.suit_on || ''}" style="width:132px" aria-label="소 제기일">` : r.suit_on || '' },
+      { h: '시가', n: 1, f: r => W && live(r) ? `<input class="slf slnum" data-id="${r.id}" data-k="price" value="${r.price != null ? (+r.price).toLocaleString('ko-KR') : ''}" style="width:118px;text-align:right" aria-label="시가">` : r.price != null ? fmt(r.price) : '' },
+      { h: '공탁 · 이전', n: 1, f: r => (+r.deposit_amount ? `${fmt(r.deposit_amount)}<br><span class="mute">공탁 ${r.deposit_on || ''}</span>` : '') + (r.transfer_on ? `<br><span class="mute">이전 ${r.transfer_on}</span>` : '') },
+      { h: '상태', f: r => `<span class="chip ${SELL_ST[r.state][0]}">${SELL_ST[r.state][1]}</span>` },
+      { h: '', f: r => !W ? '' : live(r) ? `<span style="white-space:nowrap">${r.state !== 'deposit' ? `<button class="btn sm sldep" data-id="${r.id}">공탁</button> ` : ''}<button class="btn sm sltr" data-id="${r.id}">이전</button></span> <span style="white-space:nowrap"><button class="btn sm sldrop" data-id="${r.id}">그만둠</button>${!r.deposit_header && !r.transfer_header ? ` <button class="btn sm sldel" data-id="${r.id}">지우기</button>` : ''}</span>` : r.state === 'dropped' || r.state === 'joined' ? `<button class="btn sm slback" data-id="${r.id}">되돌리기</button>` : '' }], rows, { empty: '매도청구 대상이 없습니다.' });
+  $('#slx').onclick = () => xlsxDownload(`매도청구 대장_${S.uname}.xlsx`, { 매도청구: rows.map(r => ({ 동: r.dong || '', 호: r.ho || '', 소유자: r.owner, 촉구일: r.urged_on || '', '회답 기한': addM(r.urged_on, 2), '청구 기한': r.urged_on ? addM(addM(r.urged_on, 2), 2) : '', 회답: ({ none: '회답 없음', refuse: '불참', join: '참가' })[r.reply] || '', 매도청구일: r.claimed_on || '', '소 제기일': r.suit_on || '', 시가: r.price != null ? +r.price : '', '시가 근거': r.price_basis || '', 공탁일: r.deposit_on || '', 공탁액: +r.deposit_amount, 이전일: r.transfer_on || '', 상태: SELL_ST[r.state][1] })) });
+  if (!W) return;
+  numIn($('#slp')); document.querySelectorAll('.slnum').forEach(numIn);
+  const ids = ['sld', 'slh', 'sln', 'slu', 'slp', 'slb'];
+  const add = async () => {
+    if (!$('#sln').value.trim()) return toast('소유자를 넣습니다.', true);
+    await q(sb.from('sell_claims').insert({ union_id: S.U, dong: $('#sld').value.trim() || null, ho: $('#slh').value.trim() || null, owner: $('#sln').value.trim(), urged_on: $('#slu').value || null, price: $('#slp').value.trim() === '' ? null : toNum($('#slp').value), price_basis: $('#slb').value.trim() || null }));
+    toast('넣었습니다.'); vSell();
+  };
+  $('#sladd').onclick = add;
+  ids.forEach((id, i) => { $('#' + id).onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); if (e.ctrlKey) add(); else (ids[i + 1] ? $('#' + ids[i + 1]) : $('#sladd')).focus(); } }; });
+  document.querySelectorAll('.slf').forEach(el => el.onchange = async () => {
+    const r = rows.find(x => x.id === el.dataset.id), k = el.dataset.k, v = k === 'price' ? (el.value.trim() === '' ? null : toNum(el.value)) : el.value || null, patch = { [k]: v };
+    if (k === 'reply' && v === 'join') patch.state = 'joined';
+    if (k === 'claimed_on' && r.state === 'urge') { if (v && r.urged_on && v <= addM(r.urged_on, 2) && r.reply !== 'refuse') return (toast(`회답 기간(${addM(r.urged_on, 2)}까지)이 끝난 뒤에 청구할 수 있습니다.`, true), vSell()); if (v) patch.state = 'claim'; }
+    if (k === 'claimed_on' && !v && r.state === 'claim') patch.state = 'urge';
+    if (k === 'suit_on' && v && ['urge', 'claim'].includes(r.state)) { if (!r.claimed_on) return (toast('매도청구일을 먼저 넣습니다.', true), vSell()); patch.state = 'suit'; }
+    await q(sb.from('sell_claims').update(patch).eq('id', r.id)); toast('고쳤습니다.'); vSell();
+  });
+  document.querySelectorAll('.sldep').forEach(b => b.onclick = async () => { const r = rows.find(x => x.id === b.dataset.id);
+    if (!(+r.price > 0)) return toast('시가를 먼저 넣습니다. 그 금액을 공탁합니다.', true);
+    await call('sell_deposit', { p_id: r.id, p_date: $('#slday').value, p_amount: +r.price, p_bank: $('#slbank').value }); toast('공탁 전표 초안을 만들었습니다. 전표 화면에서 확인하고 결재를 받습니다.'); vSell(); });
+  document.querySelectorAll('.sltr').forEach(b => b.onclick = async () => { await call('sell_transfer', { p_id: b.dataset.id, p_date: $('#slday').value }); toast('소유권 이전 전표 초안을 만들었습니다. 취득세는 140 매도청구 주택에 더해 적습니다.'); vSell(); });
+  document.querySelectorAll('.sldrop').forEach(b => b.onclick = async () => { await q(sb.from('sell_claims').update({ state: 'dropped' }).eq('id', b.dataset.id)); toast('그만둔 것으로 바꿨습니다. [되돌리기]로 다시 살립니다.'); vSell(); });
+  document.querySelectorAll('.slback').forEach(b => b.onclick = async () => { const r = rows.find(x => x.id === b.dataset.id); await q(sb.from('sell_claims').update({ state: r.suit_on ? 'suit' : r.claimed_on ? 'claim' : 'urge', reply: r.reply === 'join' ? null : r.reply }).eq('id', r.id)); toast('되돌렸습니다.'); vSell(); });
+  document.querySelectorAll('.sldel').forEach(b => b.onclick = () => { const r = rows.find(x => x.id === b.dataset.id), tr = b.closest('tr'); tr.style.display = 'none';
+    undoToast(`${r.owner} 매도청구를 지웠습니다.`, () => { tr.style.display = ''; }, async () => { await q(sb.from('sell_claims').delete().eq('id', r.id)); vSell(); }); });
 }
 
 /* ===== 6-3. 보상 대장(재개발) ===== */
