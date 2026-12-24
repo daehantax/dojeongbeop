@@ -57,7 +57,8 @@ def main():
             by_loc.setdefault((o["file"], o["line"]), []).append(c)
     chunks, mism = [], []
     for dp, dn, fn in os.walk(os.path.join(ROOT, "docs")):
-        if any(x in dp for x in (".vitepress", "public")): continue
+        # 사이트가 빌드하지 않는 폴더(config.mjs srcExclude의 _design)도 뺍니다.
+        if any(x in dp for x in (".vitepress", "public", "_design")): continue
         for f in sorted(fn):
             if not f.endswith(".md"): continue
             rel = os.path.relpath(os.path.join(dp, f), ROOT)

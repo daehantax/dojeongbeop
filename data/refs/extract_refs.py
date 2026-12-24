@@ -99,7 +99,8 @@ def add(key, typ, law, art, raw, occ):
 
 pages = []
 for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
-    if '.vitepress' in dp or 'public' in dp or dp.endswith('review'): continue
+    # _design은 사이트가 빌드하지 않는 내부 설계서(config.mjs srcExclude)라 뺍니다.
+    if '.vitepress' in dp or 'public' in dp or '_design' in dp or dp.endswith('review'): continue
     for f in sorted(fn):
         if not f.endswith('.md'): continue
         p = os.path.join(dp, f); rel = os.path.relpath(p, repo)
