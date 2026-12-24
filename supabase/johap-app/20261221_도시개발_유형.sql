@@ -7,11 +7,13 @@
 --            ② 도시개발용 계정 12개를 넣는 seed_accounts_urban(체비지 매각수입·선수금·원가·재고, 부과금, 청산금 선급금, 개발부담금 등)
 --            ③ init_union·refresh_chart·set_project_type이 도시개발이면 ②와 동의율 기본값(토지면적 3분의 2, 소유자 총수 2분의 1)을 넣음
 --            ④ consent_status에 도시개발조합 설립 동의율 계산을 더함(도시개발법 제13조 제3항). 다른 유형 계산은 그대로
---            ⑤ 새 표 4개: urban_info(환지 날짜·비례율), urban_parcels(환지 대장), urban_chebi(체비지·보류지 대장), urban_settle_pay(청산금 회차)
+--            ⑤ type_profile(화면 사업 유형 틀)에 도시개발 경우: 메뉴 "환지·체비지·청산금" 보이기, 재건축부담금·이주·임대·사업성 시뮬레이터 숨기기
+--            ⑥ 새 표 4개: urban_info(환지 날짜·비례율), urban_parcels(환지 대장), urban_chebi(체비지·보류지 대장), urban_settle_pay(청산금 회차)
 -- 건드리지 않는 것: 추가분담금, 기존 청산금 표(settlements), 기존 계정·규칙, 이미 쓴 계정, 다른 유형의 동의율
 -- 근거: docs/urban/ 2·3·6·9·12·13장, research/2026-12-20-도시개발-자료대조/
--- 계정 번호는 기존 표준 계정·주택조합(106·107·138·139·198·199·270~272)·가로주택(107·197·407·839)·리모델링(140·175·176·178·184·273)과 겹치지 않게 골랐습니다.
--- 리모델링 SQL(20261221_리모델링_계정.sql, 승인 대기)과 어느 순서로 적용해도 되게, 세 함수에 리모델링 줄을 "함수가 있을 때만" 부르는 꼴로 함께 넣었습니다.
+-- 계정 번호는 표준 계정(106·107·119·150 포함)·주택조합(106·107·138·139·198·199·270~272)·가로주택(107·197·407·839)·리모델링(140·141·160·161·162·273)과 겹치지 않게 골랐습니다.
+-- 2026-12-24 johap-test와 다시 대조: init_union·refresh_chart·set_project_type·type_profile은 그날 정의(app_v42·v43·remodel_accounts 반영)를 그대로 옮기고 도시개발 줄만 더했습니다. consent_status는 바뀌지 않아 그대로입니다.
+-- 적용 전에 이 네 함수가 그 뒤로 또 바뀌지 않았는지 확인합니다(README의 대조 쿼리).
 -- 모든 비율은 기본값입니다. 조합이 설정 화면에서 바꿀 수 있습니다(urban_land_pct, urban_owner_pct).
 
 begin;
@@ -30,7 +32,7 @@ begin
   insert into accounts(union_id, code, name, kind, budget_code, tax_tags, grp, sort)
   select p_union, c, n, k, nullif(b, ''), t, g, s from (values
     ('144', '체비지(준공 뒤 남은 재고)', 'asset', '', tag_default('170'), '사업비', 45),
-    ('141', '청산금 선급금(환지처분 전 지급)', 'asset', '', tag_default('118'), '채권·대여금', 17),
+    ('145', '청산금 선급금(환지처분 전 지급)', 'asset', '', tag_default('118'), '채권·대여금', 17),
     ('142', '체비지 매각 미수금', 'asset', '', tag_default('142'), '채권·대여금', 17),
     ('143', '조합원 부과금 미수금', 'asset', '', tag_default('118'), '채권·대여금', 17),
     ('158', '개발부담금', 'asset', '사업비-각종부담금-기타부담금', tag_default('190'), '사업비', 39),
@@ -65,15 +67,13 @@ begin
   if my_role(p_union) is distinct from 'tax' then raise exception '재무책임자만 할 수 있습니다.'; end if;
   update unions set project_type = coalesce(p_type, project_type), speculative_zone = coalesce(p_spec, false), est_date = p_est,
     contractor_timing = coalesce(p_ct, contractor_timing) where id = p_union;
-  insert into tax_params(union_id, key, value, note) values (p_union, 'acq_rate_pct', 3.16, '기본값'), (p_union, 'sale_rate_pct', 100, '기본값')
+  insert into tax_params(union_id, key, value, note) values (p_union, 'acq_rate_pct', 3.16, '기본값')
     on conflict do nothing;
   if p_type in ('housing', 'remodel') and to_regprocedure('public.seed_accounts_housing(uuid)') is not null then
     execute 'select public.seed_accounts_housing($1)' using p_union;
   end if;
   if p_type = 'garo' then perform seed_accounts_garo(p_union); end if;
-  if p_type = 'remodel' and to_regprocedure('public.seed_accounts_remodel(uuid)') is not null then
-    execute 'select public.seed_accounts_remodel($1)' using p_union;
-  end if;
+  if p_type = 'remodel' then perform seed_accounts_remodel(p_union); end if;
   if p_type = 'urban' then perform seed_accounts_urban(p_union); end if;
 end $function$;
 
@@ -102,19 +102,16 @@ begin
       where a.union_id = p_union and a.code = '159' and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
     update accounts a set tax_tags = '{"t1":"general","t2":"none","t3":"na"}'::jsonb
       where a.union_id = p_union and a.code in ('408', '454') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
-    update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '141' then '118' when '143' then '118' when '158' then '190' when '275' then '263' when '409' then '259' end)
-      where a.union_id = p_union and a.code in ('144', '141', '143', '158', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+    update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '145' then '118' when '143' then '118' when '158' then '190' when '275' then '263' when '409' then '259' end)
+      where a.union_id = p_union and a.code in ('144', '145', '143', '158', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
   end if;
   perform seed_rules(p_union);
   perform seed_card_rules(p_union);
-  -- 리모델링 줄(리모델링 SQL과 같음): seed_rules 뒤에 넣어야 기본 규칙과 겹치지 않음
-  if v_type = 'remodel' and to_regprocedure('public.seed_accounts_remodel(uuid)') is not null then
-    execute 'select public.seed_accounts_remodel($1)' using p_union;
-  end if;
+  if v_type = 'remodel' then perform seed_accounts_remodel(p_union); end if;
   return '완료';
 end $function$;
 
--- 사업 유형을 화면에서 바꿨을 때도 계정·기본값을 넣습니다(가로주택 줄은 그대로).
+-- 사업 유형을 화면에서 바꿨을 때도 계정·기본값을 넣습니다(가로주택·리모델링 줄과 전표가 있으면 못 바꾸는 막음은 그대로).
 create or replace function public.set_project_type(p_union uuid, p_v text)
  returns void
  language plpgsql
@@ -123,13 +120,15 @@ create or replace function public.set_project_type(p_union uuid, p_v text)
 as $function$
 begin
   if my_role(p_union) is distinct from 'tax' and my_role(p_union) is distinct from 'chair' then raise exception '조합장·재무책임자만 바꿀 수 있습니다.'; end if;
+  if (select project_type from unions where id = p_union) is distinct from p_v and exists (select 1 from journal_headers h where h.union_id = p_union) then
+    raise exception '전표가 생긴 뒤에는 사업 유형을 바꿀 수 없습니다. 유형마다 계정과 수익 인식 방법이 달라 장부가 어긋납니다.'; end if;
   update unions set project_type = p_v where id = p_union;
   if p_v = 'garo' then perform seed_accounts_garo(p_union); end if;
-  if p_v = 'remodel' and to_regprocedure('public.seed_accounts_remodel(uuid)') is not null then
+  if p_v = 'remodel' then
     if to_regprocedure('public.seed_accounts_housing(uuid)') is not null then
       execute 'select public.seed_accounts_housing($1)' using p_union;
     end if;
-    execute 'select public.seed_accounts_remodel($1)' using p_union;
+    perform seed_accounts_remodel(p_union);
   end if;
   if p_v = 'urban' then perform seed_accounts_urban(p_union); end if;
 end $function$;
@@ -240,6 +239,34 @@ begin
 end $function$;
 drop trigger if exists urban_settle_pay_check on public.urban_settle_pay;
 create trigger urban_settle_pay_check before insert or update on public.urban_settle_pay for each row execute function public.urban_settle_pay_check();
+
+-- 화면의 사업 유형 틀(v42): 2026-12-24 johap-test 정의 그대로이고, 도시개발(urban) 경우만 더했습니다.
+-- features에 urban이 있으면 메뉴 "환지·체비지·청산금"이 보이고, hide의 메뉴(재건축부담금·이주·임대·사업성 시뮬레이터)는 숨깁니다.
+create or replace function public.type_profile(p_union uuid)
+ returns jsonb
+ language sql
+ stable security definer
+ set search_path to 'public'
+as $function$
+  select case when my_role(p_union) is null then null else jsonb_build_object('type', t.t, 'has_journal', exists (select 1 from journal_headers h where h.union_id = p_union)) || case t.t
+    when 'redevelop' then jsonb_build_object('label', '재개발', 'law', '도시 및 주거환경정비법', 'member_model', 'rights', 'ready', true,
+      'features', jsonb_build_array('comp', 'rental_sale'), 'hide', jsonb_build_array(), 'rename', jsonb_build_object(),
+      'notes', jsonb_build_array('재개발은 토지등소유자 전원이 조합원입니다.', '세입자 주거이전비, 영업손실보상, 수용재결은 사업 진행 > 보상 대장에서 관리합니다.', '의무 임대주택 매각은 수납대장에 "임대주택 매각" 구분으로 넣습니다.', '재건축부담금은 없습니다.'))
+    when 'remodel' then jsonb_build_object('label', '리모델링주택조합', 'law', '주택법', 'member_model', 'levy_only', 'ready', true,
+      'features', jsonb_build_array('remodel', 'sell'), 'hide', jsonb_build_array('rental', 'rebuild', 'sim'), 'rename', jsonb_build_object('plan', '사업비 계획(권리변동계획)'),
+      'notes', jsonb_build_array('전후 면적, 분담금 배분, 공사원가 배부, 세대별 취득세 계산은 사업 진행 > 리모델링 계산에서 합니다.', '매도청구는 사업 진행 > 매도청구 대장에서 관리합니다.', '공사비는 160 증축분, 161 개수분, 162 공통분으로 나눠 적습니다.', '종전자산과 비례율은 쓰지 않습니다.'))
+    when 'housing' then jsonb_build_object('label', '지역·직장주택조합', 'law', '주택법', 'member_model', 'contract', 'ready', false,
+      'features', jsonb_build_array(), 'hide', jsonb_build_array('consent', 'reloc', 'move', 'rental', 'rebuild', 'sim'), 'rename', jsonb_build_object(),
+      'notes', jsonb_build_array('주택조합 전용 기능(가입 계약 대장, 탈퇴·환급, 토지 확보, 인도 기준 수익 인식)은 아직 만들고 있습니다.', '종전자산과 비례율은 쓰지 않습니다.'))
+    when 'garo' then jsonb_build_object('label', '가로주택정비사업', 'law', '빈집 및 소규모주택 정비에 관한 특례법', 'member_model', 'rights', 'ready', true,
+      'features', jsonb_build_array(), 'hide', jsonb_build_array(), 'rename', jsonb_build_object(), 'notes', jsonb_build_array())
+    when 'urban' then jsonb_build_object('label', '도시개발조합(환지방식)', 'law', '도시개발법', 'member_model', 'land', 'ready', true,
+      'features', jsonb_build_array('urban'), 'hide', jsonb_build_array('rebuild', 'reloc', 'rental', 'sim'), 'rename', jsonb_build_object(),
+      'notes', jsonb_build_array('조합원은 땅을 조합에 넘기지 않고 환지로 돌려받습니다. 관리처분계획·조합원입주권·정비조합 법인세 특례가 없습니다.', '환지 대장·체비지 대장·청산금·조합원 세금 안내는 사업 진행 > 환지·체비지·청산금에서 합니다.', '체비지 매각은 법인세 수익사업이고 부가세는 면세(계산서)입니다.', '종전자산을 조합 장부에 넣지 않습니다(토지를 넘기지 않음).'))
+    else jsonb_build_object('label', '재건축', 'law', '도시 및 주거환경정비법', 'member_model', 'rights', 'ready', true,
+      'features', jsonb_build_array(), 'hide', jsonb_build_array(), 'rename', jsonb_build_object(), 'notes', jsonb_build_array()) end end
+  from (select coalesce(project_type, 'rebuild') t from unions where id = p_union) t
+$function$;
 
 -- 동의율 계산: 재건축·재개발·가로주택 부분은 지금 함수 그대로이고, 도시개발 부분만 앞에 더했습니다.
 -- 도시개발(도시개발법 제13조 제3항): 토지면적 3분의 2 이상 토지 소유자 + 토지 소유자 총수 2분의 1 이상.

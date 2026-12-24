@@ -21,9 +21,16 @@
 - 시험: `node supabase/johap-app/remodel-calc.test.mjs` (11개, 책 계산사례 숫자와 맞춤).
 - 추가분담금 기능은 건드리지 않았습니다.
 
-도시개발 SQL도 순서는 같습니다. ① `20261221_도시개발_유형.sql`을 johap-test에 적용 → ② 도시개발 화면이 든 브랜치를 main에 합치기. 거꾸로 하면 도시개발을 고를 때 "허용되지 않는 사업 유형" 오류가 나고, "환지·체비지·청산금" 화면이 표를 찾지 못합니다. 이 SQL은 가로주택·주택조합 SQL을 적용한 지금 함수(init_union·refresh_chart·set_project_type·consent_status)를 그대로 옮기고 도시개발 줄만 더했습니다. 계정 번호(141~144·158·159·274·275·408·409·454·907)는 기존·주택조합·가로주택·리모델링 번호와 겹치지 않습니다.
+도시개발 SQL도 순서는 같습니다. ① `20261221_도시개발_유형.sql`을 johap-test에 적용 → ② 도시개발 화면이 든 브랜치를 main에 합치기. 거꾸로 하면 도시개발을 고를 때 "허용되지 않는 사업 유형" 오류가 나고, "환지·체비지·청산금" 화면이 표를 찾지 못합니다. 이 SQL은 가로주택·주택조합 SQL을 적용한 지금 함수(init_union·refresh_chart·set_project_type·consent_status)를 그대로 옮기고 도시개발 줄만 더했습니다. 계정 번호(142~145·158·159·274·275·408·409·454·907)는 표준·주택조합·가로주택·리모델링(140·141·160~162·273) 번호와 겹치지 않습니다.
 
-도시개발 SQL과 리모델링 SQL은 같은 세 함수를 다시 정의하므로, 어느 순서로 적용해도 서로의 줄이 지워지지 않게 두 파일 모두 상대 유형 줄을 "상대 seed 함수가 있을 때만 부르는" 꼴로 넣었습니다(2026-12-21, 리모델링 SQL에도 도시개발 줄을 더함). 로컬 PostgreSQL 16에서 가로주택 → 도시개발 → 리모델링, 가로주택 → 리모델링 → 도시개발 두 순서 모두 시험해 도시개발 계정 12개와 리모델링 계정 6개가 각각 들어가는 것을 확인했습니다.
+2026-12-24 johap-test와 다시 대조했습니다. 그사이 app_v27~v43과 remodel_accounts가 적용돼 init_union·refresh_chart·set_project_type이 바뀌었고(전표가 있으면 유형을 못 바꾸는 막음, 리모델링 줄 등), 사업 유형 틀 type_profile이 새로 생겼습니다. 도시개발 SQL은 그날 정의를 그대로 옮기고 도시개발 줄만 더했습니다(도시개발 줄을 뺀 본문이 johap-test의 본문과 md5까지 같음). 리모델링이 141을 쓰게 되어 도시개발 청산금 선급금은 145로 옮겼습니다.
+
+적용 직전 대조 쿼리(값이 바뀌었으면 SQL을 다시 맞춘 뒤 적용):
+```
+select proname, md5(prosrc) from pg_proc where pronamespace='public'::regnamespace
+ and proname in ('init_union','refresh_chart','set_project_type','type_profile','consent_status') order by 1;
+-- 2026-12-24 값: consent_status 11e2909f…, init_union 248b902d…, refresh_chart fa0b73d2…, set_project_type 6c60ce1e…, type_profile cdf72345…
+```
 
 참고(가로주택 SQL): 가로주택 계정 중 `197 개발부담금`은 표준 계정 `197 앞 단계 승계 사업비`와 번호가 같아서, 표준 계정이 이미 있는 조합에는 들어가지 않습니다(on conflict do nothing). 도시개발은 개발부담금을 `158`에 두었습니다. 가로주택 쪽 번호는 바꾸지 않았습니다.
 

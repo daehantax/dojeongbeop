@@ -40,3 +40,7 @@ create function public.seed_rules(p uuid) returns void language plpgsql as $$ be
 create function public.seed_card_rules(p uuid) returns void language plpgsql as $$ begin end $$;
 grant usage on schema public, auth to authenticated; grant select, insert, update, delete on all tables in schema public to authenticated; grant execute on all functions in schema public to authenticated; grant execute on function auth.uid() to authenticated;
 alter default privileges in schema public grant select, insert, update, delete on tables to authenticated; -- Supabase처럼 새 표에도 권한(행 보안 정책이 실제로 막음)
+-- 2026-12-24 johap-test에 맞춤: 전표 머리(유형 바꾸기 막음·type_profile이 읽음), 리모델링 seed(적용됨)
+create table if not exists public.journal_headers(id uuid primary key default gen_random_uuid(), union_id uuid);
+create or replace function public.seed_accounts_remodel(p uuid) returns void language plpgsql as $$ begin end $$;
+grant select, insert, update, delete on public.journal_headers to authenticated;
