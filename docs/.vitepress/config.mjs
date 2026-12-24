@@ -91,8 +91,8 @@ const remodelStages = [
 
 export default defineConfig({
   lang: 'ko-KR',
-  title: '도정법 회계·세무',
-  description: '정비사업조합 실무자를 위한 단계별 회계·세무 가이드',
+  title: '정비사업 회계·세무',
+  description: '재건축·재개발·가로주택·주택조합·리모델링·도시개발 조합 실무자를 위한 단계별 회계·세무 가이드',
   base: '/dojeongbeop/',
   lastUpdated: true,
   head: [
@@ -105,24 +105,26 @@ export default defineConfig({
   srcExclude: ['_design/**'],
   themeConfig: {
     nav: [
-      { text: '이 책 보는 법', link: '/guide/이-책을-보는-법' },
-      { text: '단계별 14장', link: '/stages/01-정비구역-지정' },
-      { text: '재개발 트랙(초안)', link: '/redev/' },
-      { text: '주택조합 트랙(초안)', link: '/housing/' },
-      { text: '가로주택 트랙(초안)', link: '/garo/' },
-      { text: '리모델링 트랙(초안)', link: '/remodel/' },
+      { text: '사업 고르기', items: [
+        { text: '재건축', link: '/biz/rebuild' },
+        { text: '재개발', link: '/biz/redev' },
+        { text: '주택조합', link: '/biz/housing' },
+        { text: '가로주택정비', link: '/biz/garo' },
+        { text: '리모델링', link: '/biz/remodel' },
+        { text: '도시개발', link: '/biz/urban' },
+      ] },
       { text: '문답 찾기', link: '/문답-찾기' },
       { text: '핵심 쟁점', link: '/issues/핵심-쟁점' },
       { text: '예규·판례', link: '/reference/예규-판례' },
       { text: '검수 결과', link: '/review/검수-결과' },
-      { text: '조합 프로그램(시험판)', link: 'https://daehantax.github.io/dojeongbeop/app/', target: '_self' },
+      { text: '조합 회계·세무 프로그램', link: 'https://daehantax.github.io/dojeongbeop/app/', target: '_self' },
     ],
     sidebar: [
       { text: '시작', items: [
         { text: '이 책을 보는 법', link: '/guide/이-책을-보는-법' },
         { text: '사업 전체 한눈에', link: '/guide/사업-한눈에' },
       ] },
-      { text: '단계별 실무·세법·조합원', items: stages.map(([f, t]) => ({ text: t, link: `/stages/${f}` })) },
+      { text: '재건축 14단계', items: stages.map(([f, t]) => ({ text: t, link: `/stages/${f}` })) },
       { text: '재개발 트랙(초안)', collapsed: true, items: [
         { text: '재개발 트랙 보는 법', link: '/redev/' },
         ...redevStages.map(([f, t]) => ({ text: t, link: `/redev/${f}` })),
