@@ -1142,7 +1142,7 @@ async function rentalPanel(el, e, T) {
   ${chk('use_official', '기준시가가 있음', s.use_official)}<div class="bar" style="margin-left:26px">${num('off_bldg', '건축물 기준시가(원)')}${num('off_land', '토지 기준시가(원)')}</div>
   <label class="f">근거 메모<input class="rt" data-k="note" value="${esc(s.note || '')}" style="width:min(420px,100%)" ${dis}></label>
   <h3 style="margin:14px 0 4px">3. 지금 계산 결과(${e} 기준)</h3>
-  ${table([{ h: '항목', k: 'a' }, { h: '건축물', k: 'b', n: 1 }, { h: '부속토지', k: 'l', n: 1 }, { h: '합계', k: 't', n: 1 }, { h: '기준', f: x => `<span class="mute" style="white-space:normal">${esc(x.s)}</span>` }], [
+  ${table([{ h: '항목', k: 'a' }, { h: '건축물', f: x => x.b, n: 1 }, { h: '부속토지', f: x => x.l, n: 1 }, { h: '합계', f: x => x.t, n: 1 }, { h: '기준', f: x => `<span class="mute" style="white-space:normal">${esc(x.s)}</span>` }], [
     { a: '원가 비율', b: pc(r.pb), l: pc(r.pl), t: '', s: r.pb === null ? '아직 없음' : `건축물 ${r.pb_src}, 토지 ${r.pl_src}` },
     { a: '임대주택 몫 원가(누계)', b: fmt(+r.r_nl), l: fmt(+r.r_l1 + +r.r_l2), t: fmt(cost), s: '결재된 전표 기준' },
     { a: `매각 계약금액(${r.n}건)`, b: fmt(+r.price_b), l: fmt(+r.price_l), t: fmt(+r.price), s: r.basis }])}
