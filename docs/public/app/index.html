@@ -1104,6 +1104,9 @@ async function vSegment(f, e, repNav, bindNav) {
     <h3 style="margin:0 0 6px">1. 안분 비율</h3>${footList(['관리처분인가 때 처음 넣습니다. 변경인가로 바뀌면 줄을 더합니다(옛 줄은 지우지 않습니다).', '면적은 ㎡, 분양가액은 원으로 넣습니다. 일반분양에는 일반분양 아파트·상가·임대(매각)를 모두 더합니다.', '기본 기준은 면적입니다. 분양가액으로 바꿀 수 있습니다. 해마다 같은 기준을 씁니다.', '조합원 상가 칸은 상가 독립정산을 켠 조합만 따로 계산합니다. 끄면 조합원분에 합칩니다.', '재무책임자만 고칩니다.'])}<div id="sgr"></div>
     <h3 style="margin:18px 0 6px">2. 계정별 구분</h3>${footList(['비워 두면 기본값을 씁니다. 조합 사정이 다르면 재무책임자가 고칩니다.', '"안분 기준"은 그 계정만 다른 기준으로 나눌 때 고릅니다(예: 운영비만 분양가액).'])}
     <div class="scroll" style="max-height:420px"><table class="ledger"><thead><tr><th>계정</th><th>구분</th><th>안분 기준</th></tr></thead><tbody>${accts.map(a => `<tr data-c="${a.code}"><td>${esc(a.name)}</td><td><select class="sgc" ${T ? '' : 'disabled'} style="min-width:220px"><option value="">기본값: ${SEGCLS[segDef(a.code, a.kind)]}</option>${Object.entries(SEGCLS).map(([k, l]) => `<option value="${k}" ${a.seg_class === k ? 'selected' : ''}>${l}</option>`).join('')}</select></td><td><select class="sgb" ${T ? '' : 'disabled'}><option value="">조합 기본 기준</option><option value="area" ${a.seg_basis === 'area' ? 'selected' : ''}>면적</option><option value="amount" ${a.seg_basis === 'amount' ? 'selected' : ''}>분양가액</option></select></td></tr>`).join('')}</tbody></table></div></div></details>`;
+  $('#segset').insertAdjacentHTML('beforebegin', `<details class="planhelp" id="rentset" ${S.rentOpen ? 'open' : ''}><summary>🏢 임대주택 매각(원가·매각금액 나누기)</summary><div id="rentbox"></div></details>`);
+  $('#rentset').ontoggle = ev => { S.rentOpen = ev.target.open; };
+  await rentalPanel($('#rentbox'), e, T);
   bindNav();
   $('#pr').onclick = () => print();
   $('#segset').ontoggle = ev => { S.segOpen = ev.target.open; };
@@ -1117,6 +1120,39 @@ async function vSegment(f, e, repNav, bindNav) {
       { k: 'amt_general', h: '일반분양 가액', t: 'num', w: 150 }, { k: 'amt_member', h: '조합원 가액', t: 'num', w: 150 }, { k: 'amt_member_store', h: '조합원 상가 가액', t: 'num', w: 150 }, { k: 'note', h: '근거(인가일 등)', w: 180 }] });
   const saveAcct = (cls, key) => $('#main').querySelectorAll(cls).forEach(x => x.onchange = async () => { await q(sb.from('accounts').update({ [key]: x.value || null }).eq('union_id', S.U).eq('code', x.closest('tr').dataset.c)); toast('저장했습니다.'); again(); });
   saveAcct('.sgc', 'seg_class'); saveAcct('.sgb', 'seg_basis');
+}
+
+/* ===== 임대주택 매각: 원가는 면적 비율, 매각금액은 장부가액 비율(기본) ===== */
+async function rentalPanel(el, e, T) {
+  const [[s0], r, [u]] = await Promise.all([q(sb.from('rental_settings').select('*').eq('union_id', S.U)), call('rental_calc', { p_union: S.U, p_to: e }), q(sb.from('unions').select('project_type').eq('id', S.U))]);
+  const s = s0 || {}, dis = T ? '' : 'disabled', pc = v => v === null || v === undefined ? '-' : (+v * 100).toFixed(2) + '%', cost = +r.r_nl + +r.r_l1 + +r.r_l2;
+  const don = s.land_donated ?? (u?.project_type === 'rebuild');
+  const num = (k, h, ph = '') => `<label class="f">${h}<input class="rt n" data-k="${k}" value="${s[k] === null || s[k] === undefined ? '' : Number(s[k]).toLocaleString('ko-KR')}" placeholder="${ph}" inputmode="decimal" style="width:150px" ${dis}></label>`;
+  const chk = (k, h, v) => `<label style="display:flex;gap:8px;align-items:center;margin:8px 0 4px"><input type="checkbox" class="rt" data-k="${k}" ${v ? 'checked' : ''} style="width:18px;height:18px;min-height:0" ${dis}><b>${h}</b></label>`;
+  el.innerHTML = `${footList(['임대주택 원가는 일반분양분 원가에서 면적 비율로 떼어냅니다. 비율을 직접 넣으면 그 비율을 씁니다.', '매각금액은 장부가액 비율로 건축물과 부속토지에 나눕니다. 아래에서 다른 기준을 체크하면 그 기준으로 바뀝니다.', '여러 개를 체크하면 계약서, 감정평가액, 기준시가 순서로 앞의 것을 씁니다.', '매각 계약은 수납대장에 "임대주택 매각" 구분으로 넣습니다. 전표는 세무 > 수익·원가 인식에서 확정할 때 만들어집니다.'])}
+  ${r.err ? `<p class="card" style="border-color:var(--acc)"><b class="c-bad">${esc(r.err)}</b></p>` : ''}
+  <h3 style="margin:10px 0 4px">1. 원가 나누기</h3>
+  <div class="bar">${num('area_rental', '임대주택 건축 면적(㎡)')}${num('land_general', '일반분양 대지지분(㎡, 임대 포함)')}${num('land_rental', '임대주택 대지지분(㎡)')}</div>
+  <div class="bar">${num('bldg_pct', '건축물 비율 직접 입력(%)', '비우면 면적')}${num('land_pct', '토지 비율 직접 입력(%)', '비우면 면적')}</div>
+  ${footList([`지금 일반분양 면적은 ${r.area_general ? fmt(+r.area_general) + '㎡' : '없음'}입니다. 아래 [비율·계정 구분 설정]의 일반분양 면적이고, 임대주택 면적도 더한 값이어야 합니다.`, '대지지분을 비우면 토지도 건축물과 같은 비율로 나눕니다.', '꼬리표가 "일반분양"이나 "상가"인 비용은 임대주택에 나누지 않습니다. "임대"인 비용은 전부 임대주택 원가입니다.'])}
+  <h3 style="margin:14px 0 4px">2. 매각금액 나누기</h3>
+  ${chk('land_donated', '땅값을 받지 않음(부속토지 기부채납, 용적률 완화분)', don)}<p class="mute" style="margin:0 0 6px 26px">재건축은 처음부터 체크되어 있습니다(도정법 제55조 제2항). 재개발 의무 임대주택은 땅값을 받으므로 체크하지 않습니다.</p>
+  ${chk('use_contract', '계약서에 나뉜 금액이 있음', s.use_contract)}<p class="mute" style="margin:0 0 6px 26px">수납대장에 올린 임대주택 계약의 토지 금액을 씁니다.</p>
+  ${chk('use_appraisal', '감정평가액이 있음', s.use_appraisal)}<div class="bar" style="margin-left:26px">${num('appr_bldg', '건축물 감정가(원)')}${num('appr_land', '토지 감정가(원)')}</div>
+  ${chk('use_official', '기준시가가 있음', s.use_official)}<div class="bar" style="margin-left:26px">${num('off_bldg', '건축물 기준시가(원)')}${num('off_land', '토지 기준시가(원)')}</div>
+  <label class="f">근거 메모<input class="rt" data-k="note" value="${esc(s.note || '')}" style="width:min(420px,100%)" ${dis}></label>
+  <h3 style="margin:14px 0 4px">3. 지금 계산 결과(${e} 기준)</h3>
+  ${table([{ h: '항목', k: 'a' }, { h: '건축물', k: 'b', n: 1 }, { h: '부속토지', k: 'l', n: 1 }, { h: '합계', k: 't', n: 1 }, { h: '기준', f: x => `<span class="mute" style="white-space:normal">${esc(x.s)}</span>` }], [
+    { a: '원가 비율', b: pc(r.pb), l: pc(r.pl), t: '', s: r.pb === null ? '아직 없음' : `건축물 ${r.pb_src}, 토지 ${r.pl_src}` },
+    { a: '임대주택 몫 원가(누계)', b: fmt(+r.r_nl), l: fmt(+r.r_l1 + +r.r_l2), t: fmt(cost), s: '결재된 전표 기준' },
+    { a: `매각 계약금액(${r.n}건)`, b: fmt(+r.price_b), l: fmt(+r.price_l), t: fmt(+r.price), s: r.basis }])}
+  ${footList(['공사 중에는 건축물 원가가 덜 쌓여 장부가액 비율에서 토지 비율이 높게 나옵니다. 준공 뒤에 맞춰지고, 차이는 그해 전표에서 정리됩니다.', '재무책임자만 고칩니다.'])}`;
+  el.querySelectorAll('.rt').forEach((i, k, a) => {
+    i.onkeydown = ev => { if (ev.key === 'Enter') { ev.preventDefault(); (a[k + 1] || a[0]).focus(); } };
+    i.onchange = async () => { const c = i.dataset.k, v = i.type === 'checkbox' ? i.checked : c === 'note' ? (i.value.trim() || null) : i.value.trim() === '' ? null : toNum(i.value);
+      if (/_pct$/.test(c) && v !== null && (v < 0 || v > 100)) return toast('비율은 0~100 사이로 넣습니다.', true);
+      if (v !== null && typeof v === 'number' && v < 0) return toast('0 이상으로 넣습니다.', true);
+      await q(sb.from('rental_settings').upsert({ union_id: S.U, [c]: v, updated_at: new Date().toISOString() })); toast('저장했습니다.'); rentalPanel(el, e, T); }; });
 }
 
 /* ===== 보고서 묶음: 조합장 월간 보고 / 총회 결산 보고 ===== */
@@ -2235,7 +2271,7 @@ async function vSim() {
     const items = await q(sb.from('budget_plan_items').select('*').eq('plan_id', last.id));
     const a = c => items.filter(i => c.includes(i.account_code)).reduce((x, i) => x + +i.amount, 0);
     const spend = items.filter(i => isSpend(S.accounts.find(x => x.code === i.account_code) || {})).reduce((x, i) => x + +i.amount, 0);
-    Object.assign(v, { prior_asset: +last.prior_asset || v.prior_asset, rev_member: a(['403']), rev_general: a(['401']), rev_store: a(['402', '404']), rev_other: a(['405', '406']), cost_con: a(['169', '177']), cost_other: spend - a(['169', '177']) - a(['193', '181']), loan_avg: 0, loan_rate: 0, loan_years: 0 });
+    Object.assign(v, { prior_asset: +last.prior_asset || v.prior_asset, rev_member: a(['403']), rev_general: a(['401']), rev_store: a(['402', '404']), rev_other: a(['405', '406', '407']), cost_con: a(['169', '177']), cost_other: spend - a(['169', '177']) - a(['193', '181']), loan_avg: 0, loan_rate: 0, loan_years: 0 });
     v.cost_other += a(['193', '181']); toast(`${last.seq}차 사업비 계획에서 가져왔습니다. 금융비용은 기타 사업비에 들어 있습니다.`); recalc(); };
   if ($('#ssv')) $('#ssv').onclick = async () => { const name = $('#snm').value.trim() || '시나리오 ' + (scs.length + 1);
     if (cur) await q(sb.from('sim_scenarios').update({ name, params: v, updated_at: new Date().toISOString() }).eq('id', cur.id));
