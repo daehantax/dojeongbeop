@@ -14,6 +14,10 @@
 -- 계정 번호는 표준 계정(106·107·119·150 포함)·주택조합(106·107·138·139·198·199·270~272)·가로주택(107·197·407·839)·리모델링(140·141·160·161·162·273)과 겹치지 않게 골랐습니다.
 -- 2026-12-24 johap-test와 다시 대조: init_union·refresh_chart·set_project_type·type_profile은 그날 정의(app_v42·v43·remodel_accounts 반영)를 그대로 옮기고 도시개발 줄만 더했습니다. consent_status는 바뀌지 않아 그대로입니다.
 -- 적용 전에 이 네 함수가 그 뒤로 또 바뀌지 않았는지 확인합니다(README의 대조 쿼리).
+-- 2026-12-25 고침: 개발부담금 158→166, 부지조성·기반시설 공사비 159→167. 공사원가명세서(fs_cost)는 160~199만 읽고 재무상태표(fs_map)도
+--   160~199를 미완성건물로 묶어서, 158·159에 적은 사업비가 공사원가에서 빠지고 비유동자산으로 잡혔습니다.
+--   166·167은 주택조합·가로주택 번호 고친 안(132·141·163·164·165, seed_accounts_housing·seed_accounts_garo만 바꿈)과도 겹치지 않아
+--   두 SQL은 어느 쪽을 먼저 적용해도 서로 되돌리지 않습니다(이 SQL은 그 두 함수를 바꾸지 않음).
 -- 모든 비율은 기본값입니다. 조합이 설정 화면에서 바꿀 수 있습니다(urban_land_pct, urban_owner_pct).
 
 begin;
@@ -35,8 +39,8 @@ begin
     ('145', '청산금 선급금(환지처분 전 지급)', 'asset', '', tag_default('118'), '채권·대여금', 17),
     ('142', '체비지 매각 미수금', 'asset', '', tag_default('142'), '채권·대여금', 17),
     ('143', '조합원 부과금 미수금', 'asset', '', tag_default('118'), '채권·대여금', 17),
-    ('158', '개발부담금', 'asset', '사업비-각종부담금-기타부담금', tag_default('190'), '사업비', 39),
-    ('159', '부지조성·기반시설 공사비', 'asset', '사업비-공사비-정비기반시설공사비',
+    ('166', '개발부담금', 'asset', '사업비-각종부담금-기타부담금', tag_default('190'), '사업비', 39),
+    ('167', '부지조성·기반시설 공사비', 'asset', '사업비-공사비-정비기반시설공사비',
        '{"t1":"common","t2":"land","t3":"nd_land","t4":"in","t5":"out","t6":"no","t7":"none"}'::jsonb, '사업비', 24),
     ('275', '체비지 매각선수금', 'liability', '', tag_default('263'), '부채', 64),
     ('274', '미지급 부담금(개발·광역교통 등)', 'liability', '', tag_default('274'), '부채', 64),
@@ -46,7 +50,7 @@ begin
     ('907', '자산수증이익(무상귀속 토지)', 'revenue', '', tag_default('907'), '수익', 70)
   ) v(c, n, k, b, t, g, s)
   on conflict (union_id, code) do nothing;
-  -- 조성공사비(159)는 체비지 진행률 원가에 넣고(T4 포함), 토지 조성이라 매입세액 불공제(T3)가 기본값입니다(도시개발 9장).
+  -- 조성공사비(167)는 체비지 진행률 원가에 넣고(T4 포함), 토지 조성이라 매입세액 불공제(T3)가 기본값입니다(도시개발 9장).
   -- 체비지 공급은 부가세 면세라 매출 과세 꼬리표를 쓰지 않습니다(408 T3 대상 아님).
   insert into tax_params(union_id, key, value, note) values
     (p_union, 'urban_land_pct', 66.67, '도시개발조합 설립 토지면적 동의율(3분의 2, 도시개발법 제13조 제3항)'),
@@ -99,11 +103,11 @@ begin
     perform seed_accounts_urban(p_union);
     -- 위의 "기본 꼬리표로 되돌리기"가 도시개발 계정 꼬리표를 표준값으로 덮으므로, 아직 안 쓴 도시개발 계정만 다시 맞춥니다.
     update accounts a set tax_tags = '{"t1":"common","t2":"land","t3":"nd_land","t4":"in","t5":"out","t6":"no","t7":"none"}'::jsonb
-      where a.union_id = p_union and a.code = '159' and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+      where a.union_id = p_union and a.code = '167' and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
     update accounts a set tax_tags = '{"t1":"general","t2":"none","t3":"na"}'::jsonb
       where a.union_id = p_union and a.code in ('408', '454') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
-    update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '145' then '118' when '143' then '118' when '158' then '190' when '275' then '263' when '409' then '259' end)
-      where a.union_id = p_union and a.code in ('144', '145', '143', '158', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+    update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '145' then '118' when '143' then '118' when '166' then '190' when '275' then '263' when '409' then '259' end)
+      where a.union_id = p_union and a.code in ('144', '145', '143', '166', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
   end if;
   perform seed_rules(p_union);
   perform seed_card_rules(p_union);
