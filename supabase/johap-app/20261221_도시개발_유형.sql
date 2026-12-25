@@ -20,6 +20,10 @@
 --   두 SQL은 어느 쪽을 먼저 적용해도 서로 되돌리지 않습니다(이 SQL은 그 두 함수를 바꾸지 않음).
 -- 2026-12-25 다시 대조: 주택조합 채널이 housing_account_codes(01:47Z)를 적용해 seed_accounts_housing만 바뀌었고 주택조합 토지 계약금이 142가 됨.
 --   이 SQL이 바꾸는 함수 다섯 개는 그대로(md5 같음). 체비지 매각 미수금을 142→146으로 옮겨, 주택조합에서 도시개발로 유형을 바꾼 조합에서도 겹치지 않게 함.
+-- 2026-12-25 밤 다시 대조: 그사이 재개발 동의서 규칙·재개발 보상 계정·폐지 도로 무상양수(907)·임대주택 매각원가(454 표준 계정)·영리/비영리 구분이 적용됨.
+--   init_union·refresh_chart·set_project_type에 재개발 계정 줄, consent_status에 조합설립 변경(est_change) 줄이 생겨 그 정의를 그대로 옮기고 도시개발 줄만 더함.
+--   도시개발 줄을 빼면 다섯 함수 모두 그날 md5와 같음. 454가 모든 조합의 임대주택 매각원가가 되어 체비지 매각원가를 455로 옮김.
+--   907은 재개발(폐지 기반시설 무상양수)과 같은 자산수증이익 계정이라 그대로 둠(재개발 조합에만 들어가므로 겹치지 않음).
 -- 모든 비율은 기본값입니다. 조합이 설정 화면에서 바꿀 수 있습니다(urban_land_pct, urban_owner_pct).
 
 begin;
@@ -48,7 +52,7 @@ begin
     ('274', '미지급 부담금(개발·광역교통 등)', 'liability', '', tag_default('274'), '부채', 64),
     ('408', '체비지 매각수입', 'revenue', '', '{"t1":"general","t2":"none","t3":"na"}'::jsonb, '수익', 74),
     ('409', '조합원 부과금 수입(비수익)', 'revenue', '', tag_default('259'), '수익', 74),
-    ('454', '체비지 매각원가', 'expense', '', '{"t1":"general","t2":"none","t3":"na"}'::jsonb, '분양원가', 77),
+    ('455', '체비지 매각원가', 'expense', '', '{"t1":"general","t2":"none","t3":"na"}'::jsonb, '분양원가', 77),
     ('907', '자산수증이익(무상귀속 토지)', 'revenue', '', tag_default('907'), '수익', 70)
   ) v(c, n, k, b, t, g, s)
   on conflict (union_id, code) do nothing;
@@ -79,6 +83,7 @@ begin
     execute 'select public.seed_accounts_housing($1)' using p_union;
   end if;
   if p_type = 'garo' then perform seed_accounts_garo(p_union); end if;
+  if p_type = 'redevelop' then perform seed_accounts_redevelop(p_union); end if;
   if p_type = 'remodel' then perform seed_accounts_remodel(p_union); end if;
   if p_type = 'urban' then perform seed_accounts_urban(p_union); end if;
 end $function$;
@@ -101,13 +106,14 @@ begin
     execute 'select public.seed_accounts_housing($1)' using p_union;
   end if;
   if v_type = 'garo' then perform seed_accounts_garo(p_union); end if;
+  if v_type = 'redevelop' then perform seed_accounts_redevelop(p_union); end if;
   if v_type = 'urban' then
     perform seed_accounts_urban(p_union);
     -- 위의 "기본 꼬리표로 되돌리기"가 도시개발 계정 꼬리표를 표준값으로 덮으므로, 아직 안 쓴 도시개발 계정만 다시 맞춥니다.
     update accounts a set tax_tags = '{"t1":"common","t2":"land","t3":"nd_land","t4":"in","t5":"out","t6":"no","t7":"none"}'::jsonb
       where a.union_id = p_union and a.code = '167' and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
     update accounts a set tax_tags = '{"t1":"general","t2":"none","t3":"na"}'::jsonb
-      where a.union_id = p_union and a.code in ('408', '454') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+      where a.union_id = p_union and a.code in ('408', '455') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
     update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '145' then '118' when '143' then '118' when '166' then '190' when '275' then '263' when '409' then '259' end)
       where a.union_id = p_union and a.code in ('144', '145', '143', '166', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
   end if;
@@ -130,6 +136,7 @@ begin
     raise exception '전표가 생긴 뒤에는 사업 유형을 바꿀 수 없습니다. 유형마다 계정과 수익 인식 방법이 달라 장부가 어긋납니다.'; end if;
   update unions set project_type = p_v where id = p_union;
   if p_v = 'garo' then perform seed_accounts_garo(p_union); end if;
+  if p_v = 'redevelop' then perform seed_accounts_redevelop(p_union); end if;
   if p_v = 'remodel' then
     if to_regprocedure('public.seed_accounts_housing(uuid)') is not null then
       execute 'select public.seed_accounts_housing($1)' using p_union;
@@ -317,6 +324,9 @@ begin
     ok := total > 0 and agreed * 2 > total; need_more := greatest(floor(total / 2) + 1 - agreed, 0);
     note := '추진위원회 구성: 토지등소유자 과반수(도정법 제31조)'; return next; return;
   end if;
+
+  -- 재건축·재개발의 조합설립 변경은 동의서가 아니라 총회에서 조합원 3분의 2 이상 찬성으로 정한다(도정법 제35조 제5항)
+  if p_kind = 'est_change' and v_type is distinct from 'garo' then return; end if;
 
   if v_type = 'garo' then
     select coalesce(max(value) filter (where key = 'garo_consent_pct'), 75), coalesce(max(value) filter (where key = 'garo_land_pct'), 66.67),

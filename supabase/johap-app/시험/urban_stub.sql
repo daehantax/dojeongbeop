@@ -35,7 +35,10 @@ create function public.consent_people(p_union uuid, p_kind text) returns table(p
   from b $function$;
 create function public.seed_accounts(p uuid) returns void language plpgsql as $$ begin
   insert into accounts(union_id, code, name, kind, grp, sort) values (p,'118','청산금 미수금(조합원 징수)','asset','채권·대여금',25),(p,'170','토지(종전자산)','asset','사업비',19),(p,'197','앞 단계 승계 사업비','asset','사업비',45) on conflict do nothing; end $$;
-create function public.seed_accounts_more(p uuid) returns void language plpgsql as $$ begin end $$;
+create function public.seed_accounts_more(p uuid) returns void language plpgsql as $$ begin
+  -- 2026-12-25 johap-test처럼 표준 계정 454(임대주택 매각원가)를 모든 조합에 넣음: 도시개발 체비지 매각원가가 454와 겹치지 않는지 시험
+  insert into accounts(union_id, code, name, kind, grp, sort) values (p,'454','임대주택 매각원가','expense','분양원가',78) on conflict do nothing; end $$;
+create function public.seed_accounts_redevelop(p uuid) returns void language plpgsql as $$ begin end $$;
 create function public.seed_rules(p uuid) returns void language plpgsql as $$ begin end $$;
 create function public.seed_card_rules(p uuid) returns void language plpgsql as $$ begin end $$;
 grant usage on schema public, auth to authenticated; grant select, insert, update, delete on all tables in schema public to authenticated; grant execute on all functions in schema public to authenticated; grant execute on function auth.uid() to authenticated;

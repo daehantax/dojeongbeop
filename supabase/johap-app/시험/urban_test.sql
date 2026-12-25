@@ -6,11 +6,12 @@ insert into memberships values ('00000000-0000-0000-0000-0000000000a1','11111111
  ('00000000-0000-0000-0000-0000000000a2','22222222-2222-2222-2222-222222222222','tax'),
  ('00000000-0000-0000-0000-0000000000a3','11111111-1111-1111-1111-111111111111','chair');
 select seed_accounts('11111111-1111-1111-1111-111111111111');
+select seed_accounts_more('11111111-1111-1111-1111-111111111111');
 set test.uid = '00000000-0000-0000-0000-0000000000a1';
 set role authenticated;
 select init_union('11111111-1111-1111-1111-111111111111','urban',false,'2024-03-01','after');
 select project_type from unions where id='11111111-1111-1111-1111-111111111111';
-select count(*) urban_accounts from accounts where union_id='11111111-1111-1111-1111-111111111111' and code in ('144','145','146','143','166','167','275','274','408','409','454','907');
+select count(*) urban_accounts from accounts where union_id='11111111-1111-1111-1111-111111111111' and code in ('144','145','146','143','166','167','275','274','408','409','455','907');
 select key, value from tax_params where key like 'urban%' order by key;
 select code, tax_tags->>'t3' t3, tax_tags->>'t4' t4 from accounts where union_id='11111111-1111-1111-1111-111111111111' and code in ('167','408','144') order by code;
 -- 30필지 명부: 25명 단독(1명은 2필지 → 같은 사람), 공유 1필지(3명 묶음), 국공유지 관리청 1줄 → 총수 25+1+1 = 27명
@@ -63,3 +64,6 @@ select type_profile('11111111-1111-1111-1111-111111111111')->>'label' label, typ
 reset role; insert into journal_headers(union_id) values ('11111111-1111-1111-1111-111111111111'); set role authenticated;
 \set ON_ERROR_STOP 0
 select set_project_type('11111111-1111-1111-1111-111111111111','rebuild');
+-- 454는 표준 임대주택 매각원가 그대로, 체비지 매각원가는 455
+reset role;
+select code, name from accounts where union_id='11111111-1111-1111-1111-111111111111' and code in ('454','455') order by code;
