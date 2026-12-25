@@ -349,7 +349,7 @@ async function boot() {
 async function pickUnion(id) {
   const u = S.unions.find(x => x.id === id);
   S.U = u.id; S.role = u.role; S.uname = u.name;
-  { const uf = (await q(sb.from('unions').select('store_separate, require_purpose, contractor_timing').eq('id', S.U)))[0] || {}; S.storeSep = !!uf.store_separate; S.reqPurpose = !!uf.require_purpose; S.ctTiming = uf.contractor_timing || 'after'; }
+  { const uf = (await q(sb.from('unions').select('store_separate, require_purpose, contractor_timing, corp_kind').eq('id', S.U)))[0] || {}; S.storeSep = !!uf.store_separate; S.profit = uf.corp_kind === 'profit'; S.reqPurpose = !!uf.require_purpose; S.ctTiming = uf.contractor_timing || 'after'; }
   S.showDraft = !!(await q(sb.from('user_flags').select('show_draft')))[0]?.show_draft;
   try { S.tp = await call('type_profile', { p_union: S.U }); } catch (e) { S.tp = null; }
   S.tp = S.tp || { type: 'rebuild', label: '재건축', features: [], hide: [], rename: {}, notes: [], ready: true };
@@ -1073,7 +1073,7 @@ async function vSegment(f, e, repNav, bindNav) {
   const hasUn = [...bs, ...pl].some(r => +r.unalloc !== 0), sep = S.storeSep;
   const sum = (rows, k) => rows.reduce((a, r) => a + Number(r[k]), 0);
   const grp = rows => { const out = []; [...new Set(rows.map(r => r.section))].forEach(sec => { const rs = rows.filter(r => r.section === sec); out.push({ name: sec.slice(2), _s: 1 }, ...rs, { name: sec.slice(2) + ' 합계', _t: 1, ...Object.fromEntries(K.map(k => [k, sum(rs, k)])) }); }); return out; };
-  const num = k => ({ h: { total: '합계', general: '일반분양(수익사업)', member: sep ? '조합원 아파트' : '조합원분', member_store: '조합원 상가', unalloc: '공통(비율 없음)' }[k], f: r => r._s ? '' : fmt(r[k]), n: 1 });
+  const num = k => ({ h: { total: '합계', general: '일반분양(수익사업)', member: (sep ? '조합원 아파트' : '조합원분') + (S.profit ? '(과세)' : ''), member_store: '조합원 상가' + (S.profit ? '(과세)' : ''), unalloc: '공통(비율 없음)' }[k], f: r => r._s ? '' : fmt(r[k]), n: 1 });
   const cols = [{ h: '계정', f: r => esc(r.name) }, num('total'), num('general'), num('member'), ...(sep ? [num('member_store')] : []), ...(hasUn ? [num('unalloc')] : [])];
   const rc = r => r._s ? 'sec' : r._t ? 'tot' : '';
   const net = Object.fromEntries(K.map(k => [k, pl.reduce((a, r) => a + (r.section === '1.수익' ? 1 : -1) * Number(r[k]), 0)]));
@@ -1088,12 +1088,13 @@ async function vSegment(f, e, repNav, bindNav) {
   ${(() => { if (!rt) return ''; const A = +rt.ga + +rt.ma + +rt.sa, M = +rt.gm + +rt.mm + +rt.sm; if (rt.basis !== 'area' || !(A > 0) || !(M > 0) || !(+rt.ga / A > +rt.gm / M)) return '';
     return `<div class="card" style="border-color:#e0b100"><b class="c-warn">일반분양의 면적 비율(${pct(+rt.ga, A)})이 분양가액 비율(${pct(+rt.gm, M)})보다 높습니다.</b><ul class="foot"><li>면적으로 나누면 일반분양에 원가가 더 많이 가서 법인세가 줄어드는 상황입니다. 세무서가 문제 삼을 수 있습니다.</li><li>법의 원칙은 수입금액 비례이고, 불합리할 때 면적을 씁니다(법인세법 시행규칙 제76조 제6항). 비슷한 상황에서 면적 비율 주장이 기각된 사례가 있습니다(조심2022서5937).</li><li>면적을 쓰는 이유, 구분경리 자료, 감정평가서를 비율 줄의 근거 칸과 함께 남깁니다.</li></ul></div>`; })()}
   ${tu.length ? `<div class="card" style="border-color:#e0b100"><b class="c-warn">올해 비율이 바뀌었습니다(${tu[0].prev_start} → ${tu[0].cur_start}).</b><ul class="foot"><li>전기 말까지 누적 손익 중 일반분양 몫: 옛 비율 ${fmt(tu[0].general_before)} → 새 비율 ${fmt(tu[0].general_after)}</li><li>차이 <b>${fmt(tu[0].diff)}</b>은 이전 연도분 정산 참고 금액입니다.</li><li>비율이 최종 확정된 사업연도의 법인세 신고 때 이전 연도분을 정산합니다(국세청 회신). 세무조정은 사무소에서 확인합니다.</li><li>사업비 누계(건설중인자산)는 새 비율로 이미 다시 나눴습니다.</li></ul></div>` : ''}
+  ${S.profit ? `<div class="card" style="border-color:#e0b100"><b class="c-warn">영리법인으로 정한 조합입니다. 조합원분도 법인세 과세 대상입니다.</b><ul class="foot"><li>법인세는 "합계" 칸의 손익에서 출발해 세무조정을 합니다. 아래 구분은 관리용입니다.</li><li>공통 자산·부채를 일반분양 칸에 넣는 방식은 그대로입니다.</li></ul></div>` : ''}
   <h2>구분 재무상태표</h2>${table(cols, grp(bs), { rowClass: rc })}<p class="foot">칸마다 자산 = 부채 + 자본 ${balOk ? '· 일치' : '· <b>불일치</b>'}</p>
   <h2>구분 운영성과표</h2>${table(cols, [...grp(pl), { name: '당기 순손익', _t: 1, ...net }], { rowClass: rc })}
   <h2>사업비 누계(건설중인자산) 구분</h2>${table(cols, [...wip, { name: '사업비 합계', _t: 1, ...Object.fromEntries(K.map(k => [k, sum(wip, k)])) }], { rowClass: rc, empty: '사업비가 없습니다.' })}
   ${can.write() ? `<div class="panel" style="margin-top:18px"><b>준공 때 전표 초안</b>${footList(['사업이 끝나갈 때 쓰는 큰 전표 두 장을 장부 숫자로 미리 만들어 줍니다. 결재 대기 전표로 만들어지므로, 전표 화면에서 금액을 고치고 결재받습니다.', '분양수입 인식: 분양 선수금(일반분양·조합원·조합원 상가) 잔액 전부를 분양수입으로 돌립니다.', '분양원가 대체: 사업비 누계 전부를 위 구분대로 일반분양원가와 조합원분양원가로 돌립니다.', '공사 진행에 맞춰 해마다 나눠 인식하는 조합은 금액을 줄여서 씁니다.'])}<div class="bar"><label class="f">전표 날짜<input type="date" id="cdd" value="${e}"></label><button class="btn" id="cdr">분양수입 인식 초안</button><button class="btn" id="cdc">분양원가 대체 초안</button></div></div>` : ''}
   <details class="planhelp" id="seghelp"><summary>📘 설명 보기</summary><div><ul style="margin:0;padding-left:18px">
-    <li>조합은 일반분양(수익사업)과 조합원분(수익사업이 아닌 사업)을 나눠 적어야 합니다(법인세법 제113조 제1항).</li>
+    <li>비영리법인인 조합은 일반분양(수익사업)과 조합원분(수익사업이 아닌 사업)을 나눠 적어야 합니다(법인세법 제113조 제1항).</li>
     <li>전표는 한 번만 씁니다. 이 화면이 꼬리표 "누구 몫"과 비율로 계산해서 나눠 보여 줍니다.</li>
     <li>꼬리표가 일반분양·조합원으로 정해진 금액은 그대로 그 칸에 갑니다.</li>
     <li>꼬리표가 "모두(공통)"인 수익·비용·사업비는 비율로 나눕니다(시행규칙 제76조 제6항).</li>
@@ -2665,7 +2666,7 @@ async function vTax() {
   if (taxView === 'corp') {
     const yr = S.taxYear || Y;
     const r = await call('progress_tax', { p_union: S.U, p_year: yr });
-    el.innerHTML = foot(['조합원분은 비수익사업이고, 일반분양분(아파트·상가)에서 남긴 이익만 법인세 대상입니다.', '일반분양 수익은 공사 진행률로 나눠 인식합니다(법인세법 시행령 제69조). 진행률 = 누적 발생원가 ÷ 총예정원가(T4 "포함" 과목).', '세무조정·이월결손금·중간예납은 반영하지 않은 추정입니다. 결산 전에 재무책임자가 검토합니다.'])
+    el.innerHTML = `<p style="margin:0 0 6px">법인 구분: <b>${S.profit ? '영리법인' : '비영리법인'}</b> <span class="mute">(설정·등록 화면의 "법인 구분"에서 바꿉니다)</span></p>` + foot([S.profit ? '영리법인으로 정한 조합입니다. 일반분양분과 조합원분의 이익을 모두 법인세 대상으로 계산합니다.' : '조합원분은 비수익사업이고, 일반분양분(아파트·상가)에서 남긴 이익만 법인세 대상입니다.', ...(S.profit ? ['조합원분 수입은 권리가액과 분담금을 더한 분양 총액이고, 일반분양분과 같은 작업진행률로 잡습니다. 결산 장부는 납입기일 도래 비율로 잡으므로 금액이 다릅니다(신고 때 세무조정 대상).', '해산 때 청산소득 법인세는 들어 있지 않습니다.'] : []), '일반분양분 원가에는 종전자산(건설용지) 토지 원가가 들어 있지 않습니다. 그래서 실제보다 세금이 크게 나올 수 있습니다.', '일반분양 수익은 공사 진행률로 나눠 인식합니다(법인세법 시행령 제69조). 진행률 = 누적 발생원가 ÷ 총예정원가(T4 "포함" 과목).', '세무조정·이월결손금·중간예납은 반영하지 않은 추정입니다. 결산 전에 재무책임자가 검토합니다.'])
       + `<div class="bar"><label class="f">사업연도<input type="number" id="ty" value="${yr}" style="width:100px"></label></div>` + kv(r);
     $('#ty').onchange = e => { S.taxYear = +e.target.value; vTax(); };
     return;
@@ -3028,7 +3029,7 @@ async function vPlan() {
 async function vSetup() {
   const [banks, mems, buds] = await Promise.all([q(sb.from('bank_accounts').select('*').eq('union_id', S.U)), (can.admin() ? call('union_members', { p_union: S.U }) : q(sb.from('memberships').select('*').eq('union_id', S.U))), q(sb.from('budgets').select('*').eq('union_id', S.U).eq('fiscal_year', +S.month.slice(0, 4)).order('budget_code'))]);
   const W = can.write();
-  $('#main').innerHTML = `<div class="sub-nav" style="position:sticky;top:0;background:var(--bg);z-index:5;padding:6px 0">${[['s-bank', '통장'], ['s-user', '사용자·역할'], ['s-card', '카드'], ['s-calc', '정산 방식'], ['s-ptn', '거래처'], ['s-bud', '예산'], ['s-acct', '계정과목'], ['s-rule', '지역·규정 값'], ['s-bitem', '예산과목'], ['s-ctl', '결재란·카드 대장·인계인수']].map(([k, t]) => `<button class="btn sm" onclick="document.getElementById('${k}').scrollIntoView({behavior:'smooth'})">${t}</button>`).join('')}</div>
+  $('#main').innerHTML = `<div class="sub-nav" style="position:sticky;top:0;background:var(--bg);z-index:5;padding:6px 0">${[['s-bank', '통장'], ['s-user', '사용자·역할'], ['s-card', '카드'], ['s-corp', '법인 구분'], ['s-calc', '정산 방식'], ['s-ptn', '거래처'], ['s-bud', '예산'], ['s-acct', '계정과목'], ['s-rule', '지역·규정 값'], ['s-bitem', '예산과목'], ['s-ctl', '결재란·카드 대장·인계인수']].map(([k, t]) => `<button class="btn sm" onclick="document.getElementById('${k}').scrollIntoView({behavior:'smooth'})">${t}</button>`).join('')}</div>
   <ul class="foot" style="margin-top:0"><li>조합을 처음 쓸 때 위에서부터 차례로 등록합니다.</li><li>통장 → 사용자·역할 → 카드 → 거래처 → 예산. 계정과목은 표준이 이미 들어가 있습니다.</li></ul>
   <div class="grid2">
   <div><h2 id="s-bank">통장</h2>${table([{ h: '은행', k: 'bank_name' }, { h: '계좌번호', k: 'account_no' }, { h: '계정', f: b => `${b.account_code} ${esc(acctName(b.account_code))}` }, { h: '용도', k: 'purpose' }, { h: '명의', f: b => b.owner_type === 'joint' ? '시공자 공동' : '조합 단독' },
@@ -3044,6 +3045,10 @@ async function vSetup() {
 
   <h2 style="margin-top:28px" id="s-card">카드</h2>
   <div id="cardbox"></div>
+  <h2 style="margin-top:28px" id="s-corp">법인 구분(법인세)</h2>
+  <div class="bar"><label class="f">법인 구분<select id="ckind" ${can.tax() ? '' : 'disabled'}><option value="nonprofit" ${S.profit ? '' : 'selected'}>비영리법인(기본)</option><option value="profit" ${S.profit ? 'selected' : ''}>영리법인</option></select></label></div>
+  <div id="ckwarn"></div>
+  <ul class="foot"><li>비영리법인: 일반분양분에서 남긴 이익만 법인세를 계산합니다. 재건축·재개발 조합과 2022. 1. 1. 이후 설립된 가로주택 조합은 비영리입니다(조특법 제104조의7 제2항).</li><li>영리법인: 조합원분 분양 수입과 원가도 법인세 계산에 넣습니다. 운영비는 전액 손금으로 봅니다.</li><li>바꾸면 세무 &gt; 법인세(진행률)와 결산서 구분경리의 과세 표시가 바로 바뀝니다. 이미 쓴 전표는 바뀌지 않습니다.</li><li>부가세 계산과 해산 때 청산소득 법인세는 이 칸으로 바뀌지 않습니다.</li><li>재무책임자만 바꿉니다.</li></ul>
   <h2 style="margin-top:28px" id="s-calc">정산 방식</h2>
   <label class="bar" style="gap:8px"><input type="checkbox" id="ssep" ${S.storeSep ? 'checked' : ''} ${can.tax() ? '' : 'disabled'}> 상가 독립정산(상가 조합원과 아파트 조합원이 따로 정산하기로 한 조합)</label>
   <ul class="foot"><li>켜면 [예외] 창에 "조합원 상가(독립정산)"가 나옵니다.</li><li>조합원 상가에만 쓴 비용을 따로 모읍니다.</li><li>정관·총회 결의로 정한 조합만 켭니다.</li><li>재무책임자만 바꿉니다.</li></ul>
@@ -3154,6 +3159,12 @@ async function vSetup() {
       await q(sb.from('cards').insert({ union_id: S.U, last4: l4, holder: $('#ch').value || null, kind: $('#ck').value, partner_id: pid })); toast('카드를 등록했습니다.'); re(); };
     document.querySelectorAll('.cdel').forEach(b => b.onclick = async () => { await q(sb.from('cards').delete().eq('id', b.dataset.id)); re(); }); }
   if ($('#rqp')) $('#rqp').onchange = async e => { await call('set_require_purpose', { p_union: S.U, p_on: e.target.checked }); S.reqPurpose = e.target.checked; toast(S.reqPurpose ? '사용 목적을 필수로 바꿨습니다.' : '사용 목적을 선택으로 바꿨습니다.'); };
+  if ($('#ckind')) {
+    $('#ckind').onchange = async e => { const v = e.target.value; await call('set_corp_kind', { p_union: S.U, p_v: v }); S.profit = v === 'profit'; toast(S.profit ? '영리법인으로 바꿨습니다. 조합원분도 법인세 계산에 넣습니다.' : '비영리법인으로 바꿨습니다. 일반분양분만 법인세를 계산합니다.'); };
+    const [cu] = await q(sb.from('unions').select('project_type, est_date').eq('id', S.U));
+    if (cu?.project_type === 'garo') { const st = await q(sb.from('stages').select('start_on').eq('union_id', S.U).eq('kind', 'union').order('seq').limit(1)); const d = st[0]?.start_on || cu.est_date, dn = st[0] ? '설립일' : '조합설립인가일';
+      if ($('#ckwarn') && (!d || (d >= '2018-02-09' && d <= '2021-12-31'))) $('#ckwarn').innerHTML = d ? `<div class="card" style="border-color:#e0b100"><b class="c-warn">${dn}이 ${d}입니다. 법인 구분을 확인해야 합니다.</b><ul class="foot"><li>2018. 2. 9.~2021. 12. 31. 설립된 가로주택 조합은 비영리 특례 대상이 아닙니다. 영리인지 비영리인지 다툼이 있습니다.</li><li>정관의 이익 분배 조항과 지난 신고서를 보고 재무책임자가 정합니다. <a href="../garo/03-조합설립인가" target="_blank">이북 가로주택 3단계 4-1-1 보기</a></li></ul></div>` : '<p class="mute">조합 설립일이 없어 특례 대상인지 알 수 없습니다. 단계 화면에서 조합 단계의 시작일(설립등기일)을 넣습니다.</p>'; }
+  }
   if ($('#ssep')) $('#ssep').onchange = async e => { await call('set_store_separate', { p_union: S.U, p_on: e.target.checked }); S.storeSep = e.target.checked; toast(S.storeSep ? '상가 독립정산을 켰습니다.' : '상가 독립정산을 껐습니다.'); };
   if ($('#bad')) $('#bad').onclick = async () => { if (!$('#ba').value.trim()) return toast('계좌번호를 넣으세요', true); await q(sb.from('bank_accounts').insert({ union_id: S.U, account_no: $('#ba').value.trim(), purpose: $('#bp').value, account_code: $('#bcode').value, owner_type: $('#bow').value, bank_name: $('#bbn').value.trim() || null })); toast('통장을 등록했습니다.'); re(); };
   document.querySelectorAll('.bor').forEach(x => x.onchange = async () => { await q(sb.from('bank_accounts').update({ opened_report_on: x.value || null }).eq('union_id', S.U).eq('account_no', x.dataset.no)); toast('개설 보고일을 넣었습니다.'); });
