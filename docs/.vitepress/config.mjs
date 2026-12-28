@@ -90,6 +90,14 @@ const remodelStages = [
   ['15-부록-입주자대표회의', '부록. 입주자대표회의 방식'],
 ]
 
+const ownerStages = [
+  ['01-살-때', '1. 살 때'],
+  ['02-갖고-있을-때', '2. 갖고 있을 때'],
+  ['03-입주권이-될-때', '3. 입주권이 될 때'],
+  ['04-팔-때', '4. 팔 때'],
+  ['05-물려줄-때', '5. 물려줄 때(증여·상속)'],
+]
+
 export default defineConfig({
   lang: 'ko-KR',
   title: '정비사업 회계·세무',
@@ -113,6 +121,7 @@ export default defineConfig({
         { text: '가로주택정비', link: '/biz/garo' },
         { text: '리모델링', link: '/biz/remodel' },
         { text: '도시개발', link: '/biz/urban' },
+        { text: '조합원·투자자 세금', link: '/biz/owner' },
       ] },
       { text: '문답 찾기', link: '/문답-찾기' },
       { text: '핵심 쟁점', link: '/issues/핵심-쟁점' },
@@ -141,6 +150,10 @@ export default defineConfig({
       { text: '리모델링 트랙(초안)', collapsed: true, items: [
         { text: '리모델링 트랙 보는 법', link: '/remodel/' },
         ...remodelStages.map(([f, t]) => ({ text: t, link: `/remodel/${f}` })),
+      ] },
+      { text: '조합원·투자자 세금 트랙(초안)', collapsed: true, items: [
+        { text: '조합원·투자자 세금 보는 법', link: '/owner/' },
+        ...ownerStages.map(([f, t]) => ({ text: t, link: `/owner/${f}` })),
       ] },
       { text: '회계', items: [
         { text: '회계처리 기준과 분개 모음', link: '/accounting/회계처리-기준' },

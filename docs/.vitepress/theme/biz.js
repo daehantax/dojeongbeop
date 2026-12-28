@@ -71,7 +71,21 @@ export const BIZ = [
   },
 ]
 
-export const bizByKey = (k) => BIZ.find((b) => b.key === k)
+// 사업이 아니라 사람 기준의 트랙. 조합 프로그램과 이어지지 않는다.
+export const OWNER = {
+  key: 'owner',
+  name: '조합원·투자자',
+  title: '조합원·투자자 세금',
+  law: '취득세·보유세·양도세·상속세·증여세',
+  line: '살 때, 갖고 있을 때, 입주권이 될 때, 팔 때, 물려줄 때 개인이 내는 세금',
+  prefix: '/owner/',
+  guide: { text: '조합원·투자자 세금 보는 법', link: '/owner/' },
+  draft: true,
+  draftText: '초안입니다. 2026년 12월 28일 현재 법령을 기준으로 적었습니다.',
+  noProgram: true,
+}
+
+export const bizByKey = (k) => (k === OWNER.key ? OWNER : BIZ.find((b) => b.key === k))
 
 // 사이드바에서 prefix 로 시작하는 장 목록을 꺼낸다(보는 법 페이지 자체는 뺀다).
 export function chaptersOf(sidebar, biz) {

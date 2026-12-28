@@ -11,7 +11,7 @@ const b = bizByKey(props.biz)
 const chapters = computed(() => chaptersOf(theme.value.sidebar, b))
 const others = computed(() => BIZ.filter((x) => x.key !== b.key && chaptersOf(theme.value.sidebar, x).length > 0))
 
-onMounted(() => { if (chapters.value.length) rememberBiz(b.key) })
+onMounted(() => { if (chapters.value.length && !b.noProgram) rememberBiz(b.key) })
 </script>
 
 <template>
@@ -20,12 +20,12 @@ onMounted(() => { if (chapters.value.length) rememberBiz(b.key) })
 
     <header class="hub-head">
       <div class="hub-law">{{ b.law }}</div>
-      <h1 class="hub-name">{{ b.name }} 조합 회계·세무</h1>
+      <h1 class="hub-name">{{ b.title || b.name + ' 조합 회계·세무' }}</h1>
       <p class="hub-line">{{ b.line }}</p>
     </header>
 
     <template v-if="chapters.length">
-      <p v-if="b.draft" class="draft">이 사업의 책은 초안입니다. 원문 대조가 끝나지 않은 내용은 본문에 "확인 필요" 상자로 표시했습니다.</p>
+      <p v-if="b.draft" class="draft">{{ b.draftText || '이 사업의 책은 초안입니다. 원문 대조가 끝나지 않은 내용은 본문에 "확인 필요" 상자로 표시했습니다.' }}</p>
 
       <h2 class="sec">책(이북) 목차</h2>
       <div class="start">
@@ -47,7 +47,7 @@ onMounted(() => { if (chapters.value.length) rememberBiz(b.key) })
       <p>준비가 끝나면 이 자리에 목차가 열립니다. 회계 프로그램의 {{ b.name }} 유형도 함께 준비하고 있습니다. 그동안 다른 사업의 책과 프로그램은 그대로 쓸 수 있습니다.</p>
     </div>
 
-    <ProgramCta :biz="chapters.length ? b.key : ''" />
+    <ProgramCta v-if="!b.noProgram" :biz="chapters.length ? b.key : ''" />
 
     <template v-if="others.length">
       <h2 class="sec sec-small">다른 사업 보기</h2>

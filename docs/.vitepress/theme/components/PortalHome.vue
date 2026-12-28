@@ -2,7 +2,7 @@
 // 사이트 대문: 내 사업을 고르면 그 사업의 책(이북)과 회계 프로그램으로 바로 간다.
 import { ref, computed, onMounted } from 'vue'
 import { useData, withBase } from 'vitepress'
-import { BIZ, APP_URL, bizByKey, chaptersOf, isLoggedIn, readLastBiz, rememberBiz } from '../biz.js'
+import { BIZ, OWNER, APP_URL, bizByKey, chaptersOf, isLoggedIn, readLastBiz, rememberBiz } from '../biz.js'
 import ProgramCta from './ProgramCta.vue'
 
 const { theme } = useData()
@@ -10,6 +10,8 @@ const cards = computed(() => BIZ.map((b) => {
   const ch = chaptersOf(theme.value.sidebar, b)
   return { ...b, count: ch.length, ready: ch.length > 0 }
 }))
+
+const ownerCount = computed(() => chaptersOf(theme.value.sidebar, OWNER).length)
 
 const loggedIn = ref(false)
 const last = ref(null)
@@ -68,6 +70,14 @@ const more = [
         </div>
       </template>
     </div>
+
+    <h2 class="sec">조합원·투자자라면</h2>
+    <a class="card owner" :href="withBase('/biz/owner')">
+      <div class="card-head"><span class="card-name">{{ OWNER.title }}</span><span class="pill">초안</span></div>
+      <div class="card-law">{{ OWNER.law }}</div>
+      <p class="card-line">{{ OWNER.line }}</p>
+      <div class="card-foot">책 {{ ownerCount }}장 <span aria-hidden="true">→</span></div>
+    </a>
 
     <ProgramCta />
 
