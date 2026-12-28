@@ -7,6 +7,7 @@ import './custom.css'
 import PortalHome from './components/PortalHome.vue'
 import BizHub from './components/BizHub.vue'
 import ProgramCta from './components/ProgramCta.vue'
+import NewsBoard from './components/NewsBoard.vue'
 import BookEdit from './components/BookEdit.vue'
 
 const DocNotice = {
@@ -22,6 +23,17 @@ const DocNotice = {
   },
 }
 
+// 책 장 끝에 그 장과 관련된 새 소식을 붙인다. 소식이 없으면 아무것도 나오지 않는다.
+const ChapterNews = {
+  setup() {
+    const { page } = useData()
+    return () => {
+      const url = '/' + page.value.relativePath.replace(/\.md$/, '')
+      return h(NewsBoard, { page: url, key: url })
+    }
+  },
+}
+
 export default {
   extends: DefaultTheme,
   // 대문(PortalHome), 사업별 페이지(BizHub), 녹색 프로그램 상자(ProgramCta)를 마크다운에서 바로 쓰게 등록한다.
@@ -29,10 +41,11 @@ export default {
     app.component('PortalHome', PortalHome)
     app.component('BizHub', BizHub)
     app.component('ProgramCta', ProgramCta)
+    app.component('NewsBoard', NewsBoard)
   },
   Layout() {
     return h(DefaultTheme.Layout, null, {
-      'doc-after': () => h(DocNotice),
+      'doc-after': () => [h(ChapterNews), h(DocNotice)],
       // 책 고치기(주소 끝에 ?edit 을 붙여 연다. 편집자만 쓸 수 있다)
       'layout-bottom': () => h(BookEdit),
     })

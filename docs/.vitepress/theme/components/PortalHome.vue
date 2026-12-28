@@ -3,6 +3,7 @@
 import { ref, computed, onMounted } from 'vue'
 import { useData, withBase } from 'vitepress'
 import { BIZ, OWNER, APP_URL, bizByKey, chaptersOf, isLoggedIn, readLastBiz, rememberBiz } from '../biz.js'
+import NewsBoard from './NewsBoard.vue'
 import ProgramCta from './ProgramCta.vue'
 
 const { theme } = useData()
@@ -78,6 +79,10 @@ const more = [
       <p class="card-line">{{ OWNER.line }}</p>
       <div class="card-foot">책 {{ ownerCount }}장 <span aria-hidden="true">→</span></div>
     </a>
+
+    <h2 class="sec">새 소식</h2>
+    <NewsBoard :limit="3" />
+    <p><a :href="withBase('/news/')">새 소식 모두 보기 →</a></p>
 
     <ProgramCta />
 

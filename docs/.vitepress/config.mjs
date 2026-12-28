@@ -123,6 +123,7 @@ export default defineConfig({
         { text: '도시개발', link: '/biz/urban' },
         { text: '조합원·투자자 세금', link: '/biz/owner' },
       ] },
+      { text: '새 소식', link: '/news/' },
       { text: '문답 찾기', link: '/문답-찾기' },
       { text: '핵심 쟁점', link: '/issues/핵심-쟁점' },
       { text: '예규·판례', link: '/reference/예규-판례' },
@@ -159,6 +160,7 @@ export default defineConfig({
         { text: '회계처리 기준과 분개 모음', link: '/accounting/회계처리-기준' },
       ] },
       { text: '쟁점·자료', items: [
+        { text: '새 소식(법 개정·판례·해석)', link: '/news/' },
         { text: '쟁점 문답 찾아보기', link: '/문답-찾기' },
         { text: '단계를 넘나드는 핵심 쟁점', link: '/issues/핵심-쟁점' },
         { text: '예규·판례 모음', link: '/reference/예규-판례' },

@@ -1,51 +1,70 @@
-# 법령·판례 변경 감지 (GitHub에서 손으로 돌리는 방식, 예비용)
-# - 기본은 사무실 PC에서 engine/run_weekly.bat 로 돌립니다(engine/README.md).
-# - 국가법령정보 Open API는 신청서에 적은 서버 IP를 호출마다 확인합니다. GitHub 실행 서버는
-#   IP가 매번 바뀌어 거절될 가능성이 높아, 매주 자동 실행(schedule)은 꺼 두었습니다.
-# - 쓰려면 저장소 Secrets에 LAW_OC를 넣고 Actions 탭에서 "Run workflow"를 누릅니다.
-# - 책 본문(docs/)은 고치지 않습니다. 바뀐 것이 있으면 이슈 하나로 알려 줍니다.
-name: 법령 변경 감지
+# 새 소식 게시판 자동 등록 (매주 월요일 아침)
+# - 국가법령정보 Open API에서 바뀐 법령과 새 판례·심판례·해석을 찾아 data/board/news.json 에 더하고 사이트를 다시 올립니다.
+# - 책 본문(docs/)은 고치지 않습니다. 책이 인용한 조문이 바뀌면 이슈로 알려 확인을 받습니다.
+# - 법제처는 등록된 IP나 도메인만 받습니다. 신청서의 도메인 칸에 daehantax.github.io 를 적어야 합니다.
+# - 저장소 Settings > Secrets and variables > Actions 에 LAW_OC(인증값)를 넣어야 움직입니다. 없으면 아무 일도 하지 않고 끝납니다.
+name: 새 소식 자동 등록
 
 on:
+  schedule:
+    - cron: "43 21 * * 0"   # 한국 시간 월요일 오전 6시 43분
   workflow_dispatch:
-    inputs:
-      since:
-        description: "시작일(YYYYMMDD, 비우면 7일 전)"
-        required: false
 
 permissions:
-  contents: read
+  contents: write
   issues: write
+  actions: write
+
+concurrency:
+  group: lawwatch
 
 jobs:
   watch:
     runs-on: ubuntu-latest
+    env:
+      LAW_OC: ${{ secrets.LAW_OC }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: 시험 먼저
-        run: python engine/test_lawwatch.py
-      - name: 변경 감지
-        id: watch
-        env:
-          LAW_OC: ${{ secrets.LAW_OC }}
+        run: python engine/test_lawwatch.py && python engine/test_board.py
+      - name: 인증값 확인
+        id: key
         run: |
-          if [ -z "$LAW_OC" ]; then echo "LAW_OC가 없어 멈춥니다."; exit 1; fi
-          ARGS=""
-          if [ -n "${{ github.event.inputs.since }}" ]; then ARGS="--since ${{ github.event.inputs.since }}"; fi
-          python engine/lawwatch.py $ARGS
-      - name: 보고서 보관
-        uses: actions/upload-artifact@v4
-        with:
-          name: lawwatch-report
-          path: engine/reports/
-      - name: 바뀐 것이 있으면 이슈로 알림
-        if: steps.watch.outputs.changed == 'yes'
+          if [ -z "$LAW_OC" ]; then
+            echo "::notice::LAW_OC(법제처 인증값)가 아직 없어 소식을 찾지 않았습니다."
+            echo "ok=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - name: 소식 찾기
+        id: watch
+        if: steps.key.outputs.ok == 'yes'
+        run: python engine/lawwatch.py $(python engine/board.py --window)
+      - name: 게시판에 더하기
+        id: board
+        if: steps.key.outputs.ok == 'yes'
+        env:
+          REPORT: ${{ steps.watch.outputs.report }}
+        run: python engine/board.py "${REPORT%.md}.json"
+      - name: 저장하고 사이트 다시 올리기
+        if: steps.key.outputs.ok == 'yes'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue create \
-            --title "법령·판례 변경 감지 $(date +%Y-%m-%d)" \
-            --body-file "${{ steps.watch.outputs.report }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/board/news.json
+          git diff --cached --quiet && exit 0
+          git commit -m "새 소식 자동 등록 $(TZ=Asia/Seoul date +%F) (${{ steps.board.outputs.new }}건)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run deploy.yml --ref main
+      - name: 책이 인용한 조문이 바뀌었으면 확인 요청
+        if: steps.key.outputs.ok == 'yes' && steps.board.outputs.review != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ steps.board.outputs.body }}
+        run: gh issue create --title "책 본문 확인 요청 $(TZ=Asia/Seoul date +%F)" --body-file "$BODY"

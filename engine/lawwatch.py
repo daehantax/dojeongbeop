@@ -29,6 +29,9 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://www.law.go.kr/DRF/"
+# 법제처는 등록된 IP나 도메인에서 온 호출만 받는다. 깃허브는 IP가 매번 바뀌므로
+# open.law.go.kr 신청서의 도메인 칸에 등록한 우리 책 주소를 호출할 때 함께 보낸다.
+REFERER = os.environ.get("LAW_REFERER") or "https://daehantax.github.io/dojeongbeop/"
 
 # ---------- 작은 도구 ----------
 
@@ -96,7 +99,8 @@ class Client:
         self.calls += 1
         for attempt in range(3):
             try:
-                with urllib.request.urlopen(url, timeout=30) as r:
+                req = urllib.request.Request(url, headers={"Referer": REFERER, "User-Agent": "dojeongbeop-lawwatch/1.0"})
+                with urllib.request.urlopen(req, timeout=30) as r:
                     body = r.read().decode("utf-8", "replace")
                 time.sleep(self.pause)
                 check_auth(body)
@@ -218,6 +222,18 @@ def date_of(rec):
     return re.sub(r"\D", "", v)
 
 
+def public_link(target, rec):
+    """화면에 걸 원문 주소. API가 주는 상세링크에는 인증값(OC)이 들어 있어 그대로 쓰지 않는다."""
+    if target == "prec" and pick(rec, "판례일련번호"):
+        return "https://www.law.go.kr/LSW/precInfoP.do?precSeq=" + pick(rec, "판례일련번호")
+    if target == "expc" and pick(rec, "법령해석례일련번호", "해석례일련번호"):
+        return "https://www.law.go.kr/LSW/expcInfoP.do?expcSeq=" + pick(rec, "법령해석례일련번호", "해석례일련번호")
+    link = pick(rec, "법령해석상세링크", "특별행정심판재결례상세링크", "상세링크")
+    if link.startswith("https://") and "OC=" not in link.upper().replace("%3D", "="):
+        return link
+    return ""
+
+
 def new_rulings(client, targets, keywords, since, known_numbers):
     seen = {}
     for target, label in targets.items():
@@ -236,7 +252,7 @@ def new_rulings(client, targets, keywords, since, known_numbers):
                     "source": label, "target": target, "number": num, "date": when,
                     "title": pick(rec, "사건명", "안건명", "제목"),
                     "id": pick(rec, "판례일련번호", "해석례일련번호", "특별행정심판재결례일련번호", "ID"),
-                    "link": pick(rec, "판례상세링크", "법령해석례상세링크", "특별행정심판재결례상세링크", "상세링크"),
+                    "link": public_link(target, rec),
                     "keywords": [],
                 })
                 if kw not in item["keywords"]:
@@ -315,7 +331,7 @@ def write_report(result, out_dir, chapters):
 
 # ---------- 실행 ----------
 
-def run(since, until, client, out_dir):
+def run(since, until, client, out_dir, rulings_since=None):
     refs = os.path.join(ROOT, "data", "refs")
     laws = json.load(open(os.path.join(refs, "laws.json"), encoding="utf-8"))
     citations = json.load(open(os.path.join(refs, "citations.json"), encoding="utf-8"))
@@ -340,7 +356,7 @@ def run(since, until, client, out_dir):
         pending.append({**p, "promulgated": hit[0]["promulgated"] if hit else ""})
 
     known = {norm_name(c["key"]) for c in citations if c["type"] not in ("법령", "기타 규범")}
-    rulings = new_rulings(client, watch["ruling_targets"], watch["keywords"], since, known)
+    rulings = new_rulings(client, watch["ruling_targets"], watch["keywords"], rulings_since or since, known)
 
     result = {"since": since, "until": until, "laws": law_changes, "pending": pending, "rulings": rulings,
               "calls": client.calls, "generated_at": dt.datetime.now().isoformat(timespec="seconds")}
@@ -353,6 +369,7 @@ def main(argv=None):
     today = dt.date.today()
     ap.add_argument("--since", default=ymd(today - dt.timedelta(days=7)))
     ap.add_argument("--until", default=ymd(today))
+    ap.add_argument("--rulings-since", help="판례·해석은 이 날짜부터(선고일과 등록일이 달라 넉넉히 잡는다)")
     ap.add_argument("--offline", help="가짜 응답 폴더(시험용)")
     ap.add_argument("--out", default=os.path.join(ROOT, "engine", "reports"))
     ap.add_argument("--check", action="store_true", help="인증값이 통하는지 한 번만 시험")
@@ -361,7 +378,7 @@ def main(argv=None):
     try:
         if a.check:
             return check_connection(client)
-        result, path = run(a.since, a.until, client, a.out)
+        result, path = run(a.since, a.until, client, a.out, a.rulings_since)
     except AuthError as e:
         print(e)
         return 2
