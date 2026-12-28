@@ -305,3 +305,7 @@
 .VPNavBarMenuLink[href*="/dojeongbeop/app/"]:hover { background: var(--bk-green-dark); color: #fff !important; }
 .dark .VPNavBarMenuLink[href*="/dojeongbeop/app/"]:hover { background: #0c6b4d; }
 .VPNavScreenMenuLink[href*="/dojeongbeop/app/"] { color: var(--bk-green) !important; font-weight: 800; }
+
+/* 상자 안 표 머리글 글자색, 첫 칸 낱말이 중간에서 끊기지 않게 */
+.vp-doc .custom-block table th { color: #fff; }
+.vp-doc table td:first-child, .vp-doc table th { word-break: keep-all; overflow-wrap: normal; }
