@@ -1,5 +1,6 @@
 import { defineConfig } from 'vitepress'
 import { bookStyle } from './book-style.mjs'
+import { editMarks } from './edit-marks.mjs'
 
 const stages = [
   ['01-정비구역-지정', '1. 정비구역 지정'],
@@ -100,7 +101,7 @@ export default defineConfig({
     ['link', { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css' }],
   ],
   markdown: {
-    config: (md) => { md.use(bookStyle) },
+    config: (md) => { md.use(bookStyle); md.use(editMarks) },
   },
   cleanUrls: true,
   srcExclude: ['_design/**'],

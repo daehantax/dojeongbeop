@@ -8,6 +8,7 @@
     "preview": "vitepress preview docs"
   },
   "devDependencies": {
+    "@supabase/supabase-js": "^2.45.4",
     "vitepress": "^1.6.3"
   }
 }

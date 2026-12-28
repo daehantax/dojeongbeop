@@ -7,6 +7,7 @@ import './custom.css'
 import PortalHome from './components/PortalHome.vue'
 import BizHub from './components/BizHub.vue'
 import ProgramCta from './components/ProgramCta.vue'
+import BookEdit from './components/BookEdit.vue'
 
 const DocNotice = {
   setup() {
@@ -32,6 +33,8 @@ export default {
   Layout() {
     return h(DefaultTheme.Layout, null, {
       'doc-after': () => h(DocNotice),
+      // 책 고치기(주소 끝에 ?edit 을 붙여 연다. 편집자만 쓸 수 있다)
+      'layout-bottom': () => h(BookEdit),
     })
   },
 }
