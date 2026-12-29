@@ -24,6 +24,7 @@
 --   init_union·refresh_chart·set_project_type에 재개발 계정 줄, consent_status에 조합설립 변경(est_change) 줄이 생겨 그 정의를 그대로 옮기고 도시개발 줄만 더함.
 --   도시개발 줄을 빼면 다섯 함수 모두 그날 md5와 같음. 454가 모든 조합의 임대주택 매각원가가 되어 체비지 매각원가를 455로 옮김.
 --   907은 재개발(폐지 기반시설 무상양수)과 같은 자산수증이익 계정이라 그대로 둠(재개발 조합에만 들어가므로 겹치지 않음).
+-- 2026-12-29 다시 대조: book_edits(12-28)·app_v44_housing_ledgers(12-29) 뒤 type_profile의 주택조합 경우만 바뀜(가입·환급·토지·신탁 기능). 그 정의를 옮김. 나머지 네 함수와 계정 번호는 그대로.
 -- 모든 비율은 기본값입니다. 조합이 설정 화면에서 바꿀 수 있습니다(urban_land_pct, urban_owner_pct).
 
 begin;
@@ -268,9 +269,9 @@ as $function$
     when 'remodel' then jsonb_build_object('label', '리모델링주택조합', 'law', '주택법', 'member_model', 'levy_only', 'ready', true,
       'features', jsonb_build_array('remodel', 'sell'), 'hide', jsonb_build_array('rental', 'rebuild', 'sim'), 'rename', jsonb_build_object('plan', '사업비 계획(권리변동계획)'),
       'notes', jsonb_build_array('전후 면적, 분담금 배분, 공사원가 배부, 세대별 취득세 계산은 사업 진행 > 리모델링 계산에서 합니다.', '매도청구는 사업 진행 > 매도청구 대장에서 관리합니다.', '공사비는 160 증축분, 161 개수분, 162 공통분으로 나눠 적습니다.', '종전자산과 비례율은 쓰지 않습니다.'))
-    when 'housing' then jsonb_build_object('label', '지역·직장주택조합', 'law', '주택법', 'member_model', 'contract', 'ready', false,
-      'features', jsonb_build_array(), 'hide', jsonb_build_array('consent', 'reloc', 'move', 'rental', 'rebuild', 'sim'), 'rename', jsonb_build_object(),
-      'notes', jsonb_build_array('주택조합 전용 기능(가입 계약 대장, 탈퇴·환급, 토지 확보, 인도 기준 수익 인식)은 아직 만들고 있습니다.', '종전자산과 비례율은 쓰지 않습니다.'))
+    when 'housing' then jsonb_build_object('label', '지역·직장주택조합', 'law', '주택법', 'member_model', 'contract', 'ready', true,
+      'features', jsonb_build_array('join', 'refund', 'land', 'trust', 'sell'), 'hide', jsonb_build_array('consent', 'reloc', 'move', 'rental', 'rebuild', 'sim'), 'rename', jsonb_build_object(),
+      'notes', jsonb_build_array('가입 신청과 가입비등 예치, 청약 철회, 신탁계좌 이전은 가입 계약 대장에서 합니다.', '탈퇴·제명·자격 상실 환급은 탈퇴·환급 대장에서, 땅은 토지 확보 대장에서 관리합니다.', '신탁계좌(139)에서 나가는 돈은 인출 요청서로 묶어 요청합니다.', '종전자산과 비례율은 쓰지 않습니다.'))
     when 'garo' then jsonb_build_object('label', '가로주택정비사업', 'law', '빈집 및 소규모주택 정비에 관한 특례법', 'member_model', 'rights', 'ready', true,
       'features', jsonb_build_array(), 'hide', jsonb_build_array(), 'rename', jsonb_build_object(), 'notes', jsonb_build_array())
     when 'urban' then jsonb_build_object('label', '도시개발조합(환지방식)', 'law', '도시개발법', 'member_model', 'land', 'ready', true,
