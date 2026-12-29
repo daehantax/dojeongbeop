@@ -24,10 +24,12 @@ const DocNotice = {
 }
 
 // 책 장 끝에 그 장과 관련된 새 소식을 붙인다. 소식이 없으면 아무것도 나오지 않는다.
+// 근거 자료 자리에 <NewsBoard page="..." refs />를 직접 넣은 장은 머리말에 newsInline: true 를 적어 겹치지 않게 한다.
 const ChapterNews = {
   setup() {
-    const { page } = useData()
+    const { page, frontmatter } = useData()
     return () => {
+      if (frontmatter.value.newsInline) return null
       const url = '/' + page.value.relativePath.replace(/\.md$/, '')
       return h(NewsBoard, { page: url, key: url })
     }

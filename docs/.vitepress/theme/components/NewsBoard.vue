@@ -1,10 +1,11 @@
 <script setup>
 // 새 소식 게시판. page 를 주면 그 장과 관련된 소식만 작게 보여 준다. limit 를 주면 최근 몇 건만 보여 준다.
+// refs 를 함께 주면 장의 근거 자료 자리에 들어가는 펼치기 상자가 된다(법령·판례·심판례·해석별 표).
 import { ref, computed, onMounted } from 'vue'
 import { withBase } from 'vitepress'
 import board from '../../../../data/board/news.json'
 
-const props = defineProps({ page: { type: String, default: '' }, limit: { type: Number, default: 0 } })
+const props = defineProps({ page: { type: String, default: '' }, limit: { type: Number, default: 0 }, refs: Boolean })
 const kinds = ['전체', '법령', '판례', '심판례', '해석']
 const kind = ref('전체')
 const q = ref('')
@@ -21,12 +22,30 @@ const list = computed(() => {
   if (w) l = l.filter((i) => [i.title, i.number, i.summary, ...(i.tags || [])].join('').replace(/\s+/g, '').includes(w))
   return props.limit ? l.slice(0, props.limit) : l
 })
+const groups = computed(() => kinds.slice(1).map((k) => ({ k, rows: list.value.filter((i) => i.kind === k) })).filter((g) => g.rows.length))
 const dot = (d) => (d ? d.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1.$2.$3.') : '')
 const waiting = (i) => today.value && i.effective && i.effective > today.value
 </script>
 
 <template>
-  <div v-if="full || list.length" :class="['news', full ? 'news-full' : 'news-mini']">
+  <details v-if="refs && list.length" class="details custom-block">
+    <summary>근거 자료 펼치기: 새로 나온 법령·판례·심판례·해석({{ list.length }}건)</summary>
+    <p>새 소식에 올라온 자료 가운데 이 장과 관련된 것입니다. {{ dot(board.checked_until) }}까지 확인했습니다.</p>
+    <template v-for="g in groups" :key="g.k">
+      <p><strong>{{ g.k }}</strong></p>
+      <table>
+        <thead><tr><th>날짜</th><th>제목</th><th>번호</th></tr></thead>
+        <tbody>
+          <tr v-for="i in g.rows" :key="i.id">
+            <td>{{ dot(i.date) }}<template v-if="i.effective"><br>시행 {{ dot(i.effective) }}</template></td>
+            <td><a v-if="i.link" :href="i.link" target="_blank" rel="noreferrer">{{ i.title }}</a><template v-else>{{ i.title }}</template><template v-if="i.summary"><br>{{ i.summary }}</template></td>
+            <td>{{ i.number }}</td>
+          </tr>
+        </tbody>
+      </table>
+    </template>
+  </details>
+  <div v-else-if="!refs && (full || list.length)" :class="['news', full ? 'news-full' : 'news-mini']">
     <header v-if="full" class="n-head">
       <h1>새 소식</h1>
       <p>정비사업과 관련된 법 개정, 판례, 조세심판원 결정, 국세청 등의 해석을 모읍니다. {{ dot(board.checked_until) }}까지 확인했습니다.</p>

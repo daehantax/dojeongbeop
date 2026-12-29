@@ -124,7 +124,7 @@ class AuthError(RuntimeError):
 
 AUTH_HELP = (
     "국가법령정보 Open API가 사용자 검증을 거절했습니다.\n"
-    "1) 인증값(OC)이 open.law.go.kr 가입 이메일의 @ 앞부분과 같은지 확인합니다.\n"
+    "1) 인증값(OC)이 open.law.go.kr 에서 신청할 때 정한 API 인증키와 같은지 확인합니다.\n"
     "2) OPEN API 신청이 '승인'인지 공동활용 신청리스트에서 확인합니다.\n"
     "3) 신청서에 적은 서버 IP가 지금 이 PC의 공인 IP와 같은지 확인합니다.\n"
     "   (IP가 바뀌었으면 open.law.go.kr에서 신청 내용을 고칩니다. 문의 02-2109-6446)"

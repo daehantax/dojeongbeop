@@ -43,6 +43,24 @@ class T(unittest.TestCase):
                {"id": "law-소득세법-2215", "kind": "법령", "number": "공포번호 2215", "date": "2026-12-22"}]
         self.assertEqual([i["id"] for i in board.merge(b, dup, "2026-12-29")], ["law-소득세법-2215"])
 
+    def test_ruling_goes_to_chapter(self):
+        def urls(title, *kw):
+            return [p["url"] for p in board.ruling_pages(title, list(kw))]
+        self.assertEqual(urls("조합설립추진위원회 승인처분 취소"), ["/stages/02-추진위원회"])
+        self.assertEqual(urls("조합설립인가처분 취소", "재개발조합"), ["/redev/03-조합설립"])
+        self.assertEqual(urls("총회결의무효확인", "정비구역"), ["/stages/10-공사기간-조합운영"])
+        self.assertEqual(urls("부당이득금", "추진위원회"), ["/stages/02-추진위원회"])   # 제목에 없으면 검색 낱말로
+        self.assertEqual(urls("조합원입주권 양도소득세 비과세"), ["/owner/03-입주권이-될-때", "/owner/04-팔-때"])
+        self.assertEqual(urls("업무대행비 반환", "지역주택조합"), [])   # 새 소식에만
+        self.assertEqual(urls("손해배상"), [])
+
+    def test_ruling_does_not_ask_for_review(self):
+        items = board.items_from(self.result(), CH)
+        self.assertTrue(all("pages" in i for i in items))
+        for i in items:
+            for p in i["pages"]:
+                self.assertTrue(os.path.exists(os.path.join(board.ROOT, "docs", p["url"].lstrip("/") + ".md")), p)
+
     def test_key_never_leaks(self):
         rec = {"판례일련번호": "123", "판례상세링크": "/DRF/lawService.do?OC=secret&target=prec&ID=123"}
         self.assertNotIn("secret", lawwatch.public_link("prec", rec))
