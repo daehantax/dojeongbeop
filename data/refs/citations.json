@@ -289,6 +289,34 @@
   }
  },
  {
+  "key": "[기타] 경기도 조례 제27조",
+  "type": "기타 규범",
+  "law": "경기도 조례",
+  "article": "제27조",
+  "raw": [
+   "제27조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 184,
+    "section": "3. 의결에서 고시까지 > 3-4. 인가 시기의 조정(도정법§75)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "[기타] 경기도 조례 제56조의2",
   "type": "기타 규범",
   "law": "경기도 조례",
@@ -753,6 +781,34 @@
   }
  },
  {
+  "key": "[기타] 서울 조례 제33조",
+  "type": "기타 규범",
+  "law": "서울 조례",
+  "article": "제33조",
+  "raw": [
+   "제33조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 64,
+    "section": "2. 계획의 내용 > 2-1. 계획에 적을 사항(도정법§74①, 시행령§62)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "[기타] 서울 조례 제34조",
   "type": "기타 규범",
   "law": "서울 조례",
@@ -790,6 +846,62 @@
    "재건축"
   ],
   "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울 조례 제39조",
+  "type": "기타 규범",
+  "law": "서울 조례",
+  "article": "제39조",
+  "raw": [
+   "제39조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 178,
+    "section": "3. 의결에서 고시까지 > 3-3. 타당성 검증(도정법§78③⑦)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울 조례 제44조",
+  "type": "기타 규범",
+  "law": "서울 조례",
+  "article": "제44조",
+  "raw": [
+   "제44조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 112,
+    "section": "2. 계획의 내용 > 2-4. 보류지와 일반분양분",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -1100,15 +1212,8 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 328,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-1. 종전자산의 장부 계상(확정 규칙 3)",
-    "in_check_box": false,
-    "law_inferred": "other"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 458,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-6. 안분 꼬리표의 재계산",
+    "line": 257,
+    "section": "6. 회계 > 6-1. 종전자산의 기록",
     "in_check_box": false,
     "law_inferred": "other"
    },
@@ -1128,7 +1233,7 @@
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -2277,7 +2382,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 311,
+    "line": 334,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -3034,24 +3139,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 553,
-    "section": "4. 조합의 세금 > 4-4. 이미 신고한 조합의 법인세 경정청구(국기법§45의2①)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 585,
-    "section": "4. 조합의 세금 > 4-4. 이미 신고한 조합의 법인세 경정청구(국기법§45의2①)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 772,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/14-해산-청산.md",
     "line": 601,
     "section": "5. 예규·판례",
@@ -3086,7 +3173,6 @@
    "docs/garo/03-조합설립인가.md",
    "docs/issues/핵심-쟁점.md",
    "docs/owner/04-팔-때.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
@@ -3094,7 +3180,7 @@
    "공통",
    "재건축"
   ],
-  "count": 9,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -3326,6 +3412,34 @@
   }
  },
  {
+  "key": "도시 및 주거환경정비법 시행규칙 제76조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행규칙",
+  "article": "제76조",
+  "raw": [
+   "제76조 제6항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 425,
+    "section": "7. 조합의 세금 > 7-6. 공통비용의 안분(법인칙§76⑥)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시 및 주거환경정비법 시행규칙 제7조",
   "type": "법령",
   "law": "도시 및 주거환경정비법 시행규칙",
@@ -3512,6 +3626,34 @@
    "재건축"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제129조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제129조",
+  "raw": [
+   "제129조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 635,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -4195,15 +4337,23 @@
     "section": "1. 용어의 뜻 > 1-3. 노후·불량건축물",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 639,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/stages/01-정비구역-지정.md"
+   "docs/stages/01-정비구역-지정.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -4648,6 +4798,34 @@
   }
  },
  {
+  "key": "도시 및 주거환경정비법 시행령 제40조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제40조",
+  "raw": [
+   "제40조제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 631,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시 및 주거환경정비법 시행령 제41조",
   "type": "법령",
   "law": "도시 및 주거환경정비법 시행령",
@@ -4944,6 +5122,7 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제50조",
   "raw": [
+   "제50조",
    "제50조제1항"
   ],
   "occurrences": [
@@ -4953,15 +5132,23 @@
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 631,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/stages/05-사업시행계획인가.md"
+   "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -5136,13 +5323,6 @@
     "law_inferred": "section"
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 220,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가 고시 뒤 현금청산 절차(도정법§73)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 330,
     "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
@@ -5188,14 +5368,83 @@
   "pages": [
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재개발",
    "재건축"
   ],
-  "count": 11,
+  "count": 10,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제61조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제61조",
+  "raw": [
+   "도정법 시행령 제61조",
+   "제61조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 626,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 627,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제62조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제62조",
+  "raw": [
+   "제62조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 626,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 641,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -5249,6 +5498,62 @@
    "재건축"
   ],
   "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제64조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제64조",
+  "raw": [
+   "제64조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 633,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제65조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제65조",
+  "raw": [
+   "제65조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 152,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(도정법§74⑤·§78)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -5400,17 +5705,25 @@
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 643,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/06-분양신청-종전자산평가.md"
+   "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -5421,7 +5734,8 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제74조",
   "raw": [
-   "제74조"
+   "제74조",
+   "제74조제1항"
   ],
   "occurrences": [
    {
@@ -5430,10 +5744,53 @@
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 627,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 641,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/stages/06-분양신청-종전자산평가.md"
+   "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제79조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제79조",
+  "raw": [
+   "제79조제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 645,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
@@ -7109,42 +7466,10 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 281,
-    "section": "2. 실무: 조합이 할 일 > 2-8. 조합원 제공 자료와 정보공개(도정법§124)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 281,
-    "section": "2. 실무: 조합이 할 일 > 2-8. 조합원 제공 자료와 정보공개(도정법§124)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 283,
-    "section": "2. 실무: 조합이 할 일 > 2-8. 조합원 제공 자료와 정보공개(도정법§124)",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 817,
-    "section": "5. 예규·판례",
+    "line": 245,
+    "section": "5. 인가 뒤에 할 일 > 5-3. 자료의 공개",
     "in_check_box": false,
     "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 891,
-    "section": "6. 쟁점 문답 > Q7-29. 다른 조합원의 감정가를 볼 수 있나?",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 891,
-    "section": "6. 쟁점 문답 > Q7-29. 다른 조합원의 감정가를 볼 수 있나?",
-    "in_check_box": false,
-    "law_inferred": "line"
    },
    {
     "file": "docs/stages/10-공사기간-조합운영.md",
@@ -7272,7 +7597,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 318,
+    "line": 341,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -7302,7 +7627,7 @@
    "공통",
    "재건축"
   ],
-  "count": 36,
+  "count": 31,
   "verification": {
    "status": "미대조"
   }
@@ -8525,34 +8850,6 @@
   }
  },
  {
-  "key": "도시 및 주거환경정비법 제166조",
-  "type": "법령",
-  "law": "도시 및 주거환경정비법",
-  "article": "제166조",
-  "raw": [
-   "제166조"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 807,
-    "section": "5. 예규·판례",
-    "in_check_box": false,
-    "law_inferred": "default"
-   }
-  ],
-  "pages": [
-   "docs/stages/07-관리처분계획인가.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
   "key": "도시 및 주거환경정비법 제16조",
   "type": "법령",
   "law": "도시 및 주거환경정비법",
@@ -8731,16 +9028,24 @@
     "section": "4. 업체 선정과 계약 > 4-1. 계약의 방법(도정법§29, 시행령§24)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 82,
+    "section": "2. 계획의 내용 > 2-2. 정비사업비와 분담금의 계산",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md",
-   "docs/stages/02-추진위원회.md"
+   "docs/stages/02-추진위원회.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 5,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -10797,13 +11102,6 @@
     "law_inferred": "default"
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 329,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-1. 종전자산의 장부 계상(확정 규칙 3)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/articles/038-조합의-법인격.md",
     "line": 65,
     "section": "② 법률 해설 > 민법 준용과 추진위원회 승계(도정법§49, §34)",
@@ -10863,15 +11161,14 @@
    "docs/garo/04-시공자-선정.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/03-조합설립.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/stages/03-조합설립.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 30,
+  "count": 29,
   "verification": {
    "status": "미대조"
   }
@@ -11529,7 +11826,7 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 927,
+    "line": 780,
     "section": "관련 장",
     "in_check_box": false,
     "law_inferred": "default"
@@ -12308,6 +12605,7 @@
    "제45조 제4항",
    "제45조 제6항",
    "제45조 제8항",
+   "제45조제1항",
    "제45조제5항"
   ],
   "occurrences": [
@@ -12522,10 +12820,37 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 145,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
+    "line": 201,
+    "section": "4. 변경과 다툼 > 4-1. 변경인가와 신고(도정법§74①, 시행령§61)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 562,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 563,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 593,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 611,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/08-이주-철거-착공.md",
@@ -12688,7 +13013,7 @@
    "공통",
    "재건축"
   ],
-  "count": 54,
+  "count": 58,
   "verification": {
    "status": "미대조"
   }
@@ -13090,7 +13415,8 @@
   "law": "도시 및 주거환경정비법",
   "article": "제52조",
   "raw": [
-   "제52조 제1항"
+   "제52조 제1항",
+   "제52조제1항"
   ],
   "occurrences": [
    {
@@ -13099,15 +13425,23 @@
     "section": "2. 심의에서 고시까지 > 2-2. 사업시행계획서(도정법§52, 시행령§47)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 603,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/stages/05-사업시행계획인가.md"
+   "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -13294,7 +13628,6 @@
   "law": "도시 및 주거환경정비법",
   "article": "제55조",
   "raw": [
-   "도정법 제55조",
    "제55조",
    "제55조 제2항",
    "제55조 제3항",
@@ -13358,12 +13691,6 @@
     "law_inferred": "section"
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 721,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
-    "in_check_box": false
-   },
-   {
     "file": "docs/redev/02-추진위원회.md",
     "line": 47,
     "section": "2. 실무: 조합이 할 일 > 2-1. 추정 분담금에 임대주택을 반영하는 법",
@@ -13413,15 +13740,14 @@
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/09-일반분양.md",
-   "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택",
    "재개발",
    "재건축"
   ],
-  "count": 15,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -14319,6 +14645,7 @@
    "제72조 제2항",
    "제72조 제4항",
    "제72조 제6항",
+   "제72조제1항",
    "제72조제6항"
   ],
   "occurrences": [
@@ -14439,10 +14766,31 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 142,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
+    "line": 31,
+    "section": "1. 관리처분계획인가의 효과 > 1-2. 인가 고시일이 기준이 되는 것",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 565,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 605,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 615,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/articles/074-관리처분계획의-인가.md",
@@ -14486,7 +14834,7 @@
    "공통",
    "재건축"
   ],
-  "count": 22,
+  "count": 25,
   "verification": {
    "status": "미대조"
   }
@@ -14502,7 +14850,6 @@
    "제73조",
    "제73조 제1항",
    "제73조 제2항",
-   "제73조 제3항",
    "제73조제1항"
   ],
   "occurrences": [
@@ -14597,57 +14944,24 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 113,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 128,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
+    "line": 30,
+    "section": "1. 관리처분계획인가의 효과 > 1-2. 인가 고시일이 기준이 되는 것",
     "in_check_box": false,
-    "law_inferred": "line"
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 218,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가 고시 뒤 현금청산 절차(도정법§73)",
+    "line": 159,
+    "section": "3. 의결에서 고시까지 > 3-2. 총회의 의결(도정법§45)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 219,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가 고시 뒤 현금청산 절차(도정법§73)",
+    "line": 563,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 220,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가 고시 뒤 현금청산 절차(도정법§73)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 314,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 375,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-3. 현금청산금 지급",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 761,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": true
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/10-공사기간-조합운영.md",
@@ -14822,7 +15136,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 43,
+  "count": 38,
   "verification": {
    "status": "미대조"
   }
@@ -14889,7 +15203,6 @@
    "제74조",
    "제74조 제1항",
    "제74조 제4항",
-   "제74조 제5항",
    "제74조제1항"
   ],
   "occurrences": [
@@ -15045,87 +15358,56 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 27,
-    "section": "1. 쉽게 이해하기 > 관리처분계획의 뜻",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 121,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 122,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 143,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
+    "line": 562,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "line"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 144,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 152,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
-    "in_check_box": true,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 157,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 관리처분계획에 들어가는 사항(도정법§74①)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 159,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 관리처분계획에 들어가는 사항(도정법§74①)",
+    "line": 565,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 164,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 관리처분계획에 들어가는 사항(도정법§74①)",
+    "line": 597,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 311,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
+    "line": 603,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 312,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
+    "line": 605,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 904,
-    "section": "7. 체크리스트",
+    "line": 613,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 927,
+    "line": 623,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 780,
     "section": "관련 장",
     "in_check_box": false,
     "law_inferred": "default"
@@ -15293,7 +15575,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 56,
+  "count": 51,
   "verification": {
    "status": "미대조"
   }
@@ -15396,14 +15678,8 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 182,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 관리처분계획 수립 기준(도정법§76)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 313,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
+    "line": 124,
+    "section": "2. 계획의 내용 > 2-5. 조합원 사이의 형평",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -15463,7 +15739,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 12,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -15555,50 +15831,38 @@
   "law": "도시 및 주거환경정비법",
   "article": "제78조",
   "raw": [
-   "제78조"
+   "도정법 제78조",
+   "제78조",
+   "제78조 제7항",
+   "제78조제4항"
   ],
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 146,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
+    "line": 178,
+    "section": "3. 의결에서 고시까지 > 3-3. 타당성 검증(도정법§78③⑦)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 147,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
-    "in_check_box": false,
-    "law_inferred": "default"
+    "line": 596,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 148,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
+    "line": 597,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 152,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
-    "in_check_box": true,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 310,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
+    "line": 617,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 828,
-    "section": "6. 쟁점 문답 > Q7-1. 관리처분계획인가일은 정확히 언제인가?",
-    "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/articles/074-관리처분계획의-인가.md",
@@ -15679,7 +15943,7 @@
    "공통",
    "재건축"
   ],
-  "count": 16,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -15691,9 +15955,39 @@
   "article": "제79조",
   "raw": [
    "제79조",
+   "제79조 제2항",
+   "제79조 제4항",
    "제79조 제5항"
   ],
   "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 21,
+    "section": "1. 관리처분계획인가의 효과 > 1-1. 인가로 정해지는 것(도정법§74·§79)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 22,
+    "section": "1. 관리처분계획인가의 효과 > 1-1. 인가로 정해지는 것(도정법§74·§79)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 596,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 613,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
    {
     "file": "docs/stages/09-일반분양.md",
     "line": 52,
@@ -15732,13 +16026,14 @@
   ],
   "pages": [
    "docs/redev/05-사업시행계획인가.md",
+   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "재개발",
    "재건축"
   ],
-  "count": 5,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -15865,7 +16160,9 @@
   "article": "제81조",
   "raw": [
    "도정법 제81조",
-   "제81조"
+   "도정법 제81조 제1항",
+   "제81조",
+   "제81조 제2항"
   ],
   "occurrences": [
    {
@@ -15876,21 +16173,30 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 112,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
+    "line": 28,
+    "section": "1. 관리처분계획인가의 효과 > 1-2. 인가 고시일이 기준이 되는 것",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 128,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
-    "in_check_box": false
+    "line": 29,
+    "section": "1. 관리처분계획인가의 효과 > 1-2. 인가 고시일이 기준이 되는 것",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 520,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
+    "line": 596,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 617,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/08-이주-철거-착공.md",
@@ -15925,7 +16231,7 @@
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -16214,6 +16520,13 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 617,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/stages/12-이전고시.md",
     "line": 13,
     "section": "",
@@ -16290,13 +16603,14 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
    "재건축"
   ],
-  "count": 19,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -17172,7 +17486,6 @@
   "article": "제97조",
   "raw": [
    "도정법 제97조",
-   "도정법 제97조 제2항",
    "제97조",
    "제97조 제2항",
    "제97조 제3항",
@@ -17214,12 +17527,6 @@
     "law_inferred": "section"
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 419,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-5. 기부채납 토지 원가",
-    "in_check_box": false
-   },
-   {
     "file": "docs/redev/02-추진위원회.md",
     "line": 34,
     "section": "1. 쉽게 이해하기",
@@ -17251,14 +17558,13 @@
    "docs/redev/02-추진위원회.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/12-이전고시.md",
-   "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
    "재개발",
    "재건축"
   ],
-  "count": 10,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -17921,7 +18227,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 343,
+    "line": 366,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -18164,6 +18470,34 @@
   }
  },
  {
+  "key": "법인세법 시행규칙 제113조",
+  "type": "법령",
+  "law": "법인세법 시행규칙",
+  "article": "제113조",
+  "raw": [
+   "제113조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 655,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "법인세법 시행규칙 제34조",
   "type": "법령",
   "law": "법인세법 시행규칙",
@@ -18174,12 +18508,6 @@
    "법인칙 제34조 제2항"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 630,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/09-일반분양.md",
     "line": 297,
@@ -18237,14 +18565,13 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 10,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -18261,8 +18588,14 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 673,
-    "section": "4. 조합의 세금 > 4-7. 공통비 안분 기준",
+    "line": 654,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 655,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -18314,7 +18647,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -18404,20 +18737,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 317,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 317,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 627,
     "section": "5. 예규·판례",
@@ -18426,13 +18745,12 @@
    }
   ],
   "pages": [
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 3,
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -18649,36 +18967,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 601,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 656,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 659,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 774,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 867,
-    "section": "6. 쟁점 문답 > Q7-14. 중소기업이면 인도기준을 쓸 수 있지 않나?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/09-일반분양.md",
     "line": 422,
     "section": "4. 조합의 세금 > 4-1. 법인세: 수익사업과 진행기준(조특법§104의7, 법인령§69)",
@@ -18788,7 +19076,6 @@
    "docs/garo/10-일반분양.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/issues/핵심-쟁점.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
@@ -18797,7 +19084,7 @@
    "공통",
    "재건축"
   ],
-  "count": 28,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -18828,24 +19115,6 @@
     "file": "docs/stages/06-분양신청-종전자산평가.md",
     "line": 433,
     "section": "7. 조합의 세금 > 7-2. 종전자산 평가액과 법인세의 취득가액",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 459,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-6. 안분 꼬리표의 재계산",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 492,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 770,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
     "in_check_box": false
    },
    {
@@ -18885,8 +19154,7 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/12-이전고시.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택",
@@ -18894,7 +19162,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 11,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -18922,23 +19190,15 @@
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 461,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-6. 안분 꼬리표의 재계산",
-    "in_check_box": false,
-    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/stages/04-시공자-선정.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -18972,50 +19232,12 @@
   }
  },
  {
-  "key": "법인세법 시행령 제74조",
-  "type": "법령",
-  "law": "법인세법 시행령",
-  "article": "제74조",
-  "raw": [
-   "제74조"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 261,
-    "section": "2. 실무: 조합이 할 일 > 2-7. 세무 목적 감정평가(법인령§89②)",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 263,
-    "section": "2. 실무: 조합이 할 일 > 2-7. 세무 목적 감정평가(법인령§89②)",
-    "in_check_box": false,
-    "law_inferred": "section"
-   }
-  ],
-  "pages": [
-   "docs/stages/07-관리처분계획인가.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 2,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
   "key": "법인세법 시행령 제89조",
   "type": "법령",
   "law": "법인세법 시행령",
   "article": "제89조",
   "raw": [
-   "법인세법 시행령 제89조",
-   "법인세법 시행령 제89조 제2항",
-   "제89조",
-   "제89조 제2항"
+   "제89조"
   ],
   "occurrences": [
    {
@@ -19024,50 +19246,6 @@
     "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
     "in_check_box": false,
     "law_inferred": "line"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 259,
-    "section": "2. 실무: 조합이 할 일 > 2-7. 세무 목적 감정평가(법인령§89②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 316,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 492,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 549,
-    "section": "4. 조합의 세금 > 4-3. 관리처분계획인가일 시가의 입증 방법(법인령§89)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 770,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 771,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 852,
-    "section": "6. 쟁점 문답 > Q7-9. 실거래가를 시가로 쓸 수 있나?",
-    "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
@@ -19079,15 +19257,13 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
-   "docs/garo/07-사업시행계획인가.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택",
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 9,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -19169,6 +19345,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 461,
+    "section": "7. 조합의 세금 > 7-8. 분담금과 조합원분양",
+    "in_check_box": false
+   },
+   {
     "file": "docs/remodel/03-조합설립.md",
     "line": 115,
     "section": "4. 조합의 세금 > 4-3. 그럼 영리법인인가",
@@ -19203,13 +19385,14 @@
    "docs/remodel/03-조합설립.md",
    "docs/remodel/10-일반분양.md",
    "docs/remodel/11-공사기간-조합운영.md",
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "리모델링",
    "재건축"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -19498,18 +19681,6 @@
     "law_inferred": "line"
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 480,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 768,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/14-해산-청산.md",
     "line": 519,
     "section": "4. 조합의 세금 > 4-1. 법인세 — 청산소득 비과세(조특법§104의7②, 법인법§4①)",
@@ -19551,7 +19722,6 @@
    "docs/remodel/10-일반분양.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
@@ -19559,7 +19729,7 @@
    "리모델링",
    "재건축"
   ],
-  "count": 15,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -20356,18 +20526,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 707,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 776,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 518,
     "section": "4. 조합의 세금 > 4-3. 부가가치세(공통매입세액 안분, 부가령§81·§82)",
@@ -20431,7 +20589,6 @@
    "docs/issues/핵심-쟁점.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
@@ -20439,7 +20596,7 @@
    "공통",
    "재건축"
   ],
-  "count": 17,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -20473,6 +20630,12 @@
     "file": "docs/garo/12-준공-입주.md",
     "line": 161,
     "section": "4. 조합의 세금 > 4-7. 준공 연도 법인세·부가세 정산",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 474,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
     "in_check_box": false
    },
    {
@@ -20577,6 +20740,7 @@
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/12-준공-입주.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
@@ -20587,7 +20751,7 @@
    "공통",
    "재건축"
   ],
-  "count": 18,
+  "count": 19,
   "verification": {
    "status": "미대조"
   }
@@ -30984,14 +31148,8 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 111,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 128,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
+    "line": 33,
+    "section": "1. 관리처분계획인가의 효과 > 1-2. 인가 고시일이 기준이 되는 것",
     "in_check_box": false
    },
    {
@@ -31079,7 +31237,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 16,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -31876,14 +32034,20 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 479,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
+    "line": 459,
+    "section": "7. 조합의 세금 > 7-8. 분담금과 조합원분양",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 768,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
+    "line": 654,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 663,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -32030,7 +32194,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 37,
+  "count": 38,
   "verification": {
    "status": "미대조"
   }
@@ -32058,16 +32222,24 @@
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 663,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/stages/03-조합설립.md",
-   "docs/stages/06-분양신청-종전자산평가.md"
+   "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -32156,16 +32328,52 @@
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 663,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/stages/03-조합설립.md",
-   "docs/stages/06-분양신청-종전자산평가.md"
+   "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 2,
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조세특례제한법 시행령 제81조",
+  "type": "법령",
+  "law": "조세특례제한법 시행령",
+  "article": "제81조",
+  "raw": [
+   "제81조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 771,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -32578,44 +32786,8 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 253,
-    "section": "2. 실무: 조합이 할 일 > 2-6. 85㎡ 초과 조합원분 공사비 부가세 부담 약정",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 470,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 478,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 717,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 768,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 776,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 876,
-    "section": "6. 쟁점 문답 > Q7-17. 조합원이 받는 85㎡ 초과 아파트에도 부가세가 붙나?",
+    "line": 469,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
     "in_check_box": false
    },
    {
@@ -33083,7 +33255,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 130,
+  "count": 124,
   "verification": {
    "status": "미대조"
   }
@@ -33186,14 +33358,8 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 719,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 776,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
+    "line": 471,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
     "in_check_box": false
    },
    {
@@ -33328,7 +33494,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 33,
+  "count": 32,
   "verification": {
    "status": "미대조"
   }
@@ -33408,34 +33574,6 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
-  "key": "조세특례제한법 제38조",
-  "type": "법령",
-  "law": "조세특례제한법",
-  "article": "제38조",
-  "raw": [
-   "제38조"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 472,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false,
-    "law_inferred": "section"
-   }
-  ],
-  "pages": [
-   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "재건축"
@@ -38160,14 +38298,14 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 215,
+    "line": 232,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 215,
+    "line": 232,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "line"
@@ -38443,7 +38581,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 211,
+    "line": 228,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -38581,7 +38719,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 210,
+    "line": 227,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -39021,13 +39159,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 215,
+    "line": 232,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 215,
+    "line": 232,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "line"
@@ -40686,14 +40824,8 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 287,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 관리처분계획 불복 방법(행정소송법§20)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 318,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
+    "line": 227,
+    "section": "4. 변경과 다툼 > 4-3. 다툼의 방법",
     "in_check_box": false
    },
    {
@@ -40722,7 +40854,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 5,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -40787,7 +40919,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 120,
+    "line": 132,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -40906,7 +41038,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 151,
+    "line": 163,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -40934,18 +41066,6 @@
    "국심2007서2220"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 688,
-    "section": "4. 조합의 세금 > 4-7. 공통비 안분 기준",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 791,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/09-일반분양.md",
     "line": 438,
@@ -41018,7 +41138,6 @@
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/remodel/03-조합설립.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
@@ -41026,7 +41145,7 @@
    "리모델링",
    "재건축"
   ],
-  "count": 13,
+  "count": 11,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -41063,7 +41182,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 122,
+    "line": 134,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41104,7 +41223,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 157,
+    "line": 169,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41151,7 +41270,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 141,
+    "line": 153,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41193,7 +41312,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 136,
+    "line": 148,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41234,7 +41353,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 123,
+    "line": 135,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41283,7 +41402,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 167,
+    "line": 179,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41336,7 +41455,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 152,
+    "line": 164,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41390,7 +41509,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 156,
+    "line": 168,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41480,14 +41599,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 736,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
+    "line": 479,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 882,
-    "section": "6. 쟁점 문답 > Q7-19. 매입세액 안분 비율은 언제 다시 계산하나?",
+    "line": 734,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -41567,12 +41686,19 @@
     "line": 513,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 213,
+    "section": "2. 부가가치세",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
@@ -41583,7 +41709,7 @@
    "공통",
    "재건축"
   ],
-  "count": 18,
+  "count": 19,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 122,
@@ -41679,7 +41805,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 153,
+    "line": 165,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41730,7 +41856,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 148,
+    "line": 160,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41771,7 +41897,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 168,
+    "line": 180,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41812,7 +41938,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 164,
+    "line": 176,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41889,7 +42015,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 146,
+    "line": 158,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -41938,7 +42064,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 150,
+    "line": 162,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42052,7 +42178,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 197,
+    "line": 209,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42150,7 +42276,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 160,
+    "line": 172,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42214,7 +42340,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 149,
+    "line": 161,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42298,14 +42424,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 736,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
+    "line": 478,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 882,
-    "section": "6. 쟁점 문답 > Q7-19. 매입세액 안분 비율은 언제 다시 계산하나?",
+    "line": 733,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -42388,7 +42514,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 161,
+    "line": 173,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42643,7 +42769,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 147,
+    "line": 159,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42686,7 +42812,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 155,
+    "line": 167,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42739,7 +42865,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 132,
+    "line": 144,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42780,6 +42906,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 323,
+    "section": "7. 조합의 세금 > 7-1. 출자받은 토지의 취득시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 679,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 73,
     "section": "1. 법인세",
@@ -42788,7 +42926,49 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2015서4481",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2015서4481"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 431,
+    "section": "7. 조합의 세금 > 7-6. 공통비용의 안분(법인칙§76⑥)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 710,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 112,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
@@ -42874,7 +43054,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 135,
+    "line": 147,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42946,7 +43126,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 154,
+    "line": 166,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -42988,7 +43168,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 174,
+    "line": 186,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43069,7 +43249,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 189,
+    "line": 201,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43110,7 +43290,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 235,
+    "line": 252,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -43151,7 +43331,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 134,
+    "line": 146,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43294,7 +43474,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 278,
+    "line": 295,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -43389,7 +43569,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 143,
+    "line": 155,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43442,7 +43622,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 227,
+    "line": 244,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -43514,7 +43694,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 131,
+    "line": 143,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43609,7 +43789,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 247,
+    "line": 264,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -43680,56 +43860,26 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 504,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 321,
+    "section": "7. 조합의 세금 > 7-1. 출자받은 토지의 취득시기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 506,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 339,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 508,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 343,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 541,
-    "section": "4. 조합의 세금 > 4-3. 관리처분계획인가일 시가의 입증 방법(법인령§89)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 769,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 786,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 804,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 840,
-    "section": "6. 쟁점 문답 > Q7-5. 법인세 토지 원가는 사업시행인가일 감정가인가?",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 858,
-    "section": "6. 쟁점 문답 > Q7-11. 기부채납 시설의 감정가가 받은 기존 시설보다 높다. 그 차액을 손실로 잡을 수 있나?",
+    "line": 677,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -43822,7 +43972,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 28,
+  "count": 23,
   "verification": {
    "status": "고칠 것",
    "verified_number": "조심2021부2860",
@@ -43846,8 +43996,8 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 804,
-    "section": "5. 예규·판례",
+    "line": 694,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -43900,6 +44050,47 @@
   }
  },
  {
+  "key": "조심2021서3267",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2021서3267"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 343,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 678,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 101,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "조심2021전1180",
   "type": "심판례",
   "law": "",
@@ -43928,7 +44119,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 133,
+    "line": 145,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43988,7 +44179,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 165,
+    "line": 177,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44070,7 +44261,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 253,
+    "line": 270,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -44078,6 +44269,88 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2022부6659",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2022부6659"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 336,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 690,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 106,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2022부6760",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2022부6760"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 337,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 693,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 37,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
@@ -44099,7 +44372,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 274,
+    "line": 291,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -44154,26 +44427,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 675,
-    "section": "4. 조합의 세금 > 4-7. 공통비 안분 기준",
+    "line": 429,
+    "section": "7. 조합의 세금 > 7-6. 공통비용의 안분(법인칙§76⑥)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 775,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 792,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 870,
-    "section": "6. 쟁점 문답 > Q7-15. 공통비는 면적으로 나누나, 금액으로 나누나?",
+    "line": 709,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -44202,7 +44463,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 115,
+    "line": 127,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44219,7 +44480,7 @@
    "공통",
    "재건축"
   ],
-  "count": 11,
+  "count": 9,
   "verification": {
    "status": "일부 확인",
    "verified_number": "조심2022서5937",
@@ -44593,13 +44854,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 268,
+    "line": 285,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 269,
+    "line": 286,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -44632,6 +44893,88 @@
   }
  },
  {
+  "key": "조심2023서0686",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2023서0686"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 336,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 691,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 107,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2023서10322",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2023서10322"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 335,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 686,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 103,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "조심2023서10439",
   "type": "심판례",
   "law": "",
@@ -44654,7 +44997,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 260,
+    "line": 277,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -44701,7 +45044,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 142,
+    "line": 154,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44743,7 +45086,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 137,
+    "line": 149,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44778,7 +45121,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 239,
+    "line": 256,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -44819,7 +45162,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 250,
+    "line": 267,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -44868,7 +45211,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 242,
+    "line": 259,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -45030,7 +45373,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 254,
+    "line": 271,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -45083,7 +45426,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 214,
+    "line": 231,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -45331,7 +45674,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 240,
+    "line": 257,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -45451,6 +45794,47 @@
   }
  },
  {
+  "key": "조심2024광1875",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024광1875"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 450,
+    "section": "7. 조합의 세금 > 7-7. 조합원에게만 쓴 비용",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 716,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 304,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "조심2024부2828",
   "type": "심판례",
   "law": "",
@@ -45485,7 +45869,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 268,
+    "line": 285,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -45516,6 +45900,88 @@
   }
  },
  {
+  "key": "조심2024부3609",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024부3609"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 335,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 689,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 105,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2024부3610",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024부3610"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 335,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 687,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 104,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "조심2024부4565",
   "type": "심판례",
   "law": "",
@@ -45537,6 +46003,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 336,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 692,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 97,
     "section": "1. 법인세",
@@ -45545,7 +46023,49 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/06-분양신청-종전자산평가.md"
+   "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2024부5396",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024부5396"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 452,
+    "section": "7. 조합의 세금 > 7-7. 조합원에게만 쓴 비용",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 718,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 305,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
@@ -45627,13 +46147,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 278,
+    "line": 295,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 281,
+    "line": 298,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -45682,21 +46202,34 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 451,
+    "section": "7. 조합의 세금 > 7-7. 조합원에게만 쓴 비용",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 717,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
-    "line": 170,
+    "line": 182,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/04-시공자-선정.md"
+   "docs/stages/04-시공자-선정.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -45742,14 +46275,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 527,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": true
+    "line": 335,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 788,
-    "section": "5. 예규·판례",
+    "line": 688,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -45817,7 +46350,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 121,
+    "line": 133,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45858,7 +46391,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 188,
+    "line": 200,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45899,7 +46432,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 259,
+    "line": 276,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -45987,7 +46520,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 228,
+    "line": 245,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46028,7 +46561,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 238,
+    "line": 255,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46119,7 +46652,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 246,
+    "line": 263,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46195,7 +46728,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 251,
+    "line": 268,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46284,7 +46817,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 209,
+    "line": 226,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46518,13 +47051,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 268,
+    "line": 285,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 270,
+    "line": 287,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -46576,15 +47109,110 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 505,
+    "section": "7. 조합의 세금 > 7-10. 비례율을 바꿔 돌려주는 돈",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 721,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
-    "line": 286,
+    "line": 303,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/06-분양신청-종전자산평가.md"
+   "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2025서2903",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025서2903"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 377,
+    "section": "7. 조합의 세금 > 7-4. 이미 신고한 조합의 경정청구(국기법§45의2)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 696,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 109,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2025중4152",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2025중4152"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 505,
+    "section": "7. 조합의 세금 > 7-10. 비례율을 바꿔 돌려주는 돈",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 722,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 307,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
@@ -46636,13 +47264,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 211,
+    "line": 228,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 213,
+    "line": 230,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -46717,7 +47345,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 230,
+    "line": 247,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -46882,7 +47510,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 207,
+    "line": 224,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46969,7 +47597,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 248,
+    "line": 265,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47088,7 +47716,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 231,
+    "line": 248,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47130,7 +47758,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 241,
+    "line": 258,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47280,7 +47908,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 252,
+    "line": 269,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47331,7 +47959,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 229,
+    "line": 246,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47372,7 +48000,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 249,
+    "line": 266,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47437,7 +48065,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 210,
+    "line": 227,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -47479,24 +48107,6 @@
    "조심2025지1183"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 749,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 777,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 821,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/11-준공-입주.md",
     "line": 304,
@@ -47571,7 +48181,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 212,
+    "line": 229,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47581,7 +48191,6 @@
    "docs/housing/12-사용검사-입주.md",
    "docs/redev/11-준공-입주.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
@@ -47591,7 +48200,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 16,
+  "count": 13,
   "verification": {
    "status": "맞음",
    "verified_number": "조심2025지1183",
@@ -47639,7 +48248,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 245,
+    "line": 262,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47687,7 +48296,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 236,
+    "line": 253,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47728,7 +48337,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 255,
+    "line": 272,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47804,7 +48413,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 217,
+    "line": 234,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47905,7 +48514,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 237,
+    "line": 254,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47913,6 +48522,47 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2026서3345",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2026서3345"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 453,
+    "section": "7. 조합의 세금 > 7-7. 조합원에게만 쓴 비용",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 719,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 306,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
@@ -47966,18 +48616,6 @@
    "조심2026지0625"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 749,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 821,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/11-준공-입주.md",
     "line": 304,
@@ -48046,13 +48684,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 211,
+    "line": 228,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 213,
+    "line": 230,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -48061,7 +48699,6 @@
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
@@ -48070,7 +48707,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 15,
+  "count": 13,
   "verification": {
    "status": "맞음",
    "verified_number": "조심2026지0625",
@@ -48106,7 +48743,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 216,
+    "line": 233,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -48350,7 +48987,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 173,
+    "line": 185,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -48415,13 +49052,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 268,
+    "line": 285,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 271,
+    "line": 288,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -48619,7 +49256,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 220,
+    "line": 237,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -48705,7 +49342,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 186,
+    "line": 198,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -48746,14 +49383,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 708,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
+    "line": 495,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 802,
-    "section": "5. 예규·판례",
+    "line": 737,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -48806,7 +49443,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 113,
+    "line": 126,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -48883,7 +49520,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 275,
+    "line": 292,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -49006,24 +49643,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 677,
-    "section": "4. 조합의 세금 > 4-7. 공통비 안분 기준",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 775,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 790,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/09-일반분양.md",
     "line": 452,
     "section": "4. 조합의 세금 > 4-1. 법인세: 수익사업과 진행기준(조특법§104의7, 법인령§69)",
@@ -49051,14 +49670,13 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 4,
   "verification": {
    "status": "맞음",
    "verified_number": "법인세과-310",
@@ -49160,20 +49778,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 482,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
+    "line": 459,
+    "section": "7. 조합의 세금 > 7-8. 분담금과 조합원분양",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 485,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 789,
-    "section": "5. 예규·판례",
+    "line": 720,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -49244,7 +49856,7 @@
    "공통",
    "재건축"
   ],
-  "count": 15,
+  "count": 14,
   "verification": {
    "status": "고칠 것",
    "verified_number": "법인세과-669",
@@ -49327,12 +49939,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 485,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 563,
     "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
@@ -49364,7 +49970,6 @@
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
@@ -49373,7 +49978,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 9,
+  "count": 8,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 63,
@@ -49465,18 +50070,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 481,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 485,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 560,
     "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
@@ -49556,7 +50149,6 @@
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
@@ -49565,7 +50157,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 21,
+  "count": 19,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "기획재정부 법인세제과-279(2021.6.4.) — 재개발조합 추가부담금은 수익사업 아님(이후 관리처분인가분부터) — ",
@@ -49587,7 +50179,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 275,
+    "line": 292,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -49614,14 +50206,14 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 720,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
+    "line": 472,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 798,
-    "section": "5. 예규·판례",
+    "line": 732,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -49650,7 +50242,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 111,
+    "line": 124,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -49701,13 +50293,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 179,
+    "line": 191,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 180,
+    "line": 192,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -49756,42 +50348,6 @@
     "file": "docs/stages/06-분양신청-종전자산평가.md",
     "line": 704,
     "section": "10. 펼쳐보기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 253,
-    "section": "2. 실무: 조합이 할 일 > 2-6. 85㎡ 초과 조합원분 공사비 부가세 부담 약정",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 717,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 718,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 797,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 876,
-    "section": "6. 쟁점 문답 > Q7-17. 조합원이 받는 85㎡ 초과 아파트에도 부가세가 붙나?",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 879,
-    "section": "6. 쟁점 문답 > Q7-18. 관리처분계획에 없이 조합원에게 더 큰 집을 주면?",
     "in_check_box": false
    },
    {
@@ -49910,7 +50466,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 110,
+    "line": 123,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -49920,7 +50476,6 @@
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md",
@@ -49930,7 +50485,7 @@
    "공통",
    "재건축"
   ],
-  "count": 30,
+  "count": 24,
   "verification": {
    "status": "맞음",
    "verified_number": "부가46015-2473",
@@ -49961,7 +50516,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 166,
+    "line": 178,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50002,7 +50557,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 181,
+    "line": 193,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50037,7 +50592,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 159,
+    "line": 171,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50074,7 +50629,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 116,
+    "line": 128,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50121,7 +50676,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 178,
+    "line": 190,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50162,7 +50717,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 184,
+    "line": 196,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50215,7 +50770,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 162,
+    "line": 174,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50257,7 +50812,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 108,
+    "line": 121,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50286,7 +50841,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 117,
+    "line": 129,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50336,8 +50891,20 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 481,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 735,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
-    "line": 163,
+    "line": 175,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50345,13 +50912,14 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/05-사업시행계획인가.md"
+   "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -50379,13 +50947,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 193,
+    "line": 205,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 195,
+    "line": 207,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50426,7 +50994,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 128,
+    "line": 140,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50467,7 +51035,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 169,
+    "line": 181,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50502,7 +51070,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 107,
+    "line": 120,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50543,7 +51111,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 171,
+    "line": 183,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50645,7 +51213,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 243,
+    "line": 260,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50700,12 +51268,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 810,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 650,
     "section": "5. 예규·판례",
@@ -50713,13 +51275,12 @@
    }
   ],
   "pages": [
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "일부 확인",
    "verified_number": "사전-2015-법령해석재산-0122",
@@ -50768,7 +51329,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 190,
+    "line": 202,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50967,24 +51528,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 753,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 777,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 818,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 564,
     "section": "4. 조합의 세금 > 4-5. 원천세 정리",
@@ -51043,7 +51586,6 @@
    "docs/garo/08-매도청구-현금청산.md",
    "docs/owner/04-팔-때.md",
    "docs/redev/13-청산금-현금청산.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
@@ -51053,7 +51595,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 16,
+  "count": 13,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 76,
@@ -51395,24 +51937,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 754,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 777,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 819,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 564,
     "section": "4. 조합의 세금 > 4-5. 원천세 정리",
@@ -51468,7 +51992,6 @@
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
@@ -51477,7 +52000,7 @@
    "공통",
    "재건축"
   ],
-  "count": 22,
+  "count": 19,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 76,
@@ -51645,7 +52168,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 191,
+    "line": 203,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51725,12 +52248,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 808,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 640,
     "section": "5. 예규·판례",
@@ -51745,14 +52262,13 @@
   ],
   "pages": [
    "docs/owner/04-팔-때.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -51766,12 +52282,6 @@
    "사전-2019-법령해석재산-0164"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 808,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 639,
@@ -51787,14 +52297,13 @@
   ],
   "pages": [
    "docs/owner/04-팔-때.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -51830,14 +52339,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 624,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
+    "line": 403,
+    "section": "7. 조합의 세금 > 7-5. 일반분양 손익의 귀속(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 795,
-    "section": "5. 예규·판례",
+    "line": 705,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -52167,13 +52676,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 278,
+    "line": 295,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 279,
+    "line": 296,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -52467,12 +52976,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 806,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/12-이전고시.md",
     "line": 33,
     "section": "1. 쉽게 이해하기",
@@ -52543,7 +53046,6 @@
    "docs/guide/사업-한눈에.md",
    "docs/issues/핵심-쟁점.md",
    "docs/owner/04-팔-때.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
@@ -52552,7 +53054,7 @@
    "공통",
    "재건축"
   ],
-  "count": 12,
+  "count": 11,
   "verification": {
    "status": "맞음",
    "verified_number": "사전-2021-법령해석재산-0280 [법령해석과-1431]",
@@ -52616,12 +53118,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 808,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 640,
     "section": "5. 예규·판례",
@@ -52636,14 +53132,13 @@
   ],
   "pages": [
    "docs/owner/04-팔-때.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "고칠 것",
    "verified_number": "사전-2022-법규재산-0258 [법규과-2253]",
@@ -52929,13 +53424,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 268,
+    "line": 285,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 272,
+    "line": 289,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -53039,14 +53534,14 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 502,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 318,
+    "section": "7. 조합의 세금 > 7-1. 출자받은 토지의 취득시기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 784,
-    "section": "5. 예규·판례",
+    "line": 675,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -53259,12 +53754,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 805,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/11-준공-입주.md",
     "line": 473,
     "section": "5. 예규·판례",
@@ -53279,14 +53768,13 @@
   ],
   "pages": [
    "docs/owner/03-입주권이-될-때.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -53322,7 +53810,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 187,
+    "line": 199,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53421,12 +53909,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 800,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/09-일반분양.md",
     "line": 652,
     "section": "5. 예규·판례",
@@ -53476,7 +53958,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 116,
+    "line": 128,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53488,7 +53970,6 @@
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
@@ -53499,7 +53980,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 15,
+  "count": 14,
   "verification": {
    "status": "고칠 것",
    "verified_number": "서면-2014-부가-21298 [부가가치세과-298]",
@@ -53536,13 +54017,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 194,
+    "line": 206,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 195,
+    "line": 207,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53594,21 +54075,34 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 470,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 731,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
-    "line": 198,
+    "line": 210,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/06-분양신청-종전자산평가.md"
+   "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -53705,7 +54199,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 196,
+    "line": 208,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53719,6 +54213,47 @@
    "재건축"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "서면-2016-부가-5334",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2016-부가-5334"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 497,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 740,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 216,
+    "section": "2. 부가가치세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -53851,7 +54386,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 125,
+    "line": 137,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53901,6 +54436,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 497,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 739,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 409,
     "section": "3. 회계: 장부에 이렇게 적는다 > 3-5. 착공 뒤 공사비의 면세분과 과세분",
@@ -53908,13 +54455,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 116,
+    "line": 128,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 117,
+    "line": 129,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53922,6 +54469,7 @@
   "pages": [
    "docs/garo/04-시공자-선정.md",
    "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
   "tracks": [
@@ -53929,7 +54477,7 @@
    "공통",
    "재건축"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "가로주택 대조 기록에 있음",
    "conclusion": "가로주택에 주는 뜻:** 2022.1.1. 이후 공급분은 재건축 장(85㎡ 초과 조합원분도 세금계산서 없음, 조합원 상가는 조합원에게 건설용역 세금계산서 발급 가능 — 서면-2016-부가-6266)을 그대로 씁니다. 준공·이전고시가 2022년 이후인 사업장은 대부분 새 규정 대상입니다.",
@@ -53961,7 +54509,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 129,
+    "line": 141,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54097,6 +54645,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 427,
+    "section": "7. 조합의 세금 > 7-6. 공통비용의 안분(법인칙§76⑥)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 707,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/redev/05-사업시행계획인가.md",
     "line": 92,
     "section": "3. 회계: 장부에 이렇게 적는다",
@@ -54150,7 +54710,8 @@
    "docs/redev/10-공사기간-조합운영.md",
    "docs/reference/예규-판례.md",
    "docs/remodel/10-일반분양.md",
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
@@ -54158,7 +54719,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 10,
+  "count": 12,
   "verification": {
    "status": "상자 대조에서 확인: 못 찾음",
    "box_id": 43,
@@ -54169,6 +54730,47 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=8940",
     "https://www.taxcanvas.kr/core/law/0015632025122321217/history/2026-07-01"
    ]
+  }
+ },
+ {
+  "key": "서면-2017-법인-2387",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2017-법인-2387"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 395,
+    "section": "7. 조합의 세금 > 7-5. 일반분양 손익의 귀속(법인령§69)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 702,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 110,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
   }
  },
  {
@@ -54194,7 +54796,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 192,
+    "line": 204,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54319,7 +54921,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 118,
+    "line": 130,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54408,7 +55010,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 273,
+    "line": 290,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -54530,7 +55132,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 107,
+    "line": 120,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54687,7 +55289,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 182,
+    "line": 194,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54749,7 +55351,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 275,
+    "line": 292,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -54857,26 +55459,14 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 601,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
+    "line": 395,
+    "section": "7. 조합의 세금 > 7-5. 일반분양 손익의 귀속(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 664,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 794,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 867,
-    "section": "6. 쟁점 문답 > Q7-14. 중소기업이면 인도기준을 쓸 수 있지 않나?",
+    "line": 703,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -54933,7 +55523,7 @@
    "공통",
    "재건축"
   ],
-  "count": 11,
+  "count": 9,
   "verification": {
    "status": "맞음",
    "verified_number": "서면-2019-법인-3682 [법인세과-648]",
@@ -54957,14 +55547,14 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 717,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
+    "line": 469,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 801,
-    "section": "5. 예규·판례",
+    "line": 730,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -55140,6 +55730,12 @@
     "line": 29,
     "section": "정비사업조합과 무엇이 다른가",
     "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 212,
+    "section": "2. 부가가치세",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -55153,6 +55749,7 @@
    "docs/housing/index.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/09-일반분양.md",
+   "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md",
@@ -55164,7 +55761,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 31,
+  "count": 32,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 75,
@@ -55206,7 +55803,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 130,
+    "line": 142,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55573,18 +56170,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 756,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 820,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 592,
     "section": "5. 예규·판례",
@@ -55610,14 +56195,13 @@
    }
   ],
   "pages": [
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 6,
+  "count": 4,
   "verification": {
    "status": "맞음",
    "verified_number": "서면-2020-법령해석소득-6371 [법령해석과-3617]",
@@ -56033,6 +56617,47 @@
   }
  },
  {
+  "key": "서면-2021-소득-7214",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2021-소득-7214"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 507,
+    "section": "7. 조합의 세금 > 7-10. 비례율을 바꿔 돌려주는 돈",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 724,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 309,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "서면-2021-소득-8054",
   "type": "예규",
   "law": "",
@@ -56041,6 +56666,24 @@
    "서면-2021-소득-8054"
   ],
   "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 506,
+    "section": "7. 조합의 세금 > 7-10. 비례율을 바꿔 돌려주는 돈",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 507,
+    "section": "7. 조합의 세금 > 7-10. 비례율을 바꿔 돌려주는 돈",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 723,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
    {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 57,
@@ -56064,17 +56707,26 @@
     "line": 89,
     "section": "5. 예규·판례",
     "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 308,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/14-해산-청산.md",
-   "docs/issues/핵심-쟁점.md"
+   "docs/issues/핵심-쟁점.md",
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
+   "재건축",
    "주택조합"
   ],
-  "count": 4,
+  "count": 8,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 160,
@@ -56343,7 +56995,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 219,
+    "line": 236,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -56420,12 +57072,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 758,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 597,
     "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
@@ -56442,14 +57088,13 @@
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 6,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -56647,6 +57292,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 426,
+    "section": "7. 조합의 세금 > 7-6. 공통비용의 안분(법인칙§76⑥)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 706,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 68,
     "section": "1. 법인세",
@@ -56664,14 +57321,15 @@
    "docs/remodel/10-일반분양.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
-   "docs/stages/05-사업시행계획인가.md"
+   "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
    "리모델링",
    "재건축"
   ],
-  "count": 6,
+  "count": 8,
   "verification": {
    "status": "못 찾음",
    "conclusion": "이번 조사에서 열어 보지 못함(검색 한도).",
@@ -56703,7 +57361,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 257,
+    "line": 274,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56811,7 +57469,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 258,
+    "line": 275,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56864,7 +57522,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 232,
+    "line": 249,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56953,7 +57611,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 172,
+    "line": 184,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57004,7 +57662,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 195,
+    "line": 207,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57032,18 +57690,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 756,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 820,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 592,
     "section": "5. 예규·판례",
@@ -57069,14 +57715,13 @@
    }
   ],
   "pages": [
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 6,
+  "count": 4,
   "verification": {
    "status": "일부 확인",
    "verified_number": "서면인터넷방문상담1팀-1381 (서면1팀-1381)",
@@ -57124,7 +57769,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 280,
+    "line": 297,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -57461,12 +58106,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 485,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 563,
     "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
@@ -57490,14 +58129,13 @@
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 6,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 63,
@@ -57565,6 +58203,132 @@
   }
  },
  {
+  "key": "서면2팀-1486",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면2팀-1486"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 343,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 695,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 108,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "서면2팀-2178",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면2팀-2178"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 395,
+    "section": "7. 조합의 세금 > 7-5. 일반분양 손익의 귀속(법인령§69)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 704,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 111,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "서면2팀-229",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면2팀-229"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 685,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 102,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "못 찾음",
+   "verified_number": "",
+   "verified_date": "",
+   "conclusion": "",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9804",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=8940"
+   ],
+   "checked": "2026-12-20",
+   "from": "예규·판례 표 줄 7"
+  }
+ },
+ {
   "key": "서면2팀-466",
   "type": "예규",
   "law": "",
@@ -57573,18 +58337,6 @@
    "서면2팀-466"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 492,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 787,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 273,
@@ -57600,14 +58352,12 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
-   "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/reference/예규-판례.md"
   ],
   "tracks": [
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 4,
+  "count": 2,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -57645,7 +58395,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 183,
+    "line": 195,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57686,7 +58436,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 138,
+    "line": 150,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57745,7 +58495,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 126,
+    "line": 138,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57799,6 +58549,47 @@
   }
  },
  {
+  "key": "서면3팀-1707",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면3팀-1707"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 497,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 738,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 215,
+    "section": "2. 부가가치세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "서면3팀-1795",
   "type": "예규",
   "law": "",
@@ -57815,7 +58606,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 199,
+    "line": 211,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57856,7 +58647,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 140,
+    "line": 152,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57891,7 +58682,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 127,
+    "line": 139,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57905,6 +58696,47 @@
    "재건축"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "서면3팀-2688",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면3팀-2688"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 495,
+    "section": "7. 조합의 세금 > 7-9. 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 736,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 214,
+    "section": "2. 부가가치세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -57932,7 +58764,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 185,
+    "line": 197,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57973,7 +58805,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 177,
+    "line": 189,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -58014,7 +58846,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 139,
+    "line": 151,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -58151,12 +58983,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 810,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 650,
     "section": "5. 예규·판례",
@@ -58173,7 +58999,6 @@
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/14-해산-청산.md",
    "docs/owner/04-팔-때.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
@@ -58181,7 +59006,7 @@
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 6,
   "verification": {
    "status": "맞음",
    "verified_number": "서면법규과-152",
@@ -58228,12 +59053,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 761,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": true
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 602,
     "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
@@ -58250,14 +59069,13 @@
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 6,
   "verification": {
    "status": "일부 확인",
    "verified_number": "서면법규과-487",
@@ -58277,18 +59095,6 @@
    "서삼-2688"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 711,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 803,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/09-일반분양.md",
     "line": 535,
@@ -58318,26 +59124,18 @@
     "line": 508,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 114,
-    "section": "2. 부가가치세",
-    "in_check_box": false
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
-   "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 8,
+  "count": 5,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -58360,18 +59158,6 @@
    "서이46012-11778"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 686,
-    "section": "4. 조합의 세금 > 4-7. 공통비 안분 기준",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 796,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/09-일반분양.md",
     "line": 645,
@@ -58400,14 +59186,13 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 6,
+  "count": 4,
   "verification": {
    "status": "일부 확인",
    "verified_number": "서이46012-11778",
@@ -58594,7 +59379,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 158,
+    "line": 170,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -58648,7 +59433,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 124,
+    "line": 136,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -59150,68 +59935,20 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 114,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
+    "line": 32,
+    "section": "1. 관리처분계획인가의 효과 > 1-2. 인가 고시일이 기준이 되는 것",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 128,
-    "section": "1. 쉽게 이해하기 > 관리처분계획인가일에 달라지는 다섯 가지",
+    "line": 316,
+    "section": "7. 조합의 세금 > 7-1. 출자받은 토지의 취득시기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 501,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 502,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 520,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 555,
-    "section": "4. 조합의 세금 > 4-4. 이미 신고한 조합의 법인세 경정청구(국기법§45의2①)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 769,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 783,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 784,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 840,
-    "section": "6. 쟁점 문답 > Q7-5. 법인세 토지 원가는 사업시행인가일 감정가인가?",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 843,
-    "section": "6. 쟁점 문답 > Q7-6. 재건축조합에도 관리처분인가일 기준이 적용되나?",
+    "line": 673,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -59317,7 +60054,7 @@
    "공통",
    "재건축"
   ],
-  "count": 34,
+  "count": 26,
   "verification": {
    "status": "고칠 것",
    "verified_number": "기획재정부 재산세제과-1024",
@@ -59329,42 +60066,6 @@
    ],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 2"
-  }
- },
- {
-  "key": "재산세제과-1061",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "재산세제과-1061"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 809,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/stages/07-관리처분계획인가.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "못 찾음",
-   "verified_number": "",
-   "verified_date": "",
-   "conclusion": "",
-   "sources": [
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=6773",
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4861"
-   ],
-   "checked": "2026-12-20",
-   "from": "예규·판례 표 줄 56"
   }
  },
  {
@@ -59516,6 +60217,47 @@
   }
  },
  {
+  "key": "재산세제과-1426",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "재산세제과-1426"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 319,
+    "section": "7. 조합의 세금 > 7-1. 출자받은 토지의 취득시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 676,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 100,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "재산세제과-177",
   "type": "예규",
   "law": "",
@@ -59532,44 +60274,20 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 502,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 317,
+    "section": "7. 조합의 세금 > 7-1. 출자받은 토지의 취득시기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 520,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 674,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 555,
-    "section": "4. 조합의 세금 > 4-4. 이미 신고한 조합의 법인세 경정청구(국기법§45의2①)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 572,
-    "section": "4. 조합의 세금 > 4-4. 이미 신고한 조합의 법인세 경정청구(국기법§45의2①)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 784,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 843,
-    "section": "6. 쟁점 문답 > Q7-6. 재건축조합에도 관리처분인가일 기준이 적용되나?",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 846,
-    "section": "6. 쟁점 문답 > Q7-7. 이미 사업시행인가일 감정가로 법인세를 신고했다. 돌려받을 수 있나?",
+    "line": 675,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -59633,7 +60351,7 @@
    "공통",
    "재건축"
   ],
-  "count": 16,
+  "count": 12,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 0,
@@ -59654,12 +60372,6 @@
    "재산세제과-35"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 807,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/12-이전고시.md",
     "line": 33,
@@ -59738,7 +60450,6 @@
    "docs/issues/핵심-쟁점.md",
    "docs/owner/04-팔-때.md",
    "docs/redev/01-정비구역-지정.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
@@ -59748,7 +60459,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 13,
+  "count": 12,
   "verification": {
    "status": "맞음",
    "verified_number": "기획재정부 재산세제과-35",
@@ -59867,7 +60578,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 256,
+    "line": 273,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59894,18 +60605,6 @@
    "재산세제과-571"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 500,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 502,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/14-해산-청산.md",
     "line": 53,
@@ -59953,14 +60652,13 @@
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 9,
+  "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 0,
@@ -60077,7 +60775,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 284,
+    "line": 301,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -60145,6 +60843,39 @@
    ],
    "checked": "2026-12-20",
    "from": "주택조합 대조 B-국세.md 19줄"
+  }
+ },
+ {
+  "key": "주거정비과-10005",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-10005"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 201,
+    "section": "4. 변경과 다툼 > 4-1. 변경인가와 신고(도정법§74①, 시행령§61)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 769,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
   }
  },
  {
@@ -60343,6 +61074,33 @@
   }
  },
  {
+  "key": "주거정비과-11806",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-11806"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 768,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-12084",
   "type": "예규",
   "law": "",
@@ -60431,6 +61189,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-12405",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-12405"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 151,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(도정법§74⑤·§78)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 764,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -60971,6 +61762,33 @@
   }
  },
  {
+  "key": "주거정비과-14774",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-14774"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 766,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-15107",
   "type": "예규",
   "law": "",
@@ -61215,6 +62033,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-17116",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-17116"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 227,
+    "section": "4. 변경과 다툼 > 4-3. 다툼의 방법",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 770,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -62690,6 +63541,66 @@
   }
  },
  {
+  "key": "주거정비과-25774",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-25774"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 150,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(도정법§74⑤·§78)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 763,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-26459",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-26459"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 771,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-2682",
   "type": "예규",
   "law": "",
@@ -63023,6 +63934,39 @@
   }
  },
  {
+  "key": "주거정비과-3070",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-3070"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 163,
+    "section": "3. 의결에서 고시까지 > 3-2. 총회의 의결(도정법§45)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 767,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-3231",
   "type": "예규",
   "law": "",
@@ -63318,6 +64262,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-4329",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-4329"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 152,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(도정법§74⑤·§78)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 765,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -63918,6 +64895,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-6976",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-6976"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 66,
+    "section": "2. 계획의 내용 > 2-1. 계획에 적을 사항(도정법§74①, 시행령§62)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 762,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -64622,6 +65632,39 @@
   }
  },
  {
+  "key": "주거정비과-9769",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-9769"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 64,
+    "section": "2. 계획의 내용 > 2-1. 계획에 적을 사항(도정법§74①, 시행령§62)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 761,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-9890",
   "type": "예규",
   "law": "",
@@ -65268,7 +66311,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 244,
+    "line": 261,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -65389,7 +66432,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 215,
+    "line": 232,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -65435,20 +66478,8 @@
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 603,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 774,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 864,
-    "section": "6. 쟁점 문답 > Q7-13. 토지 원가는 진행률에 넣나?",
+    "line": 403,
+    "section": "7. 조합의 세금 > 7-5. 일반분양 손익의 귀속(법인령§69)",
     "in_check_box": false
    },
    {
@@ -65536,7 +66567,7 @@
    "공통",
    "재건축"
   ],
-  "count": 15,
+  "count": 13,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 73,
@@ -65691,32 +66722,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 247,
-    "section": "2. 실무: 조합이 할 일 > 2-6. 85㎡ 초과 조합원분 공사비 부가세 부담 약정",
+    "line": 108,
+    "section": "2. 계획의 내용 > 2-3. 분담금의 시기와 정산",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 253,
-    "section": "2. 실무: 조합이 할 일 > 2-6. 85㎡ 초과 조합원분 공사비 부가세 부담 약정",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 315,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 799,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 876,
-    "section": "6. 쟁점 문답 > Q7-17. 조합원이 받는 85㎡ 초과 아파트에도 부가세가 붙나?",
+    "line": 747,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -65793,7 +66806,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 112,
+    "line": 125,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -65812,7 +66825,7 @@
    "공통",
    "재건축"
   ],
-  "count": 21,
+  "count": 18,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2004다7408",
@@ -65849,7 +66862,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 349,
+    "line": 372,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -65954,6 +66967,60 @@
   }
  },
  {
+  "key": "2007다2428",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2007다2428",
+   "대법원 2007다2428"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 19,
+    "section": "1. 관리처분계획인가의 효과 > 1-1. 인가로 정해지는 것(도정법§74·§79)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 223,
+    "section": "4. 변경과 다툼 > 4-3. 다툼의 방법",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 224,
+    "section": "4. 변경과 다툼 > 4-3. 다툼의 방법",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 746,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 376,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "2007다31884",
   "type": "판례",
   "law": "",
@@ -65989,7 +67056,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 310,
+    "line": 333,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66044,18 +67111,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 149,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 812,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 320,
     "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
@@ -66069,7 +67124,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 351,
+    "line": 374,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66077,14 +67132,13 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 8,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -66119,7 +67173,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 332,
+    "line": 355,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66173,7 +67227,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 295,
+    "line": 318,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66221,12 +67275,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 813,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 649,
     "section": "5. 예규·판례",
@@ -66234,7 +67282,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 314,
+    "line": 337,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66242,14 +67290,13 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 5,
+  "count": 4,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2008다91364",
@@ -66286,7 +67333,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 323,
+    "line": 346,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66328,7 +67375,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 348,
+    "line": 371,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66382,38 +67429,20 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 673,
-    "section": "4. 조합의 세금 > 4-7. 공통비 안분 기준",
+    "line": 428,
+    "section": "7. 조합의 세금 > 7-6. 공통비용의 안분(법인칙§76⑥)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 688,
-    "section": "4. 조합의 세금 > 4-7. 공통비 안분 기준",
+    "line": 461,
+    "section": "7. 조합의 세금 > 7-8. 분담금과 조합원분양",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 709,
-    "section": "4. 조합의 세금 > 4-8. 부가가치세 공급 구분과 매입세액 안분",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 775,
-    "section": "4. 조합의 세금 > 4-9. 취득세·원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 791,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 870,
-    "section": "6. 쟁점 문답 > Q7-15. 공통비는 면적으로 나누나, 금액으로 나누나?",
+    "line": 708,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -66583,7 +67612,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 34,
+  "count": 31,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2008두17479",
@@ -66620,7 +67649,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 296,
+    "line": 319,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66649,7 +67678,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 306,
+    "line": 329,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66727,30 +67756,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 142,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 관리처분계획 인가 절차(도정법§78)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 206,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가 고시 뒤 현금청산 절차(도정법§73)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 314,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 811,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 313,
     "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
@@ -66776,7 +67781,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 313,
+    "line": 336,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66785,7 +67790,6 @@
    "docs/garo/08-매도청구-현금청산.md",
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
@@ -66793,7 +67797,7 @@
    "공통",
    "재건축"
   ],
-  "count": 16,
+  "count": 12,
   "verification": {
    "status": "맞음",
    "verified_number": "대법원 2009다81203",
@@ -66830,7 +67834,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 294,
+    "line": 317,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66857,6 +67861,48 @@
   }
  },
  {
+  "key": "2009두22140",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2009두22140",
+   "대법원 2009두22140"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 199,
+    "section": "4. 변경과 다툼 > 4-1. 변경인가와 신고(도정법§74①, 시행령§61)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 753,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 381,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "2009두4555",
   "type": "판례",
   "law": "",
@@ -66880,7 +67926,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 337,
+    "line": 360,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -66955,7 +68001,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 340,
+    "line": 363,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67034,7 +68080,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 335,
+    "line": 358,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67101,7 +68147,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 350,
+    "line": 373,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67179,7 +68225,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 308,
+    "line": 331,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67289,7 +68335,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 324,
+    "line": 347,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67313,22 +68359,9 @@
   "law": "",
   "article": "",
   "raw": [
-   "2011구합30625",
    "서울행정법원 2011구합30625"
   ],
   "occurrences": [
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 601,
-    "section": "4. 조합의 세금 > 4-6. 일반분양 손익의 진행기준(법인령§69)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 793,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/09-일반분양.md",
     "line": 424,
@@ -67370,14 +68403,13 @@
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 8,
+  "count": 6,
   "verification": {
    "status": "고칠 것",
    "verified_number": "서울행정법원 2011구합30625",
@@ -67497,6 +68529,48 @@
   }
  },
  {
+  "key": "2011두24057",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2011두24057",
+   "대법원 2011두24057"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 128,
+    "section": "2. 계획의 내용 > 2-5. 조합원 사이의 형평",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 748,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 377,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "2011두25173",
   "type": "판례",
   "law": "",
@@ -67520,7 +68594,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 344,
+    "line": 367,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67562,7 +68636,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 333,
+    "line": 356,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67697,26 +68771,20 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 291,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 관리처분계획 불복 방법(행정소송법§20)",
+    "line": 207,
+    "section": "4. 변경과 다툼 > 4-2. 변경인가의 효과와 한계",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 318,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
+    "line": 225,
+    "section": "4. 변경과 다툼 > 4-3. 다툼의 방법",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 816,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 891,
-    "section": "6. 쟁점 문답 > Q7-29. 다른 조합원의 감정가를 볼 수 있나?",
+    "line": 754,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -67781,7 +68849,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 319,
+    "line": 342,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -67820,7 +68888,7 @@
    "공통",
    "재건축"
   ],
-  "count": 21,
+  "count": 20,
   "verification": {
    "status": "맞음",
    "verified_number": "대법원 2011두6400 (전원합의체)",
@@ -67881,7 +68949,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 304,
+    "line": 327,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67932,7 +69000,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 336,
+    "line": 359,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -67974,7 +69042,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 325,
+    "line": 348,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68016,7 +69084,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 334,
+    "line": 357,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68106,7 +69174,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 145,
+    "line": 157,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68152,13 +69220,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 304,
+    "line": 327,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 305,
+    "line": 328,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68289,7 +69357,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 309,
+    "line": 332,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68340,7 +69408,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 342,
+    "line": 365,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68427,7 +69495,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 307,
+    "line": 330,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68478,7 +69546,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 352,
+    "line": 375,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68520,7 +69588,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 144,
+    "line": 156,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68613,18 +69681,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 212,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가 고시 뒤 현금청산 절차(도정법§73)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 814,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 177,
     "section": "2. 실무: 조합이 할 일 > 2-4. 대법원 2026.8.13. 판결(대납 이자 상계)",
@@ -68668,7 +69724,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 315,
+    "line": 338,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68677,7 +69733,6 @@
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
@@ -68685,7 +69740,7 @@
    "공통",
    "재건축"
   ],
-  "count": 14,
+  "count": 12,
   "verification": {
    "status": "맞음",
    "verified_number": "대법원 2014다203212",
@@ -68722,7 +69777,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 347,
+    "line": 370,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68776,7 +69831,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 312,
+    "line": 335,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -68852,18 +69907,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 289,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 관리처분계획 불복 방법(행정소송법§20)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 815,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/12-이전고시.md",
     "line": 146,
     "section": "2. 실무: 조합이 할 일 > 2-7. 이전고시 뒤 관리처분계획 불복 제한",
@@ -68877,7 +69920,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 317,
+    "line": 340,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -68900,7 +69943,6 @@
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
@@ -68908,7 +69950,7 @@
    "공통",
    "재건축"
   ],
-  "count": 13,
+  "count": 11,
   "verification": {
    "status": "일부 확인",
    "verified_number": "대법원 2015두2048",
@@ -69089,7 +70131,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 339,
+    "line": 362,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -69271,7 +70313,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 303,
+    "line": 326,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -69328,7 +70370,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 341,
+    "line": 364,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -69379,7 +70421,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 330,
+    "line": 353,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -69427,7 +70469,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 283,
+    "line": 300,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -69483,7 +70525,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 282,
+    "line": 299,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -69566,18 +70608,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 212,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가 고시 뒤 현금청산 절차(도정법§73)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 814,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 177,
     "section": "2. 실무: 조합이 할 일 > 2-4. 대법원 2026.8.13. 판결(대납 이자 상계)",
@@ -69621,7 +70651,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 316,
+    "line": 339,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -69629,7 +70659,6 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
@@ -69637,7 +70666,7 @@
    "공통",
    "재건축"
   ],
-  "count": 12,
+  "count": 10,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2017두48437",
@@ -69731,7 +70760,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 233,
+    "line": 250,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -69789,7 +70818,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 321,
+    "line": 344,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -69973,18 +71002,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 481,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 485,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②)",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 560,
     "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
@@ -70057,7 +71074,6 @@
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
@@ -70065,7 +71081,7 @@
    "공통",
    "재건축"
   ],
-  "count": 17,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -70162,7 +71178,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 327,
+    "line": 350,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -70265,7 +71281,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 329,
+    "line": 352,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -70341,7 +71357,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 234,
+    "line": 251,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -70365,37 +71381,13 @@
   "law": "",
   "article": "",
   "raw": [
-   "부산지방법원 2020구합24081"
+   "2020구합24081"
   ],
   "occurrences": [
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 503,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 528,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": true
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 555,
-    "section": "4. 조합의 세금 > 4-4. 이미 신고한 조합의 법인세 경정청구(국기법§45의2①)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 785,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 846,
-    "section": "6. 쟁점 문답 > Q7-7. 이미 사업시행인가일 감정가로 법인세를 신고했다. 돌려받을 수 있나?",
+    "line": 341,
+    "section": "7. 조합의 세금 > 7-2. 출자받은 토지의 취득가액(법인령§72②·§89)",
     "in_check_box": false
    }
   ],
@@ -70405,7 +71397,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 5,
+  "count": 1,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 72,
@@ -70441,7 +71433,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 302,
+    "line": 325,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -70483,7 +71475,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 322,
+    "line": 345,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -70525,7 +71517,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 338,
+    "line": 361,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -70600,7 +71592,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 298,
+    "line": 321,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -70725,7 +71717,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 328,
+    "line": 351,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -70766,6 +71758,48 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "2022다206391",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2022다206391",
+   "대법원 2022다206391"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 209,
+    "section": "4. 변경과 다툼 > 4-2. 변경인가의 효과와 한계",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 755,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 382,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -70812,7 +71846,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 346,
+    "line": 369,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -70864,7 +71898,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 343,
+    "line": 366,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -71005,26 +72039,14 @@
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 281,
-    "section": "2. 실무: 조합이 할 일 > 2-8. 조합원 제공 자료와 정보공개(도정법§124)",
+    "line": 150,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(도정법§74⑤·§78)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 317,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 이 무렵 함께 정할 사항",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 817,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/07-관리처분계획인가.md",
-    "line": 891,
-    "section": "6. 쟁점 문답 > Q7-29. 다른 조합원의 감정가를 볼 수 있나?",
+    "line": 751,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -71053,7 +72075,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 318,
+    "line": 341,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -71068,7 +72090,7 @@
    "공통",
    "재건축"
   ],
-  "count": 11,
+  "count": 9,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2022두46244",
@@ -71135,7 +72157,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 326,
+    "line": 349,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -71216,7 +72238,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 285,
+    "line": 302,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -71244,6 +72266,96 @@
   }
  },
  {
+  "key": "2022두56142",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2022두56142",
+   "대법원 2022두56142"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 131,
+    "section": "2. 계획의 내용 > 2-5. 조합원 사이의 형평",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 132,
+    "section": "2. 계획의 내용 > 2-5. 조합원 사이의 형평",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 750,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 379,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "2022두59844",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2022두59844",
+   "대법원 2022두59844"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 150,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(도정법§74⑤·§78)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 752,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 380,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "2023구단50168",
   "type": "판례",
   "law": "",
@@ -71254,7 +72366,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 224,
+    "line": 241,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -71359,13 +72471,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 268,
+    "line": 285,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 276,
+    "line": 293,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -71420,7 +72532,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 311,
+    "line": 334,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -71734,7 +72846,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 331,
+    "line": 354,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -71794,7 +72906,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 221,
+    "line": 238,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -71918,7 +73030,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 225,
+    "line": 242,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -72011,7 +73123,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 297,
+    "line": 320,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -72192,7 +73304,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 301,
+    "line": 324,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -72234,7 +73346,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 222,
+    "line": 239,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -72248,6 +73360,54 @@
    "재건축"
   ],
   "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "2025다211583",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2025다211583",
+   "대법원 2025다211583"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 129,
+    "section": "2. 계획의 내용 > 2-5. 조합원 사이의 형평",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 130,
+    "section": "2. 계획의 내용 > 2-5. 조합원 사이의 형평",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/07-관리처분계획인가.md",
+    "line": 749,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 378,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/07-관리처분계획인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -72433,13 +73593,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 208,
+    "line": 225,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 226,
+    "line": 243,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -72578,7 +73738,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 223,
+    "line": 240,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -72644,7 +73804,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 345,
+    "line": 368,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -72794,7 +73954,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 320,
+    "line": 343,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -72961,7 +74121,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 320,
+    "line": 343,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -73160,7 +74320,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 299,
+    "line": 322,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -73201,7 +74361,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 300,
+    "line": 323,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -73329,7 +74489,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 218,
+    "line": 235,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
