@@ -83,6 +83,7 @@
 .vp-doc h1.ch-head .ch-badge b { font-size: 30px; margin: 0 3px; }
 .vp-doc h1.ch-head { align-items: center; }
 .vp-doc h1.ch-head .header-anchor { color: #fff; }
+@media (max-width: 640px) { .vp-doc h1.ch-head { font-size: 20px; line-height: 1.4; overflow-wrap: anywhere; } }
 
 /* ---------- 절 제목(h2): 연초록 띠 + 흰 번호 상자 ---------- */
 .vp-doc h2 {
