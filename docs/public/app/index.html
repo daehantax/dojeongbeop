@@ -399,11 +399,11 @@ function renderNoUnion() {
   $('#mk').onclick = async () => { await call('create_union', { p_name: $('#un').value, p_region: $('#ur').value }); toast('조합을 만들었습니다.'); boot(); };
 }
 
-const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금·분양대금', [['roster', '조합원 명부'], ['sale', '수납대장'], ['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['comp', '보상 대장'], ['remodel', '리모델링 계산'], ['sell', '매도청구 대장'], ['move', '이주비 원장'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
+const MENU = [['할 일', [['close', '월 마감'], ['upload', '통장 확인'], ['card', '카드 확인'], ['invoice', '세금계산서'], ['journal', '전표']]], ['장부·결산', [['books', '장부'], ['report', '결산서'], ['brief', '보고서(조합장·총회)'], ['tax', '세무'], ['plan', '사업비·예산'], ['disclose', '공개 자료'], ['export', '더존 내보내기']]], ['분담금·분양대금', [['join', '가입 계약 대장'], ['refund', '탈퇴·환급 대장'], ['roster', '조합원 명부'], ['sale', '수납대장'], ['levy', '추가분담금'], ['late', '연체']]], ['사업 진행', [['consent', '동의서'], ['meeting', '총회'], ['transfer', '조합원 변동'], ['reloc', '이주'], ['comp', '보상 대장'], ['remodel', '리모델링 계산'], ['sell', '매도청구 대장'], ['land', '토지 확보 대장'], ['trust', '신탁 인출 요청서'], ['move', '이주비 원장'], ['contract', '계약 대장'], ['giseong', '기성'], ['rental', '임대'], ['sim', '사업성 시뮬레이터'], ['rebuild', '부담금·청산']]], ['관리', [['wizard', '조합 개설·준비'], ['stage', '단계·기수'], ['setup', '설정·등록'], ['multi', '여러 조합 현황']]]];
 const TITLE = Object.fromEntries(MENU.flatMap(([, l]) => l));
 /* ===== 사업 유형: 메뉴를 켜고 끄고 이름을 바꾼다 ===== */
-const TYPE_ONLY = { comp: 'comp', remodel: 'remodel', sell: 'sell' };
-const TPL_TYPE = { '재개발': 'redevelop', '리모델링': 'remodel' };   // 분개 틀 묶음 → 그 유형 조합에서만 보임
+const TYPE_ONLY = { comp: 'comp', remodel: 'remodel', sell: 'sell', join: 'join', refund: 'refund', land: 'land', trust: 'trust' };
+const TPL_TYPE = { '재개발': 'redevelop', '리모델링': 'remodel', '주택조합': 'housing' };   // 분개 틀 묶음 → 그 유형 조합에서만 보임
 const tplShown = g => !TPL_TYPE[g] || (S.tp && S.tp.type === TPL_TYPE[g]);   // 메뉴 → 그 유형 기능이 있어야 보임
 function menuShown(k) {
   const tp = S.tp || { features: [], hide: [] };
@@ -425,7 +425,7 @@ const BOOK = {
   tax: ['accounting/회계처리-기준#규칙-5-진행기준에-따른-수익·원가-인식-법인령§69', '진행기준'], plan: ['stages/07-관리처분계획인가', '관리처분계획'], disclose: ['accounting/회계처리-기준#_8-3-정보공개-도정법§124', '정보공개'],
   export: ['accounting/회계처리-기준#규칙-10-신고-자료-내보내기', '신고 자료 내보내기'], roster: ['stages/06-분양신청-종전자산평가', '분양신청·종전자산'], sale: ['stages/09-일반분양', '일반분양'],
   levy: ['accounting/회계처리-기준#_7-분담금-수납과-연체-관리', '분담금 수납'], late: ['accounting/회계처리-기준#_7-3-연체료-계산', '연체료'], consent: ['stages/03-조합설립', '조합설립'], meeting: ['stages/03-조합설립', '총회'],
-  transfer: ['stages/06-분양신청-종전자산평가', '조합원 지위'], reloc: ['stages/08-이주-철거-착공', '이주·철거'], comp: ['redev/08-이주-철거-착공', '재개발 보상'], remodel: ['remodel/07-권리변동계획-허가', '리모델링 권리변동계획'], sell: ['remodel/08-매도청구', '리모델링 매도청구'], move: ['accounting/회계처리-기준#규칙-4-이자비용과-조합원부담이자', '이주비 이자'],
+  transfer: ['stages/06-분양신청-종전자산평가', '조합원 지위'], reloc: ['stages/08-이주-철거-착공', '이주·철거'], comp: ['redev/08-이주-철거-착공', '재개발 보상'], remodel: ['remodel/07-권리변동계획-허가', '리모델링 권리변동계획'], sell: ['remodel/08-매도청구', '리모델링 매도청구'], join: ['housing/03-가입-가입비', '주택조합 가입과 가입비'], refund: ['housing/13-탈퇴-제명-분쟁', '주택조합 탈퇴·제명'], land: ['housing/06-토지확보-매도청구', '주택조합 토지 확보'], trust: ['housing/05-업무대행-자금관리', '주택조합 자금관리'], move: ['accounting/회계처리-기준#규칙-4-이자비용과-조합원부담이자', '이주비 이자'],
   contract: ['stages/04-시공자-선정', '계약'], giseong: ['stages/10-공사기간-조합운영', '기성'], rental: ['stages/11-준공-입주', '준공·입주'], sim: ['guide/사업-한눈에', '사업 한눈에'],
   rebuild: ['stages/13-청산금-재건축부담금', '청산금·재건축부담금'], wizard: ['guide/이-책을-보는-법', '이 책을 보는 법'], stage: ['stages/14-해산-청산', '해산·청산'], setup: ['accounting/회계처리-기준#_2-장부의-기준', '장부의 기준'] };
 const BOOKS = [['사업 한눈에 보기', 'guide/사업-한눈에'], ['회계처리 기준(규칙 10개)', 'accounting/회계처리-기준'], ['대표 분개 모음', 'accounting/회계처리-기준#_5-대표-분개-모음'], ['용어 풀이', 'reference/용어-풀이'], ['예규·판례', 'reference/예규-판례'], ['쟁점 문답 찾아보기', '문답-찾기'],
@@ -437,7 +437,7 @@ const MENU_KEYS = { close: '마감 점검 잠금 결산 분개 빨강 노랑', u
   journal: '전표 결의서 대체전표 분개 결재 취소전표 자주 쓰는 분개', books: '시산표 계정별원장 거래처원장 금전출납부 잔액', report: '재무상태표 운영계산서 자금수지계산서 공사원가명세서 사업비명세서 예산결산대비표 구분경리 주석',
   brief: '조합장 총회 보고서 요약', tax: '부가세 안분 원천세 수익 원가 인식 진행기준 진행률 법정 기한 취득세 설정값 미분양 대체 완성주택', plan: '사업비 계획 예산 편성 전용 예비비 준예산 비례율', disclose: '정보공개 분기 자금수지보고서 업무추진비 공개',
   export: '더존 내보내기 신고 자료', roster: '명부 조합원 물건 지분 공유 대표조합원 엑셀', sale: '수납대장 분양대금 계약 중도금 잔금 미분양 해약 납부 확인서 미납 안내문', levy: '분담금 추가분담금 가상계좌 입금 충당 비례율 변경 차액 부과',
-  late: '연체 연체료 미납', consent: '동의서 동의율', meeting: '총회 의결 정족수', transfer: '조합원 변동 승계 매매 상속 증여 명의변경', reloc: '이주 이주 현황 세입자', comp: '보상 세입자 주거이전비 이사비 영업손실보상 명도 합의금 현금청산 수용재결 공탁 지연가산금', remodel: '리모델링 전후 면적 분담금 배분 권리변동계획 공사원가 배부 증축 개수 공통 취득세 부가세 면세', sell: '매도청구 촉구 회답 공탁 반대 소유자 시가', move: '이주비 대출 이자 대납 상계 정산 공유자 배분 은행 대조',
+  late: '연체 연체료 미납', consent: '동의서 동의율', meeting: '총회 의결 정족수', transfer: '조합원 변동 승계 매매 상속 증여 명의변경', reloc: '이주 이주 현황 세입자', comp: '보상 세입자 주거이전비 이사비 영업손실보상 명도 합의금 현금청산 수용재결 공탁 지연가산금', remodel: '리모델링 전후 면적 분담금 배분 권리변동계획 공사원가 배부 증축 개수 공통 취득세 부가세 면세', sell: '매도청구 촉구 회답 공탁 반대 소유자 시가', join: '가입 계약 가입비 예치 청약 철회 신탁 조합원 모집 승계 자격', refund: '탈퇴 환급 제명 자격 상실 공제 지연손해금 원천세 보류', land: '토지 확보 필지 사용승낙 매매계약 소유권 확보율 잔금 계약금', trust: '신탁 인출 요청서 자금관리 대리사무 자금 집행', move: '이주비 대출 이자 대납 상계 정산 공유자 배분 은행 대조',
   contract: '계약 대장 용역 공사 견적 입찰', giseong: '기성 공사비', rental: '임대주택 임대', sim: '사업성 비례율 시뮬레이터 추정', rebuild: '부담금 청산금 재건축부담금 확정 비례율', wizard: '조합 개설 처음 준비', stage: '단계 기수 추진위 조합 청산 넘겨오기 기초 금액',
   setup: '설정 거래처 계정과목 통장 사용자 권한 규정 값', multi: '여러 조합 현황' };
 function findItems() {
@@ -508,7 +508,7 @@ function go(t) {
   $('#main').innerHTML = '<p class="mute">불러오는 중…</p>';
   const after = () => { if (['books', 'report', 'brief'].includes(t) && $('#main')) $('#main').insertAdjacentHTML('afterbegin', `<div class="bar" style="margin-bottom:10px"><label style="display:flex;gap:6px;align-items:center"><input type="checkbox" id="sdr" ${S.showDraft ? 'checked' : ''}> 결재 대기 전표 포함(가결산)</label>${S.showDraft ? '<span class="chip c-warn">가결산 — 결재 안 된 전표가 섞여 있습니다</span>' : '<span class="mute">결재된 전표만 보입니다</span>'}</div>`) && 0;
     const c = $('#sdr'); if (c) c.onchange = async () => { await call('set_show_draft', { p_on: c.checked }); S.showDraft = c.checked; go(t); }; };
-  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, roster: vRoster, sale: vSale, comp: vComp, remodel: vRemodel, sell: vSell, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, move: vMove, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
+  ({ close: vClose, upload: vUpload, journal: vJournal, books: vBooks, report: vReport, brief: vBrief, levy: vLevy, roster: vRoster, sale: vSale, comp: vComp, remodel: vRemodel, sell: vSell, join: vJoin, refund: vRefund, land: vLand, trust: vTrust, late: vLate, export: vExport, setup: vSetup, card: vCard, invoice: vInvoice, multi: vMulti, plan: vPlan, tax: vTax, consent: vConsent, meeting: vMeeting, transfer: vTransfer, reloc: vReloc, move: vMove, giseong: vGiseong, contract: vContract, rental: vRental, sim: vSim, rebuild: vRebuild, disclose: vDisclose, wizard: vWizard, stage: vStage })[t]().then(after).catch(e => { $('#main').innerHTML = `<p class="mute">오류: ${esc(e.message)}</p>`; });
 }
 
 /* ===== 1. 월 마감 ===== */
@@ -814,6 +814,15 @@ const JTPL = [
   ['매도청구 주택 취득세', [['140', 'd'], ['103', 'c']], '매도청구 주택 취득세', '리모델링'],
   ['세대별 취득세 모아 받기(조합 대리 신고)', [['103', 'd'], ['273', 'c']], '세대별 취득세 수납', '리모델링'],
   ['세대별 취득세 납부(조합 대리 신고)', [['273', 'd'], ['103', 'c']], '세대별 취득세 납부', '리모델링'],
+  ['분담금 수납(신탁계좌)', [['139', 'd'], ['259', 'c']], '조합원 분담금 ○회차 입금', '주택조합'],
+  ['업무대행비(토지·인허가분)', [['163', 'd'], ['135', 'd'], ['139', 'c']], '업무대행비 ○차', '주택조합'],
+  ['조합원 모집 수수료', [['164', 'd'], ['135', 'd'], ['139', 'c']], '조합원 모집 수수료', '주택조합'],
+  ['토지 취득세·등기비용', [['170', 'd'], ['139', 'c']], '○번지 취득세·등기비용', '주택조합'],
+  ['브릿지대출 실행', [['139', 'd'], ['267', 'c']], '브릿지대출 실행', '주택조합'],
+  ['브릿지대출 이자', [['193', 'd'], ['139', 'c']], '브릿지대출 이자 ○월', '주택조합'],
+  ['신탁계좌 → 운영비 통장 이체', [['104', 'd'], ['139', 'c']], '운영비 이체', '주택조합'],
+  ['신탁 자금관리 수수료', [['196', 'd'], ['135', 'd'], ['139', 'c']], '자금관리 대리사무 수수료', '주택조합'],
+  ['원천세 납부(환급 지연손해금분)', [['254', 'd'], ['139', 'c']], '지연손해금 원천세 납부', '주택조합'],
   ['미지급비용 계상(결산)', [['836', 'd'], ['262', 'c']], '결산 미지급비용', '결산'],
   ['감가상각(결산)', [['818', 'd'], ['213', 'c']], '비품 감가상각', '결산'],
   ['보존등기비·채권매입비', [['191', 'd'], ['103', 'c']], '보존등기 비용', '준공·청산'],
@@ -1498,21 +1507,23 @@ async function vRemodel() {
 
 const SELL_ST = { urge: ['c-mute', '촉구'], claim: ['c-blue', '매도청구'], suit: ['c-warn', '소송'], deposit: ['c-warn', '공탁'], done: ['c-ok', '이전 완료'], joined: ['c-ok', '참가'], dropped: ['c-mute', '그만둠'] };
 async function vSell() {
+  const HS = !!(S.tp && S.tp.type === 'housing'), SM = HS ? 3 : 2;
   const W = can.write(), rows = await q(sb.from('sell_claims').select('*').eq('union_id', S.U).order('created_at'));
   const sum = (a, k) => a.reduce((t, x) => t + (+x[k] || 0), 0), numIn = el => el.addEventListener('input', () => { const n = toNum(el.value); el.value = el.value.trim() === '' ? '' : n.toLocaleString('ko-KR'); });
   const addM = (d, n) => { if (!d) return ''; const [y, m, dd] = d.split('-').map(Number), last = new Date(y, m - 1 + n + 1, 0).getDate(), x = new Date(y, m - 1 + n, Math.min(dd, last)); return `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`; };
   const banks = S.accounts.filter(a => a.code >= '101' && a.code <= '107' && a.active !== false), T = today();
   const open = rows.filter(r => !['done', 'joined', 'dropped'].includes(r.state)), live = r => !['done', 'joined', 'dropped'].includes(r.state);
-  const due = r => { if (r.state !== 'urge' || !r.urged_on || r.claimed_on) return ''; const d1 = addM(r.urged_on, 2), d2 = addM(d1, 2);
+  const due = r => { if (r.state !== 'urge' || !r.urged_on || r.claimed_on) return ''; const d1 = addM(r.urged_on, SM), d2 = addM(d1, 2);
+    if (HS) return T >= d1 ? `<span class="chip c-warn">${d1}부터 청구 가능</span>` : `<span class="mute">협의 ${d1}까지</span>`;
     return T > d2 ? `<span class="chip c-bad">청구 기한 ${d2} 지남</span>` : T > d1 ? `<span class="chip c-warn">${d2}까지 청구</span>` : `<span class="mute">회답 기한 ${d1}</span>`; };
-  $('#main').innerHTML = footList(['리모델링 결의에 찬성하지 않은 소유자에게 하는 매도청구를 한 사람 한 줄로 관리합니다.', '순서는 참가 여부 촉구, 2개월 회답 기간, 그 기간이 끝난 날부터 2개월 안에 매도청구입니다(주택법 제22조, 집합건물법 제48조 준용).', '[공탁]과 [이전]을 누르면 전표 초안을 만듭니다. 전표 화면에서 확인하고 결재를 받습니다.', '청구 기한이 가까워지거나 지나면 감사 점검과 이 화면에 표시합니다.'])
+  $('#main').innerHTML = footList([...(HS ? ['사업계획승인 뒤에도 못 산 땅의 소유자에게 하는 매도청구를 한 사람 한 줄로 관리합니다.', '청구하기 전에 3개월 이상 협의합니다. 협의를 시작한 날을 넣으면 청구할 수 있는 날을 보여 줍니다(주택법 제22조 제1항).', '사용권원이 95%에 못 미치면 10년 이상 보유한 소유자에게는 청구할 수 없습니다. 토지 확보 대장에서 확인합니다.'] : ['리모델링 결의에 찬성하지 않은 소유자에게 하는 매도청구를 한 사람 한 줄로 관리합니다.', '순서는 참가 여부 촉구, 2개월 회답 기간, 그 기간이 끝난 날부터 2개월 안에 매도청구입니다(주택법 제22조, 집합건물법 제48조 준용).']), '[공탁]과 [이전]을 누르면 전표 초안을 만듭니다. 전표 화면에서 확인하고 결재를 받습니다.', '청구 기한이 가까워지거나 지나면 감사 점검과 이 화면에 표시합니다.'])
     + `<div class="kpi"><div><span>대상</span><b>${rows.length}건</b></div><div><span>진행 중</span><b>${open.length}건</b><span style="display:block">시가 ${fmt(sum(open, 'price'))}</span></div><div><span>공탁 중</span><b>${fmt(sum(rows.filter(r => r.state === 'deposit'), 'deposit_amount'))}</b></div><div><span>이전 완료</span><b>${rows.filter(r => r.state === 'done').length}건</b><span style="display:block">${fmt(sum(rows.filter(r => r.state === 'done'), 'price'))}</span></div></div>`
-    + (W ? `<div class="card"><h2>대상 넣기</h2><div class="bar"><label class="f">동<input id="sld" style="width:80px"></label><label class="f">호<input id="slh" style="width:80px"></label><label class="f">소유자<input id="sln" style="width:130px"></label><label class="f">촉구서 보낸 날<input type="date" id="slu"></label>
+    + (W ? `<div class="card"><h2>대상 넣기</h2><div class="bar"><label class="f">동<input id="sld" style="width:80px"></label><label class="f">호<input id="slh" style="width:80px"></label><label class="f">소유자<input id="sln" style="width:130px"></label><label class="f">${HS ? '협의 시작일' : '촉구서 보낸 날'}<input type="date" id="slu"></label>
         <label class="f">시가(감정)<input id="slp" inputmode="numeric" style="width:150px;text-align:right"></label><label class="f" style="flex:1">시가 근거<input id="slb" placeholder="감정평가법인, 평가일"></label><button class="btn pri" id="sladd">넣기</button></div>
-        <ul class="foot"><li>Enter로 다음 칸, Ctrl+Enter로 넣습니다.</li><li>촉구서가 도달한 날을 넣어야 기한을 정확히 계산합니다.</li></ul></div>` : '')
+        <ul class="foot"><li>Enter로 다음 칸, Ctrl+Enter로 넣습니다.</li><li>${HS ? '동 칸에는 지번을 넣습니다. 협의를 시작한 날을 넣어야 청구할 수 있는 날을 계산합니다.' : '촉구서가 도달한 날을 넣어야 기한을 정확히 계산합니다.'}</li></ul></div>` : '')
     + `<div class="bar"><span class="mute">${rows.length}건</span><span class="sp"></span>${W ? `<label class="f">처리일<input type="date" id="slday" value="${T}"></label><label class="f">지급 통장<select id="slbank">${banks.map(a => `<option value="${a.code}" ${a.code === '103' ? 'selected' : ''}>${a.code} ${esc(a.name)}</option>`).join('')}</select></label>` : ''}<button class="btn" id="slx">엑셀</button></div>`
     + table([{ h: '동-호', f: r => `<span style="white-space:nowrap">${[r.dong, r.ho].filter(Boolean).map(esc).join('-')}</span>` }, { h: '소유자', f: r => `<span style="white-space:nowrap">${esc(r.owner)}</span>` },
-      { h: '촉구일 · 기한', f: r => (W && live(r) ? `<input type="date" class="slf" data-id="${r.id}" data-k="urged_on" value="${r.urged_on || ''}" style="width:132px" aria-label="촉구일">` : r.urged_on || '') + (due(r) ? '<br>' + due(r) : '') },
+      { h: HS ? '협의 시작일 · 기한' : '촉구일 · 기한', f: r => (W && live(r) ? `<input type="date" class="slf" data-id="${r.id}" data-k="urged_on" value="${r.urged_on || ''}" style="width:132px" aria-label="촉구일">` : r.urged_on || '') + (due(r) ? '<br>' + due(r) : '') },
       { h: '회답', f: r => W && r.state === 'urge' ? `<select class="slf" data-id="${r.id}" data-k="reply" style="width:104px" aria-label="회답"><option value="">기다리는 중</option><option value="none" ${r.reply === 'none' ? 'selected' : ''}>회답 없음</option><option value="refuse" ${r.reply === 'refuse' ? 'selected' : ''}>불참</option><option value="join" ${r.reply === 'join' ? 'selected' : ''}>참가</option></select>` : ({ none: '회답 없음', refuse: '불참', join: '참가' })[r.reply] || '' },
       { h: '청구일', f: r => W && live(r) ? `<input type="date" class="slf" data-id="${r.id}" data-k="claimed_on" value="${r.claimed_on || ''}" style="width:132px" aria-label="매도청구일">` : r.claimed_on || '' },
       { h: '소 제기일', f: r => W && live(r) ? `<input type="date" class="slf" data-id="${r.id}" data-k="suit_on" value="${r.suit_on || ''}" style="width:132px" aria-label="소 제기일">` : r.suit_on || '' },
@@ -1534,7 +1545,8 @@ async function vSell() {
   document.querySelectorAll('.slf').forEach(el => el.onchange = async () => {
     const r = rows.find(x => x.id === el.dataset.id), k = el.dataset.k, v = k === 'price' ? (el.value.trim() === '' ? null : toNum(el.value)) : el.value || null, patch = { [k]: v };
     if (k === 'reply' && v === 'join') patch.state = 'joined';
-    if (k === 'claimed_on' && r.state === 'urge') { if (v && r.urged_on && v <= addM(r.urged_on, 2) && r.reply !== 'refuse') return (toast(`회답 기간(${addM(r.urged_on, 2)}까지)이 끝난 뒤에 청구할 수 있습니다.`, true), vSell()); if (v) patch.state = 'claim'; }
+    if (k === 'claimed_on' && r.state === 'urge') { if (HS && v && r.urged_on && v < addM(r.urged_on, 3)) return (toast(`협의를 시작한 날부터 3개월이 지난 ${addM(r.urged_on, 3)}부터 청구할 수 있습니다.`, true), vSell());
+      if (!HS && v && r.urged_on && v <= addM(r.urged_on, 2) && r.reply !== 'refuse') return (toast(`회답 기간(${addM(r.urged_on, 2)}까지)이 끝난 뒤에 청구할 수 있습니다.`, true), vSell()); if (v) patch.state = 'claim'; }
     if (k === 'claimed_on' && !v && r.state === 'claim') patch.state = 'urge';
     if (k === 'suit_on' && v && ['urge', 'claim'].includes(r.state)) { if (!r.claimed_on) return (toast('매도청구일을 먼저 넣습니다.', true), vSell()); patch.state = 'suit'; }
     await q(sb.from('sell_claims').update(patch).eq('id', r.id)); toast('고쳤습니다.'); vSell();
@@ -1542,11 +1554,214 @@ async function vSell() {
   document.querySelectorAll('.sldep').forEach(b => b.onclick = async () => { const r = rows.find(x => x.id === b.dataset.id);
     if (!(+r.price > 0)) return toast('시가를 먼저 넣습니다. 그 금액을 공탁합니다.', true);
     await call('sell_deposit', { p_id: r.id, p_date: $('#slday').value, p_amount: +r.price, p_bank: $('#slbank').value }); toast('공탁 전표 초안을 만들었습니다. 전표 화면에서 확인하고 결재를 받습니다.'); vSell(); });
-  document.querySelectorAll('.sltr').forEach(b => b.onclick = async () => { await call('sell_transfer', { p_id: b.dataset.id, p_date: $('#slday').value }); toast('소유권 이전 전표 초안을 만들었습니다. 취득세는 140 매도청구 주택에 더해 적습니다.'); vSell(); });
+  document.querySelectorAll('.sltr').forEach(b => b.onclick = async () => { await call('sell_transfer', { p_id: b.dataset.id, p_date: $('#slday').value }); toast(HS ? '소유권 이전 전표 초안을 만들었습니다. 땅값은 토지(170)에 올렸습니다.' : '소유권 이전 전표 초안을 만들었습니다. 취득세는 140 매도청구 주택에 더해 적습니다.'); vSell(); });
   document.querySelectorAll('.sldrop').forEach(b => b.onclick = async () => { await q(sb.from('sell_claims').update({ state: 'dropped' }).eq('id', b.dataset.id)); toast('그만둔 것으로 바꿨습니다. [되돌리기]로 다시 살립니다.'); vSell(); });
   document.querySelectorAll('.slback').forEach(b => b.onclick = async () => { const r = rows.find(x => x.id === b.dataset.id); await q(sb.from('sell_claims').update({ state: r.suit_on ? 'suit' : r.claimed_on ? 'claim' : 'urge', reply: r.reply === 'join' ? null : r.reply }).eq('id', r.id)); toast('되돌렸습니다.'); vSell(); });
   document.querySelectorAll('.sldel').forEach(b => b.onclick = () => { const r = rows.find(x => x.id === b.dataset.id), tr = b.closest('tr'); tr.style.display = 'none';
     undoToast(`${r.owner} 매도청구를 지웠습니다.`, () => { tr.style.display = ''; }, async () => { await q(sb.from('sell_claims').delete().eq('id', r.id)); vSell(); }); });
+}
+
+/* ===== 6-5. 지역·직장주택조합: 가입 계약·탈퇴 환급·토지 확보·신탁 인출 요청 ===== */
+const JOIN_ST = { apply: ['c-mute', '신청'], deposit: ['c-warn', '예치 중'], member: ['c-ok', '조합원'], withdrawn: ['c-mute', '청약 철회'], left: ['c-mute', '탈퇴'], expelled: ['c-bad', '제명'], unfit: ['c-bad', '자격 상실'], dissolved: ['c-mute', '사업 종결'], succeeded: ['c-mute', '승계해 줌'] };
+const REFUND_KIND = { cooloff: '청약 철회', leave: '탈퇴', expel: '제명', unfit: '자격 상실', dissolve: '사업 종결 정산', judgment: '판결' };
+const REFUND_ST = { req: ['c-mute', '접수'], confirmed: ['c-blue', '확정'], held: ['c-warn', '보류'], paid: ['c-ok', '지급 완료'], cancelled: ['c-mute', '취소'] };
+const LAND_ST = { none: ['c-mute', '미확보'], consent: ['c-blue', '사용승낙'], contract: ['c-warn', '매매계약'], owned: ['c-ok', '소유권'], claim: ['c-bad', '매도청구'], excluded: ['c-mute', '구역 제외'] };
+const LAND_WAY = { buy: '매매', consent: '사용승낙', trust: '조합원 신탁', claim: '매도청구', public: '국공유지' };
+const LAND_OWN = { third: '제3자', member: '조합원', public: '국공유', unknown: '소재 불명' };
+const TRUST_ST = { requested: ['c-blue', '요청'], approved: ['c-ok', '승인'], held: ['c-warn', '보류'], rejected: ['c-bad', '반려'], paid: ['c-ok', '지급 완료'] };
+const hNum = el => el && el.addEventListener('input', () => { const n = toNum(el.value); el.value = el.value.trim() === '' ? '' : n.toLocaleString('ko-KR'); });
+const hSum = (a, k) => a.reduce((t, x) => t + (+x[k] || 0), 0);
+const hBanks = extra => S.accounts.filter(a => ((a.code >= '101' && a.code <= '107') || extra.includes(a.code)) && a.active !== false);
+const hChip = (M, k) => `<span class="chip ${(M[k] || ['c-mute', k])[0]}">${(M[k] || ['', k])[1]}</span>`;
+const hEnter = (ids, done) => ids.forEach((id, i) => { const el = $('#' + id); if (el) el.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); if (e.ctrlKey || !ids[i + 1]) done(); else $('#' + ids[i + 1]).focus(); } }; });
+
+async function vJoin() {
+  const W = can.write(), rows = await call('join_list', { p_union: S.U }), T = today(), F = S.jnF || '';
+  const shown = rows.filter(r => !F || r.state === F), dep = rows.filter(r => r.state === 'deposit'), mem = rows.filter(r => r.state === 'member'), ready = dep.filter(r => T > r.cool_until);
+  const out = rows.filter(r => ['withdrawn', 'left', 'expelled', 'unfit', 'dissolved'].includes(r.state));
+  $('#main').innerHTML = footList(['가입 신청부터 조합원이 되기까지를 한 사람 한 줄로 관리합니다.', '가입비등은 예치기관에 맡깁니다. 예치한 날부터 30일 안에는 위약금 없이 청약을 철회할 수 있습니다(주택법 제11조의6).', '30일이 지나면 신탁계좌로 넘기고 조합원 납입금으로 바꿉니다. 이때 조합원 명부와 세대에도 올라갑니다.', '철회, 탈퇴, 제명, 자격 상실은 [환급]을 눌러 탈퇴·환급 대장에서 처리합니다.', '분담금 회차 부과와 수납은 추가분담금 화면을 그대로 씁니다.'])
+    + `<div class="kpi"><div><span>신청</span><b>${rows.filter(r => r.state === 'apply').length}명</b></div><div><span>예치 중</span><b>${dep.length}명</b><span style="display:block">${fmt(hSum(dep, 'fee'))}</span></div>
+       <div><span>신탁계좌로 넘길 사람</span><b style="${ready.length ? 'color:var(--amber)' : ''}">${ready.length}명</b><span style="display:block">30일 지남</span></div><div><span>조합원</span><b>${mem.length}명</b><span style="display:block">낸 돈 ${fmt(hSum(mem, 'paid'))}</span></div><div><span>철회·탈퇴·제명</span><b>${out.length}명</b></div></div>`
+    + (W ? `<div class="card"><h2>가입 신청 넣기</h2><div class="bar">
+        <label class="f">가입번호<input id="jno" style="width:80px"></label><label class="f">이름<input id="jnm" style="width:110px"></label><label class="f">생년월일(6자리)<input id="jbi" maxlength="6" inputmode="numeric" style="width:100px"></label><label class="f">전화<input id="jph" style="width:130px"></label>
+        <label class="f">구분<select id="jkd"><option value="local">지역</option><option value="work">직장</option></select></label><label class="f">타입<input id="jty" style="width:80px" placeholder="84A"></label>
+        <label class="f">가입비등<input id="jfe" inputmode="numeric" style="width:130px;text-align:right"></label><label class="f">분담금 총액<input id="jsh" inputmode="numeric" style="width:140px;text-align:right"></label>
+        <label class="f">신청일<input type="date" id="jap" value="${T}"></label><button class="btn pri" id="jadd">넣기</button></div>
+        <div class="bar"><input type="file" id="jf" accept=".xlsx,.xls,.csv"><button class="btn" id="jup">엑셀 올리기</button><button class="btn" id="jtp">양식 받기</button></div>
+        <ul class="foot"><li>Enter로 다음 칸, Ctrl+Enter로 넣습니다.</li><li>가입비등은 가입비, 계약금, 업무대행비처럼 이름과 관계없이 신청자가 내는 돈 전부입니다.</li><li>주민등록번호 뒷자리는 넣지 않습니다.</li><li>엑셀 열: 가입번호, 이름, 생년월일, 전화, 구분, 타입, 동, 호, 면적, 가입비등, 분담금 총액, 신청일.</li></ul></div>` : '')
+    + (S.jnSuc && W ? `<div class="card" id="jsuc"><h2>조합원 지위 승계 · ${esc((rows.find(r => r.id === S.jnSuc) || {}).name || '')}</h2><div class="bar"><label class="f">새 조합원 이름<input id="jsn" style="width:120px"></label><label class="f">생년월일(6자리)<input id="jsb" maxlength="6" style="width:100px"></label><label class="f">전화<input id="jsp" style="width:130px"></label>
+        <label class="f">원인<select id="jsk"><option>매매</option><option>상속</option><option>증여</option></select></label><label class="f">승계일<input type="date" id="jsd" value="${T}"></label><button class="btn pri" id="jsgo">승계</button><button class="btn" id="jsx">닫기</button></div>
+        <ul class="foot"><li>앞 사람이 낸 돈과 안 낸 회차를 새 조합원에게 넘깁니다.</li><li>앞 사람 줄은 "승계해 줌"으로 남습니다.</li><li>새 조합원의 자격은 "확인 중"으로 시작합니다. 자격을 확인한 뒤 바꿉니다.</li><li>양도가 되는 시기와 사유는 주택법과 규약으로 먼저 확인합니다.</li></ul></div>` : '')
+    + `<div class="bar"><label class="f">상태<select id="jflt"><option value="">전체 ${rows.length}</option>${Object.entries(JOIN_ST).map(([k, v]) => `<option value="${k}" ${F === k ? 'selected' : ''}>${v[1]} ${rows.filter(r => r.state === k).length}</option>`).join('')}</select></label><span class="sp"></span>
+       ${W ? `<label class="f">처리일<input type="date" id="jday" value="${T}"></label><button class="btn" id="jdep">고른 사람 예치</button><button class="btn" id="jtr">30일 지난 사람 신탁계좌로 (${ready.length})</button>` : ''}<button class="btn" id="jx">엑셀</button></div>`
+    + table([...(W ? [{ h: '<input type="checkbox" id="jall" aria-label="모두 고르기">', f: r => r.state === 'apply' && +r.fee > 0 ? `<input type="checkbox" class="jck" value="${r.id}" aria-label="고르기">` : '' }] : []),
+      { h: '번호', k: 'no' }, { h: '이름', f: r => `<span style="white-space:nowrap">${esc(r.name)}</span>${r.prev_name ? `<br><span class="mute">← ${esc(r.prev_name)} (${esc(r.succeed_kind || '')})</span>` : ''}` },
+      { h: '구분·타입', f: r => `${r.kind === 'work' ? '직장' : '지역'} ${esc(r.type_name || '')}${r.dong || r.ho ? `<br><span class="mute">${esc([r.dong, r.ho].filter(Boolean).join('-'))}</span>` : ''}` },
+      { h: '자격', f: r => W && ['apply', 'deposit', 'member'].includes(r.state) ? `<select class="jq" data-id="${r.id}" aria-label="자격" style="width:96px"><option value="pending" ${r.qual === 'pending' ? 'selected' : ''}>확인 중</option><option value="ok" ${r.qual === 'ok' ? 'selected' : ''}>적격</option><option value="unfit" ${r.qual === 'unfit' ? 'selected' : ''}>부적격</option></select>` : ({ pending: '확인 중', ok: '적격', unfit: '부적격' })[r.qual] },
+      { h: '예치일 · 철회 기한', f: r => r.deposit_on ? `${r.deposit_on}${r.state === 'deposit' ? `<br><span class="chip ${T > r.cool_until ? 'c-warn' : 'c-blue'}">${T > r.cool_until ? '30일 지남' : r.cool_until + '까지 철회'}</span>` : ''}` : `<span class="mute">신청 ${r.applied_on || ''}</span>` },
+      { h: '가입비등', k: 'fee', n: 1 }, { h: '분담금 총액', n: 1, f: r => r.share_total != null ? fmt(r.share_total) : '' }, { h: '낸 돈', n: 1, f: r => r.state === 'succeeded' ? '<span class="mute">넘김</span>' : fmt(r.paid) },
+      { h: '상태', f: r => hChip(JOIN_ST, r.state) },
+      { h: '', f: r => !W ? '' : `<span style="white-space:nowrap">${r.state === 'deposit' || r.state === 'member' ? `<button class="btn sm jrf" data-id="${r.id}" data-k="${r.state === 'deposit' && T <= r.cool_until ? 'cooloff' : 'leave'}">환급</button> ` : ''}${r.state === 'member' ? `<button class="btn sm jsc" data-id="${r.id}">승계</button>` : ''}${r.state === 'apply' ? `<button class="btn sm jdel" data-id="${r.id}">지우기</button>` : ''}</span>` }], shown, { empty: '가입 신청이 없습니다.' });
+  $('#jflt').onchange = e => { S.jnF = e.target.value; vJoin(); };
+  $('#jx').onclick = () => xlsxDownload(`가입 계약 대장_${S.uname}.xlsx`, { 가입계약: shown.map(r => ({ 가입번호: r.no || '', 이름: r.name, 생년월일: r.birth || '', 전화: r.phone || '', 구분: r.kind === 'work' ? '직장' : '지역', 타입: r.type_name || '', 동: r.dong || '', 호: r.ho || '', 자격: ({ pending: '확인 중', ok: '적격', unfit: '부적격' })[r.qual], 신청일: r.applied_on || '', 예치일: r.deposit_on || '', '철회 기한': r.cool_until || '', '신탁 이전일': r.trust_on || '', 가입비등: +r.fee, '분담금 총액': r.share_total != null ? +r.share_total : '', '낸 돈': +r.paid, 상태: JOIN_ST[r.state][1], 앞사람: r.prev_name || '' })) });
+  if (!W) return;
+  hNum($('#jfe')); hNum($('#jsh'));
+  const add = async () => {
+    if (!$('#jnm').value.trim()) return toast('이름을 넣습니다.', true);
+    if ($('#jbi').value && !/^\d{6}$/.test($('#jbi').value)) return toast('생년월일은 숫자 6자리로 넣습니다.', true);
+    await q(sb.from('join_contracts').insert({ union_id: S.U, no: $('#jno').value.trim() || null, name: $('#jnm').value.trim(), birth: $('#jbi').value || null, phone: $('#jph').value.trim() || null, kind: $('#jkd').value, type_name: $('#jty').value.trim() || null, fee: toNum($('#jfe').value) || 0, share_total: $('#jsh').value.trim() === '' ? null : toNum($('#jsh').value), applied_on: $('#jap').value || null }));
+    toast('넣었습니다.'); vJoin();
+  };
+  $('#jadd').onclick = add; hEnter(['jno', 'jnm', 'jbi', 'jph', 'jty', 'jfe', 'jsh', 'jap'], add);
+  $('#jtp').onclick = () => xlsxDownload('가입 계약 양식.xlsx', { 가입계약: [{ 가입번호: '1', 이름: '홍길동', 생년월일: '800101', 전화: '010-0000-0000', 구분: '지역', 타입: '84A', 동: '', 호: '', 면적: 84.9, 가입비등: 30000000, '분담금 총액': 400000000, 신청일: T }] });
+  $('#jup').onclick = async () => {
+    const f = $('#jf').files[0]; if (!f) return toast('파일을 고르세요', true);
+    const { head, rows: xr } = await readSheet(f, /이름|성명/); const c = re => col(head, re), C = { no: c(/가입번호|번호/), nm: c(/이름|성명/), bi: c(/생년/), ph: c(/전화|연락처/), kd: c(/구분/), ty: c(/타입|평형/), d: c(/^동/), h: c(/^호/), ar: c(/면적/), fe: c(/가입비/), sh: c(/분담금/), ap: c(/신청일|가입일/) };
+    if (C.nm < 0) return toast('이름 칸을 찾지 못했습니다: ' + head.join(', '), true);
+    const g = (r, i) => i >= 0 ? String(r[i] ?? '').trim() : '';
+    const send = xr.map(r => ({ no: g(r, C.no), name: g(r, C.nm), birth: g(r, C.bi), phone: g(r, C.ph), kind: g(r, C.kd), type_name: g(r, C.ty), dong: g(r, C.d), ho: g(r, C.h), area: g(r, C.ar), fee: g(r, C.fe), share_total: g(r, C.sh), applied_on: C.ap >= 0 ? (toDate(r[C.ap]) || '') : '' })).filter(r => r.name);
+    if (!send.length) return toast('넣을 줄이 없습니다.', true);
+    const res = await call('join_import', { p_union: S.U, p_rows: send });
+    toast(`${res.n}명을 넣었습니다.${res.skip.length ? ` 가입번호가 이미 있어 건너뛴 줄 ${res.skip.length}건: ${res.skip.slice(0, 6).join(', ')}` : ''}`, res.skip.length > 0); vJoin();
+  };
+  if ($('#jall')) $('#jall').onchange = e => document.querySelectorAll('.jck').forEach(x => { x.checked = e.target.checked; });
+  $('#jdep').onclick = async () => { const ids = [...document.querySelectorAll('.jck:checked')].map(x => x.value); if (!ids.length) return toast('예치할 사람을 고릅니다. 상태가 "신청"이고 가입비등 금액이 있는 사람만 고를 수 있습니다.', true);
+    const r = await call('join_deposit', { p_union: S.U, p_date: $('#jday').value, p_ids: ids }); toast(`${r.n}명, ${fmt(r.total)}을 예치했습니다. 전표 초안을 만들었습니다.`); vJoin(); };
+  $('#jtr').onclick = async () => { const r = await call('join_to_trust', { p_union: S.U, p_date: $('#jday').value, p_ids: null }); toast(`${r.n}명, ${fmt(r.total)}을 신탁계좌로 넘겼습니다. 조합원 명부에도 올렸습니다.`); vJoin(); };
+  document.querySelectorAll('.jq').forEach(el => el.onchange = async () => { let note = null; if (el.value === 'unfit') { const r = rows.find(x => x.id === el.dataset.id); note = r.qual_note || '사유를 메모에 적습니다'; }
+    await q(sb.from('join_contracts').update(el.value === 'unfit' ? { qual: el.value, qual_note: note } : { qual: el.value }).eq('id', el.dataset.id)); toast(el.value === 'unfit' ? '부적격으로 바꿨습니다. 조합원이면 탈퇴·환급 대장에서 자격 상실로 정리합니다.' : '고쳤습니다.'); vJoin(); });
+  document.querySelectorAll('.jrf').forEach(b => b.onclick = () => { S.rfPre = { join_id: b.dataset.id, kind: b.dataset.k }; go('refund'); });
+  document.querySelectorAll('.jsc').forEach(b => b.onclick = () => { S.jnSuc = b.dataset.id; vJoin(); });
+  document.querySelectorAll('.jdel').forEach(b => b.onclick = () => { const r = rows.find(x => x.id === b.dataset.id), tr = b.closest('tr'); tr.style.display = 'none';
+    undoToast(`${r.name} 가입 신청을 지웠습니다.`, () => { tr.style.display = ''; }, async () => { await q(sb.from('join_contracts').delete().eq('id', r.id)); vJoin(); }); });
+  if ($('#jsgo')) { $('#jsx').onclick = () => { S.jnSuc = null; vJoin(); };
+    $('#jsgo').onclick = async () => { if (!$('#jsn').value.trim()) return toast('새 조합원 이름을 넣습니다.', true);
+      await call('join_succeed', { p_id: S.jnSuc, p_to_name: $('#jsn').value.trim(), p_kind: $('#jsk').value, p_date: $('#jsd').value, p_birth: $('#jsb').value || null, p_phone: $('#jsp').value.trim() || null }); S.jnSuc = null; toast('승계했습니다. 낸 돈과 안 낸 회차를 새 조합원에게 넘겼습니다.'); vJoin(); }; }
+}
+
+async function vRefund() {
+  const W = can.write(), [rows, joins] = await Promise.all([call('refund_list', { p_union: S.U }), call('join_list', { p_union: S.U })]), T = today(), pre = S.rfPre || {}; S.rfPre = null;
+  const live = rows.filter(r => r.state !== 'cancelled'), open = live.filter(r => ['req', 'confirmed', 'held'].includes(r.state)), late = open.filter(r => r.due_on && r.due_on < T);
+  const cand = joins.filter(j => ['deposit', 'member'].includes(j.state) && !live.some(r => r.join_id === j.id && r.state !== 'paid'));
+  const banks = hBanks(['138', '139']);
+  $('#main').innerHTML = footList(['조합에서 나가는 사람에게 돌려줄 돈을 한 건 한 줄로 관리합니다.', '청약 철회(예치 후 30일 안)는 공제 없이 전액 돌려줍니다. 철회 의사가 도달한 날부터 7일 안에 예치기관에 반환을 요청합니다.', '탈퇴, 제명, 자격 상실은 규약에 따라 공제하고 돌려줍니다. 공제 근거를 꼭 적습니다.', '순서는 접수, 확정, 지급입니다. 확정과 지급 때 전표 초안을 만듭니다.', '신탁사가 지급을 미루면 [보류]로 사유를 남깁니다. 나눠서 여러 번 지급할 수 있습니다.'])
+    + `<div class="kpi"><div><span>진행 중</span><b>${open.length}건</b><span style="display:block">남은 금액 ${fmt(hSum(open.filter(r => r.state !== 'req'), 'remain') + hSum(open.filter(r => r.state === 'req'), 'amount'))}</span></div><div><span>기한 지남</span><b style="${late.length ? 'color:var(--red)' : ''}">${late.length}건</b></div>
+       <div><span>보류</span><b>${live.filter(r => r.state === 'held').length}건</b></div><div><span>지급 완료</span><b>${live.filter(r => r.state === 'paid').length}건</b><span style="display:block">${fmt(hSum(live, 'paid_total'))}</span></div><div><span>공제금 · 지연손해금</span><b>${fmt(hSum(live.filter(r => r.state !== 'req'), 'deduct'))}</b><span style="display:block">지연손해금 ${fmt(hSum(live, 'interest_total'))}</span></div></div>`
+    + (W ? `<div class="card"><h2>환급 건 만들기</h2><div class="bar">
+        <label class="f">대상<select id="rfj" style="min-width:170px"><option value="">고르기</option>${cand.map(j => `<option value="${j.id}" ${pre.join_id === j.id ? 'selected' : ''}>${esc(j.no || '')} ${esc(j.name)} (${JOIN_ST[j.state][1]})</option>`).join('')}</select></label>
+        <label class="f">구분<select id="rfk">${Object.entries(REFUND_KIND).map(([k, l]) => `<option value="${k}" ${pre.kind === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+        <label class="f">의사가 도달한 날<input type="date" id="rfd" value="${T}"></label><label class="f">낸 돈<input id="rfp" inputmode="numeric" style="width:140px;text-align:right" placeholder="자동"></label>
+        <label class="f">공제액<input id="rfc" inputmode="numeric" style="width:120px;text-align:right" value="0"></label><label class="f" style="flex:1;min-width:220px">공제 근거<input id="rfb" placeholder="규약 제○조, 총회 의결, 판결"></label>
+        <label class="f">지급 기한<input type="date" id="rfu"></label><button class="btn pri" id="rfadd">만들기</button></div>
+        <ul class="foot"><li id="rfhint">대상을 고르면 낸 돈을 보여 줍니다.</li><li>낸 돈은 가입비등과 분담금 수납 원금을 더한 금액입니다. 비워 두면 자동으로 넣고, 다르면 고쳐 넣습니다.</li><li>청약 철회는 기한을 도달일부터 17일(요청 7일 + 반환 10일)로 자동으로 넣습니다.</li><li>판결로 돌려주는 돈은 "판결"로 넣고, 판결문의 금액에 맞게 낸 돈과 공제액을 고칩니다.</li></ul></div>` : '')
+    + `<div class="bar"><span class="mute">${live.length}건</span><span class="sp"></span>${W ? `<label class="f">처리일<input type="date" id="rfday" value="${T}"></label><label class="f">지급 계좌<select id="rfbank"><option value="">자동(신탁 전 138, 신탁 후 139)</option>${banks.map(a => `<option value="${a.code}">${a.code} ${esc(a.name)}</option>`).join('')}</select></label><label class="f">보류 사유<input id="rfhr" style="width:200px" placeholder="대리사무계약 조항 등"></label>` : ''}<button class="btn" id="rfx">엑셀</button></div>`
+    + table([{ h: '번호·이름', f: r => `<span style="white-space:nowrap">${esc(r.no || '')} ${esc(r.name)}</span>` }, { h: '구분', f: r => REFUND_KIND[r.kind] }, { h: '도달일', k: 'requested_on' }, { h: '낸 돈', k: 'paid_in', n: 1 },
+      { h: '공제', n: 1, f: r => +r.deduct ? `${fmt(r.deduct)}<br><span class="mute">${esc(r.deduct_basis || '')}</span>` : '0' }, { h: '환급액', k: 'amount', n: 1 },
+      { h: '기한', f: r => r.due_on ? (r.due_on < T && ['req', 'confirmed', 'held'].includes(r.state) ? `<span class="chip c-bad">${r.due_on} 지남</span>` : r.due_on) : '' },
+      { h: '지급 · 남은 금액', n: 1, f: r => r.state === 'req' ? '' : `${fmt(r.paid_total)}${r.pays > 1 ? ` <span class="mute">(${r.pays}회)</span>` : ''}<br><span class="mute">남음 ${fmt(r.remain)}</span>${+r.interest_total ? `<br><span class="mute">지연 ${fmt(r.interest_total)} · 원천 ${fmt(r.wht_total)}</span>` : ''}` },
+      { h: '상태', f: r => hChip(REFUND_ST, r.state) + (r.state === 'held' ? `<br><span class="mute">${esc(r.hold_reason || '')}</span>` : '') },
+      { h: '', f: r => !W ? '' : r.state === 'req' ? `<span style="white-space:nowrap"><button class="btn sm pri rfcf" data-id="${r.id}">확정</button> <button class="btn sm rfcn" data-id="${r.id}">취소</button></span>`
+        : r.state === 'confirmed' ? `<input class="rfamt" data-id="${r.id}" value="${(+r.remain).toLocaleString('ko-KR')}" style="width:118px;text-align:right" aria-label="지급액"><br><input class="rfint" data-id="${r.id}" placeholder="지연손해금" style="width:118px;text-align:right" aria-label="지연손해금"><br><input class="rfwht" data-id="${r.id}" placeholder="원천세" style="width:118px;text-align:right" aria-label="원천세"><br><span style="white-space:nowrap"><button class="btn sm pri rfpay" data-id="${r.id}">지급</button> <button class="btn sm rfhold" data-id="${r.id}">보류</button>${+r.paid_total ? '' : ` <button class="btn sm rfcn" data-id="${r.id}">취소</button>`}</span>`
+        : r.state === 'held' ? `<button class="btn sm rfun" data-id="${r.id}">보류 풀기</button>` : '' }], live, { empty: '환급 건이 없습니다.' })
+    + `<ul class="foot"><li>지연손해금을 넣으면 원천세 칸에 22%(기타소득 20%와 지방소득세 2%)를 채워 줍니다. 다르면 고칩니다.</li><li>확정하면 그 사람의 세대를 닫고, 아직 한 푼도 안 들어온 회차를 지웁니다.</li><li>확정을 되돌리려면 전표 화면에서 취소전표를 넣은 뒤 [취소]를 누릅니다.</li></ul>`;
+  $('#rfx').onclick = () => xlsxDownload(`탈퇴·환급 대장_${S.uname}.xlsx`, { 환급: live.map(r => ({ 가입번호: r.no || '', 이름: r.name, 구분: REFUND_KIND[r.kind], 도달일: r.requested_on, '낸 돈': +r.paid_in, 공제액: +r.deduct, '공제 근거': r.deduct_basis || '', 환급액: +r.amount, '지급 기한': r.due_on || '', 확정일: r.confirm_on || '', 지급액: +r.paid_total, '남은 금액': +r.remain, 지연손해금: +r.interest_total, 원천세: +r.wht_total, 상태: REFUND_ST[r.state][1], '보류 사유': r.hold_reason || '' })) });
+  if (!W) return;
+  hNum($('#rfp')); hNum($('#rfc')); document.querySelectorAll('.rfamt, .rfint, .rfwht').forEach(hNum);
+  const hint = () => { const j = joins.find(x => x.id === $('#rfj').value); $('#rfhint').textContent = j ? `${j.name}: 낸 돈 ${fmt(j.paid)} (가입비등 ${fmt(j.fee)} 포함)${j.state === 'deposit' ? `, 청약 철회 기한 ${j.cool_until}` : ''}` : '대상을 고르면 낸 돈을 보여 줍니다.'; };
+  $('#rfj').onchange = hint; hint();
+  const add = async () => {
+    if (!$('#rfj').value) return toast('대상을 고릅니다.', true);
+    await call('refund_open', { p_join: $('#rfj').value, p_kind: $('#rfk').value, p_requested: $('#rfd').value || null, p_deduct: toNum($('#rfc').value) || 0, p_basis: $('#rfb').value.trim() || null, p_due: $('#rfu').value || null, p_paid_in: $('#rfp').value.trim() === '' ? null : toNum($('#rfp').value), p_note: null });
+    toast('환급 건을 만들었습니다. 금액을 확인하고 [확정]을 누릅니다.'); vRefund();
+  };
+  $('#rfadd').onclick = add; hEnter(['rfd', 'rfp', 'rfc', 'rfb', 'rfu'], add);
+  document.querySelectorAll('.rfint').forEach(el => el.addEventListener('change', () => { const w = document.querySelector(`.rfwht[data-id="${el.dataset.id}"]`); if (w && w.value.trim() === '') w.value = Math.floor(toNum(el.value) * 0.22 / 10) * 10 ? (Math.floor(toNum(el.value) * 0.22 / 10) * 10).toLocaleString('ko-KR') : ''; }));
+  document.querySelectorAll('.rfcf').forEach(b => b.onclick = async () => { await call('refund_confirm', { p_id: b.dataset.id, p_date: $('#rfday').value }); toast('확정했습니다. 전표 초안을 만들었습니다.'); vRefund(); });
+  document.querySelectorAll('.rfcn').forEach(b => b.onclick = async () => { await call('refund_cancel', { p_id: b.dataset.id }); toast('취소했습니다. 계약은 원래 상태로 돌아갑니다. 지워진 회차는 추가분담금 화면에서 다시 부과합니다.'); vRefund(); });
+  document.querySelectorAll('.rfpay').forEach(b => b.onclick = async () => { const v = c => toNum((document.querySelector(`.${c}[data-id="${b.dataset.id}"]`) || {}).value || '') || 0;
+    await call('refund_pay', { p_id: b.dataset.id, p_date: $('#rfday').value, p_amount: v('rfamt'), p_interest: v('rfint'), p_wht: v('rfwht'), p_bank: $('#rfbank').value || null }); toast('지급 전표 초안을 만들었습니다. 신탁계좌에서 나가면 인출 요청서에 넣습니다.'); vRefund(); });
+  document.querySelectorAll('.rfhold').forEach(b => b.onclick = async () => { if (!$('#rfhr').value.trim()) { $('#rfhr').focus(); return toast('위쪽 "보류 사유" 칸에 사유를 적고 다시 누릅니다.', true); } await call('refund_hold', { p_id: b.dataset.id, p_on: true, p_reason: $('#rfhr').value.trim() }); toast('보류로 바꿨습니다.'); vRefund(); });
+  document.querySelectorAll('.rfun').forEach(b => b.onclick = async () => { await call('refund_hold', { p_id: b.dataset.id, p_on: false, p_reason: null }); toast('보류를 풀었습니다.'); vRefund(); });
+}
+
+async function vLand() {
+  const W = can.write(), [rows, st] = await Promise.all([q(sb.from('land_parcels').select('*').eq('union_id', S.U).order('lot')), call('land_status', { p_union: S.U })]), T = today();
+  const pc = v => v == null ? '0%' : (+v).toFixed(2).replace(/\.?0+$/, '') + '%', m2 = v => (+v || 0).toLocaleString('ko-KR', { maximumFractionDigits: 2 });
+  const mark = (v, need) => `<span class="chip ${+v >= need ? 'c-ok' : 'c-mute'}">${need}% ${+v >= need ? '충족' : '미달'}</span>`;
+  const banks = hBanks(['139']);
+  $('#main').innerHTML = footList(['사업 구역의 땅을 필지마다 한 줄로 관리합니다. 확보율은 면적으로 계산합니다.', '사용권원은 사용승낙, 매매계약, 소유권을 더한 것입니다. 구역에서 뺀 필지는 계산에서 뺍니다.', '계약금·중도금·잔금을 넣으면 전표 초안을 만듭니다. 잔금을 치르면 토지(170)로 올립니다.', '못 산 땅은 상태를 "매도청구"로 바꾸고 매도청구 대장에서 이어 갑니다.'])
+    + `<div class="kpi"><div><span>사업 구역</span><b>${m2(st.total)}㎡</b><span style="display:block">${st.n}필지</span></div><div><span>사용권원</span><b>${pc(st.use_pct)}</b><span style="display:block">${mark(st.use_pct, 50)} ${mark(st.use_pct, 80)} ${mark(st.use_pct, 95)}</span></div>
+       <div><span>매매계약(소유권 포함)</span><b>${pc(st.contract_pct)}</b><span style="display:block">${mark(st.contract_pct, 80)}</span></div><div><span>소유권</span><b>${pc(st.own_pct)}</b><span style="display:block">${mark(st.own_pct, 15)} ${mark(st.own_pct, 80)}</span></div>
+       <div><span>매매대금 · 준 돈</span><b>${fmt(st.price)}</b><span style="display:block">준 돈 ${fmt(st.paid)}</span></div></div>
+       <ul class="foot"><li>현행: 모집 신고는 사용권원 50%, 설립인가는 사용권원 80%와 소유권 15%입니다(주택법 제11조의3, 제11조).</li><li>매도청구는 사용권원 95% 이상이면 모든 소유자에게, 그보다 적으면 10년 이상 보유한 사람을 빼고 합니다(제22조). 10년 보유 필지 가운데 못 산 면적은 ${m2(st.held10_area)}㎡입니다.</li><li>2026.9.8. 공포된 개정법은 매매계약 80%와 소유권 80% 기준을 넣었습니다. 시행일과 경과규정은 법령으로 확인합니다.</li></ul>`
+    + (W ? `<div class="card"><h2>필지 넣기</h2><div class="bar"><label class="f">지번<input id="ldl" style="width:110px"></label><label class="f">면적(㎡)<input id="lda" style="width:90px;text-align:right"></label><label class="f">지목<input id="ldu" style="width:70px"></label><label class="f">소유자<input id="ldo" style="width:120px"></label>
+        <label class="f">소유자 구분<select id="ldk">${Object.entries(LAND_OWN).map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select></label><label class="f">확보 방법<select id="ldw">${Object.entries(LAND_WAY).map(([k, l]) => `<option value="${k}">${l}</option>`).join('')}</select></label>
+        <label class="f">매매대금<input id="ldp" inputmode="numeric" style="width:140px;text-align:right"></label><label class="f">계약일<input type="date" id="ldc"></label><label class="f">잔금일<input type="date" id="ldb"></label>
+        <label class="f"><span>10년 이상 보유</span><input type="checkbox" id="ld10"></label><button class="btn pri" id="ldadd">넣기</button></div>
+        <div class="bar"><input type="file" id="ldf" accept=".xlsx,.xls,.csv"><button class="btn" id="ldup">엑셀 올리기</button><span class="mute">엑셀 열: 지번, 면적, 지목, 소유자, 매매대금</span></div></div>` : '')
+    + `<div class="bar"><span class="mute">${rows.length}필지</span><span class="sp"></span>${W ? `<label class="f">처리일<input type="date" id="lday" value="${T}"></label><label class="f">계좌<select id="lbank">${banks.map(a => `<option value="${a.code}" ${a.code === '139' ? 'selected' : ''}>${a.code} ${esc(a.name)}</option>`).join('')}</select></label>` : ''}<button class="btn" id="ldx">엑셀</button></div>`
+    + table([{ h: '지번', f: r => `<span style="white-space:nowrap">${esc(r.lot)}</span>${r.held_10y ? '<br><span class="chip c-mute">10년 보유</span>' : ''}` }, { h: '면적', n: 1, f: r => m2(r.area) }, { h: '소유자', f: r => `<span style="white-space:nowrap">${esc(r.owner || '')}</span><br><span class="mute" style="white-space:nowrap">${LAND_OWN[r.owner_kind]} · ${LAND_WAY[r.way]}</span>` },
+      { h: '상태 · 사용승낙 만료', f: r => (W && !['contract', 'owned'].includes(r.state) ? `<select class="lst" data-id="${r.id}" aria-label="상태" style="width:132px">${['none', 'consent', 'claim', 'owned', 'excluded'].map(k => `<option value="${k}" ${r.state === k ? 'selected' : ''}>${LAND_ST[k][1]}${k === 'owned' ? '(무상·신탁)' : ''}</option>`).join('')}</select>` : hChip(LAND_ST, r.state))
+        + (r.state === 'consent' ? '<br>' + (W ? `<input type="date" class="lfd" data-id="${r.id}" data-k="consent_until" value="${r.consent_until || ''}" style="width:132px" aria-label="사용승낙 만료">` : `<span class="mute">${r.consent_until || ''}</span>`) + (r.consent_until && r.consent_until < T ? ' <span class="chip c-bad">만료</span>' : '') : '') },
+      { h: '매매대금', n: 1, f: r => W && r.state !== 'owned' && !+r.paid ? `<input class="lfd lnum" data-id="${r.id}" data-k="price" value="${r.price != null ? (+r.price).toLocaleString('ko-KR') : ''}" style="width:122px;text-align:right" aria-label="매매대금">` : r.price != null ? fmt(r.price) : '' },
+      { h: '계약일 · 잔금일', f: r => W && r.state !== 'owned' ? `<input type="date" class="lfd" data-id="${r.id}" data-k="contract_on" value="${r.contract_on || ''}" style="width:132px" aria-label="계약일"><br><input type="date" class="lfd" data-id="${r.id}" data-k="balance_due" value="${r.balance_due || ''}" style="width:132px" aria-label="잔금일">` : `${r.contract_on || ''}${r.reg_on ? `<br><span class="mute">이전 ${r.reg_on}</span>` : ''}` },
+      { h: '준 돈', n: 1, f: r => +r.paid ? `${fmt(r.paid)}${r.state === 'contract' ? `<br><span class="mute">남음 ${fmt(r.price - r.paid)}</span>` : ''}${r.state === 'contract' && r.balance_due && r.balance_due < T ? '<br><span class="chip c-bad">잔금일 지남</span>' : ''}` : '' },
+      { h: '', f: r => !W || ['owned', 'excluded'].includes(r.state) ? '' : `<select class="lpk" data-id="${r.id}" aria-label="지급 구분" style="width:124px"><option value="down">계약금</option><option value="mid">중도금</option><option value="balance">잔금·이전</option>${r.state === 'contract' ? '<option value="forfeit">해약(계약금 포기)</option><option value="return">해약(매도인, 돌려받음)</option>' : ''}</select><br><input class="lpa lnum" data-id="${r.id}" style="width:124px;text-align:right" placeholder="금액" aria-label="금액"><br><span style="white-space:nowrap"><button class="btn sm pri lpgo" data-id="${r.id}">처리</button>${!+r.paid ? ` <button class="btn sm ldel" data-id="${r.id}">지우기</button>` : ''}</span>` }], rows, { empty: '필지가 없습니다.' })
+    + `<ul class="foot"><li>잔금은 매매대금에서 이미 준 돈을 뺀 금액과 같아야 합니다. 대금이 바뀌면 매매대금을 먼저 고칩니다.</li><li>조합이 계약을 깨면 준 계약금을 잡손실로, 매도인이 깨서 배액을 돌려받으면 차액을 잡이익으로 잡습니다.</li><li>취득세, 중개수수료, 등기비용은 전표 화면에서 토지(170)에 더해 넣습니다.</li></ul>`;
+  $('#ldx').onclick = () => xlsxDownload(`토지 확보 대장_${S.uname}.xlsx`, { 토지: rows.map(r => ({ 지번: r.lot, 면적: +r.area, 지목: r.land_use || '', 소유자: r.owner || '', '소유자 구분': LAND_OWN[r.owner_kind], '확보 방법': LAND_WAY[r.way], 상태: LAND_ST[r.state][1], '10년 보유': r.held_10y ? '예' : '', '사용승낙 만료': r.consent_until || '', 매매대금: r.price != null ? +r.price : '', 계약일: r.contract_on || '', 잔금일: r.balance_due || '', '준 돈': +r.paid, 이전일: r.reg_on || '' })) });
+  if (!W) return;
+  hNum($('#ldp')); document.querySelectorAll('.lnum').forEach(hNum);
+  const add = async () => {
+    if (!$('#ldl').value.trim() || !(toNum($('#lda').value) > 0)) return toast('지번과 면적을 넣습니다.', true);
+    await q(sb.from('land_parcels').insert({ union_id: S.U, lot: $('#ldl').value.trim(), area: toNum($('#lda').value), land_use: $('#ldu').value.trim() || null, owner: $('#ldo').value.trim() || null, owner_kind: $('#ldk').value, way: $('#ldw').value, held_10y: $('#ld10').checked, price: $('#ldp').value.trim() === '' ? null : toNum($('#ldp').value), contract_on: $('#ldc').value || null, balance_due: $('#ldb').value || null }));
+    toast('넣었습니다.'); vLand();
+  };
+  $('#ldadd').onclick = add; hEnter(['ldl', 'lda', 'ldu', 'ldo', 'ldp', 'ldc', 'ldb'], add);
+  $('#ldup').onclick = async () => {
+    const f = $('#ldf').files[0]; if (!f) return toast('파일을 고르세요', true);
+    const { head, rows: xr } = await readSheet(f, /지번/); const c = re => col(head, re), C = { l: c(/지번/), a: c(/면적/), u: c(/지목/), o: c(/소유자/), p: c(/매매대금|대금/) };
+    if (C.l < 0 || C.a < 0) return toast('지번, 면적 칸을 찾지 못했습니다: ' + head.join(', '), true);
+    const have = new Set(rows.map(r => r.lot)), send = xr.map(r => ({ union_id: S.U, lot: String(r[C.l] ?? '').trim(), area: toNum(r[C.a]), land_use: C.u >= 0 ? String(r[C.u] ?? '').trim() || null : null, owner: C.o >= 0 ? String(r[C.o] ?? '').trim() || null : null, price: C.p >= 0 && String(r[C.p] ?? '').trim() !== '' ? toNum(r[C.p]) : null })).filter(r => r.lot && r.area > 0 && !have.has(r.lot));
+    if (!send.length) return toast('넣을 줄이 없습니다. 이미 있는 지번은 건너뜁니다.', true);
+    await q(sb.from('land_parcels').insert(send)); toast(`${send.length}필지를 넣었습니다.`); vLand();
+  };
+  document.querySelectorAll('.lst').forEach(el => el.onchange = async () => { const p = { state: el.value }; if (el.value === 'consent') p.consent_on = T; if (el.value === 'owned') p.reg_on = T;
+    await q(sb.from('land_parcels').update(p).eq('id', el.dataset.id)); toast(el.value === 'claim' ? '매도청구로 바꿨습니다. 매도청구 대장에 소유자를 넣고 이어 갑니다.' : '고쳤습니다.'); vLand(); });
+  document.querySelectorAll('.lfd').forEach(el => el.onchange = async () => { const k = el.dataset.k, v = k === 'price' ? (el.value.trim() === '' ? null : toNum(el.value)) : el.value || null; await q(sb.from('land_parcels').update({ [k]: v }).eq('id', el.dataset.id)); toast('고쳤습니다.'); vLand(); });
+  document.querySelectorAll('.lpgo').forEach(b => b.onclick = async () => { const id = b.dataset.id, k = document.querySelector(`.lpk[data-id="${id}"]`).value, a = toNum(document.querySelector(`.lpa[data-id="${id}"]`).value) || 0;
+    if (k !== 'forfeit' && !(a > 0)) return toast('금액을 넣습니다.', true);
+    await call('land_pay', { p_id: id, p_date: $('#lday').value, p_kind: k, p_amount: a, p_bank: $('#lbank').value }); toast('전표 초안을 만들었습니다. 신탁계좌에서 나가면 인출 요청서에 넣습니다.'); vLand(); });
+  document.querySelectorAll('.ldel').forEach(b => b.onclick = () => { const r = rows.find(x => x.id === b.dataset.id), tr = b.closest('tr'); tr.style.display = 'none';
+    undoToast(`${r.lot} 필지를 지웠습니다.`, () => { tr.style.display = ''; }, async () => { await q(sb.from('land_parcels').delete().eq('id', r.id)); vLand(); }); });
+}
+
+async function vTrust() {
+  const W = can.write(), [cand, reqs] = await Promise.all([call('trust_candidates', { p_union: S.U }), call('trust_list', { p_union: S.U })]), T = today();
+  const wait = reqs.filter(r => ['requested', 'held', 'approved'].includes(r.state));
+  $('#main').innerHTML = footList(['조합 돈은 신탁업자가 보관합니다. 신탁계좌(139)에서 돈을 꺼내려면 신탁사에 인출을 요청합니다.', '신탁계좌에서 나가는 전표를 먼저 만들고, 그 전표들을 묶어 요청서를 만듭니다.', '신탁사의 답에 따라 승인, 보류, 반려로 바꾸고, 돈이 나가면 지급 완료로 바꿉니다.', '반려된 요청서의 전표는 다시 고를 수 있습니다. 프로그램이 돈을 직접 보내지는 않습니다.'])
+    + `<div class="kpi"><div><span>요청서에 안 넣은 전표</span><b style="${cand.length ? 'color:var(--amber)' : ''}">${cand.length}건</b><span style="display:block">${fmt(hSum(cand, 'amount'))}</span></div><div><span>답을 기다리는 요청서</span><b>${reqs.filter(r => r.state === 'requested').length}건</b></div><div><span>보류</span><b>${reqs.filter(r => r.state === 'held').length}건</b></div>
+       <div><span>승인되고 아직 안 나간 돈</span><b>${fmt(hSum(reqs.filter(r => r.state === 'approved'), 'total'))}</b></div><div><span>지급 완료</span><b>${reqs.filter(r => r.state === 'paid').length}건</b><span style="display:block">${fmt(hSum(reqs.filter(r => r.state === 'paid'), 'total'))}</span></div></div>`
+    + `<div class="card"><h2>1. 요청할 전표 고르기</h2>` + table([...(W ? [{ h: '<input type="checkbox" id="tall" aria-label="모두 고르기">', f: r => `<input type="checkbox" class="tck" value="${r.header_id}" aria-label="고르기">` }] : []), { h: '전표일', k: 'jdate' }, { h: '내용', f: r => esc((r.memo || '').replace(/ 초안$/, '')) }, { h: '받는 곳', k: 'payee' }, { h: '금액', k: 'amount', n: 1 }, { h: '전표', f: r => r.status === 'approved' ? '<span class="chip c-ok">결재</span>' : '<span class="chip c-mute">초안</span>' }], cand, { empty: '신탁계좌에서 나가는 전표 가운데 요청서에 안 넣은 것이 없습니다.' })
+    + (W ? `<div class="bar"><label class="f">요청일<input type="date" id="tday" value="${T}"></label><label class="f" style="flex:1">메모<input id="tnote" placeholder="12월 2차, 토지 잔금 등"></label><button class="btn pri" id="tmk">고른 전표로 요청서 만들기</button></div>` : '') + `</div>`
+    + `<div class="card"><h2>2. 요청서</h2>${W ? `<div class="bar"><label class="f">날짜<input type="date" id="tdt" value="${T}"></label><label class="f" style="flex:1">보류·반려 사유<input id="trs" placeholder="증빙 보완 요청, 대리사무계약 조항 등"></label></div>` : ''}`
+    + table([{ h: '호', f: r => r.no + '호' }, { h: '요청일', k: 'requested_on' }, { h: '건수', k: 'n', n: 1 }, { h: '금액', k: 'total', n: 1 }, { h: '상태', f: r => hChip(TRUST_ST, r.state) + (r.reason && ['held', 'rejected'].includes(r.state) ? `<br><span class="mute">${esc(r.reason)}</span>` : '') },
+      { h: '승인·지급일', f: r => [r.decided_on && ['approved', 'paid'].includes(r.state) ? '승인 ' + r.decided_on : '', r.paid_on ? '지급 ' + r.paid_on : ''].filter(Boolean).join('<br>') }, { h: '메모', k: 'note' },
+      { h: '', f: r => `<span style="white-space:nowrap">${!W ? '' : r.state === 'requested' ? `<button class="btn sm pri tst" data-id="${r.id}" data-s="approved">승인</button> <button class="btn sm tst" data-id="${r.id}" data-s="held">보류</button> <button class="btn sm tst" data-id="${r.id}" data-s="rejected">반려</button> `
+        : r.state === 'held' ? `<button class="btn sm pri tst" data-id="${r.id}" data-s="approved">승인</button> <button class="btn sm tst" data-id="${r.id}" data-s="rejected">반려</button> ` : r.state === 'approved' ? `<button class="btn sm pri tst" data-id="${r.id}" data-s="paid">지급 완료</button> <button class="btn sm tst" data-id="${r.id}" data-s="requested">승인 취소</button> ` : ''}<button class="btn sm tpr" data-id="${r.id}">인쇄</button></span>` }], reqs, { empty: '요청서가 없습니다.' })
+    + `<ul class="foot"><li>지급 완료로 바꾼 뒤 전표 화면에서 그 전표들을 결재합니다.</li><li>신탁계좌에서 나간 전표가 요청서 없이 결재되면 감사 점검에 표시합니다.</li><li>요청한 지 14일이 지나도 답이 없으면 감사 점검에 표시합니다.</li></ul></div>`;
+  document.querySelectorAll('.tpr').forEach(b => b.onclick = () => { const r = reqs.find(x => x.id === b.dataset.id), w = window.open('', '_blank'); if (!w) return toast('팝업이 막혀 있습니다. 이 사이트의 팝업을 허용합니다.', true);
+    w.document.write(`<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>자금 인출 요청서 ${r.no}호</title><style>body{font-family:'Malgun Gothic',sans-serif;margin:36px;color:#111}h1{text-align:center;font-size:22px;letter-spacing:4px}table{width:100%;border-collapse:collapse;margin:14px 0}th,td{border:1px solid #444;padding:6px 8px;font-size:13px}th{background:#f0f0f0}td.n{text-align:right}.sg td{height:64px;text-align:center;vertical-align:top}@media print{button{display:none}}</style></head><body>
+      <h1>자금 인출 요청서</h1><p>요청 번호: ${r.no}호 &nbsp; 요청일: ${r.requested_on}</p><p>아래와 같이 신탁계좌(자금관리 대리사무 계좌)에서 자금 인출을 요청합니다.</p>
+      <table><tr><th>순번</th><th>전표일</th><th>내용</th><th>받는 곳</th><th>금액(원)</th></tr>${r.items.map((i, n) => `<tr><td>${n + 1}</td><td>${i.jdate || ''}</td><td>${esc((i.memo || '').replace(/ 초안$/, ''))}</td><td>${esc(i.payee || '')}</td><td class="n">${fmt(i.amount)}</td></tr>`).join('')}<tr><th colspan="4">합계</th><td class="n"><b>${fmt(r.total)}</b></td></tr></table>
+      <p>붙임: 계약서, 세금계산서, 의결서 등 증빙 각 1부.${r.note ? ' 메모: ' + esc(r.note) : ''}</p>
+      <table class="sg"><tr><th>조합(조합장)</th><th>업무대행자</th><th>시공자(공동사업주체)</th><th>신탁업자 확인</th></tr><tr><td><br>${esc(S.uname)}<br>(인)</td><td><br>(인)</td><td><br>(인)</td><td><br>(인)</td></tr></table>
+      <p><button onclick="window.print()">인쇄</button></p></body></html>`); w.document.close(); });
+  if (!W) return;
+  if ($('#tall')) $('#tall').onchange = e => document.querySelectorAll('.tck').forEach(x => { x.checked = e.target.checked; });
+  $('#tmk').onclick = async () => { const ids = [...document.querySelectorAll('.tck:checked')].map(x => x.value); if (!ids.length) return toast('요청서에 넣을 전표를 고릅니다.', true);
+    await call('trust_make', { p_union: S.U, p_date: $('#tday').value, p_headers: ids, p_note: $('#tnote').value.trim() || null }); toast(`전표 ${ids.length}건으로 요청서를 만들었습니다. [인쇄]로 뽑아 신탁사에 냅니다.`); vTrust(); };
+  document.querySelectorAll('.tst').forEach(b => b.onclick = async () => { const s = b.dataset.s; if (['held', 'rejected'].includes(s) && !$('#trs').value.trim()) { $('#trs').focus(); return toast('위쪽 "보류·반려 사유" 칸에 사유를 적고 다시 누릅니다.', true); }
+    await call('trust_set', { p_id: b.dataset.id, p_state: s, p_date: ['approved', 'paid'].includes(s) ? $('#tdt').value : null, p_reason: ['held', 'rejected'].includes(s) ? $('#trs').value.trim() : null }); toast(({ approved: '승인으로 바꿨습니다.', held: '보류로 바꿨습니다.', rejected: '반려로 바꿨습니다. 전표를 고친 뒤 새 요청서를 만듭니다.', paid: '지급 완료로 바꿨습니다. 전표 화면에서 결재합니다.', requested: '요청 상태로 되돌렸습니다.' })[s]); vTrust(); });
 }
 
 /* ===== 6-3. 보상 대장(재개발) ===== */
