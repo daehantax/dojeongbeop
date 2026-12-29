@@ -66,6 +66,8 @@
    "제48조",
    "제49조",
    "제50조",
+   "제50조의3",
+   "제51조",
    "제52조",
    "제53조",
    "제53조의2",
@@ -211,6 +213,7 @@
   ],
   "articles_cited": [
    "제2조",
+   "제3조",
    "제7조",
    "제9조",
    "제10조",
@@ -245,7 +248,11 @@
    "제42조",
    "제43조",
    "제45조",
+   "제46조",
+   "제46조의2",
    "제47조",
+   "제48조",
+   "제50조",
    "제54조",
    "제55조",
    "제59조",
@@ -355,7 +362,6 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
-   "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
@@ -414,7 +420,6 @@
    "docs/accounting/회계처리-기준.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md"
   ]
@@ -435,6 +440,7 @@
    "제87조",
    "제88조",
    "제89조",
+   "제94조",
    "제95조",
    "제97조의2",
    "제104조",
@@ -490,15 +496,11 @@
    "소득령"
   ],
   "articles_cited": [
-   "제3조",
    "제4조의2",
    "제12조",
    "제45조",
    "제46조",
    "제51조",
-   "제64조",
-   "제72조",
-   "제74조",
    "제106조",
    "제155조",
    "제156조의2",
@@ -525,7 +527,6 @@
    "docs/remodel/index.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
-   "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md",
@@ -598,6 +599,7 @@
    "제5조의2",
    "제28조",
    "제29조",
+   "제39조",
    "제64조",
    "제80조",
    "제81조",
@@ -751,9 +753,11 @@
    "지방세법"
   ],
   "articles_cited": [
+   "제2조",
    "제3조의2",
    "제7조",
    "제9조",
+   "제10조의2",
    "제10조의4",
    "제10조의5",
    "제10조의6",
@@ -880,6 +884,7 @@
    "docs/redev/15-도시정비형-재개발.md",
    "docs/redev/index.md",
    "docs/remodel/12-사용검사-입주.md",
+   "docs/stages/05-사업시행계획인가.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ]
@@ -1054,7 +1059,6 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
-   "docs/stages/05-사업시행계획인가.md",
    "docs/stages/14-해산-청산.md"
   ]
  },
@@ -1166,6 +1170,7 @@
    "docs/remodel/15-부록-입주자대표회의.md",
    "docs/remodel/index.md",
    "docs/stages/03-조합설립.md",
+   "docs/stages/05-사업시행계획인가.md",
    "docs/stages/09-일반분양.md"
   ]
  },
@@ -1177,12 +1182,14 @@
   "articles_cited": [
    "제2조",
    "제11조",
+   "제12조",
    "제38조"
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
    "docs/remodel/03-조합설립.md",
    "docs/stages/01-정비구역-지정.md",
+   "docs/stages/05-사업시행계획인가.md",
    "docs/stages/09-일반분양.md"
   ]
  },
@@ -1302,7 +1309,6 @@
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/13-청산금-현금청산.md",
    "docs/redev/index.md",
-   "docs/stages/05-사업시행계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ]
  },
@@ -1323,6 +1329,19 @@
    "docs/redev/02-추진위원회.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/index.md"
+  ]
+ },
+ {
+  "name": "공공주택 특별법",
+  "aliases": [
+   "공공주택 특별법",
+   "공공주택특별법"
+  ],
+  "articles_cited": [
+   "제50조의4"
+  ],
+  "pages": [
+   "docs/stages/05-사업시행계획인가.md"
   ]
  },
  {
