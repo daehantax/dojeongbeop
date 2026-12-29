@@ -54,6 +54,7 @@
    "제36조의3",
    "제37조",
    "제38조",
+   "제38조의2",
    "제39조",
    "제40조",
    "제41조",
@@ -87,6 +88,7 @@
    "제65조",
    "제66조",
    "제69조",
+   "제70조",
    "제72조",
    "제73조",
    "제73조의2",
@@ -273,7 +275,6 @@
    "제83조",
    "제87조의2",
    "제88조",
-   "제96조의2",
    "제102조",
    "제103조의2",
    "제129조",
@@ -374,7 +375,6 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/14-해산-청산.md"
   ]
@@ -459,6 +459,7 @@
    "제127조",
    "제128조",
    "제129조",
+   "제131조",
    "제164조"
   ],
   "pages": [
@@ -539,7 +540,6 @@
    "docs/remodel/index.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
-   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/13-청산금-재건축부담금.md",
@@ -592,7 +592,6 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/14-해산-청산.md"
@@ -643,7 +642,6 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
-   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md"
   ]
  },
@@ -709,7 +707,6 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
@@ -776,11 +773,17 @@
    "제20조",
    "제22조",
    "제28조",
+   "제30조",
+   "제32조",
    "제86조의2",
    "제87조",
+   "제103조의2",
    "제103조의29",
    "제106조",
-   "제107조"
+   "제107조",
+   "제108조",
+   "제109조",
+   "제112조"
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
@@ -836,6 +839,7 @@
    "제102조",
    "제103조의2",
    "제106조",
+   "제108조",
    "제166조"
   ],
   "pages": [
@@ -861,6 +865,7 @@
    "docs/remodel/08-매도청구.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
@@ -874,9 +879,15 @@
    "지특법"
   ],
   "articles_cited": [
+   "제2조",
+   "제30조",
+   "제32조",
+   "제64조",
    "제73조",
    "제73조의2",
-   "제74조"
+   "제74조",
+   "제84조",
+   "제88조"
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
@@ -893,6 +904,7 @@
    "docs/redev/index.md",
    "docs/remodel/12-사용검사-입주.md",
    "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ]
@@ -1056,6 +1068,9 @@
    "제111조",
    "제113조",
    "제157조",
+   "제280조",
+   "제281조",
+   "제312조",
    "제487조",
    "제673조"
   ],
@@ -1067,6 +1082,7 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
+   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/14-해산-청산.md"
   ]
  },
@@ -1078,10 +1094,12 @@
   "articles_cited": [
    "제9조",
    "제11조",
+   "제13조의2",
    "제125조",
    "제541조"
   ],
   "pages": [
+   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/14-해산-청산.md"
   ]
  },
@@ -1181,6 +1199,7 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md"
   ]
  },
@@ -1193,6 +1212,7 @@
    "제2조",
    "제11조",
    "제12조",
+   "제21조",
    "제38조"
   ],
   "pages": [
@@ -1200,6 +1220,7 @@
    "docs/remodel/03-조합설립.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/08-이주-철거-착공.md",
    "docs/stages/09-일반분양.md"
   ]
  },
@@ -1478,7 +1499,8 @@
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/14-해산-청산.md",
    "docs/garo/index.md",
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/stages/08-이주-철거-착공.md"
   ]
  },
  {
@@ -1543,7 +1565,8 @@
    "제4조"
   ],
   "pages": [
-   "docs/remodel/09-이주-착공-2차안전진단.md"
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/stages/08-이주-철거-착공.md"
   ]
  },
  {
@@ -1560,7 +1583,8 @@
    "제78조"
   ],
   "pages": [
-   "docs/remodel/09-이주-착공-2차안전진단.md"
+   "docs/remodel/09-이주-착공-2차안전진단.md",
+   "docs/stages/08-이주-철거-착공.md"
   ]
  },
  {
