@@ -2851,7 +2851,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 477,
+    "line": 484,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -3294,12 +3294,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 592,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false
-   },
-   {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
     "line": 61,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
@@ -3314,14 +3308,12 @@
   ],
   "pages": [
    "docs/redev/06-분양신청-종전자산평가.md",
-   "docs/redev/13-청산금-현금청산.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/redev/13-청산금-현금청산.md"
   ],
   "tracks": [
-   "재개발",
-   "재건축"
+   "재개발"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -4145,6 +4137,7 @@
   "article": "제11조",
   "raw": [
    "제11조",
+   "제11조 제1항",
    "제11조 제3항"
   ],
   "occurrences": [
@@ -4168,16 +4161,60 @@
     "section": "1. 준공인가 > 1-4. 재건축부담금의 자료 제출(재건축이익환수법§20)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 221,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md",
-   "docs/stages/11-준공-입주.md"
+   "docs/stages/11-준공-입주.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 3,
+  "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제11조의2",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제11조의2",
+  "raw": [
+   "제11조의2 제1항",
+   "제11조의2 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 219,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 220,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -4239,6 +4276,34 @@
   }
  },
  {
+  "key": "도시 및 주거환경정비법 시행령 제12조의2",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제12조의2",
+  "raw": [
+   "제12조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 233,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시 및 주거환경정비법 시행령 제13조",
   "type": "법령",
   "law": "도시 및 주거환경정비법 시행령",
@@ -4276,15 +4341,79 @@
     "section": "2. 정비구역 지정까지의 절차와 해제 > 2-4. 정비계획의 결정과 정비구역의 지정(도정법§8·§9·§15·§16)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 234,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/stages/01-정비구역-지정.md"
+   "docs/stages/01-정비구역-지정.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 4,
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제13조의2",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제13조의2",
+  "raw": [
+   "제13조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 236,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제14조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제14조",
+  "raw": [
+   "제14조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 237,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -4471,6 +4600,7 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제17조",
   "raw": [
+   "제17조",
    "제17조 제2항"
   ],
   "occurrences": [
@@ -4480,15 +4610,24 @@
     "section": "2. 실무: 주민이 먼저 확인할 일 > 2-4. 시행 방식 고르기(법§17③, §18, §19, §22)",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 102,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/garo/01-사업대상-확인.md"
+   "docs/garo/01-사업대상-확인.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
-   "가로주택"
+   "가로주택",
+   "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -5690,6 +5829,34 @@
   }
  },
  {
+  "key": "도시 및 주거환경정비법 시행령 제4조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제4조",
+  "raw": [
+   "제4조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 175,
+    "section": "2. 재건축부담금 > 2-5. 조합원별 분담과 감경",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시 및 주거환경정비법 시행령 제50조",
   "type": "법령",
   "law": "도시 및 주거환경정비법 시행령",
@@ -5896,34 +6063,6 @@
     "law_inferred": "section"
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 330,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 366,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 511,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-4. 현금청산금과 지연이자 회계처리",
-    "in_check_box": true,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 595,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
     "line": 60,
     "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
@@ -5940,14 +6079,13 @@
   ],
   "pages": [
    "docs/redev/06-분양신청-종전자산평가.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발",
    "재건축"
   ],
-  "count": 10,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -6205,6 +6343,50 @@
   }
  },
  {
+  "key": "도시 및 주거환경정비법 시행령 제6조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제6조",
+  "raw": [
+   "제6조 제1항",
+   "제6조 제3항",
+   "제6조 제6항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 115,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 119,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 119,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시 및 주거환경정비법 시행령 제70조",
   "type": "법령",
   "law": "도시 및 주거환경정비법 시행령",
@@ -6450,6 +6632,65 @@
    "재건축"
   ],
   "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 시행령 제76조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법 시행령",
+  "article": "제76조",
+  "raw": [
+   "제76조",
+   "제76조 제1항",
+   "제76조 제3항",
+   "제76조 제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 35,
+    "section": "1. 청산금 > 1-2. 금액의 기준(도정법§89, 시행령§76)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 36,
+    "section": "1. 청산금 > 1-2. 금액의 기준(도정법§89, 시행령§76)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 37,
+    "section": "1. 청산금 > 1-2. 금액의 기준(도정법§89, 시행령§76)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 426,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 441,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -6711,9 +6952,17 @@
   "article": "제9조",
   "raw": [
    "제9조",
-   "제9조 제1항"
+   "제9조 제1항",
+   "제9조 제3항"
   ],
   "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 164,
+    "section": "2. 재건축부담금 > 2-4. 개발비용(재건축이익환수법§11, 시행령§9·별표)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
    {
     "file": "docs/redev/02-추진위원회.md",
     "line": 32,
@@ -6731,12 +6980,14 @@
   ],
   "pages": [
    "docs/redev/02-추진위원회.md",
-   "docs/redev/05-사업시행계획인가.md"
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
-   "재개발"
+   "재개발",
+   "재건축"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -7160,6 +7411,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 117,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/redev/02-추진위원회.md",
     "line": 32,
     "section": "1. 쉽게 이해하기",
@@ -7178,13 +7436,14 @@
    "docs/redev/05-사업시행계획인가.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/09-일반분양.md"
+   "docs/stages/09-일반분양.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재개발",
    "재건축"
   ],
-  "count": 8,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -8154,7 +8413,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 484,
+    "line": 491,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -9127,6 +9386,20 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 216,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 217,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/owner/04-팔-때.md",
     "line": 68,
     "section": "2. 관리처분계획인가 전에 팔 때 > 2-3. 다주택 중과(소득세법§104⑦⑧)",
@@ -9137,13 +9410,14 @@
   "pages": [
    "docs/owner/04-팔-때.md",
    "docs/stages/01-정비구역-지정.md",
-   "docs/stages/02-추진위원회.md"
+   "docs/stages/02-추진위원회.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 10,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -9316,6 +9590,20 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 223,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 226,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 256,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
@@ -9328,13 +9616,14 @@
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/10-공사기간-조합운영.md",
-   "docs/stages/11-준공-입주.md"
+   "docs/stages/11-준공-입주.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 19,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -9473,15 +9762,15 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 239,
-    "section": "2. 실무: 조합이 할 일 > 2-6. 재건축부담금 불복 절차",
+    "line": 222,
+    "section": "2. 재건축부담금 > 2-6. 일정",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 687,
-    "section": "6. 쟁점 문답 > Q13-9. 부담금이 너무 많이 나왔다. 어떻게 다투나?",
+    "line": 245,
+    "section": "2. 재건축부담금 > 2-8. 불복",
     "in_check_box": false,
     "law_inferred": "default"
    }
@@ -9507,6 +9796,9 @@
   "article": "제17조",
   "raw": [
    "제17조",
+   "제17조 제1항",
+   "제17조 제2항",
+   "제17조 제3항",
    "제17조 제6항",
    "제17조 제7항",
    "제17조 제8항"
@@ -9567,6 +9859,34 @@
     "section": "1. 준공인가 > 1-4. 재건축부담금의 자료 제출(재건축이익환수법§20)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 224,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 232,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 233,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 234,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
@@ -9574,12 +9894,41 @@
    "docs/stages/02-추진위원회.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/10-공사기간-조합운영.md",
-   "docs/stages/11-준공-입주.md"
+   "docs/stages/11-준공-입주.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 8,
+  "count": 12,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제17조의2",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제17조의2",
+  "raw": [
+   "제17조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 236,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -9590,6 +9939,7 @@
   "law": "도시 및 주거환경정비법",
   "article": "제18조",
   "raw": [
+   "제18조",
    "제18조 제2항",
    "제18조 제3항"
   ],
@@ -9614,16 +9964,38 @@
     "section": "1. 예산과 지출 > 1-3. 예산을 바꾸는 방법",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 226,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 235,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 246,
+    "section": "2. 재건축부담금 > 2-8. 불복",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/stages/02-추진위원회.md",
-   "docs/stages/10-공사기간-조합운영.md"
+   "docs/stages/10-공사기간-조합운영.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 3,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -9719,17 +10091,32 @@
     "section": "1. 예산과 지출 > 1-2. 예산의 편성과 의결(도정법§45)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 237,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 239,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/10-공사기간-조합운영.md"
+   "docs/stages/10-공사기간-조합운영.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 11,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -9965,8 +10352,15 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 61,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
+    "line": 218,
+    "section": "2. 재건축부담금 > 2-6. 일정",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 235,
+    "section": "2. 재건축부담금 > 2-7. 납부 방법",
     "in_check_box": false,
     "law_inferred": "default"
    }
@@ -9981,7 +10375,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 26,
+  "count": 27,
   "verification": {
    "status": "미대조"
   }
@@ -10254,17 +10648,25 @@
     "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 102,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/04-시공자-선정.md"
+   "docs/stages/04-시공자-선정.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 12,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -10372,26 +10774,18 @@
     "section": "2. 입주 > 2-4. 단지 관리의 인계",
     "in_check_box": false,
     "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 61,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
-    "in_check_box": false,
-    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
-   "docs/stages/11-준공-입주.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 7,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -10534,6 +10928,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 246,
+    "section": "2. 재건축부담금 > 2-8. 불복",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/redev/01-정비구역-지정.md",
     "line": 98,
     "section": "2. 실무: 조합이 할 일 > 2-4. 시행 방식 비교: 조합, 공공, 신탁",
@@ -10553,13 +10954,14 @@
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
-   "docs/stages/11-준공-입주.md"
+   "docs/stages/11-준공-입주.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재개발",
    "재건축"
   ],
-  "count": 10,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -11095,6 +11497,20 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 97,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 121,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/redev/01-정비구역-지정.md",
     "line": 83,
     "section": "2. 실무: 조합이 할 일 > 2-3. 계산사례: 서울 공공재개발의 공급 비율과 용적률",
@@ -11134,14 +11550,15 @@
    "docs/redev/index.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/05-사업시행계획인가.md"
+   "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 19,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -12879,20 +13296,29 @@
   ],
   "occurrences": [
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 98,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/reference/예규-판례.md",
-    "line": 291,
+    "line": 297,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/reference/예규-판례.md"
+   "docs/reference/예규-판례.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
-   "공통"
+   "공통",
+   "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -13557,6 +13983,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 48,
+    "section": "1. 청산금 > 1-3. 주고받는 시기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/articles/074-관리처분계획의-인가.md",
     "line": 57,
     "section": "② 법률 해설 > 인가까지의 절차(도정법§74, §78)",
@@ -13610,14 +14043,15 @@
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/10-공사기간-조합운영.md"
+   "docs/stages/10-공사기간-조합운영.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 45,
+  "count": 46,
   "verification": {
    "status": "미대조"
   }
@@ -14701,18 +15135,26 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 97,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
-   "docs/stages/12-이전고시.md"
+   "docs/stages/12-이전고시.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 14,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -15151,6 +15593,8 @@
    "제6조",
    "제6조 제1항",
    "제6조 제2항",
+   "제6조 제3항",
+   "제6조 제4항",
    "제6조제1항"
   ],
   "occurrences": [
@@ -15195,17 +15639,46 @@
     "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 99,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 100,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 101,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 104,
+    "section": "2. 재건축부담금 > 2-1. 대상과 납부의무자",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/04-시공자-선정.md"
+   "docs/stages/04-시공자-선정.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 6,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -15630,87 +16103,6 @@
     "law_inferred": "section"
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 324,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 350,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 366,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 489,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-4. 현금청산금과 지연이자 회계처리",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 495,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-4. 현금청산금과 지연이자 회계처리",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 524,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-4. 현금청산금과 지연이자 회계처리",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 595,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 602,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": true
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 615,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 615,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 708,
-    "section": "6. 쟁점 문답 > Q13-22. 현금청산 지연이자는 원천징수하나?",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 723,
-    "section": "6. 쟁점 문답 > Q13-28. 상가 조합원이 분양신청을 늦게 했다. 조합에 무엇이 불리한가?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/articles/038-조합의-법인격.md",
     "line": 49,
     "section": "② 법률 해설 > 조합과 주식회사의 차이",
@@ -15785,8 +16177,7 @@
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "가로주택",
@@ -15794,7 +16185,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 37,
+  "count": 25,
   "verification": {
    "status": "미대조"
   }
@@ -15858,10 +16249,12 @@
   "raw": [
    "도정법 제74조",
    "도정법 제74조 제1항",
+   "도정법 제74조 제4항",
    "제74조",
    "제74조 제1항",
    "제74조 제4항",
-   "제74조제1항"
+   "제74조제1항",
+   "제74조제4항"
   ],
   "occurrences": [
    {
@@ -16093,10 +16486,16 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 759,
-    "section": "관련 장",
+    "line": 35,
+    "section": "1. 청산금 > 1-2. 금액의 기준(도정법§89, 시행령§76)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 443,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/articles/074-관리처분계획의-인가.md",
@@ -16220,7 +16619,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 49,
+  "count": 50,
   "verification": {
    "status": "미대조"
   }
@@ -16731,6 +17130,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 116,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/redev/11-준공-입주.md",
     "line": 69,
     "section": "5. 예규·판례",
@@ -16757,14 +17163,15 @@
    "docs/redev/11-준공-입주.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/04-시공자-선정.md"
+   "docs/stages/04-시공자-선정.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -17375,6 +17782,27 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 427,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 429,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 437,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -17384,13 +17812,14 @@
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md",
-   "docs/stages/12-이전고시.md"
+   "docs/stages/12-이전고시.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "가로주택",
    "재건축"
   ],
-  "count": 23,
+  "count": 26,
   "verification": {
    "status": "미대조"
   }
@@ -17833,7 +18262,9 @@
    "도정법 제89조",
    "제89조",
    "제89조 제1항",
-   "제89조 제2항"
+   "제89조 제2항",
+   "제89조제1항",
+   "제89조제3항"
   ],
   "occurrences": [
    {
@@ -17872,34 +18303,57 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 13,
-    "section": "",
-    "in_check_box": false
+    "line": 45,
+    "section": "1. 청산금 > 1-3. 주고받는 시기",
+    "in_check_box": false,
+    "law_inferred": "default"
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 46,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 257,
-    "section": "2. 실무: 조합이 할 일 > 2-7. 청산금 관련 법률(도정법§89·§90)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 362,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 693,
-    "section": "6. 쟁점 문답 > Q13-12. 청산금은 관리처분계획 때 이미 정해지지 않았나?",
+    "section": "1. 청산금 > 1-3. 주고받는 시기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 48,
+    "section": "1. 청산금 > 1-3. 주고받는 시기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 350,
+    "section": "4. 조합의 세금 > 4-4. 지급하는 돈의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 426,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 427,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 435,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 441,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -17911,7 +18365,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 10,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -17971,6 +18425,20 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 112,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 113,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/owner/02-갖고-있을-때.md",
     "line": 78,
     "section": "3. 주택분 종합부동산세 > 3-1. 2026년과 2027년의 기준",
@@ -17981,13 +18449,14 @@
   "pages": [
    "docs/owner/02-갖고-있을-때.md",
    "docs/stages/01-정비구역-지정.md",
-   "docs/stages/11-준공-입주.md"
+   "docs/stages/11-준공-입주.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -17999,7 +18468,10 @@
   "article": "제90조",
   "raw": [
    "도정법 제90조",
-   "제90조"
+   "제90조",
+   "제90조 제1항",
+   "제90조 제2항",
+   "제90조 제3항"
   ],
   "occurrences": [
    {
@@ -18076,37 +18548,45 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 258,
-    "section": "2. 실무: 조합이 할 일 > 2-7. 청산금 관련 법률(도정법§89·§90)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 264,
-    "section": "2. 실무: 조합이 할 일 > 2-7. 청산금 관련 법률(도정법§89·§90)",
+    "line": 50,
+    "section": "1. 청산금 > 1-3. 주고받는 시기",
     "in_check_box": false,
-    "law_inferred": "section"
+    "law_inferred": "default"
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 362,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
+    "line": 61,
+    "section": "1. 청산금 > 1-4. 통지서에 적을 것",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 72,
+    "section": "1. 청산금 > 1-5. 청산금을 내지 않는 조합원(도정법§90)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 87,
+    "section": "1. 청산금 > 1-6. 청산금을 지급하기 전에 확인할 것",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 426,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 711,
-    "section": "6. 쟁점 문답 > Q13-23. 청산금을 끝내 안 내는 조합원이 있다. 소송하면 되나?",
+    "line": 433,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 714,
-    "section": "6. 쟁점 문답 > Q13-24. 청산금 권리는 언제까지 살아 있나?",
-    "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -18119,7 +18599,85 @@
    "가로주택",
    "재건축"
   ],
-  "count": 16,
+  "count": 17,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제91조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제91조",
+  "raw": [
+   "제91조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 83,
+    "section": "1. 청산금 > 1-6. 청산금을 지급하기 전에 확인할 것",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 426,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 439,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제93조",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제93조",
+  "raw": [
+   "제93조 제5항",
+   "제93조제5항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 72,
+    "section": "1. 청산금 > 1-5. 청산금을 내지 않는 조합원(도정법§90)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 433,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -18391,6 +18949,27 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 114,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 115,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 116,
+    "section": "2. 재건축부담금 > 2-2. 초과이익의 계산(재건축이익환수법§7~§10)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/owner/02-갖고-있을-때.md",
     "line": 94,
     "section": "3. 주택분 종합부동산세 > 3-2. 1세대 1주택 세액공제",
@@ -18408,13 +18987,14 @@
   "pages": [
    "docs/owner/02-갖고-있을-때.md",
    "docs/stages/01-정비구역-지정.md",
-   "docs/stages/02-추진위원회.md"
+   "docs/stages/02-추진위원회.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -19086,7 +19666,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 509,
+    "line": 516,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -22135,6 +22715,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 323,
+    "section": "4. 조합의 세금 > 4-3. 연체료와 지연이자",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 460,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
@@ -22157,13 +22743,14 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/09-일반분양.md",
-   "docs/stages/10-공사기간-조합운영.md"
+   "docs/stages/10-공사기간-조합운영.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -26533,6 +27120,13 @@
     "section": "재건축·재개발과 무엇이 다른가",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 483,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
@@ -26540,12 +27134,14 @@
    "docs/garo/03-조합설립인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/13-이전고시-청산금.md",
-   "docs/garo/index.md"
+   "docs/garo/index.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
-   "가로주택"
+   "가로주택",
+   "재건축"
   ],
-  "count": 12,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -31274,9 +31870,16 @@
   "law": "소득세법 시행령",
   "article": "제163조",
   "raw": [
+   "소득세법 시행령 제163조 제3항",
    "소득세법 시행령 제163조 제9항"
   ],
   "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 377,
+    "section": "4. 조합의 세금 > 4-7. 조합원에게 줄 재건축부담금 자료",
+    "in_check_box": false
+   },
    {
     "file": "docs/owner/05-물려줄-때.md",
     "line": 169,
@@ -31285,12 +31888,14 @@
    }
   ],
   "pages": [
-   "docs/owner/05-물려줄-때.md"
+   "docs/owner/05-물려줄-때.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
-   "공통"
+   "공통",
+   "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -31329,7 +31934,6 @@
   "law": "소득세법 시행령",
   "article": "제166조",
   "raw": [
-   "소득세법 시행령 제166조",
    "소득세법 시행령 제166조 제4항",
    "제166조",
    "제166조 제1항"
@@ -31376,12 +31980,6 @@
     "law_inferred": "range"
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 636,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/redev/01-정비구역-지정.md",
     "line": 125,
     "section": "2. 실무: 조합이 할 일 > 2-4. 시행 방식 비교: 조합, 공공, 신탁",
@@ -31393,15 +31991,13 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
    "docs/garo/12-준공-입주.md",
-   "docs/redev/01-정비구역-지정.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/redev/01-정비구역-지정.md"
   ],
   "tracks": [
    "가로주택",
-   "재개발",
-   "재건축"
+   "재개발"
   ],
-  "count": 8,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -32145,18 +32741,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 592,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 708,
-    "section": "6. 쟁점 문답 > Q13-22. 현금청산 지연이자는 원천징수하나?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/housing/03-가입-가입비.md",
     "line": 91,
     "section": "4. 조합(모집주체)의 세금 > 4-2. 반환 지연이자의 원천징수",
@@ -32174,14 +32758,13 @@
    "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재건축",
    "주택조합"
   ],
-  "count": 7,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -32377,12 +32960,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 635,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/articles/074-관리처분계획의-인가.md",
     "line": 167,
     "section": "④ 세무 > 취득세",
@@ -32450,8 +33027,7 @@
    "docs/redev/index.md",
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/remodel/index.md",
-   "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "가로주택",
@@ -32461,7 +33037,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 15,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -32677,20 +33253,111 @@
   }
  },
  {
-  "key": "재건축초과이익 환수에 관한 법률 시행령 제11조",
+  "key": "재건축초과이익 환수에 관한 법률 시행령 제10조의2",
   "type": "법령",
   "law": "재건축초과이익 환수에 관한 법률 시행령",
-  "article": "제11조",
+  "article": "제10조의2",
   "raw": [
-   "제11조 제1항"
+   "제10조의2"
   ],
   "occurrences": [
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 62,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
+    "line": 186,
+    "section": "2. 재건축부담금 > 2-5. 조합원별 분담과 감경",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "재건축초과이익 환수에 관한 법률 시행령 제11조의2",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률 시행령",
+  "article": "제11조의2",
+  "raw": [
+   "제11조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 485,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "재건축초과이익 환수에 관한 법률 시행령 제4조",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률 시행령",
+  "article": "제4조",
+  "raw": [
+   "제4조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 472,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 481,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "재건축초과이익 환수에 관한 법률 시행령 제9조",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률 시행령",
+  "article": "제9조",
+  "raw": [
+   "제9조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 483,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -32710,7 +33377,8 @@
   "law": "재건축초과이익 환수에 관한 법률",
   "article": "제11조",
   "raw": [
-   "제11조"
+   "제11조",
+   "제11조제1항"
   ],
   "occurrences": [
    {
@@ -32719,15 +33387,114 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 446,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 457,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 459,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 483,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/stages/11-준공-입주.md"
+   "docs/stages/11-준공-입주.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "재건축초과이익 환수에 관한 법률 제11조의2",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률",
+  "article": "제11조의2",
+  "raw": [
+   "제11조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 472,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "재건축초과이익 환수에 관한 법률 제12조",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률",
+  "article": "제12조",
+  "raw": [
+   "제12조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 446,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 449,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 469,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -32761,11 +33528,40 @@
   }
  },
  {
+  "key": "재건축초과이익 환수에 관한 법률 제14조",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률",
+  "article": "제14조",
+  "raw": [
+   "제14조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 447,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "재건축초과이익 환수에 관한 법률 제14조의2",
   "type": "법령",
   "law": "재건축초과이익 환수에 관한 법률",
   "article": "제14조의2",
   "raw": [
+   "재건축이익환수법 제14조의2",
    "제14조의2"
   ],
   "occurrences": [
@@ -32778,8 +33574,27 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 63,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
+    "line": 177,
+    "section": "2. 재건축부담금 > 2-5. 조합원별 분담과 감경",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 472,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 473,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 491,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    }
@@ -32791,7 +33606,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 2,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -32802,109 +33617,23 @@
   "law": "재건축초과이익 환수에 관한 법률",
   "article": "제15조",
   "raw": [
-   "재건축초과이익환수법 제15조",
-   "재건축초과이익환수법 제15조 제2항",
-   "제15조 제1항",
-   "제15조 제2항"
+   "제15조",
+   "제15조 제4항"
   ],
   "occurrences": [
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 62,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 63,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
+    "line": 197,
+    "section": "2. 재건축부담금 > 2-5. 조합원별 분담과 감경",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 65,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
+    "line": 447,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 357,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/stages/13-청산금-재건축부담금.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 4,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
-  "key": "재건축초과이익 환수에 관한 법률 제16조",
-  "type": "법령",
-  "law": "재건축초과이익 환수에 관한 법률",
-  "article": "제16조",
-  "raw": [
-   "제16조",
-   "제16조 제1항"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 62,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 361,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false,
-    "law_inferred": "section"
-   }
-  ],
-  "pages": [
-   "docs/stages/13-청산금-재건축부담금.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 2,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
-  "key": "재건축초과이익 환수에 관한 법률 제17조",
-  "type": "법령",
-  "law": "재건축초과이익 환수에 관한 법률",
-  "article": "제17조",
-  "raw": [
-   "제17조",
-   "제17조 제1항"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 64,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 357,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false,
-    "law_inferred": "line"
    }
   ],
   "pages": [
@@ -32929,45 +33658,17 @@
   "occurrences": [
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 64,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
+    "line": 472,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "section"
-   }
-  ],
-  "pages": [
-   "docs/stages/13-청산금-재건축부담금.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
-  "key": "재건축초과이익 환수에 관한 법률 제18조",
-  "type": "법령",
-  "law": "재건축초과이익 환수에 관한 법률",
-  "article": "제18조",
-  "raw": [
-   "제18조"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 65,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 재건축부담금 일정",
-    "in_check_box": false,
-    "law_inferred": "section"
+    "law_inferred": "line"
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 357,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
+    "line": 475,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "line"
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -33003,23 +33704,15 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 357,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false,
-    "law_inferred": "line"
    }
   ],
   "pages": [
-   "docs/stages/11-준공-입주.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -33145,12 +33838,43 @@
   }
  },
  {
+  "key": "재건축초과이익 환수에 관한 법률 제4조",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률",
+  "article": "제4조",
+  "raw": [
+   "제4조제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 487,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "재건축초과이익 환수에 관한 법률 제6조",
   "type": "법령",
   "law": "재건축초과이익 환수에 관한 법률",
   "article": "제6조",
   "raw": [
-   "재건축초과이익환수법 제6조 제1항"
+   "재건축이익환수법 제6조",
+   "재건축초과이익환수법 제6조 제1항",
+   "제6조",
+   "제6조제3항"
   ],
   "occurrences": [
    {
@@ -33158,15 +33882,127 @@
     "line": 605,
     "section": "6. 조합의 세금 > 6-7. 재건축부담금",
     "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 446,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 447,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 487,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 489,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "재건축초과이익 환수에 관한 법률 제7조",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률",
+  "article": "제7조",
+  "raw": [
+   "제7조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 446,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 451,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 459,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 469,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "재건축초과이익 환수에 관한 법률 제89조",
+  "type": "법령",
+  "law": "재건축초과이익 환수에 관한 법률",
+  "article": "제89조",
+  "raw": [
+   "제89조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 522,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 543,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -33228,7 +34064,9 @@
   "law": "재건축초과이익 환수에 관한 법률",
   "article": "제9조",
   "raw": [
-   "제9조 제1항"
+   "제9조",
+   "제9조 제1항",
+   "제9조제3항"
   ],
   "occurrences": [
    {
@@ -33237,15 +34075,30 @@
     "section": "6. 조합의 세금 > 6-7. 재건축부담금",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 451,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 472,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -33406,20 +34259,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 553,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 560,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
     "file": "docs/articles/038-조합의-법인격.md",
     "line": 112,
     "section": "④ 세무 > 법인세: 비영리내국법인 의제(조특법§104의7②)",
@@ -33519,8 +34358,7 @@
    "docs/remodel/03-조합설립.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "가로주택",
@@ -33530,7 +34368,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 35,
+  "count": 33,
   "verification": {
    "status": "미대조"
   }
@@ -34112,38 +34950,8 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 553,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 560,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 570,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 579,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 625,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 720,
-    "section": "6. 쟁점 문답 > Q13-27. 85㎡ 초과 조합원인데 분담금에 세금계산서를 받아야 하나?",
+    "line": 366,
+    "section": "4. 조합의 세금 > 4-5. 부가가치세",
     "in_check_box": false
    },
    {
@@ -34507,7 +35315,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 115,
+  "count": 110,
   "verification": {
    "status": "미대조"
   }
@@ -34813,34 +35621,6 @@
   ],
   "pages": [
    "docs/stages/03-조합설립.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
-  "key": "조세특례제한법 제73조",
-  "type": "법령",
-  "law": "조세특례제한법",
-  "article": "제73조",
-  "raw": [
-   "제73조"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 628,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false,
-    "law_inferred": "section"
-   }
-  ],
-  "pages": [
-   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
@@ -37390,6 +38170,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 473,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/housing/01-사업구상-모집주체.md",
     "line": 52,
     "section": "2. 실무: 모집주체가 할 일 > 2-2. 모집주체의 기록 의무",
@@ -37498,13 +38285,15 @@
    "docs/housing/07-사업계획승인.md",
    "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/11-공사기간-조합운영.md",
-   "docs/remodel/11-공사기간-조합운영.md"
+   "docs/remodel/11-공사기간-조합운영.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "리모델링",
+   "재건축",
    "주택조합"
   ],
-  "count": 15,
+  "count": 16,
   "verification": {
    "status": "미대조"
   }
@@ -38332,6 +39121,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 473,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/housing/01-사업구상-모집주체.md",
     "line": 22,
     "section": "1. 쉽게 이해하기",
@@ -38433,14 +39229,15 @@
    "docs/remodel/03-조합설립.md",
    "docs/remodel/08-매도청구.md",
    "docs/remodel/index.md",
-   "docs/stages/05-사업시행계획인가.md"
+   "docs/stages/05-사업시행계획인가.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 16,
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -39360,6 +40157,34 @@
   }
  },
  {
+  "key": "주택법 제6조",
+  "type": "법령",
+  "law": "주택법",
+  "article": "제6조",
+  "raw": [
+   "제6조제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 473,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주택법 제70조",
   "type": "법령",
   "law": "주택법",
@@ -39976,14 +40801,14 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 297,
+    "line": 303,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 297,
+    "line": 303,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "line"
@@ -40455,7 +41280,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 292,
+    "line": 298,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -40925,13 +41750,13 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 297,
+    "line": 303,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 297,
+    "line": 303,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "line"
@@ -41549,7 +42374,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 396,
+    "line": 402,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -42060,7 +42885,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 393,
+    "line": 399,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "section"
@@ -43547,10 +44372,45 @@
     "line": 227,
     "section": "4. 변경과 다툼 > 4-3. 다툼의 방법",
     "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 247,
+    "section": "2. 재건축부담금 > 2-8. 불복",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/stages/07-관리처분계획인가.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "행정소송법 제23조",
+  "type": "법령",
+  "law": "행정소송법",
+  "article": "제23조",
+  "raw": [
+   "제23조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 249,
+    "section": "2. 재건축부담금 > 2-8. 불복",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
@@ -43620,7 +44480,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 169,
+    "line": 175,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43721,7 +44581,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 274,
+    "line": 280,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43780,7 +44640,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 200,
+    "line": 206,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43910,7 +44770,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 171,
+    "line": 177,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43952,7 +44812,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 206,
+    "line": 212,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -43999,7 +44859,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 190,
+    "line": 196,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44041,7 +44901,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 185,
+    "line": 191,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44082,7 +44942,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 172,
+    "line": 178,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44131,7 +44991,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 216,
+    "line": 222,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44196,7 +45056,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 201,
+    "line": 207,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44239,7 +45099,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 370,
+    "line": 376,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -44292,7 +45152,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 205,
+    "line": 211,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44412,7 +45272,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 250,
+    "line": 256,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44578,7 +45438,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 202,
+    "line": 208,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44630,7 +45490,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 366,
+    "line": 372,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -44671,7 +45531,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 368,
+    "line": 374,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -44724,7 +45584,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 197,
+    "line": 203,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44766,7 +45626,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 217,
+    "line": 223,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44819,7 +45679,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 213,
+    "line": 219,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44897,7 +45757,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 195,
+    "line": 201,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -44946,7 +45806,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 199,
+    "line": 205,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45060,7 +45920,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 246,
+    "line": 252,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45170,7 +46030,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 209,
+    "line": 215,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45235,7 +46095,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 198,
+    "line": 204,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45349,7 +46209,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 210,
+    "line": 216,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45601,7 +46461,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 196,
+    "line": 202,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45617,6 +46477,47 @@
    "재건축"
   ],
   "count": 8,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2013서3812",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2013서3812"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 306,
+    "section": "4. 조합의 세금 > 4-1. 재건축부담금과 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 505,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 154,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -45644,7 +46545,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 204,
+    "line": 210,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45685,7 +46586,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 379,
+    "line": 385,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -45720,7 +46621,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 380,
+    "line": 386,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -45761,7 +46662,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 369,
+    "line": 375,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -45814,7 +46715,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 181,
+    "line": 187,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -45856,7 +46757,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 377,
+    "line": 383,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46057,7 +46958,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 184,
+    "line": 190,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -46129,7 +47030,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 203,
+    "line": 209,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -46224,7 +47125,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 223,
+    "line": 229,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -46266,7 +47167,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 260,
+    "line": 266,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -46314,7 +47215,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 238,
+    "line": 244,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -46396,7 +47297,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 317,
+    "line": 323,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46437,7 +47338,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 183,
+    "line": 189,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -46528,7 +47429,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 261,
+    "line": 267,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -46601,6 +47502,47 @@
   }
  },
  {
+  "key": "조심2019광2130",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2019광2130"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 316,
+    "section": "4. 조합의 세금 > 4-2. 청산금과 분담금의 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 512,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 155,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "조심2019부3546",
   "type": "심판례",
   "law": "",
@@ -46635,7 +47577,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 419,
+    "line": 426,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -46730,7 +47672,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 192,
+    "line": 198,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -46853,7 +47795,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 384,
+    "line": 390,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46888,7 +47830,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 309,
+    "line": 315,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46941,7 +47883,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 374,
+    "line": 380,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46982,7 +47924,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 437,
+    "line": 444,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -47023,7 +47965,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 439,
+    "line": 446,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -47088,7 +48030,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 180,
+    "line": 186,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -47131,7 +48073,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 438,
+    "line": 445,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -47172,7 +48114,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 262,
+    "line": 268,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -47220,7 +48162,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 402,
+    "line": 408,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47267,7 +48209,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 329,
+    "line": 335,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47573,7 +48515,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 182,
+    "line": 188,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -47633,7 +48575,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 214,
+    "line": 220,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -47727,7 +48669,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 335,
+    "line": 341,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47769,7 +48711,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 385,
+    "line": 391,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47816,7 +48758,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 376,
+    "line": 382,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47857,7 +48799,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 355,
+    "line": 361,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -47980,7 +48922,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 416,
+    "line": 423,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -48061,7 +49003,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 164,
+    "line": 170,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -48353,7 +49295,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 386,
+    "line": 392,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -48478,7 +49420,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 411,
+    "line": 418,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -48613,7 +49555,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 342,
+    "line": 348,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -48660,7 +49602,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 440,
+    "line": 447,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -48749,7 +49691,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 191,
+    "line": 197,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -48791,7 +49733,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 186,
+    "line": 192,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -48832,7 +49774,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 359,
+    "line": 365,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -48867,7 +49809,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 321,
+    "line": 327,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -48908,7 +49850,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 332,
+    "line": 338,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -48975,7 +49917,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 324,
+    "line": 330,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -49138,7 +50080,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 336,
+    "line": 342,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -49185,7 +50127,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 296,
+    "line": 302,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -49255,7 +50197,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 372,
+    "line": 378,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -49376,7 +50318,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 363,
+    "line": 369,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -49503,7 +50445,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 382,
+    "line": 388,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -49556,7 +50498,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 322,
+    "line": 328,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -49698,7 +50640,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 428,
+    "line": 435,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -49745,7 +50687,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 410,
+    "line": 417,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -49945,7 +50887,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 429,
+    "line": 436,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -50047,13 +50989,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 419,
+    "line": 426,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 422,
+    "line": 429,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -50116,7 +51058,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 219,
+    "line": 225,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50187,6 +51129,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 322,
+    "section": "4. 조합의 세금 > 4-3. 연체료와 지연이자",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 513,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 222,
     "section": "쟁점 3. 관리처분인가일 시가로 토지원가를 다시 잡는 법인세 경정청구 > 입증 자료",
@@ -50210,14 +51164,15 @@
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/stages/07-관리처분계획인가.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 10,
+  "count": 12,
   "verification": {
    "status": "일부 확인",
    "verified_number": "조심2024서6002",
@@ -50251,7 +51206,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 170,
+    "line": 176,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50292,7 +51247,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 237,
+    "line": 243,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50333,7 +51288,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 341,
+    "line": 347,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50421,7 +51376,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 353,
+    "line": 359,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50462,7 +51417,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 351,
+    "line": 357,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50550,7 +51505,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 310,
+    "line": 316,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50597,7 +51552,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 387,
+    "line": 393,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50638,7 +51593,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 398,
+    "line": 404,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50679,7 +51634,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 320,
+    "line": 326,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50770,7 +51725,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 328,
+    "line": 334,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50846,7 +51801,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 333,
+    "line": 339,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50917,7 +51872,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 291,
+    "line": 297,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50980,7 +51935,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 362,
+    "line": 368,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -51130,7 +52085,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 354,
+    "line": 360,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -51171,7 +52126,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 447,
+    "line": 454,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -51230,7 +52185,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 412,
+    "line": 419,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -51281,7 +52236,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 442,
+    "line": 449,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -51352,7 +52307,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 427,
+    "line": 434,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -51624,7 +52579,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 441,
+    "line": 448,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -51741,7 +52696,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 431,
+    "line": 438,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -51794,13 +52749,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 293,
+    "line": 299,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 295,
+    "line": 301,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -51868,7 +52823,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 393,
+    "line": 399,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -51915,7 +52870,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 312,
+    "line": 318,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -51972,7 +52927,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 388,
+    "line": 394,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52055,7 +53010,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 289,
+    "line": 295,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52165,7 +53120,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 330,
+    "line": 336,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52214,7 +53169,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 375,
+    "line": 381,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52333,7 +53288,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 313,
+    "line": 319,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52375,7 +53330,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 323,
+    "line": 329,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52461,7 +53416,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 383,
+    "line": 389,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52566,7 +53521,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 334,
+    "line": 340,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52617,7 +53572,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 311,
+    "line": 317,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52670,7 +53625,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 331,
+    "line": 337,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52724,7 +53679,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 292,
+    "line": 298,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -52791,7 +53746,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 294,
+    "line": 300,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52857,7 +53812,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 327,
+    "line": 333,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52899,7 +53854,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 400,
+    "line": 406,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52946,7 +53901,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 318,
+    "line": 324,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52999,7 +53954,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 337,
+    "line": 343,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53053,7 +54008,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 364,
+    "line": 370,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53095,7 +54050,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 399,
+    "line": 405,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53177,7 +54132,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 394,
+    "line": 400,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53206,7 +54161,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 299,
+    "line": 305,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53253,7 +54208,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 389,
+    "line": 395,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53352,7 +54307,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 373,
+    "line": 379,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53393,7 +54348,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 319,
+    "line": 325,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53434,7 +54389,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 358,
+    "line": 364,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53475,7 +54430,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 443,
+    "line": 450,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -53569,7 +54524,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 430,
+    "line": 437,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -53651,7 +54606,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 295,
+    "line": 301,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53703,7 +54658,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 401,
+    "line": 407,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53744,7 +54699,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 298,
+    "line": 304,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53805,7 +54760,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 365,
+    "line": 371,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -54041,7 +54996,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 222,
+    "line": 228,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54094,7 +55049,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 413,
+    "line": 420,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -54165,7 +55120,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 263,
+    "line": 269,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54313,7 +55268,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 302,
+    "line": 308,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -54398,7 +55353,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 254,
+    "line": 260,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54439,7 +55394,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 235,
+    "line": 241,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54522,7 +55477,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 163,
+    "line": 169,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54599,7 +55554,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 417,
+    "line": 424,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -54922,32 +55877,14 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 551,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
+    "line": 313,
+    "section": "4. 조합의 세금 > 4-2. 청산금과 분담금의 법인세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 559,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 563,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 624,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 654,
-    "section": "5. 예규·판례",
+    "line": 511,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -54988,7 +55925,7 @@
    "공통",
    "재건축"
   ],
-  "count": 14,
+  "count": 11,
   "verification": {
    "status": "고칠 것",
    "verified_number": "법인세과-669",
@@ -55071,12 +56008,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 563,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
     "line": 115,
     "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
@@ -55101,8 +56032,7 @@
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택",
@@ -55110,7 +56040,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 8,
+  "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 63,
@@ -55243,24 +56173,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 560,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 563,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 625,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
     "line": 115,
     "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
@@ -55321,8 +56233,7 @@
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택",
@@ -55330,7 +56241,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 19,
+  "count": 16,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "기획재정부 법인세제과-279(2021.6.4.) — 재개발조합 추가부담금은 수익사업 아님(이후 관리처분인가분부터) — ",
@@ -55352,7 +56263,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 417,
+    "line": 424,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -55415,7 +56326,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 161,
+    "line": 167,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55466,7 +56377,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 271,
+    "line": 277,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55507,7 +56418,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 272,
+    "line": 278,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55548,13 +56459,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 228,
+    "line": 234,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 229,
+    "line": 235,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55618,30 +56529,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 568,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 578,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 626,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 655,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 349,
     "section": "쟁점 5. 부가세 3단계 안분 > 근거",
@@ -55655,7 +56542,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 160,
+    "line": 166,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55665,14 +56552,13 @@
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/12-이전고시.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 13,
+  "count": 9,
   "verification": {
    "status": "맞음",
    "verified_number": "부가46015-2473",
@@ -55703,7 +56589,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 215,
+    "line": 221,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55744,7 +56630,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 255,
+    "line": 261,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55785,7 +56671,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 273,
+    "line": 279,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55826,7 +56712,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 230,
+    "line": 236,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55867,7 +56753,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 278,
+    "line": 284,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55902,7 +56788,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 208,
+    "line": 214,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55939,7 +56825,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 165,
+    "line": 171,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56004,7 +56890,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 227,
+    "line": 233,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56046,7 +56932,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 233,
+    "line": 239,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56111,7 +56997,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 211,
+    "line": 217,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56154,7 +57040,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 158,
+    "line": 164,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56183,7 +57069,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 166,
+    "line": 172,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56246,7 +57132,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 212,
+    "line": 218,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56289,13 +57175,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 242,
+    "line": 248,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 244,
+    "line": 250,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56336,7 +57222,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 177,
+    "line": 183,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56377,7 +57263,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 218,
+    "line": 224,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56412,7 +57298,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 157,
+    "line": 163,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56453,7 +57339,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 220,
+    "line": 226,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56555,7 +57441,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 361,
+    "line": 367,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56596,7 +57482,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 349,
+    "line": 355,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56637,7 +57523,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 360,
+    "line": 366,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56678,7 +57564,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 378,
+    "line": 384,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56719,7 +57605,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 325,
+    "line": 331,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56787,7 +57673,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 348,
+    "line": 354,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56803,42 +57689,6 @@
   "count": 3,
   "verification": {
    "status": "미대조"
-  }
- },
- {
-  "key": "사전-2015-법령해석재산-0122",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "사전-2015-법령해석재산-0122"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 650,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/stages/13-청산금-재건축부담금.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "일부 확인",
-   "verified_number": "사전-2015-법령해석재산-0122",
-   "verified_date": "2015.5.18.",
-   "conclusion": "변제공탁일을 대금청산일로 보아 양도시기를 판정한다. 매도청구 사안이 아니라 일반 매매의 변제공탁 사례다.",
-   "sources": [
-    "https://ulex.co.kr/tax/%EC%84%9C%EB%A9%B42015%EB%B6%80%EB%8F%99%EC%82%B02579-163686?sub_select_type=",
-    "http://www.rcnews.co.kr/news/articleView.html?idxno=22735"
-   ],
-   "checked": "2026-12-20",
-   "from": "예규·판례 표 줄 65"
   }
  },
  {
@@ -56912,7 +57762,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 276,
+    "line": 282,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -56965,7 +57815,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 239,
+    "line": 245,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57164,30 +58014,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 592,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 628,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 651,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 708,
-    "section": "6. 쟁점 문답 > Q13-22. 현금청산 지연이자는 원천징수하나?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/redev/13-청산금-현금청산.md",
     "line": 39,
     "section": "4. 조합의 세금",
@@ -57209,16 +58035,14 @@
   "pages": [
    "docs/garo/08-매도청구-현금청산.md",
    "docs/owner/04-팔-때.md",
-   "docs/redev/13-청산금-현금청산.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/redev/13-청산금-현금청산.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
-   "재개발",
-   "재건축"
+   "재개발"
   ],
-  "count": 11,
+  "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 76,
@@ -57253,6 +58077,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 324,
+    "section": "4. 조합의 세금 > 4-3. 연체료와 지연이자",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 520,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 99,
     "section": "1. 법인세",
@@ -57261,13 +58097,14 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/06-분양신청-종전자산평가.md"
+   "docs/stages/06-분양신청-종전자산평가.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -57434,7 +58271,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 444,
+    "line": 451,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -57582,30 +58419,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 593,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 628,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 652,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 708,
-    "section": "6. 쟁점 문답 > Q13-22. 현금청산 지연이자는 원천징수하나?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
     "line": 91,
     "section": "1. 법인세",
@@ -57624,15 +58437,14 @@
    "docs/owner/04-팔-때.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 17,
+  "count": 13,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 76,
@@ -57800,7 +58612,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 240,
+    "line": 246,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57880,12 +58692,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 640,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/owner/04-팔-때.md",
     "line": 270,
     "section": "7. 청산금을 받을 때 > 7-1. 무엇을 언제 판 것인지",
@@ -57893,14 +58699,12 @@
    }
   ],
   "pages": [
-   "docs/owner/04-팔-때.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/owner/04-팔-때.md"
   ],
   "tracks": [
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -57915,12 +58719,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 639,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/owner/04-팔-때.md",
     "line": 269,
     "section": "7. 청산금을 받을 때 > 7-1. 무엇을 언제 판 것인지",
@@ -57928,14 +58726,12 @@
    }
   ],
   "pages": [
-   "docs/owner/04-팔-때.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/owner/04-팔-때.md"
   ],
   "tracks": [
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -58232,6 +59028,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 350,
+    "section": "4. 조합의 세금 > 4-4. 지급하는 돈의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 522,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/14-해산-청산.md",
     "line": 55,
     "section": "1. 쉽게 이해하기 > 1-2. 출자액(기준선)의 계산",
@@ -58269,13 +59077,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 419,
+    "line": 426,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 420,
+    "line": 427,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -58288,6 +59096,7 @@
    "docs/redev/07-관리처분계획인가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
+   "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
@@ -58296,7 +59105,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 15,
+  "count": 17,
   "verification": {
    "status": "맞음",
    "verified_number": "사전-2021-법규소득-0002 [법규과-85]",
@@ -58569,12 +59378,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 637,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/14-해산-청산.md",
     "line": 593,
     "section": "5. 예규·판례",
@@ -58627,14 +59430,13 @@
    "docs/guide/사업-한눈에.md",
    "docs/issues/핵심-쟁점.md",
    "docs/owner/04-팔-때.md",
-   "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 9,
+  "count": 8,
   "verification": {
    "status": "맞음",
    "verified_number": "사전-2021-법령해석재산-0280 [법령해석과-1431]",
@@ -58711,7 +59513,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 434,
+    "line": 441,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -58739,12 +59541,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 640,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/owner/04-팔-때.md",
     "line": 270,
     "section": "7. 청산금을 받을 때 > 7-1. 무엇을 언제 판 것인지",
@@ -58752,14 +59548,12 @@
    }
   ],
   "pages": [
-   "docs/owner/04-팔-때.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/owner/04-팔-때.md"
   ],
   "tracks": [
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "고칠 것",
    "verified_number": "사전-2022-법규재산-0258 [법규과-2253]",
@@ -59027,7 +59821,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 414,
+    "line": 421,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -59207,7 +60001,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 266,
+    "line": 272,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -59269,12 +60063,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 641,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/owner/05-물려줄-때.md",
     "line": 170,
     "section": "4. 상속할 때 > 4-4. 상속받은 사람이 팔 때",
@@ -59282,14 +60070,12 @@
    }
   ],
   "pages": [
-   "docs/owner/05-물려줄-때.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/owner/05-물려줄-때.md"
   ],
   "tracks": [
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "맞음",
    "verified_number": "사전-2024-법규재산-1004 [법규과-1294]",
@@ -59430,7 +60216,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 264,
+    "line": 270,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -59471,7 +60257,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 236,
+    "line": 242,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -59570,18 +60356,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 570,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 657,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 348,
     "section": "쟁점 5. 부가세 3단계 안분 > 근거",
@@ -59601,7 +60375,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 165,
+    "line": 171,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -59612,15 +60386,14 @@
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 11,
+  "count": 9,
   "verification": {
    "status": "고칠 것",
    "verified_number": "서면-2014-부가-21298 [부가가치세과-298]",
@@ -59657,13 +60430,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 243,
+    "line": 249,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 244,
+    "line": 250,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -59728,7 +60501,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 247,
+    "line": 253,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -59854,7 +60627,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 245,
+    "line": 251,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -59895,7 +60668,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 253,
+    "line": 259,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60041,7 +60814,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 174,
+    "line": 180,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60104,13 +60877,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 165,
+    "line": 171,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 166,
+    "line": 172,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60157,7 +60930,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 178,
+    "line": 184,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60457,7 +61230,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 241,
+    "line": 247,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60510,7 +61283,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 167,
+    "line": 173,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60608,7 +61381,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 415,
+    "line": 422,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -60732,7 +61505,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 157,
+    "line": 163,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60901,7 +61674,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 231,
+    "line": 237,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60976,7 +61749,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 417,
+    "line": 424,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -61174,7 +61947,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 270,
+    "line": 276,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -61215,32 +61988,14 @@
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 570,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
+    "line": 366,
+    "section": "4. 조합의 세금 > 4-5. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 579,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 626,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 656,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 720,
-    "section": "6. 쟁점 문답 > Q13-27. 85㎡ 초과 조합원인데 분담금에 세금계산서를 받아야 하나?",
+    "line": 528,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -61347,7 +62102,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 249,
+    "line": 255,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -61373,7 +62128,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 25,
+  "count": 22,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 75,
@@ -61415,7 +62170,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 179,
+    "line": 185,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -61463,7 +62218,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 279,
+    "line": 285,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -61555,7 +62310,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 445,
+    "line": 452,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -61840,53 +62595,6 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=546",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4811"
    ]
-  }
- },
- {
-  "key": "서면-2020-법령해석소득-6371",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "서면-2020-법령해석소득-6371"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 599,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 653,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 708,
-    "section": "6. 쟁점 문답 > Q13-22. 현금청산 지연이자는 원천징수하나?",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/stages/13-청산금-재건축부담금.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 3,
-  "verification": {
-   "status": "맞음",
-   "verified_number": "서면-2020-법령해석소득-6371 [법령해석과-3617]",
-   "verified_date": "2021.10.19.",
-   "conclusion": "계약의 위약·해약으로 받는 위약금·배상금, 부당이득 반환 때 받는 이자는 소득세법 제21조 제1항 제10호의 기타소득이다. 해당 여부는 거래 관계를 종합해 사실판단할 사항이다.",
-   "sources": [
-    "https://www.intn.co.kr/news/articleView.html?idxno=2019644"
-   ],
-   "checked": "2026-12-20",
-   "from": "예규·판례 표 줄 67"
   }
  },
  {
@@ -62355,7 +63063,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 433,
+    "line": 440,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -62401,6 +63109,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 350,
+    "section": "4. 조합의 세금 > 4-4. 지급하는 돈의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 521,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 57,
     "section": "쟁점 1. 청산금은 양도, 잔여재산은 배당 — 출자액을 어디서 재나 > 출자액 기준선 다툼",
@@ -62426,7 +63146,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 432,
+    "line": 439,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -62435,14 +63155,15 @@
    "docs/housing/14-해산-청산.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/07-관리처분계획인가.md"
+   "docs/stages/07-관리처분계획인가.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축",
    "주택조합"
   ],
-  "count": 8,
+  "count": 10,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 160,
@@ -62712,7 +63433,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 301,
+    "line": 307,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -62788,12 +63509,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 597,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
     "line": 98,
     "section": "1. 법인세",
@@ -62803,14 +63518,13 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 5,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -63042,7 +63756,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 339,
+    "line": 345,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -63083,7 +63797,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 281,
+    "line": 287,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63191,7 +63905,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 340,
+    "line": 346,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -63244,7 +63958,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 314,
+    "line": 320,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -63374,7 +64088,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 221,
+    "line": 227,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63425,7 +64139,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 244,
+    "line": 250,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63441,53 +64155,6 @@
   "count": 3,
   "verification": {
    "status": "미대조"
-  }
- },
- {
-  "key": "서면1팀-1381",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "서면1팀-1381"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 599,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 653,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 708,
-    "section": "6. 쟁점 문답 > Q13-22. 현금청산 지연이자는 원천징수하나?",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/stages/13-청산금-재건축부담금.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 3,
-  "verification": {
-   "status": "일부 확인",
-   "verified_number": "서면인터넷방문상담1팀-1381 (서면1팀-1381)",
-   "verified_date": "",
-   "conclusion": "원문을 열지 못함. 검색 목록의 제목('부동산매매계약의 위약으로 인한 연체이자에 대한 소득구분')으로 번호와 주제만 확인.",
-   "sources": [
-    "https://www.taxcanvas.kr/core/case/000000000000089709"
-   ],
-   "checked": "2026-12-20",
-   "from": "예규·판례 표 줄 66"
   }
  },
  {
@@ -63525,7 +64192,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 421,
+    "line": 428,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -63687,6 +64354,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 322,
+    "section": "4. 조합의 세금 > 4-3. 연체료와 지연이자",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 514,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 96,
     "section": "1. 법인세",
@@ -63696,13 +64375,14 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/10-공사기간-조합운영.md"
+   "docs/stages/10-공사기간-조합운영.md",
+   "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 6,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -63804,12 +64484,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 563,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 827,
     "section": "6. 계정과목과 세무태그",
@@ -63826,14 +64500,13 @@
    "docs/accounting/회계처리-기준.md",
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 6,
+  "count": 5,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 63,
@@ -64134,7 +64807,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 232,
+    "line": 238,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64175,7 +64848,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 265,
+    "line": 271,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64216,7 +64889,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 187,
+    "line": 193,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64275,7 +64948,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 175,
+    "line": 181,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64351,7 +65024,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 252,
+    "line": 258,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64386,7 +65059,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 248,
+    "line": 254,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64427,7 +65100,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 268,
+    "line": 274,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64468,7 +65141,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 275,
+    "line": 281,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64509,7 +65182,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 189,
+    "line": 195,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64544,7 +65217,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 176,
+    "line": 182,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64597,7 +65270,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 251,
+    "line": 257,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64639,7 +65312,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 234,
+    "line": 240,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64680,7 +65353,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 277,
+    "line": 283,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64721,7 +65394,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 226,
+    "line": 232,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64762,7 +65435,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 188,
+    "line": 194,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64899,12 +65572,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 650,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/owner/04-팔-때.md",
     "line": 301,
     "section": "8. 현금청산·매도청구로 나갈 때",
@@ -64914,15 +65581,13 @@
   "pages": [
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/14-해산-청산.md",
-   "docs/owner/04-팔-때.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/owner/04-팔-때.md"
   ],
   "tracks": [
    "가로주택",
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 6,
+  "count": 5,
   "verification": {
    "status": "맞음",
    "verified_number": "서면법규과-152",
@@ -64969,12 +65634,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 602,
-    "section": "4. 조합의 세금 > 4-4. 현금청산금과 지연이자",
-    "in_check_box": true
-   },
-   {
     "file": "docs/reference/예규-판례.md",
     "line": 93,
     "section": "1. 법인세",
@@ -64984,14 +65643,13 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 6,
+  "count": 5,
   "verification": {
    "status": "일부 확인",
    "verified_number": "서면법규과-487",
@@ -65000,6 +65658,47 @@
    "sources": [],
    "checked": "2026-12-20",
    "from": "예규·판례 표 줄 68"
+  }
+ },
+ {
+  "key": "서면법규과-612",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면법규과-612"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 300,
+    "section": "4. 조합의 세금 > 4-1. 재건축부담금과 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 502,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 151,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
   }
  },
  {
@@ -65025,7 +65724,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 267,
+    "line": 273,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -65363,7 +66062,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 207,
+    "line": 213,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -65417,7 +66116,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 173,
+    "line": 179,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -66344,12 +67043,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 638,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/14-해산-청산.md",
     "line": 593,
     "section": "5. 예규·판례",
@@ -66409,7 +67102,6 @@
    "docs/issues/핵심-쟁점.md",
    "docs/owner/04-팔-때.md",
    "docs/redev/01-정비구역-지정.md",
-   "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
@@ -66417,7 +67109,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 10,
+  "count": 9,
   "verification": {
    "status": "맞음",
    "verified_number": "기획재정부 재산세제과-35",
@@ -66536,7 +67228,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 338,
+    "line": 344,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -66733,7 +67425,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 425,
+    "line": 432,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -66784,7 +67476,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 446,
+    "line": 453,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -66867,7 +67559,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 352,
+    "line": 358,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -69332,6 +70024,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-2087",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-2087"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 48,
+    "section": "1. 청산금 > 1-3. 주고받는 시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 543,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -73137,6 +73862,47 @@
   }
  },
  {
+  "key": "지방세운영과-3487",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "지방세운영과-3487"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 373,
+    "section": "4. 조합의 세금 > 4-6. 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 529,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 409,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "지방세운영과-401",
   "type": "예규",
   "law": "",
@@ -73220,7 +73986,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 381,
+    "line": 387,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -73261,7 +74027,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 367,
+    "line": 373,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -73296,7 +74062,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 326,
+    "line": 332,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -73417,7 +74183,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 297,
+    "line": 303,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -73540,33 +74306,6 @@
   }
  },
  {
-  "key": "집행기준100-166-2",
-  "type": "통칙",
-  "law": "",
-  "article": "",
-  "raw": [
-   "집행기준 100-166-2"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 636,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/stages/13-청산금-재건축부담금.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
   "key": "집행기준100-166-4",
   "type": "통칙",
   "law": "",
@@ -73576,12 +74315,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 635,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/owner/04-팔-때.md",
     "line": 265,
     "section": "7. 청산금을 받을 때 > 7-1. 무엇을 언제 판 것인지",
@@ -73589,14 +74322,12 @@
    }
   ],
   "pages": [
-   "docs/owner/04-팔-때.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/owner/04-팔-때.md"
   ],
   "tracks": [
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -73692,36 +74423,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 572,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 580,
-    "section": "4. 조합의 세금 > 4-3. 청산금과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 626,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 658,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 720,
-    "section": "6. 쟁점 문답 > Q13-27. 85㎡ 초과 조합원인데 분담금에 세금계산서를 받아야 하나?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 355,
     "section": "쟁점 5. 부가세 3단계 안분 > 근거",
@@ -73729,7 +74430,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 162,
+    "line": 168,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -73738,14 +74439,13 @@
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md",
-   "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 12,
+  "count": 7,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2004다7408",
@@ -73782,7 +74482,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 515,
+    "line": 522,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -73922,7 +74622,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 519,
+    "line": 526,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -73976,7 +74676,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 476,
+    "line": 483,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74031,34 +74731,21 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 320,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 648,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
-    "line": 517,
+    "line": 524,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 6,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -74093,7 +74780,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 498,
+    "line": 505,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74147,7 +74834,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 461,
+    "line": 468,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74195,28 +74882,21 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 649,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
-    "line": 480,
+    "line": 487,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 4,
+  "count": 3,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2008다91364",
@@ -74253,7 +74933,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 489,
+    "line": 496,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74295,7 +74975,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 514,
+    "line": 521,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74525,7 +75205,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 462,
+    "line": 469,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74554,7 +75234,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 472,
+    "line": 479,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74632,32 +75312,8 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 313,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 319,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 366,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 647,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
-    "line": 479,
+    "line": 486,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74665,15 +75321,14 @@
   "pages": [
    "docs/garo/08-매도청구-현금청산.md",
    "docs/reference/예규-판례.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 12,
+  "count": 8,
   "verification": {
    "status": "맞음",
    "verified_number": "대법원 2009다81203",
@@ -74710,7 +75365,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 460,
+    "line": 467,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74760,7 +75415,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 524,
+    "line": 531,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74802,7 +75457,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 503,
+    "line": 510,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74843,7 +75498,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 448,
+    "line": 455,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -74885,7 +75540,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 532,
+    "line": 539,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -74960,7 +75615,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 506,
+    "line": 513,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75039,7 +75694,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 501,
+    "line": 508,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75106,7 +75761,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 516,
+    "line": 523,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75184,7 +75839,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 474,
+    "line": 481,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75294,7 +75949,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 490,
+    "line": 497,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75497,7 +76152,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 520,
+    "line": 527,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75539,7 +76194,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 510,
+    "line": 517,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75581,7 +76236,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 499,
+    "line": 506,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75745,18 +76400,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 273,
-    "section": "2. 실무: 조합이 할 일 > 2-7. 청산금 관련 법률(도정법§89·§90)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 643,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 135,
     "section": "쟁점 2. 해산 전에 관리처분계획을 바꿀 것인가 > 근거",
@@ -75770,7 +76413,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 485,
+    "line": 492,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -75801,15 +76444,14 @@
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
-   "docs/stages/12-이전고시.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 16,
+  "count": 14,
   "verification": {
    "status": "맞음",
    "verified_number": "대법원 2011두6400 (전원합의체)",
@@ -75870,7 +76512,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 470,
+    "line": 477,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75921,7 +76563,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 527,
+    "line": 534,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75963,7 +76605,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 502,
+    "line": 509,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76005,7 +76647,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 491,
+    "line": 498,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76047,7 +76689,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 500,
+    "line": 507,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76137,7 +76779,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 194,
+    "line": 200,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -76183,13 +76825,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 470,
+    "line": 477,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 471,
+    "line": 478,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76320,7 +76962,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 475,
+    "line": 482,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76371,7 +77013,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 508,
+    "line": 515,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76413,7 +77055,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 357,
+    "line": 363,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -76500,7 +77142,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 473,
+    "line": 480,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76551,7 +77193,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 518,
+    "line": 525,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76593,7 +77235,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 193,
+    "line": 199,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -76686,38 +77328,8 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 303,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 347,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 364,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 644,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 699,
-    "section": "6. 쟁점 문답 > Q13-19. 현금청산자에게 주는 돈에서 운영비를 빼도 되나?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
-    "line": 481,
+    "line": 488,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76725,14 +77337,13 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 10,
+  "count": 5,
   "verification": {
    "status": "맞음",
    "verified_number": "대법원 2014다203212",
@@ -76769,7 +77380,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 513,
+    "line": 520,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76823,7 +77434,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 478,
+    "line": 485,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76900,7 +77511,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 483,
+    "line": 490,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -76966,7 +77577,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 350,
+    "line": 356,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -77117,7 +77728,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 505,
+    "line": 512,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77141,6 +77752,96 @@
     "https://www.nepla.ai/case/대법원/2014두13294",
     "https://www.nepla.ai/case/대법원/2015두2048"
    ]
+  }
+ },
+ {
+  "key": "2016두39498",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2016두39498",
+   "대법원 2016두39498"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 73,
+    "section": "1. 청산금 > 1-5. 청산금을 내지 않는 조합원(도정법§90)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 75,
+    "section": "1. 청산금 > 1-5. 청산금을 내지 않는 조합원(도정법§90)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 535,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 540,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "2016두52064",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2016두52064",
+   "대법원 2016두52064"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 75,
+    "section": "1. 청산금 > 1-5. 청산금을 내지 않는 조합원(도정법§90)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 536,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 541,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
   }
  },
  {
@@ -77244,7 +77945,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 258,
+    "line": 264,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -77338,7 +78039,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 469,
+    "line": 476,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77395,7 +78096,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 507,
+    "line": 514,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77452,7 +78153,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 526,
+    "line": 533,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77494,7 +78195,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 496,
+    "line": 503,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77542,7 +78243,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 424,
+    "line": 431,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -77640,7 +78341,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 423,
+    "line": 430,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -77723,52 +78424,21 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 304,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 347,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 364,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 645,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 699,
-    "section": "6. 쟁점 문답 > Q13-19. 현금청산자에게 주는 돈에서 운영비를 빼도 되나?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
-    "line": 482,
+    "line": 489,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 8,
+  "count": 3,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2017두48437",
@@ -77862,7 +78532,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 315,
+    "line": 321,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -77920,7 +78590,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 487,
+    "line": 494,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78066,7 +78736,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 259,
+    "line": 265,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -78108,7 +78778,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 371,
+    "line": 377,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -78188,24 +78858,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 560,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 563,
-    "section": "4. 조합의 세금 > 4-2. 청산금의 조합 쪽 세무 처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 625,
-    "section": "4. 조합의 세금 > 4-5. 청산금·부담금 자료와 지급명세서",
-    "in_check_box": false
-   },
-   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 813,
     "section": "5. 대표 분개 모음",
@@ -78259,15 +78911,14 @@
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/06-분양신청-종전자산평가.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 15,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -78364,7 +79015,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 493,
+    "line": 500,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78467,7 +79118,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 495,
+    "line": 502,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78543,7 +79194,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 316,
+    "line": 322,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -78619,7 +79270,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 468,
+    "line": 475,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78661,7 +79312,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 488,
+    "line": 495,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78703,7 +79354,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 531,
+    "line": 538,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78745,7 +79396,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 504,
+    "line": 511,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78791,6 +79442,48 @@
   }
  },
  {
+  "key": "2020두49553",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2020두49553",
+   "대법원 2020두49553"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 171,
+    "section": "2. 재건축부담금 > 2-4. 개발비용(재건축이익환수법§11, 시행령§9·별표)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/13-청산금-재건축부담금.md",
+    "line": 537,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 542,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/13-청산금-재건축부담금.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "2021나2043911",
   "type": "판례",
   "law": "",
@@ -78820,7 +79513,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 464,
+    "line": 471,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78937,7 +79630,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 494,
+    "line": 501,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78979,7 +79672,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 529,
+    "line": 536,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79014,7 +79707,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 390,
+    "line": 396,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -79056,7 +79749,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 257,
+    "line": 263,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -79125,7 +79818,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 525,
+    "line": 532,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79185,7 +79878,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 512,
+    "line": 519,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79237,7 +79930,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 509,
+    "line": 516,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79312,7 +80005,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 256,
+    "line": 262,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -79444,7 +80137,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 343,
+    "line": 349,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -79512,7 +80205,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 484,
+    "line": 491,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79594,7 +80287,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 492,
+    "line": 499,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79644,46 +80337,21 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 262,
-    "section": "2. 실무: 조합이 할 일 > 2-7. 청산금 관련 법률(도정법§89·§90)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 363,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 642,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 717,
-    "section": "6. 쟁점 문답 > Q13-25. 이전고시 뒤에 입주권(새 집)을 팔았다. 청산금은 누구 것인가?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
-    "line": 426,
+    "line": 433,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/12-이전고시.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 7,
+  "count": 3,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2022두52874",
@@ -79726,7 +80394,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 522,
+    "line": 529,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79768,7 +80436,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 523,
+    "line": 530,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79797,7 +80465,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 306,
+    "line": 312,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -79855,7 +80523,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 418,
+    "line": 425,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -79908,7 +80576,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 477,
+    "line": 484,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79953,7 +80621,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 391,
+    "line": 397,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -80013,7 +80681,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 435,
+    "line": 442,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -80087,7 +80755,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 418,
+    "line": 425,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -80225,7 +80893,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 530,
+    "line": 537,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80411,7 +81079,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 392,
+    "line": 398,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -80452,7 +81120,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 497,
+    "line": 504,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80494,7 +81162,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 303,
+    "line": 309,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -80638,7 +81306,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 307,
+    "line": 313,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -80730,7 +81398,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 463,
+    "line": 470,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80929,7 +81597,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 436,
+    "line": 443,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -80993,7 +81661,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 344,
+    "line": 350,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -81041,7 +81709,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 345,
+    "line": 351,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -81083,7 +81751,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 467,
+    "line": 474,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81174,7 +81842,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 449,
+    "line": 456,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -81234,7 +81902,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 304,
+    "line": 310,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -81277,7 +81945,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 356,
+    "line": 362,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -81325,7 +81993,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 521,
+    "line": 528,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81400,7 +82068,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 528,
+    "line": 535,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81460,7 +82128,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 397,
+    "line": 403,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -81582,13 +82250,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 290,
+    "line": 296,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 308,
+    "line": 314,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -81728,7 +82396,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 346,
+    "line": 352,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -81800,7 +82468,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 305,
+    "line": 311,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -81868,7 +82536,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 511,
+    "line": 518,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81993,12 +82661,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 310,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": true
-   },
-   {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 427,
     "section": "쟁점 6. 이주비 이자는 누가 내나 — 배당 위험 > 근거",
@@ -82013,14 +82675,12 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
-   "docs/issues/핵심-쟁점.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/issues/핵심-쟁점.md"
   ],
   "tracks": [
-   "공통",
-   "재건축"
+   "공통"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 81,
@@ -82068,42 +82728,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 307,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 310,
-    "section": "2. 실무: 조합이 할 일 > 2-9. 현금청산자 정산: 공제와 상계",
-    "in_check_box": true
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 365,
-    "section": "2. 실무: 조합이 할 일 > 2-10. 상가 현금청산 대응",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 485,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-4. 현금청산금과 지연이자 회계처리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 646,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/13-청산금-재건축부담금.md",
-    "line": 702,
-    "section": "6. 쟁점 문답 > Q13-20. 현금청산자가 조합원일 때 대납한 이주비 이자는 받을 수 있나?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/issues/핵심-쟁점.md",
     "line": 422,
     "section": "쟁점 6. 이주비 이자는 누가 내나 — 배당 위험 > 근거",
@@ -82141,7 +82765,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 486,
+    "line": 493,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82151,14 +82775,13 @@
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md",
-   "docs/stages/11-준공-입주.md",
-   "docs/stages/13-청산금-재건축부담금.md"
+   "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 17,
+  "count": 11,
   "verification": {
    "status": "맞음",
    "verified_number": "대법원 2026다203192",
@@ -82201,7 +82824,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 347,
+    "line": 353,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -82388,7 +83011,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 465,
+    "line": 472,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82429,7 +83052,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 466,
+    "line": 473,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82551,7 +83174,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 300,
+    "line": 306,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
