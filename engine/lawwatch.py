@@ -82,6 +82,7 @@ class Client:
         self.offline_dir = offline_dir
         self.pause = pause
         self.calls = 0
+        self.lost = 0   # 끝내 받지 못한 조회 수
 
     def get(self, endpoint, **params):
         params = {k: v for k, v in params.items() if v not in (None, "")}
@@ -220,10 +221,27 @@ def changed_laws(client, days, watched_names, renamed=None):
     return list(found.values())
 
 
-def fetch_all(client, queries, workers=4):
-    """여러 조회를 네 개씩 함께 보냅니다. 결과는 보낸 순서대로 돌려줍니다."""
+def fetch_all(client, queries, workers=3):
+    """여러 조회를 세 개씩 함께 보냅니다. 결과는 보낸 순서대로 돌려줍니다.
+    법제처가 가끔 접속을 거절합니다. 실패한 것은 30초 쉬고 하나씩 다시 부르고, 그래도 안 되면 빈 결과로 두고 수를 셉니다.
+    열에 하나 넘게 실패하면 빠진 소식이 많다는 뜻이므로 전체를 멈춥니다."""
+    def one(q):
+        try:
+            return client.get("lawSearch.do", **q)
+        except AuthError:
+            raise
+        except Exception:  # noqa: BLE001
+            return None
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        return list(pool.map(lambda q: client.get("lawSearch.do", **q), queries))
+        out = list(pool.map(one, queries))
+    if None in out:
+        time.sleep(30)
+        out = [one(q) if a is None else a for q, a in zip(queries, out)]
+    lost = sum(a is None for a in out)
+    if lost * 10 > len(queries):
+        raise RuntimeError(f"조회 {len(queries)}건 가운데 {lost}건이 실패했습니다. 다음에 다시 돌립니다.")
+    client.lost += lost
+    return [a or {} for a in out]
 
 
 def changed_articles(client, law_change, articles, since):
@@ -420,6 +438,7 @@ def main(argv=None):
         return 2
     n_art = sum(len(l["articles"]) for l in result["laws"])
     print(f"보고서: {path}")
+    print(f"끝내 받지 못한 조회 {client.lost}건")
     print(f"개정 법령 {len(result['laws'])}건, 바뀐 인용 조문 {n_art}개, 새 판례·해석 후보 {len(result['rulings'])}건")
     # GitHub Actions에서 '알릴 것이 있는지' 판단할 때 씁니다.
     flag = os.environ.get("GITHUB_OUTPUT")
