@@ -241,7 +241,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 1019,
+    "line": 1020,
     "section": "8. 결산과 감사 > 8-4. 서울 e-조합(정비사업 정보몽땅)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -381,7 +381,7 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 1003,
+    "line": 1004,
     "section": "8. 결산과 감사 > 8-4. 서울 e-조합(정비사업 정보몽땅)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -417,6 +417,34 @@
   ],
   "pages": [
    "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 계약업무 처리기준 제35조",
+  "type": "기타 규범",
+  "law": "계약업무 처리기준",
+  "article": "제35조",
+  "raw": [
+   "제35조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 338,
+    "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/03-조합설립.md"
   ],
   "tracks": [
    "재건축"
@@ -584,14 +612,14 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 909,
+    "line": 910,
     "section": "7. 분담금 수납과 연체 관리 > 7-3. 연체료 계산",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 952,
+    "line": 953,
     "section": "7. 분담금 수납과 연체 관리 > 7-4. 연체 단계별 조치",
     "in_check_box": false,
     "law_inferred": "other"
@@ -1454,6 +1482,34 @@
   }
  },
  {
+  "key": "[기타] 서울시 표준정관 제11조",
+  "type": "기타 규범",
+  "law": "서울시 표준정관",
+  "article": "제11조",
+  "raw": [
+   "제11조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 288,
+    "section": "4. 조합의 운영 > 4-1. 정관(도정법§40, 시행령§38·§39)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "[기타] 성남시 조례 제33조",
   "type": "기타 규범",
   "law": "성남시 조례",
@@ -1527,7 +1583,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 255,
+    "line": 256,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -1558,14 +1614,14 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 655,
+    "line": 656,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 660,
+    "line": 661,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2363,7 +2419,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 376,
+    "line": 383,
     "section": "4. 조합의 운영 > 4-5. 임원의 보수와 성과급",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2391,7 +2447,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 378,
+    "line": 385,
     "section": "4. 조합의 운영 > 4-5. 임원의 보수와 성과급",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2437,18 +2493,45 @@
   }
  },
  {
+  "key": "[기타] 표준정관 제20조",
+  "type": "기타 규범",
+  "law": "표준정관",
+  "article": "제20조",
+  "raw": [
+   "제20조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 448,
+    "section": "5. 조합의 회계 > 5-3. 조합 장부의 시작",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "[기타] 표준정관 제33조",
   "type": "기타 규범",
   "law": "표준정관",
   "article": "제33조",
   "raw": [
-   "제33조",
    "제33조 제3항"
   ],
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 442,
+    "line": 449,
     "section": "5. 조합의 회계 > 5-3. 조합 장부의 시작",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2547,14 +2630,14 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 271,
+    "line": 272,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 650,
+    "line": 651,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2582,7 +2665,7 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 382,
+    "line": 383,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2605,9 +2688,17 @@
   "law": "회계규정",
   "article": "제15조",
   "raw": [
-   "제15조"
+   "제15조",
+   "제15조 제2항"
   ],
   "occurrences": [
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 448,
+    "section": "5. 조합의 회계 > 5-3. 조합 장부의 시작",
+    "in_check_box": false,
+    "law_inferred": "other"
+   },
    {
     "file": "docs/stages/04-시공자-선정.md",
     "line": 252,
@@ -2617,12 +2708,13 @@
    }
   ],
   "pages": [
+   "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -2837,7 +2929,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 495,
+    "line": 496,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -4311,7 +4403,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 696,
+    "line": 709,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -4602,7 +4694,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 690,
+    "line": 703,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -4731,7 +4823,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 702,
+    "line": 715,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -4877,7 +4969,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 696,
+    "line": 709,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -5104,20 +5196,20 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 689,
+    "line": 702,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 690,
+    "line": 703,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 704,
+    "line": 717,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -5153,7 +5245,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 696,
+    "line": 709,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -5189,7 +5281,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 700,
+    "line": 713,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -5242,14 +5334,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 689,
+    "line": 702,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 696,
+    "line": 709,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -5360,14 +5452,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 690,
+    "line": 703,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 704,
+    "line": 717,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -5406,7 +5498,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 696,
+    "line": 709,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -5570,10 +5662,10 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 312,
+    "line": 313,
     "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/11-준공-입주.md",
@@ -5623,14 +5715,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 323,
+    "line": 324,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 340,
+    "line": 347,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false,
     "law_inferred": "default"
@@ -5844,7 +5936,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 696,
+    "line": 709,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -6795,7 +6887,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 690,
+    "line": 703,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -6937,21 +7029,21 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 240,
+    "line": 241,
     "section": "3. 확정 규칙 10개 > 규칙 2. 추진위원회 비용의 승계와 추인(도정법§34)",
     "in_check_box": true,
     "law_inferred": "line"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 968,
+    "line": 969,
     "section": "8. 결산과 감사 > 8-2. 외부 회계감사(도정법§112)",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 1014,
+    "line": 1015,
     "section": "8. 결산과 감사 > 8-4. 서울 e-조합(정비사업 정보몽땅)",
     "in_check_box": false,
     "law_inferred": "line"
@@ -7866,33 +7958,33 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 207,
+    "line": 208,
     "section": "3. 확정 규칙 10개 > 규칙 2. 추진위원회 비용의 승계와 추인(도정법§34)",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 240,
+    "line": 241,
     "section": "3. 확정 규칙 10개 > 규칙 2. 추진위원회 비용의 승계와 추인(도정법§34)",
     "in_check_box": true,
     "law_inferred": "line"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 968,
+    "line": 969,
     "section": "8. 결산과 감사 > 8-2. 외부 회계감사(도정법§112)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 1014,
+    "line": 1015,
     "section": "8. 결산과 감사 > 8-4. 서울 e-조합(정비사업 정보몽땅)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 1015,
+    "line": 1016,
     "section": "8. 결산과 감사 > 8-4. 서울 e-조합(정비사업 정보몽땅)",
     "in_check_box": false
    }
@@ -8226,15 +8318,22 @@
     "line": 242,
     "section": "3. 추진위원회의 운영 > 3-2. 추진위원의 자격과 임기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 304,
+    "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/stages/02-추진위원회.md"
+   "docs/stages/02-추진위원회.md",
+   "docs/stages/03-조합설립.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -8463,25 +8562,25 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 983,
+    "line": 984,
     "section": "8. 결산과 감사 > 8-3. 정보공개(도정법§124)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 1016,
+    "line": 1017,
     "section": "8. 결산과 감사 > 8-4. 서울 e-조합(정비사업 정보몽땅)",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 502,
+    "line": 503,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 514,
+    "line": 515,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "section"
@@ -9137,7 +9236,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 356,
+    "line": 363,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false,
     "law_inferred": "default"
@@ -9158,14 +9257,14 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 985,
+    "line": 986,
     "section": "8. 결산과 감사 > 8-3. 정보공개(도정법§124)",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 1017,
+    "line": 1018,
     "section": "8. 결산과 감사 > 8-4. 서울 e-조합(정비사업 정보몽땅)",
     "in_check_box": false,
     "law_inferred": "line"
@@ -9227,14 +9326,14 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 985,
+    "line": 986,
     "section": "8. 결산과 감사 > 8-3. 정보공개(도정법§124)",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 1017,
+    "line": 1018,
     "section": "8. 결산과 감사 > 8-4. 서울 e-조합(정비사업 정보몽땅)",
     "in_check_box": false
    }
@@ -9671,7 +9770,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 256,
+    "line": 257,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false,
     "law_inferred": "default"
@@ -9828,7 +9927,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 666,
+    "line": 679,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -10718,7 +10817,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 615,
+    "line": 627,
     "section": "6. 조합의 세금 > 6-8. 인가가 취소되거나 사업이 무산된 경우",
     "in_check_box": false
    },
@@ -11449,13 +11548,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 711,
+    "line": 712,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-3. 총예정원가 변경 시 처리",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 739,
+    "line": 740,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -11850,14 +11949,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 666,
+    "line": 679,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 674,
+    "line": 687,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -12226,32 +12325,32 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 207,
+    "line": 208,
     "section": "3. 확정 규칙 10개 > 규칙 2. 추진위원회 비용의 승계와 추인(도정법§34)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 236,
+    "line": 237,
     "section": "3. 확정 규칙 10개 > 규칙 2. 추진위원회 비용의 승계와 추인(도정법§34)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 240,
+    "line": 241,
     "section": "3. 확정 규칙 10개 > 규칙 2. 추진위원회 비용의 승계와 추인(도정법§34)",
     "in_check_box": true
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 257,
+    "line": 258,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 649,
+    "line": 650,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    }
@@ -12398,47 +12497,40 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 331,
-    "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
-    "file": "docs/stages/03-조합설립.md",
-    "line": 462,
+    "line": 469,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 665,
+    "line": 678,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 666,
+    "line": 679,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 674,
+    "line": 687,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 686,
+    "line": 699,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 710,
+    "line": 723,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -12633,7 +12725,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 45,
+  "count": 44,
   "verification": {
    "status": "미대조"
   }
@@ -12720,14 +12812,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 665,
+    "line": 678,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 674,
+    "line": 687,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -12950,14 +13042,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 665,
+    "line": 678,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 676,
+    "line": 689,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -13203,14 +13295,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 665,
+    "line": 678,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 682,
+    "line": 695,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -13344,6 +13436,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 304,
+    "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/04-시공자-선정.md",
     "line": 23,
     "section": "1. 시공자를 선정하는 때와 권한 > 1-1. 선정 시기(도정법§29④, 서울 조례§77)",
@@ -13375,6 +13474,7 @@
   "pages": [
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
+   "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -13383,7 +13483,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -13464,14 +13564,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 665,
+    "line": 678,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 686,
+    "line": 699,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -13558,10 +13658,10 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 312,
+    "line": 313,
     "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -13646,17 +13746,17 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 308,
+    "line": 309,
     "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 310,
+    "line": 311,
     "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -13787,7 +13887,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 338,
+    "line": 345,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false,
     "law_inferred": "default"
@@ -13830,6 +13930,7 @@
    "제45조 제10항",
    "제45조 제1항",
    "제45조 제4항",
+   "제45조 제5항",
    "제45조 제6항",
    "제45조 제8항",
    "제45조제1항",
@@ -13922,21 +14023,28 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 323,
+    "line": 324,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 337,
+    "line": 332,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 340,
+    "line": 344,
+    "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 347,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false,
     "law_inferred": "default"
@@ -14175,7 +14283,7 @@
    "공통",
    "재건축"
   ],
-  "count": 48,
+  "count": 49,
   "verification": {
    "status": "미대조"
   }
@@ -16040,7 +16148,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 684,
+    "line": 697,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -19599,7 +19707,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 529,
+    "line": 530,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -20112,20 +20220,14 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 397,
+    "line": 398,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 400,
+    "line": 401,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/accounting/회계처리-기준.md",
-    "line": 687,
-    "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-1. 진행률 원가의 포함·제외 기준",
     "in_check_box": false
    },
    {
@@ -20136,7 +20238,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 737,
+    "line": 689,
+    "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-1. 진행률 원가의 포함·제외 기준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/accounting/회계처리-기준.md",
+    "line": 738,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    }
@@ -20236,13 +20344,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 717,
+    "line": 718,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 741,
+    "line": 742,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -20281,7 +20389,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 463,
+    "line": 470,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false,
     "law_inferred": "section"
@@ -20411,7 +20519,7 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 271,
+    "line": 272,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false,
     "law_inferred": "section"
@@ -20439,7 +20547,7 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 271,
+    "line": 272,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false,
     "law_inferred": "section"
@@ -20457,6 +20565,34 @@
   }
  },
  {
+  "key": "법인세법 시행령 제35조",
+  "type": "법령",
+  "law": "법인세법 시행령",
+  "article": "제35조",
+  "raw": [
+   "제35조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 288,
+    "section": "4. 조합의 운영 > 4-1. 정관(도정법§40, 시행령§38·§39)",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "법인세법 시행령 제43조",
   "type": "법령",
   "law": "법인세법 시행령",
@@ -20466,6 +20602,12 @@
    "제43조 제4항"
   ],
   "occurrences": [
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 287,
+    "section": "4. 조합의 운영 > 4-1. 정관(도정법§40, 시행령§38·§39)",
+    "in_check_box": false
+   },
    {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 319,
@@ -20481,12 +20623,13 @@
    }
   ],
   "pages": [
+   "docs/stages/03-조합설립.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -20501,6 +20644,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 287,
+    "section": "4. 조합의 운영 > 4-1. 정관(도정법§40, 시행령§38·§39)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 321,
     "section": "4. 조합의 세금 > 4-5. 임원의 보수와 퇴직금",
@@ -20509,12 +20659,13 @@
    }
   ],
   "pages": [
+   "docs/stages/03-조합설립.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -20698,31 +20849,31 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 373,
+    "line": 374,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 391,
+    "line": 392,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 397,
+    "line": 398,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 435,
+    "line": 436,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 653,
+    "line": 654,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    }
@@ -20794,13 +20945,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 262,
+    "line": 263,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 272,
+    "line": 273,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    }
@@ -20905,7 +21056,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 272,
+    "line": 273,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false,
     "law_inferred": "line"
@@ -20935,6 +21086,12 @@
   ],
   "occurrences": [
    {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 536,
+    "section": "6. 조합의 세금 > 6-3. 첫 사업연도와 추진위원회의 손익",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 301,
     "section": "4. 조합의 세금 > 4-4. 지체상금, 연체료, 예금이자",
@@ -20956,12 +21113,13 @@
    }
   ],
   "pages": [
+   "docs/stages/03-조합설립.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -20978,13 +21136,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 484,
+    "line": 491,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 487,
+    "line": 494,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
     "in_check_box": false
    }
@@ -21011,7 +21169,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 486,
+    "line": 493,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
     "in_check_box": false
    }
@@ -21038,7 +21196,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 478,
+    "line": 485,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false
    },
@@ -21175,7 +21333,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 720,
+    "line": 733,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -21281,7 +21439,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 462,
+    "line": 469,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false
    },
@@ -21452,13 +21610,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 473,
+    "line": 480,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 720,
+    "line": 733,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -21582,7 +21740,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 720,
+    "line": 733,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -21654,25 +21812,25 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 474,
+    "line": 481,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 522,
+    "line": 529,
     "section": "6. 조합의 세금 > 6-3. 첫 사업연도와 추진위원회의 손익",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 707,
+    "line": 720,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 720,
+    "line": 733,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -21768,7 +21926,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 506,
+    "line": 513,
     "section": "6. 조합의 세금 > 6-3. 첫 사업연도와 추진위원회의 손익",
     "in_check_box": false
    }
@@ -21803,7 +21961,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 720,
+    "line": 733,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -21862,7 +22020,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 720,
+    "line": 733,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -22029,7 +22187,7 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 460,
+    "line": 461,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": false,
     "law_inferred": "line"
@@ -22113,14 +22271,14 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 460,
+    "line": 461,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 485,
+    "line": 486,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": true,
     "law_inferred": "line"
@@ -22262,14 +22420,14 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 460,
+    "line": 461,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 485,
+    "line": 486,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": true
    }
@@ -22476,27 +22634,27 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 505,
+    "line": 506,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 507,
+    "line": 508,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 512,
+    "line": 513,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 658,
+    "line": 659,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -22585,7 +22743,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 534,
+    "line": 535,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    }
@@ -22621,7 +22779,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 714,
+    "line": 727,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -22951,7 +23109,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 460,
+    "line": 461,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": false
    }
@@ -23024,19 +23182,19 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 460,
+    "line": 461,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 781,
+    "line": 782,
     "section": "5. 대표 분개 모음",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 942,
+    "line": 943,
     "section": "7. 분담금 수납과 연체 관리 > 7-4. 연체 단계별 조치",
     "in_check_box": true
    }
@@ -23348,13 +23506,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 512,
+    "line": 513,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 657,
+    "line": 658,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    }
@@ -23622,14 +23780,14 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 512,
+    "line": 513,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 658,
+    "line": 659,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -23687,7 +23845,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 485,
+    "line": 492,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
     "in_check_box": false
    }
@@ -23715,7 +23873,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 714,
+    "line": 727,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -26157,7 +26315,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 712,
+    "line": 725,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -32269,7 +32427,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 602,
+    "line": 603,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false,
     "law_inferred": "line"
@@ -32353,7 +32511,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 602,
+    "line": 603,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false
    }
@@ -32599,13 +32757,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 334,
+    "line": 335,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 602,
+    "line": 603,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false,
     "law_inferred": "line"
@@ -32956,13 +33114,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 602,
+    "line": 603,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 661,
+    "line": 662,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    }
@@ -33022,7 +33180,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 560,
+    "line": 569,
     "section": "6. 조합의 세금 > 6-5. 원천징수",
     "in_check_box": false
    }
@@ -33055,7 +33213,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 562,
+    "line": 571,
     "section": "6. 조합의 세금 > 6-5. 원천징수",
     "in_check_box": false
    },
@@ -33105,7 +33263,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 563,
+    "line": 572,
     "section": "6. 조합의 세금 > 6-5. 원천징수",
     "in_check_box": false
    }
@@ -34232,7 +34390,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 606,
+    "line": 618,
     "section": "6. 조합의 세금 > 6-7. 재건축부담금",
     "in_check_box": false
    },
@@ -34424,7 +34582,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 608,
+    "line": 620,
     "section": "6. 조합의 세금 > 6-7. 재건축부담금",
     "in_check_box": false,
     "law_inferred": "section"
@@ -34564,20 +34722,20 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 471,
+    "line": 478,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 707,
+    "line": 720,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 718,
+    "line": 731,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -34669,25 +34827,25 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 386,
+    "line": 387,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 558,
+    "line": 559,
     "section": "3. 확정 규칙 10개 > 규칙 8. 준공 시 미분양 대체와 조합원 입주 정산",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 583,
+    "line": 584,
     "section": "3. 확정 규칙 10개 > 규칙 8. 준공 시 미분양 대체와 조합원 입주 정산",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 648,
+    "line": 649,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    },
@@ -34738,7 +34896,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 718,
+    "line": 731,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -34815,7 +34973,7 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 558,
+    "line": 559,
     "section": "3. 확정 규칙 10개 > 규칙 8. 준공 시 미분양 대체와 조합원 입주 정산",
     "in_check_box": false,
     "law_inferred": "line"
@@ -34844,7 +35002,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 718,
+    "line": 731,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -34923,7 +35081,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 615,
+    "line": 627,
     "section": "6. 조합의 세금 > 6-8. 인가가 취소되거나 사업이 무산된 경우",
     "in_check_box": false
    }
@@ -35273,13 +35431,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 707,
+    "line": 720,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 708,
+    "line": 721,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -35807,13 +35965,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 460,
+    "line": 461,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 485,
+    "line": 486,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": true
    },
@@ -35920,7 +36078,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 708,
+    "line": 721,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -35956,7 +36114,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 708,
+    "line": 721,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -36157,9 +36315,16 @@
   "raw": [
    "제4조 제1항",
    "종부세법 시행령 제4조 제1항",
-   "종합부동산세법 시행령 제4조"
+   "종합부동산세법 시행령 제4조",
+   "종합부동산세법 시행령 제4조 제1항"
   ],
   "occurrences": [
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 589,
+    "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
+    "in_check_box": false
+   },
    {
     "file": "docs/stages/06-분양신청-종전자산평가.md",
     "line": 665,
@@ -36181,13 +36346,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 559,
+    "line": 560,
     "section": "3. 확정 규칙 10개 > 규칙 8. 준공 시 미분양 대체와 조합원 입주 정산",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 659,
+    "line": 660,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    },
@@ -36201,6 +36366,7 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/remodel/08-매도청구.md",
+   "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/09-일반분양.md"
   ],
@@ -36209,7 +36375,7 @@
    "리모델링",
    "재건축"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -39952,7 +40118,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 682,
+    "line": 695,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -40687,7 +40853,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 682,
+    "line": 695,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -41557,7 +41723,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 578,
+    "line": 587,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -42118,7 +42284,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 579,
+    "line": 588,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -43504,7 +43670,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 577,
+    "line": 586,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
     "in_check_box": false
    },
@@ -43884,7 +44050,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 578,
+    "line": 587,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -44590,7 +44756,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 692,
+    "line": 705,
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -45001,13 +45167,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 507,
+    "line": 508,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 717,
+    "line": 718,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -45255,13 +45421,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 497,
+    "line": 504,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 730,
+    "line": 743,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -45308,13 +45474,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 540,
+    "line": 549,
     "section": "6. 조합의 세금 > 6-4. 매입세액",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 738,
+    "line": 751,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -45416,13 +45582,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 539,
+    "line": 548,
     "section": "6. 조합의 세금 > 6-4. 매입세액",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 739,
+    "line": 752,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -45542,7 +45708,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 513,
+    "line": 514,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
@@ -45890,13 +46056,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 498,
+    "line": 505,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 731,
+    "line": 744,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -46027,7 +46193,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 735,
+    "line": 748,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -46365,13 +46531,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 538,
+    "line": 547,
     "section": "6. 조합의 세금 > 6-4. 매입세액",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 734,
+    "line": 747,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -46437,13 +46603,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 551,
+    "line": 560,
     "section": "6. 조합의 세금 > 6-4. 매입세액",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 741,
+    "line": 754,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -46497,7 +46663,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 513,
+    "line": 514,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
@@ -46738,13 +46904,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 537,
+    "line": 546,
     "section": "6. 조합의 세금 > 6-4. 매입세액",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 737,
+    "line": 750,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -47075,13 +47241,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 591,
+    "line": 603,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 765,
+    "line": 783,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -48341,7 +48507,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 506,
+    "line": 507,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
@@ -48576,7 +48742,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 766,
+    "line": 601,
+    "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 784,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -48660,7 +48832,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 274,
+    "line": 275,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    },
@@ -48687,7 +48859,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 19,
+  "count": 20,
   "verification": {
    "status": "고칠 것",
    "verified_number": "조심2021부2860",
@@ -48729,7 +48901,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 274,
+    "line": 275,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    },
@@ -48882,13 +49054,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 616,
+    "line": 628,
     "section": "6. 조합의 세금 > 6-8. 인가가 취소되거나 사업이 무산된 경우",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 742,
+    "line": 756,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -49316,7 +49488,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 507,
+    "line": 508,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
@@ -49562,7 +49734,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 730,
+    "line": 731,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -49727,13 +49899,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 330,
+    "line": 331,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 362,
+    "line": 363,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -51296,7 +51468,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 604,
+    "line": 605,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false
    },
@@ -52462,13 +52634,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 330,
+    "line": 331,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 362,
+    "line": 363,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -53332,13 +53504,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 866,
+    "line": 867,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 878,
+    "line": 879,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
@@ -53989,13 +54161,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 578,
+    "line": 587,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 783,
+    "line": 801,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -55418,7 +55590,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 330,
+    "line": 331,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -55816,7 +55988,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 507,
+    "line": 508,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
@@ -55930,7 +56102,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 753,
+    "line": 769,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -55948,7 +56120,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 310,
+    "line": 311,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -56082,13 +56254,13 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 720,
+    "line": 721,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 741,
+    "line": 742,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -56148,13 +56320,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 506,
+    "line": 513,
     "section": "6. 조합의 세금 > 6-3. 첫 사업연도와 추진위원회의 손익",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 754,
+    "line": 770,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -56190,7 +56362,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 748,
+    "line": 764,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -56232,7 +56404,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 821,
+    "line": 822,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
@@ -56276,41 +56448,6 @@
   }
  },
  {
-  "key": "법인세과-690",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "법인세과-690"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 50,
-    "section": "1. 법인세",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/reference/예규-판례.md"
-  ],
-  "tracks": [
-   "공통"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "상자 대조에서 확인: 고칠 것",
-   "box_id": 63,
-   "note": "법인세과-669(2009.2.18.)는 법인세과-1127(2009.10.14.)과 함께 묶인 회신 게재본으로 확인했습니다. 요지는 ① 자기지분을 초과한 아파트를 취득하는 조합원에게서 규약 등에 따라 분양대금으로 별도로 받는 금액은 수익사업의 익금, ② 그 차액을 조합이 조합원에게 지급하면 출자금 감소, ③ 사업기간 이익 일부를 조합원에게 분배한 것은 손금 불산입입니다(게재본이 질의와 번호를 1:1로 잇지 않아 어느 항이 669인지는 특정 못 함). 같은 취지로 서면2팀-1182(2006.6.21.)은 무상지분을 초과해 공급하고 받는",
-   "checked": "2026-12-20",
-   "sources": [
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9843",
-    "https://ulex.co.kr/tax/%EC%8B%AC%EC%82%AC%EB%B2%95%EC%9D%B820170006-268242?sub_select_type=",
-    "https://www.ulex.co.kr/tax/%EB%B2%95%EC%9D%B8%EC%84%B8%EA%B3%BC690-168204?sub_select_type="
-   ]
-  }
- },
- {
   "key": "법인세과-708",
   "type": "예규",
   "law": "",
@@ -56327,7 +56464,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 749,
+    "line": 765,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -56351,7 +56488,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 821,
+    "line": 822,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
@@ -56492,8 +56629,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 472,
+    "line": 479,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 763,
+    "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -56516,13 +56659,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 807,
+    "line": 808,
     "section": "5. 대표 분개 모음",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 821,
+    "line": 822,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
@@ -56577,7 +56720,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 16,
+  "count": 17,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "기획재정부 법인세제과-279(2021.6.4.) — 재개발조합 추가부담금은 수익사업 아님(이후 관리처분인가분부터) — ",
@@ -56650,13 +56793,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 461,
+    "line": 462,
     "section": "3. 확정 규칙 10개 > 규칙 6. 일반분양 과세분의 부가세예수금",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 656,
+    "line": 657,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    },
@@ -57308,6 +57451,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 560,
+    "section": "6. 조합의 세금 > 6-4. 매입세액",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 755,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/05-사업시행계획인가.md",
     "line": 402,
     "section": "7. 조합의 세금 > 7-1. 설계비와 감리비의 매입세액(부가법§39·§40, 조특법§106)",
@@ -57353,6 +57508,7 @@
   "pages": [
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
+   "docs/stages/03-조합설립.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/10-공사기간-조합운영.md"
@@ -57361,7 +57517,7 @@
    "공통",
    "재건축"
   ],
-  "count": 9,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -57600,13 +57756,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 502,
+    "line": 509,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 733,
+    "line": 746,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -59153,13 +59309,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 686,
+    "line": 687,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-1. 진행률 원가의 포함·제외 기준",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 737,
+    "line": 738,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -59379,13 +59535,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 565,
+    "line": 574,
     "section": "6. 조합의 세금 > 6-5. 원천징수",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 777,
+    "line": 795,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -60143,7 +60299,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 330,
+    "line": 331,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -60279,7 +60435,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 264,
+    "line": 265,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    },
@@ -61347,13 +61503,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 561,
+    "line": 570,
     "section": "6. 조합의 세금 > 6-5. 원천징수",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 772,
+    "line": 790,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -61389,13 +61545,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 478,
+    "line": 485,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 752,
+    "line": 768,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -61605,13 +61761,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 779,
+    "line": 780,
     "section": "5. 대표 분개 모음",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 810,
+    "line": 811,
     "section": "5. 대표 분개 모음",
     "in_check_box": false
    },
@@ -62166,7 +62322,7 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 262,
+    "line": 263,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    }
@@ -62223,7 +62379,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 391,
+    "line": 392,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
@@ -62795,7 +62951,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 757,
+    "line": 773,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -62843,13 +62999,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 399,
+    "line": 400,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 686,
+    "line": 687,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-1. 진행률 원가의 포함·제외 기준",
     "in_check_box": false
    },
@@ -62893,13 +63049,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 588,
-    "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/03-조합설립.md",
-    "line": 763,
+    "line": 781,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -62918,7 +63068,7 @@
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 150,
@@ -63511,7 +63661,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 604,
+    "line": 605,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false
    },
@@ -63613,25 +63763,25 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 400,
+    "line": 401,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 682,
+    "line": 683,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-1. 진행률 원가의 포함·제외 기준",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 689,
+    "line": 690,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-1. 진행률 원가의 포함·제외 기준",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 737,
+    "line": 738,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -64078,13 +64228,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 478,
+    "line": 485,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 751,
+    "line": 767,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -64348,13 +64498,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 580,
+    "line": 589,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 784,
+    "line": 802,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -64650,7 +64800,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 774,
+    "line": 792,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -64830,7 +64980,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 334,
+    "line": 335,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -64875,7 +65025,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 750,
+    "line": 766,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -64893,7 +65043,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 821,
+    "line": 822,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
@@ -64950,13 +65100,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 506,
+    "line": 513,
     "section": "6. 조합의 세금 > 6-3. 첫 사업연도와 추진위원회의 손익",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 755,
+    "line": 771,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -65200,7 +65350,7 @@
   "occurrences": [
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 273,
+    "line": 274,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    },
@@ -65467,13 +65617,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 489,
+    "line": 496,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 732,
+    "line": 745,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -65972,7 +66122,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 507,
+    "line": 508,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
@@ -66345,7 +66495,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 508,
+    "line": 509,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    }
@@ -66435,13 +66585,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 727,
+    "line": 728,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 740,
+    "line": 741,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -66965,13 +67115,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 565,
+    "line": 574,
     "section": "6. 조합의 세금 > 6-5. 원천징수",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 776,
+    "line": 794,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -67024,13 +67174,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 564,
+    "line": 573,
     "section": "6. 조합의 세금 > 6-5. 원천징수",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 775,
+    "line": 793,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -67249,13 +67399,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 589,
+    "line": 599,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 764,
+    "line": 779,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -67303,7 +67453,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 263,
+    "line": 264,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    },
@@ -67527,6 +67677,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 601,
+    "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 782,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/07-관리처분계획인가.md",
     "line": 319,
     "section": "7. 조합의 세금 > 7-1. 출자받은 토지의 취득시기",
@@ -67547,13 +67709,14 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md",
+   "docs/stages/03-조합설립.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -67571,6 +67734,24 @@
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 232,
     "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 600,
+    "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 780,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 781,
+    "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -67617,7 +67798,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 264,
+    "line": 265,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    },
@@ -67638,6 +67819,12 @@
     "line": 36,
     "section": "1. 법인세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 72,
+    "section": "1. 법인세",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -67645,6 +67832,7 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
+   "docs/stages/03-조합설립.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
@@ -67652,7 +67840,7 @@
    "공통",
    "재건축"
   ],
-  "count": 12,
+  "count": 16,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 0,
@@ -67886,7 +68074,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 264,
+    "line": 265,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
     "in_check_box": false
    },
@@ -68237,7 +68425,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 817,
+    "line": 835,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -68576,7 +68764,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 820,
+    "line": 838,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -68982,7 +69170,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 819,
+    "line": 837,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -69075,13 +69263,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 376,
+    "line": 383,
     "section": "4. 조합의 운영 > 4-5. 임원의 보수와 성과급",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 832,
+    "line": 850,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -69160,7 +69348,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 823,
+    "line": 841,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -69214,7 +69402,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 830,
+    "line": 848,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -69301,7 +69489,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 833,
+    "line": 852,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -69542,7 +69730,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 829,
+    "line": 847,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -69821,7 +70009,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 815,
+    "line": 833,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -70326,8 +70514,14 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 378,
+    "line": 385,
     "section": "4. 조합의 운영 > 4-5. 임원의 보수와 성과급",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 851,
+    "section": "9. 펼쳐보기",
     "in_check_box": false
    }
   ],
@@ -70337,7 +70531,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -71437,7 +71631,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 824,
+    "line": 842,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -71802,6 +71996,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 449,
+    "section": "5. 조합의 회계 > 5-3. 조합 장부의 시작",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 854,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 89,
     "section": "1. 예산과 지출 > 1-5. 결산과 회계감사",
@@ -71815,12 +72021,13 @@
    }
   ],
   "pages": [
+   "docs/stages/03-조합설립.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -71902,7 +72109,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 813,
+    "line": 831,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -73107,7 +73314,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 812,
+    "line": 830,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -73200,7 +73407,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 825,
+    "line": 843,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -73287,7 +73494,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 816,
+    "line": 834,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -73786,7 +73993,7 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 828,
+    "line": 846,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -73873,13 +74080,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 372,
+    "line": 379,
     "section": "4. 조합의 운영 > 4-5. 임원의 보수와 성과급",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 831,
+    "line": 849,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -73945,7 +74152,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 814,
+    "line": 832,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -74409,7 +74616,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 818,
+    "line": 836,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -74488,7 +74695,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 822,
+    "line": 840,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -74554,7 +74761,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 821,
+    "line": 839,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -74581,13 +74788,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 306,
+    "line": 307,
     "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 826,
+    "line": 844,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -74779,13 +74986,19 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 307,
+    "line": 299,
     "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 827,
+    "line": 308,
+    "section": "4. 조합의 운영 > 4-2. 임원(도정법§41~§43, 시행령§40)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 845,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    }
@@ -74796,7 +75009,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -75411,25 +75624,25 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 399,
+    "line": 400,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 654,
+    "line": 655,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 684,
+    "line": 685,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-1. 진행률 원가의 포함·제외 기준",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 737,
+    "line": 738,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -75641,7 +75854,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 535,
+    "line": 536,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75795,7 +76008,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 539,
+    "line": 540,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75849,7 +76062,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 494,
+    "line": 495,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75905,7 +76118,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 537,
+    "line": 538,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -75947,13 +76160,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 790,
+    "line": 808,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 518,
+    "line": 519,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76056,7 +76269,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 498,
+    "line": 499,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76106,7 +76319,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 508,
+    "line": 509,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76148,7 +76361,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 534,
+    "line": 535,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76220,19 +76433,19 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 507,
+    "line": 508,
     "section": "3. 확정 규칙 10개 > 규칙 7. 토지 관련 매입세액 불공제와 공통매입세액 안분(부가법§39)",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 717,
+    "line": 718,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 741,
+    "line": 742,
     "section": "4. 진행률 계산 — 무엇을 넣고 무엇을 빼나 > 4-4. 직접 귀속 손금",
     "in_check_box": false
    },
@@ -76410,7 +76623,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 490,
+    "line": 491,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76489,7 +76702,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 497,
+    "line": 498,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76591,7 +76804,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 544,
+    "line": 545,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76627,13 +76840,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 798,
+    "line": 816,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 523,
+    "line": 524,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76716,7 +76929,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 552,
+    "line": 553,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76773,13 +76986,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 354,
+    "line": 361,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 804,
+    "line": 822,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -76791,7 +77004,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 526,
+    "line": 527,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76852,7 +77065,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 796,
+    "line": 814,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -76870,7 +77083,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 521,
+    "line": 522,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76937,7 +77150,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 536,
+    "line": 537,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77063,7 +77276,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 492,
+    "line": 493,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77173,7 +77386,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 509,
+    "line": 510,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77214,7 +77427,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 398,
+    "line": 399,
     "section": "3. 확정 규칙 10개 > 규칙 5. 진행기준에 따른 수익·원가 인식(법인령§69)",
     "in_check_box": false
    },
@@ -77376,7 +77589,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 540,
+    "line": 541,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77418,7 +77631,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 530,
+    "line": 531,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77454,13 +77667,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 791,
+    "line": 809,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 519,
+    "line": 520,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77637,7 +77850,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 503,
+    "line": 504,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -77730,13 +77943,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 794,
+    "line": 812,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 488,
+    "line": 489,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77787,7 +78000,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 547,
+    "line": 548,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77823,13 +78036,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 797,
+    "line": 815,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 522,
+    "line": 523,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77871,7 +78084,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 510,
+    "line": 511,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77907,13 +78120,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 792,
+    "line": 810,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 520,
+    "line": 521,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77979,7 +78192,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 740,
+    "line": 753,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -78049,19 +78262,19 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 795,
+    "line": 813,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 488,
+    "line": 489,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 489,
+    "line": 490,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78168,13 +78381,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 355,
+    "line": 362,
     "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 805,
+    "line": 823,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -78192,7 +78405,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 493,
+    "line": 494,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78243,7 +78456,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 528,
+    "line": 529,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78366,13 +78579,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 799,
+    "line": 817,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 491,
+    "line": 492,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78423,7 +78636,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 538,
+    "line": 539,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78483,13 +78696,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 537,
+    "line": 546,
     "section": "6. 조합의 세금 > 6-4. 매입세액",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 736,
+    "line": 749,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -78621,7 +78834,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 802,
+    "line": 820,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -78639,7 +78852,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 499,
+    "line": 500,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78690,7 +78903,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 533,
+    "line": 534,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78762,13 +78975,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 537,
+    "line": 546,
     "section": "6. 조합의 세금 > 6-4. 매입세액",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 735,
+    "line": 748,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -78818,7 +79031,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 801,
+    "line": 819,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -78836,7 +79049,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 496,
+    "line": 497,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78913,7 +79126,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 501,
+    "line": 502,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -79124,13 +79337,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 803,
+    "line": 821,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 525,
+    "line": 526,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79186,7 +79399,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 553,
+    "line": 554,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79228,7 +79441,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 554,
+    "line": 555,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79441,7 +79654,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 487,
+    "line": 488,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79480,13 +79693,13 @@
   "occurrences": [
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 377,
+    "line": 384,
     "section": "4. 조합의 운영 > 4-5. 임원의 보수와 성과급",
     "in_check_box": false
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 806,
+    "line": 824,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -79504,7 +79717,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 527,
+    "line": 528,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79561,7 +79774,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 546,
+    "line": 547,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79603,7 +79816,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 516,
+    "line": 517,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79816,7 +80029,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 500,
+    "line": 501,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80175,8 +80388,14 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 472,
+    "line": 479,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 762,
+    "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -80193,13 +80412,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 807,
+    "line": 808,
     "section": "5. 대표 분개 모음",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 821,
+    "line": 822,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
@@ -80252,7 +80471,7 @@
    "공통",
    "재건축"
   ],
-  "count": 12,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -80349,7 +80568,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 512,
+    "line": 513,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80452,7 +80671,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 515,
+    "line": 516,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80494,7 +80713,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 514,
+    "line": 515,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80646,7 +80865,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 486,
+    "line": 487,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80688,7 +80907,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 505,
+    "line": 506,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80730,7 +80949,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 551,
+    "line": 552,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80766,13 +80985,13 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 800,
+    "line": 818,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 524,
+    "line": 525,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80841,7 +81060,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 555,
+    "line": 556,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80964,7 +81183,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 505,
+    "line": 506,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81048,7 +81267,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 513,
+    "line": 514,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81090,7 +81309,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 549,
+    "line": 550,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81209,7 +81428,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 556,
+    "line": 557,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81256,7 +81475,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 506,
+    "line": 507,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81340,7 +81559,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 545,
+    "line": 546,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81400,7 +81619,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 532,
+    "line": 533,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81452,7 +81671,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 529,
+    "line": 530,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81668,7 +81887,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 868,
+    "line": 869,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
@@ -81742,7 +81961,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 502,
+    "line": 503,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81800,7 +82019,7 @@
    },
    {
     "file": "docs/stages/03-조합설립.md",
-    "line": 793,
+    "line": 811,
     "section": "9. 펼쳐보기",
     "in_check_box": false
    },
@@ -81824,7 +82043,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 511,
+    "line": 512,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81944,7 +82163,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 542,
+    "line": 543,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81986,7 +82205,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 543,
+    "line": 544,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82067,7 +82286,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 332,
+    "line": 333,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -82126,7 +82345,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 495,
+    "line": 496,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82225,7 +82444,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 331,
+    "line": 332,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -82293,7 +82512,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 332,
+    "line": 333,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -82443,7 +82662,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 550,
+    "line": 551,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82670,7 +82889,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 517,
+    "line": 518,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82762,7 +82981,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 507,
+    "line": 508,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -83150,7 +83369,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 331,
+    "line": 332,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
@@ -83310,7 +83529,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 485,
+    "line": 486,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -83552,7 +83771,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 541,
+    "line": 542,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -83627,7 +83846,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 548,
+    "line": 549,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -83797,13 +84016,13 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 865,
+    "line": 866,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 879,
+    "line": 880,
     "section": "6. 계정과목과 세무태그",
     "in_check_box": false
    },
@@ -84095,7 +84314,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 531,
+    "line": 532,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84227,7 +84446,7 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 366,
+    "line": 367,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": true
    }
@@ -84306,25 +84525,25 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 333,
+    "line": 334,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 366,
+    "line": 367,
     "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": true
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 652,
+    "line": 653,
     "section": "3. 확정 규칙 10개 > 규칙 10. 신고 자료 내보내기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 504,
+    "line": 505,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84691,6 +84910,47 @@
    "재건축"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처19-0716",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 19-0716"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 338,
+    "section": "4. 조합의 운영 > 4-3. 총회(도정법§44~§45)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/03-조합설립.md",
+    "line": 853,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 485,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/03-조합설립.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
