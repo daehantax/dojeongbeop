@@ -1400,9 +1400,9 @@ async function vRoster() {
 let _rc; const remodelCalc = async () => (_rc ||= await import('./remodel-calc.js'));
 async function remodelRoster() {
   const [units, sales] = await Promise.all([
-    q(sb.from('units').select('id, dong, ho, prior_area, new_area, state, members(name)').eq('union_id', S.U).eq('active', true)),
+    q(sb.from('units').select('id, dong, ho, prior_area, new_area, prior_value, new_value, state, members(name)').eq('union_id', S.U).eq('active', true)),
     q(sb.from('sale_contracts').select('dong, ho, buyer, area, seg, status').eq('union_id', S.U).in('seg', ['general', 'reserve']).neq('status', 'cancelled'))]);
-  const mem = units.filter(u => u.state !== 'cash').map(u => ({ id: u.id, dong: u.dong, ho: u.ho, owner: u.members?.name || '', before: +u.prior_area || 0, after: +(u.new_area ?? u.prior_area) || 0, noArea: u.new_area == null || u.prior_area == null, sale: false }));
+  const mem = units.filter(u => u.state !== 'cash').map(u => ({ id: u.id, dong: u.dong, ho: u.ho, owner: u.members?.name || '', before: +u.prior_area || 0, after: +(u.new_area ?? u.prior_area) || 0, noArea: u.new_area == null || u.prior_area == null, pv: +u.prior_value || 0, nv: +u.new_value || 0, sale: false }));
   const sal = sales.map(s => ({ dong: s.dong, ho: s.ho, owner: s.buyer || '(미계약)', before: 0, after: +s.area || 0, sale: true }));
   mem.sort((a, b) => (a.dong + '').localeCompare(b.dong + '', 'ko', { numeric: true }) || (a.ho + '').localeCompare(b.ho + '', 'ko', { numeric: true }));
   return { mem, sal, all: [...mem, ...sal] };
@@ -1424,44 +1424,55 @@ async function vRemodel() {
 
   if (tab === 'area') {
     const cost = +P.cost || 0, inc = +P.saleIncome || 0, basis = P.basis || 'after';
-    const pl = RC.rightsPlan(R.all, { cost, saleIncome: inc, basis });
-    B.innerHTML = (W ? `<div class="card"><h2>1. 전후 면적 올리기</h2><div class="bar"><input type="file" id="rmf" accept=".xlsx,.xls,.csv"><button class="btn" id="rmup">엑셀 올리기</button><button class="btn" id="rmtp">양식 받기</button></div>
-        <ul class="foot"><li>엑셀 열: 동, 호, 전 전용면적, 후 전용면적.</li><li>동·호가 명부와 같은 세대만 고칩니다. 없는 동·호는 알려 줍니다.</li></ul></div>` : '')
+    const APR = basis === 'appr', pl = RC.rightsPlan(R.all, { cost, saleIncome: inc, basis: APR ? 'after' : basis });
+    let ap = null;
+    if (APR) {
+      const sp = sum(pl.rows, r => r.pv), sn = sum(pl.rows, r => r.nv), noVal = pl.rows.filter(r => !(r.pv > 0) || !(r.nv > 0)).length;
+      const ratio = sp > 0 ? (sn + inc - cost) / sp : 0;
+      pl.rows.forEach(r => { r.right = Math.round(r.pv * ratio); r.charge = Math.round(r.nv - r.pv * ratio); });
+      const diff = Math.round(cost - inc) - sum(pl.rows, r => r.charge);
+      if (!noVal && pl.rows.length && diff) pl.rows.reduce((m, r) => (r.nv > m.nv ? r : m), pl.rows[0]).charge += diff;
+      ap = { sp, sn, ratio, noVal, refund: pl.rows.filter(r => r.charge < 0).length };
+    }
+    B.innerHTML = (W ? `<div class="card"><h2>1. 전후 면적·평가액 올리기</h2><div class="bar"><input type="file" id="rmf" accept=".xlsx,.xls,.csv"><button class="btn" id="rmup">엑셀 올리기</button><button class="btn" id="rmtp">양식 받기</button></div>
+        <ul class="foot"><li>엑셀 열: 동, 호, 전 전용면적, 후 전용면적, 전 평가액, 후 평가액.</li><li>평가액 두 칸은 감정평가액으로 나눌 때만 넣습니다. 비워 두면 그대로 둡니다.</li><li>동·호가 명부와 같은 세대만 고칩니다. 없는 동·호는 알려 줍니다.</li></ul></div>` : '')
       + `<div class="card"><h2>2. 분담금 배분</h2><div class="bar">
         <label class="f">총사업비<input id="rmc" inputmode="numeric" style="width:170px;text-align:right" value="${cost ? cost.toLocaleString('ko-KR') : ''}"></label>
         <label class="f">일반분양 수입<input id="rms" inputmode="numeric" style="width:170px;text-align:right" value="${inc ? inc.toLocaleString('ko-KR') : ''}"></label>
-        <label class="f">나누는 기준<select id="rmbs"><option value="after">리모델링 후 전용면적</option><option value="before">리모델링 전 전용면적</option><option value="inc">늘어난 면적</option></select></label>
+        <label class="f">나누는 기준<select id="rmbs"><option value="after">리모델링 후 전용면적</option><option value="before">리모델링 전 전용면적</option><option value="inc">늘어난 면적</option><option value="appr">감정평가액(비례율)</option></select></label>
         <button class="btn" id="rmcalc">계산</button><span class="sp"></span><button class="btn" id="rmx">엑셀</button></div>
-        <div class="kpi"><div><span>조합원 몫(사업비 − 분양 수입)</span><b>${fmt(pl.share)}</b></div><div><span>㎡당 분담금</span><b>${fmt(Math.round(pl.perM2))}</b></div>
+        <div class="kpi"><div><span>조합원 몫(사업비 − 분양 수입)</span><b>${fmt(pl.share)}</b></div>${APR ? `<div><span>비례율</span><b>${(ap.ratio * 100).toFixed(2)}%</b><span style="display:block">전 ${fmt(ap.sp)} · 후 ${fmt(ap.sn)}</span></div><div><span>평가액 안 넣은 세대</span><b style="${ap.noVal ? 'color:var(--amber)' : ''}">${ap.noVal}세대</b><span style="display:block">돌려받는 세대 ${ap.refund}세대</span></div>` : `<div><span>㎡당 분담금</span><b>${fmt(Math.round(pl.perM2))}</b></div>`}
         <div><span>세대수 증가(한도 15%)</span><b style="${pl.countOk ? '' : 'color:var(--amber)'}">${pl.newCount} / ${pl.capCount}세대</b></div><div><span>증축 한도 넘는 세대</span><b style="${pl.overCount ? 'color:var(--amber)' : ''}">${pl.overCount}세대</b></div></div>
-        <ul class="foot"><li>증축 한도는 전용 85㎡ 미만 40%, 85㎡ 이상 30%입니다(주택법 제2조 제25호).</li><li>감정평가액 차이로 나누는 조합은 여기서 계산하지 않고, 부과·회차 화면에서 엑셀로 올립니다.</li><li>총사업비와 분양 수입은 이 컴퓨터에만 기억합니다.</li></ul></div>`
+        <ul class="foot"><li>증축 한도는 전용 85㎡ 미만 40%, 85㎡ 이상 30%입니다(주택법 제2조 제25호).</li><li>감정평가액으로 나누면 분담금 = 리모델링 후 평가액 − 리모델링 전 평가액 × 비례율입니다.</li><li>비례율 = (후 평가액 합계 + 일반분양 수입 − 총사업비) ÷ 전 평가액 합계.</li><li>감정평가액을 기준으로 삼는 것은 법이 허용한 선택입니다(주택법 시행령 제77조 제2항). 계산식은 법에 없으므로 조합의 권리변동계획에 맞는지 확인합니다.</li><li>분담금이 0보다 작은 세대는 돌려받는 세대입니다. 부과에는 넣지 않습니다.</li><li>총사업비와 분양 수입은 이 컴퓨터에만 기억합니다.</li></ul></div>`
       + table([{ h: '동-호', f: hoOf }, { h: '소유자', k: 'owner' }, { h: '전(㎡)', n: 1, f: r => m2(r.before) }, { h: '후(㎡)', n: 1, f: r => r.noArea ? '<span class="chip c-warn">안 넣음</span>' : m2(r.after) }, { h: '증가(㎡)', n: 1, f: r => m2(r.inc) }, { h: '증가율', n: 1, f: r => (r.incPct * 100).toFixed(1) + '%' },
-        { h: '한도', n: 1, f: r => r.over ? `<span class="chip c-bad">${(r.limit * 100).toFixed(0)}% 넘음</span>` : (r.limit * 100).toFixed(0) + '%' }, { h: '분담금', n: 1, f: r => fmt(r.charge) }], pl.rows, { empty: '세대가 없습니다.' })
+        { h: '한도', n: 1, f: r => r.over ? `<span class="chip c-bad">${(r.limit * 100).toFixed(0)}% 넘음</span>` : (r.limit * 100).toFixed(0) + '%' }, ...(APR ? [{ h: '전 평가액', n: 1, f: r => r.pv ? fmt(r.pv) : '<span class="chip c-warn">안 넣음</span>' }, { h: '후 평가액', n: 1, f: r => r.nv ? fmt(r.nv) : '<span class="chip c-warn">안 넣음</span>' }, { h: '권리가액', n: 1, f: r => fmt(r.right) }] : []), { h: '분담금', n: 1, f: r => fmt(r.charge) }], pl.rows, { empty: '세대가 없습니다.' })
       + (W ? `<div class="card"><h2>3. 이 금액으로 부과 만들기</h2><div class="bar"><label class="f">부과 이름<input id="rln" value="리모델링 분담금" style="width:160px"></label><label class="f" style="flex:1">근거<input id="rlb" placeholder="2027년 정기총회 권리변동계획 의결"></label><label class="f">연체이율(%)<input id="rlp" value="12" style="width:70px;text-align:right"></label></div>
         <div class="bar">${[1, 2, 3, 4].map(i => `<label class="f">${i}회 납기<input type="date" id="rld${i}"></label><label class="f">비율(%)<input id="rlq${i}" style="width:60px;text-align:right" value="${[10, 40, 50, ''][i - 1]}"></label>`).join('')}<button class="btn pri" id="rlmk">부과 만들기</button></div>
         <ul class="foot"><li>납기를 넣은 회차만 만듭니다. 비율의 합은 100이어야 합니다.</li><li>원 단위 끝수는 마지막 회차에 붙여 세대별 합계를 맞춥니다.</li><li>만든 부과는 부과·회차 화면과 연체 화면에서 그대로 관리합니다.</li></ul></div>` : '');
     $('#rmbs').value = basis; numIn($('#rmc')); numIn($('#rms'));
     const recalc = () => { keep({ cost: toNum($('#rmc').value) || 0, saleIncome: toNum($('#rms').value) || 0, basis: $('#rmbs').value }); vRemodel(); };
     $('#rmcalc').onclick = recalc; $('#rmbs').onchange = recalc; ['rmc', 'rms'].forEach(id => $('#' + id).onkeydown = e => { if (e.key === 'Enter') recalc(); });
-    $('#rmx').onclick = () => xlsxDownload(`리모델링 분담금 배분_${S.uname}.xlsx`, { 분담금: pl.rows.map(r => ({ 동: r.dong, 호: r.ho, 소유자: r.owner, '전 전용면적': r.before, '후 전용면적': r.after, 증가면적: +r.inc.toFixed(2), 분담금: r.charge })) });
+    $('#rmx').onclick = () => xlsxDownload(`리모델링 분담금 배분_${S.uname}.xlsx`, { 분담금: pl.rows.map(r => ({ 동: r.dong, 호: r.ho, 소유자: r.owner, '전 전용면적': r.before, '후 전용면적': r.after, 증가면적: +r.inc.toFixed(2), ...(APR ? { '전 평가액': r.pv, '후 평가액': r.nv, 권리가액: r.right } : {}), 분담금: r.charge })) });
     if (!W) return;
-    $('#rmtp').onclick = () => xlsxDownload(`리모델링 전후 면적 양식_${S.uname}.xlsx`, { 면적: R.mem.map(r => ({ 동: r.dong, 호: r.ho, '전 전용면적': r.before || '', '후 전용면적': r.noArea ? '' : r.after })) });
+    $('#rmtp').onclick = () => xlsxDownload(`리모델링 전후 면적 양식_${S.uname}.xlsx`, { 면적: R.mem.map(r => ({ 동: r.dong, 호: r.ho, '전 전용면적': r.before || '', '후 전용면적': r.noArea ? '' : r.after, '전 평가액': r.pv || '', '후 평가액': r.nv || '' })) });
     $('#rmup').onclick = async () => {
       const f = $('#rmf').files[0]; if (!f) return toast('파일을 고르세요', true);
-      const { head, rows } = await readSheet(f, /후.*면적|리모델링 후/); const c = re => col(head, re), C = { d: c(/^동/), h: c(/^호/), b: c(/전.*면적|리모델링 전/), a: c(/후.*면적|리모델링 후/) };
-      if (C.d < 0 || C.h < 0 || C.a < 0) return toast('동, 호, 후 전용면적 칸을 찾지 못했습니다: ' + head.join(', '), true);
-      const send = rows.map(r => ({ dong: String(r[C.d] ?? '').trim(), ho: String(r[C.h] ?? '').trim(), before: C.b >= 0 ? String(r[C.b] ?? '') : '', after: String(r[C.a] ?? '') })).filter(r => r.dong || r.ho);
+      const { head, rows } = await readSheet(f, /후.*면적|리모델링 후|평가액/); const c = re => col(head, re), C = { d: c(/^동/), h: c(/^호/), b: c(/전.*면적|리모델링 전$/), a: c(/후.*면적|리모델링 후$/), pv: c(/전.*평가|종전/), nv: c(/후.*평가|종후/) };
+      if (C.d < 0 || C.h < 0 || (C.a < 0 && C.pv < 0 && C.nv < 0)) return toast('동, 호와 후 전용면적(또는 평가액) 칸을 찾지 못했습니다: ' + head.join(', '), true);
+      const send = rows.map(r => ({ dong: String(r[C.d] ?? '').trim(), ho: String(r[C.h] ?? '').trim(), before: C.b >= 0 ? String(r[C.b] ?? '') : '', after: C.a >= 0 ? String(r[C.a] ?? '') : '', before_value: C.pv >= 0 ? String(r[C.pv] ?? '') : '', after_value: C.nv >= 0 ? String(r[C.nv] ?? '') : '' })).filter(r => r.dong || r.ho);
       if (!send.length) return toast('넣을 줄이 없습니다.', true);
       const res = await call('remodel_set_areas', { p_union: S.U, p_rows: send });
-      toast(`${res.n}세대 면적을 넣었습니다.${res.miss.length ? ` 명부에 없는 동·호 ${res.miss.length}건: ${res.miss.slice(0, 6).join(', ')}` : ''}`, res.miss.length > 0); vRemodel();
+      toast(`${res.n}세대를 고쳤습니다.${res.miss.length ? ` 명부에 없는 동·호 ${res.miss.length}건: ${res.miss.slice(0, 6).join(', ')}` : ''}`, res.miss.length > 0); vRemodel();
     };
     $('#rlmk').onclick = async () => {
       if (!(pl.share > 0)) return toast('총사업비를 넣고 계산을 먼저 합니다.', true);
       if (noArea) return toast(`면적을 안 넣은 세대가 ${noArea}세대 있습니다. 면적을 먼저 넣습니다.`, true);
+      if (APR && ap.noVal) return toast(`평가액을 안 넣은 세대가 ${ap.noVal}세대 있습니다. 전후 평가액을 먼저 넣습니다.`, true);
+      if (APR && !$('#rlb').value.includes('감정평가')) $('#rlb').value = ($('#rlb').value.trim() + ` (감정평가액 기준, 비례율 ${(ap.ratio * 100).toFixed(2)}%)`).trim();
       const bills = [1, 2, 3, 4].filter(i => $('#rld' + i).value).map(i => ({ seq: i, due: $('#rld' + i).value, pct: toNum($('#rlq' + i).value) || 0 }));
       if (!bills.length) return toast('회차 납기를 넣습니다.', true);
       const res = await call('remodel_levy_make', { p_union: S.U, p_name: $('#rln').value.trim(), p_basis: $('#rlb').value.trim(), p_rows: pl.rows.filter(r => r.charge > 0).map(r => ({ unit_id: r.id, amount: r.charge })), p_bills: bills, p_penalty_pct: toNum($('#rlp').value) || 12 });
-      toast(`${res.n}세대, ${res.bills}회차, 합계 ${fmt(res.total)}을 부과했습니다. 부과·회차 화면에서 확인합니다.`);
+      toast(`${res.n}세대, ${res.bills}회차, 합계 ${fmt(res.total)}을 부과했습니다. 부과·회차 화면에서 확인합니다.${APR && ap.refund ? ` 돌려받는 ${ap.refund}세대는 부과에 넣지 않았습니다.` : ''}`);
     };
     return;
   }
