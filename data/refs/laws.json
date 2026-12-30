@@ -144,6 +144,7 @@
    "제118조",
    "제124조",
    "제125조",
+   "제129조",
    "제132조",
    "제132조의2",
    "제132조의3",
@@ -186,6 +187,7 @@
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/02-추진위원회.md",
    "docs/redev/03-조합설립.md",
+   "docs/redev/04-시공자-선정.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/07-관리처분계획인가.md",
@@ -321,6 +323,7 @@
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/02-추진위원회.md",
    "docs/redev/03-조합설립.md",
+   "docs/redev/04-시공자-선정.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/07-관리처분계획인가.md",
@@ -663,7 +666,6 @@
    "docs/housing/10-일반분양.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/01-정비구역-지정.md",
-   "docs/redev/04-시공자-선정.md",
    "docs/redev/09-일반분양.md",
    "docs/redev/12-이전고시.md",
    "docs/stages/01-정비구역-지정.md",
@@ -773,7 +775,7 @@
    "docs/housing/index.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/01-정비구역-지정.md",
-   "docs/redev/03-조합설립.md",
+   "docs/redev/04-시공자-선정.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/09-일반분양.md",
    "docs/redev/14-해산-청산.md",
@@ -906,8 +908,10 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/housing/index.md",
    "docs/owner/02-갖고-있을-때.md",
+   "docs/redev/03-조합설립.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
+   "docs/redev/index.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/remodel/08-매도청구.md",
@@ -946,6 +950,7 @@
    "제28조의2",
    "제28조의4",
    "제28조의5",
+   "제39조",
    "제63조의2",
    "제102조",
    "제103조",
@@ -971,6 +976,7 @@
    "docs/owner/01-살-때.md",
    "docs/owner/02-갖고-있을-때.md",
    "docs/owner/05-물려줄-때.md",
+   "docs/redev/03-조합설립.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
@@ -992,6 +998,7 @@
   ],
   "articles_cited": [
    "제2조",
+   "제7조",
    "제11조",
    "제30조",
    "제32조",
@@ -1013,6 +1020,7 @@
    "docs/garo/index.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/redev/01-정비구역-지정.md",
+   "docs/redev/03-조합설립.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
@@ -1143,6 +1151,7 @@
    "docs/garo/index.md",
    "docs/guide/사업-한눈에.md",
    "docs/redev/02-추진위원회.md",
+   "docs/redev/04-시공자-선정.md",
    "docs/redev/13-청산금-현금청산.md",
    "docs/redev/index.md",
    "docs/reference/용어-풀이.md",
@@ -1505,15 +1514,20 @@
    "토지보상법"
   ],
   "articles_cited": [
+   "제4조",
    "제30조",
    "제35조의2",
+   "제43조",
    "제65조",
-   "제78조"
+   "제68조",
+   "제78조",
+   "제81조"
   ],
   "pages": [
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
+   "docs/redev/04-시공자-선정.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/13-청산금-현금청산.md",
@@ -1559,6 +1573,19 @@
   ]
  },
  {
+  "name": "지방세특례제한법 시행령",
+  "aliases": [
+   "지방세특례제한법 시행령",
+   "지특법 시행령"
+  ],
+  "articles_cited": [
+   "제20조"
+  ],
+  "pages": [
+   "docs/redev/03-조합설립.md"
+  ]
+ },
+ {
   "name": "개발이익 환수에 관한 법률",
   "aliases": [
    "개발이익환수법"
@@ -1582,10 +1609,12 @@
   "articles_cited": [
    "제34조",
    "제40조",
+   "제42조",
    "제51조"
   ],
   "pages": [
    "docs/garo/13-이전고시-청산금.md",
+   "docs/redev/03-조합설립.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ]
