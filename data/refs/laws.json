@@ -196,6 +196,7 @@
    "docs/redev/07-관리처분계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/09-일반분양.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
    "docs/redev/13-청산금-현금청산.md",
@@ -901,6 +902,7 @@
    "제103조의2",
    "제103조의18",
    "제103조의23",
+   "제106조",
    "제107조",
    "제108조",
    "제109조",
@@ -928,6 +930,7 @@
    "docs/redev/03-조합설립.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/09-일반분양.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
    "docs/redev/index.md",
@@ -971,6 +974,7 @@
    "제28조의5",
    "제39조",
    "제63조의2",
+   "제101조",
    "제102조",
    "제103조",
    "제103조의2",
@@ -998,6 +1002,7 @@
    "docs/redev/03-조합설립.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/remodel/08-매도청구.md",
@@ -1053,6 +1058,7 @@
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/09-일반분양.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
    "docs/redev/15-도시정비형-재개발.md",
@@ -1082,6 +1088,7 @@
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/owner/02-갖고-있을-때.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/remodel/08-매도청구.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/09-일반분양.md",
@@ -1238,6 +1245,7 @@
    "민법"
   ],
   "articles_cited": [
+   "제3조",
    "제32조",
    "제49조",
    "제58조",
@@ -1260,6 +1268,7 @@
    "제280조",
    "제281조",
    "제312조",
+   "제379조",
    "제398조",
    "제479조",
    "제487조",
@@ -1271,6 +1280,7 @@
    "docs/garo/14-해산-청산.md",
    "docs/redev/07-관리처분계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/remodel/03-조합설립.md",
@@ -1387,6 +1397,7 @@
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/02-추진위원회.md",
    "docs/redev/09-일반분양.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/remodel/01-사업검토-기본계획.md",
    "docs/remodel/02-추진위원회.md",
    "docs/remodel/03-조합설립.md",
@@ -1456,6 +1467,7 @@
    "제25조의2",
    "제26조",
    "제27조",
+   "제30조",
    "제61조",
    "제67조",
    "제75조",
@@ -1480,6 +1492,7 @@
    "docs/housing/14-해산-청산.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/housing/index.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/remodel/01-사업검토-기본계획.md",
    "docs/remodel/03-조합설립.md",
    "docs/remodel/04-1차-안전진단.md",
@@ -1582,7 +1595,9 @@
    "제81조",
    "제84조",
    "제85조",
-   "제87조"
+   "제86조",
+   "제87조",
+   "제88조"
   ],
   "pages": [
    "docs/garo/07-사업시행계획인가.md",
@@ -1593,6 +1608,7 @@
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/07-관리처분계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
+   "docs/redev/10-공사기간-조합운영.md",
    "docs/redev/13-청산금-현금청산.md",
    "docs/redev/index.md",
    "docs/reference/예규-판례.md"
@@ -1657,10 +1673,12 @@
    "지특법 시행령"
   ],
   "articles_cited": [
-   "제20조"
+   "제20조",
+   "제102조"
   ],
   "pages": [
-   "docs/redev/03-조합설립.md"
+   "docs/redev/03-조합설립.md",
+   "docs/redev/10-공사기간-조합운영.md"
   ]
  },
  {
