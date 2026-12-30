@@ -294,6 +294,7 @@
    "제64조",
    "제65조",
    "제68조",
+   "제69조",
    "제70조",
    "제72조",
    "제73조",
@@ -330,6 +331,7 @@
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/redev/09-일반분양.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/01-정비구역-지정.md",
@@ -362,12 +364,15 @@
    "제16조",
    "제18조",
    "제44조",
+   "제54조",
+   "제55조",
    "제76조"
   ],
   "pages": [
    "docs/owner/04-팔-때.md",
    "docs/owner/05-물려줄-때.md",
    "docs/redev/01-정비구역-지정.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -508,6 +513,7 @@
   "articles_cited": [
    "제2조의3",
    "제17조",
+   "제19조",
    "제20조",
    "제21조",
    "제22조",
@@ -528,6 +534,7 @@
    "제131조",
    "제133조",
    "제156조",
+   "제160조",
    "제164조",
    "제164조의3",
    "제191조"
@@ -585,6 +592,7 @@
    "제46조",
    "제48조",
    "제51조",
+   "제55조",
    "제106조",
    "제155조",
    "제156조의2",
@@ -606,9 +614,11 @@
    "docs/garo/12-준공-입주.md",
    "docs/guide/사업-한눈에.md",
    "docs/housing/10-일반분양.md",
+   "docs/owner/03-입주권이-될-때.md",
    "docs/owner/04-팔-때.md",
    "docs/owner/05-물려줄-때.md",
    "docs/redev/01-정비구역-지정.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/remodel/index.md",
    "docs/stages/01-정비구역-지정.md",
@@ -980,6 +990,7 @@
    "docs/owner/05-물려줄-때.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/remodel/08-매도청구.md",
@@ -1244,6 +1255,8 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
    "docs/garo/14-해산-청산.md",
+   "docs/redev/07-관리처분계획인가.md",
+   "docs/redev/08-이주-철거-착공.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/remodel/03-조합설립.md",
@@ -1533,11 +1546,15 @@
    "제34조",
    "제35조의2",
    "제36조",
+   "제38조",
+   "제39조",
    "제40조",
    "제41조",
    "제42조",
    "제43조",
    "제45조",
+   "제54조",
+   "제62조",
    "제65조",
    "제67조",
    "제68조",
@@ -1555,9 +1572,11 @@
    "docs/redev/04-시공자-선정.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/07-관리처분계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/13-청산금-현금청산.md",
-   "docs/redev/index.md"
+   "docs/redev/index.md",
+   "docs/reference/예규-판례.md"
   ]
  },
  {
@@ -1566,15 +1585,21 @@
    "토지보상법 시행규칙"
   ],
   "articles_cited": [
+   "제3조",
    "제5조",
+   "제8조",
    "제9조",
    "제10조",
    "제16조",
+   "제17조",
    "제33조",
+   "제45조",
    "제47조",
+   "제51조",
    "제53조",
    "제54조",
    "제55조",
+   "제74조",
    "제78조",
    "제97조",
    "제98조"
@@ -1584,6 +1609,7 @@
    "docs/redev/02-추진위원회.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/07-관리처분계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/index.md"
   ]
@@ -1595,9 +1621,13 @@
    "공공주택특별법"
   ],
   "articles_cited": [
+   "제48조",
+   "제49조",
+   "제50조의3",
    "제50조의4"
   ],
   "pages": [
+   "docs/redev/07-관리처분계획인가.md",
    "docs/stages/05-사업시행계획인가.md"
   ]
  },
@@ -1800,6 +1830,7 @@
    "제4조"
   ],
   "pages": [
+   "docs/redev/07-관리처분계획인가.md",
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/12-이전고시.md"
@@ -1815,10 +1846,12 @@
   "articles_cited": [
    "제9조",
    "제68조",
+   "제70조",
    "제76조",
    "제78조"
   ],
   "pages": [
+   "docs/redev/07-관리처분계획인가.md",
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/stages/08-이주-철거-착공.md"
   ]
