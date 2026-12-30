@@ -581,7 +581,6 @@
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/14-해산-청산.md",
    "docs/garo/index.md",
-   "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/03-가입-가입비.md",
    "docs/housing/04-조합설립인가.md",
    "docs/housing/10-일반분양.md",
@@ -716,6 +715,9 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/10-일반분양.md",
+   "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/02-조합원-모집신고.md",
+   "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/10-일반분양.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/01-정비구역-지정.md",
@@ -758,6 +760,7 @@
    "docs/accounting/회계처리-기준.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/12-준공-입주.md",
+   "docs/housing/01-사업구상-모집주체.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/04-시공자-선정.md",
@@ -886,6 +889,7 @@
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
+   "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/04-조합설립인가.md",
    "docs/housing/10-일반분양.md",
    "docs/redev/01-정비구역-지정.md",
@@ -1107,7 +1111,6 @@
    "docs/garo/12-준공-입주.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/index.md",
-   "docs/housing/01-사업구상-모집주체.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/05-사업시행계획인가.md",
@@ -1194,7 +1197,6 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
-   "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/04-조합설립인가.md",
    "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/09-분담금-중도금.md",
@@ -1385,9 +1387,11 @@
   ],
   "articles_cited": [
    "제2조",
+   "제3조",
    "제4조",
    "제5조",
    "제6조",
+   "제10조",
    "제10조의5",
    "제11조",
    "제11조의2",
@@ -1405,6 +1409,7 @@
    "제21조",
    "제22조",
    "제23조",
+   "제26조",
    "제27조",
    "제31조",
    "제31조의3",
@@ -1433,7 +1438,8 @@
    "제83조",
    "제85조",
    "제101조",
-   "제102조"
+   "제102조",
+   "제104조"
   ],
   "pages": [
    "docs/garo/05-건축심의-통합심의.md",
@@ -1511,13 +1517,12 @@
    "주택법 시행령"
   ],
   "articles_cited": [
-   "제2조",
    "제4조",
    "제13조",
    "제20조",
    "제21조",
-   "제22조",
    "제24조의2",
+   "제24조의3",
    "제24조의4",
    "제24조의5",
    "제24조의6",
@@ -1573,9 +1578,12 @@
   ],
   "articles_cited": [
    "제2조",
+   "제8조",
+   "제11조",
    "제74조"
   ],
   "pages": [
+   "docs/housing/01-사업구상-모집주체.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ]
  },
@@ -1870,6 +1878,7 @@
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/14-해산-청산.md",
    "docs/garo/index.md",
+   "docs/housing/01-사업구상-모집주체.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/12-이전고시.md",
