@@ -18,6 +18,7 @@
 표준 라이브러리만 씁니다(설치할 것 없음).
 """
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
 import json
 import os
@@ -219,15 +220,23 @@ def changed_laws(client, days, watched_names, renamed=None):
     return list(found.values())
 
 
+def fetch_all(client, queries, workers=4):
+    """여러 조회를 네 개씩 함께 보냅니다. 결과는 보낸 순서대로 돌려줍니다."""
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return list(pool.map(lambda q: client.get("lawSearch.do", **q), queries))
+
+
 def changed_articles(client, law_change, articles, since):
     """인용 조문마다 조문 이력(lsJoHstInf)을 보고, since 이후 바뀐 조문을 돌려줍니다."""
     out = []
+    jobs = []
     for art in articles:
         try:
-            jo = jo_code(art)
+            jobs.append((art, jo_code(art)))
         except ValueError:
             continue
-        data = client.get("lawSearch.do", target="lsJoHstInf", ID=law_change["law_id"], JO=jo, display=20)
+    answers = fetch_all(client, [dict(target="lsJoHstInf", ID=law_change["law_id"], JO=jo, display=20) for _, jo in jobs])
+    for (art, jo), data in zip(jobs, answers):
         hits = []
         for rec in find_records(data, ("조문변경일", "변경일자", "조문개정일", "제개정일자")):
             when = re.sub(r"\D", "", pick(rec, "조문변경일", "변경일자", "조문개정일", "제개정일자"))
@@ -258,9 +267,10 @@ def public_link(target, rec):
 
 def new_rulings(client, targets, keywords, since, known_numbers):
     seen = {}
-    for target, label in targets.items():
-        for kw in keywords:
-            data = client.get("lawSearch.do", target=target, query=kw, display=50, sort="ddes")
+    pairs = [(target, label, kw) for target, label in targets.items() for kw in keywords]
+    answers = fetch_all(client, [dict(target=t, query=kw, display=50, sort="ddes") for t, _, kw in pairs])
+    for (target, label, kw), data in zip(pairs, answers):
+        if data:
             for rec in find_records(data, ("사건번호", "안건번호", "청구번호", "결정번호", "해석례일련번호", "판례일련번호")):
                 num = pick(rec, "사건번호", "청구번호", "결정번호", "안건번호")
                 when = date_of(rec)
@@ -366,9 +376,13 @@ def run(since, until, client, out_dir, rulings_since=None):
     names = [l["name"] for l in laws] + [p["law"] for p in watch["pending"]]
     by_name = {l["name"]: l for l in laws}
     law_changes = changed_laws(client, days, sorted(set(names)), watch.get("renamed"))
+    done = {}   # 같은 법이 여러 번 나와도 조문 이력은 한 번만 조회
     for lc in law_changes:
         arts = by_name.get(lc["law"], {}).get("articles_cited", [])
-        lc["articles"] = changed_articles(client, lc, arts, since) if lc["law_id"] else []
+        key = (lc["law"], lc["law_id"])
+        if key not in done:
+            done[key] = changed_articles(client, lc, arts, since) if lc["law_id"] else []
+        lc["articles"] = [dict(a) for a in done[key]]
         for a in lc["articles"]:
             a["places"] = affected_places(citations, lc["law"], a["article"])
 
