@@ -184,7 +184,6 @@
    "docs/housing/04-조합설립인가.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/07-사업계획승인.md",
-   "docs/housing/10-일반분양.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/issues/핵심-쟁점.md",
@@ -440,7 +439,6 @@
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/housing/04-조합설립인가.md",
-   "docs/housing/10-일반분양.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/01-정비구역-지정.md",
@@ -557,6 +555,9 @@
    "제43조",
    "제46조",
    "제55조",
+   "제69조",
+   "제70조",
+   "제70조의2",
    "제73조",
    "제74조",
    "제84조",
@@ -634,17 +635,22 @@
    "제5조",
    "제12조",
    "제17조",
+   "제39조",
    "제41조",
    "제45조",
    "제46조",
    "제48조",
    "제51조",
    "제55조",
+   "제64조",
    "제77조",
    "제89조",
    "제98조",
    "제106조",
    "제110조",
+   "제122조",
+   "제128조",
+   "제133조",
    "제150조",
    "제155조",
    "제156조의2",
@@ -658,6 +664,7 @@
    "제184조",
    "제190조",
    "제191조",
+   "제208조",
    "제208조의5"
   ],
   "pages": [
@@ -688,6 +695,18 @@
    "docs/stages/04-시공자-선정.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
+  ]
+ },
+ {
+  "name": "소득세법 시행규칙",
+  "aliases": [
+   "소득세법 시행규칙"
+  ],
+  "articles_cited": [
+   "제63조의2"
+  ],
+  "pages": [
+   "docs/housing/10-일반분양.md"
   ]
  },
  {
@@ -908,6 +927,7 @@
    "제11조의2",
    "제27조",
    "제44조",
+   "제48조",
    "제60조",
    "제63조",
    "제72조",
@@ -927,10 +947,10 @@
    "docs/garo/10-일반분양.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/08-시공자-계약-착공.md",
-   "docs/housing/10-일반분양.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/09-일반분양.md",
    "docs/redev/13-청산금-현금청산.md",
+   "docs/reference/예규-판례.md",
    "docs/remodel/03-조합설립.md",
    "docs/remodel/05-시공자-선정.md",
    "docs/stages/01-정비구역-지정.md",
@@ -1261,7 +1281,6 @@
    "docs/garo/03-조합설립인가.md",
    "docs/housing/03-가입-가입비.md",
    "docs/housing/04-조합설립인가.md",
-   "docs/housing/10-일반분양.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/index.md",
    "docs/issues/핵심-쟁점.md",
@@ -1547,6 +1566,7 @@
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/07-사업계획승인.md",
    "docs/housing/08-시공자-계약-착공.md",
+   "docs/housing/10-일반분양.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/13-탈퇴-제명-분쟁.md",
