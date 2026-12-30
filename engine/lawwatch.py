@@ -97,11 +97,13 @@ class Client:
         params.update({"OC": self.oc, "type": "JSON"})
         url = BASE + endpoint + "?" + urllib.parse.urlencode(params)
         self.calls += 1
+        t0 = time.time()
         for attempt in range(3):
             try:
                 req = urllib.request.Request(url, headers={"Referer": REFERER, "User-Agent": "dojeongbeop-lawwatch/1.0"})
                 with urllib.request.urlopen(req, timeout=30) as r:
-                    body = r.read().decode("utf-8", "replace")
+                    body = read_within(r, 60).decode("utf-8", "replace")
+                self.log(params, t0, "받음")
                 time.sleep(self.pause)
                 check_auth(body)
                 try:
@@ -112,10 +114,30 @@ class Client:
             except AuthError:
                 raise
             except Exception as e:  # noqa: BLE001
+                self.log(params, t0, f"실패 {attempt + 1}번째 {type(e).__name__}")
                 if attempt == 2:
                     raise
                 time.sleep(2 * (attempt + 1))
         return {}
+
+
+    def log(self, params, t0, what):
+        """몇 번째 호출이 얼마나 걸렸는지 바로 찍습니다. 인증값과 주소는 적지 않습니다."""
+        name = params.get("query") or params.get("regDt") or params.get("ID") or ""
+        print(f"[{self.calls}] {params.get('target', '')} {name} {what} {time.time() - t0:.1f}초", flush=True)
+
+
+def read_within(resp, seconds):
+    """응답이 조금씩 새어 나와 끝없이 기다리는 일을 막습니다. 정한 시간이 넘으면 그만둡니다."""
+    end = time.time() + seconds
+    parts = []
+    while True:
+        part = resp.read1(65536)
+        if not part:
+            return b"".join(parts)
+        parts.append(part)
+        if time.time() > end:
+            raise TimeoutError(f"{seconds}초 안에 다 받지 못했습니다")
 
 
 class AuthError(RuntimeError):

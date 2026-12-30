@@ -21,6 +21,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
+    timeout-minutes: 60   # 법제처가 느려도 한 시간이면 멈춤
     env:
       LAW_OC: ${{ secrets.LAW_OC || secrets.LOW_OC }}   # 저장된 이름이 LOW_OC라서 둘 다 읽음
     steps:
@@ -39,6 +40,9 @@ jobs:
           else
             echo "ok=yes" >> "$GITHUB_OUTPUT"
           fi
+      - name: 접속 시험
+        if: steps.key.outputs.ok == 'yes'
+        run: python engine/lawwatch.py --check
       - name: 소식 찾기
         id: watch
         if: steps.key.outputs.ok == 'yes'
