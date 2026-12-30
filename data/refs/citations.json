@@ -1722,23 +1722,15 @@
     "section": "1. 토지등소유자의 수 > 1-3. 무허가건축물만 가진 사람",
     "in_check_box": false,
     "law_inferred": "other"
-   },
-   {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 44,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
-    "in_check_box": false,
-    "law_inferred": "other"
    }
   ],
   "pages": [
-   "docs/redev/02-추진위원회.md",
-   "docs/redev/06-분양신청-종전자산평가.md"
+   "docs/redev/02-추진위원회.md"
   ],
   "tracks": [
    "재개발"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -2686,7 +2678,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 536,
+    "line": 541,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2863,6 +2855,34 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 판단하고 조례 제36조",
+  "type": "기타 규범",
+  "law": "판단하고 조례",
+  "article": "제36조",
+  "raw": [
+   "제36조 제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 530,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 1,
   "verification": {
@@ -3447,7 +3467,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 546,
+    "line": 551,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -3696,6 +3716,34 @@
   ],
   "pages": [
    "docs/redev/index.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙 제16조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 시행규칙",
+  "article": "제16조",
+  "raw": [
+   "제16조 제6항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 161,
+    "section": "3. 평가 > 3-1. 종전자산 평가와 보상 평가",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발"
@@ -4052,6 +4100,62 @@
   }
  },
  {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제18조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제18조",
+  "raw": [
+   "제18조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 284,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제19조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제19조",
+  "raw": [
+   "제19조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 284,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제25조",
   "type": "법령",
   "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
@@ -4087,6 +4191,34 @@
   }
  },
  {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제28조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제28조",
+  "raw": [
+   "제28조 제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 165,
+    "section": "3. 평가 > 3-1. 종전자산 평가와 보상 평가",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제30조",
   "type": "법령",
   "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
@@ -4098,8 +4230,14 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 61,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "line": 281,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 374,
+    "section": "7. 조합의 세금 > 7-2. 지연이자의 원천징수",
     "in_check_box": false
    },
    {
@@ -4116,7 +4254,35 @@
   "tracks": [
    "재개발"
   ],
-  "count": 2,
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제34조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제34조",
+  "raw": [
+   "제34조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 470,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -4176,6 +4342,34 @@
   }
  },
  {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제36조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제36조",
+  "raw": [
+   "제36조 제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 509,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제3조",
   "type": "법령",
   "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
@@ -4190,15 +4384,23 @@
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 472,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/redev/05-사업시행계획인가.md"
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -4209,7 +4411,10 @@
   "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
   "article": "제40조",
   "raw": [
-   "제40조 제5항"
+   "제40조",
+   "제40조 제5항",
+   "제40조제2항",
+   "토지보상법 제40조"
   ],
   "occurrences": [
    {
@@ -4218,15 +4423,36 @@
     "section": "2. 사업시행계획에 넣는 것 > 2-2. 임시거주와 이주대책",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 451,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 452,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 468,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/redev/05-사업시행계획인가.md"
+   "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발"
   ],
-  "count": 1,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -4267,6 +4493,41 @@
   }
  },
  {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제42조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제42조",
+  "raw": [
+   "제42조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 451,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 462,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제43조",
   "type": "법령",
   "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
@@ -4285,6 +4546,33 @@
   ],
   "pages": [
    "docs/redev/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제45조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제45조",
+  "raw": [
+   "토지보상법 제45조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 255,
+    "section": "5. 현금청산과 수용재결 > 5-1. 재건축과 다른 점",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발"
@@ -4414,7 +4702,9 @@
   "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
   "article": "제68조",
   "raw": [
-   "제68조 제2항"
+   "제68조",
+   "제68조 제2항",
+   "토지보상법 제68조 제1항"
   ],
   "occurrences": [
    {
@@ -4423,15 +4713,42 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 161,
+    "section": "3. 평가 > 3-1. 종전자산 평가와 보상 평가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 180,
+    "section": "3. 평가 > 3-2. 현금청산 대상자와 토지보상법의 협의절차",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 451,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 466,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/redev/04-시공자-선정.md"
+   "docs/redev/04-시공자-선정.md",
+   "docs/redev/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발"
   ],
-  "count": 1,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -4552,6 +4869,126 @@
   ],
   "pages": [
    "docs/redev/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제84조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제84조",
+  "raw": [
+   "제84조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 451,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 468,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 470,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제85조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제85조",
+  "raw": [
+   "제85조",
+   "제85조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 451,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 470,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 472,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제87조",
+  "type": "법령",
+  "law": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+  "article": "제87조",
+  "raw": [
+   "제87조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 451,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 472,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발"
@@ -4816,7 +5253,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 521,
+    "line": 526,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -7134,7 +7571,6 @@
   "article": "제36조",
   "raw": [
    "제36조",
-   "제36조 제1항",
    "제36조 제4항",
    "제36조제1항"
   ],
@@ -7166,18 +7602,10 @@
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
-   },
-   {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 36,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
-    "in_check_box": false,
-    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/redev/02-추진위원회.md",
-   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/11-준공-입주.md"
   ],
@@ -7185,7 +7613,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 5,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -7946,15 +8374,30 @@
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 437,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 438,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
+   "재개발",
    "재건축"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -7993,6 +8436,7 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제60조",
   "raw": [
+   "도정법 시행령 제60조 제1항",
    "제60조",
    "제60조 제1항",
    "제60조 제2항"
@@ -8028,17 +8472,23 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 60,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
-    "in_check_box": false,
-    "law_inferred": "default"
+    "line": 161,
+    "section": "3. 평가 > 3-1. 종전자산 평가와 보상 평가",
+    "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 103,
-    "section": "2. 실무: 조합이 할 일 > 2-6. 계산사례: 현금청산 지연이자",
+    "line": 437,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 442,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -8049,7 +8499,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -8111,15 +8561,38 @@
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 437,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 440,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 444,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
+   "재개발",
    "재건축"
   ],
-  "count": 2,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -8130,10 +8603,11 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제63조",
   "raw": [
-   "도정법 시행령 제63조 제1항",
    "도정법 시행령 제63조 제2항",
    "제63조",
-   "제63조 제1항"
+   "제63조 제1항",
+   "제63조 제2항",
+   "제63조제1항"
   ],
   "occurrences": [
    {
@@ -8173,9 +8647,45 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 36,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
-    "in_check_box": false
+    "line": 193,
+    "section": "4. 주택과 상가의 공급 > 4-1. 주택의 수(도정법§76①)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 199,
+    "section": "4. 주택과 상가의 공급 > 4-2. 주택을 배정하는 순서(서울 조례§38①)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 230,
+    "section": "4. 주택과 상가의 공급 > 4-3. 상가의 순위(서울 조례§38②)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 437,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 444,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 446,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/owner/01-살-때.md",
@@ -8196,7 +8706,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -8276,7 +8786,8 @@
    "도정법 시행령 제68조 제2항",
    "제68조",
    "제68조 제2항",
-   "제68조 제3항"
+   "제68조 제3항",
+   "제68조제1항"
   ],
   "occurrences": [
    {
@@ -8338,6 +8849,13 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 442,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/redev/09-일반분양.md",
     "line": 26,
     "section": "1. 쉽게 이해하기",
@@ -8349,13 +8867,14 @@
    "docs/redev/02-추진위원회.md",
    "docs/redev/04-시공자-선정.md",
    "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/09-일반분양.md"
   ],
   "tracks": [
    "가로주택",
    "재개발"
   ],
-  "count": 10,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -8470,16 +8989,32 @@
     "line": 161,
     "section": "3. 철거 > 3-1. 절차(건축물관리법§30~§34, 산업안전보건법§119)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 438,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 440,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
   "tracks": [
+   "재개발",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -8543,9 +9078,17 @@
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 442,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -8553,9 +9096,10 @@
    "docs/stages/08-이주-철거-착공.md"
   ],
   "tracks": [
+   "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -10598,13 +11142,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 553,
+    "line": 558,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 572,
+    "line": 577,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "section"
@@ -12795,7 +13339,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 562,
+    "line": 567,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "section"
@@ -13681,20 +14225,12 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
-   },
-   {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 49,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
-    "in_check_box": true,
-    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/04-시공자-선정.md",
-   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -13705,7 +14241,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 24,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -13802,6 +14338,7 @@
    "제29조 제10항",
    "제29조 제11항",
    "제29조 제1항",
+   "제29조 제2항",
    "제29조 제4항",
    "제29조 제5항",
    "제29조 제6항",
@@ -14049,10 +14586,10 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 49,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
-    "in_check_box": true,
-    "law_inferred": "section"
+    "line": 114,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false,
+    "law_inferred": "default"
    },
    {
     "file": "docs/redev/15-도시정비형-재개발.md",
@@ -15591,17 +16128,10 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 49,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
-    "in_check_box": true,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 51,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
-    "in_check_box": true,
-    "law_inferred": "section"
+    "line": 125,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
@@ -15618,7 +16148,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 17,
+  "count": 16,
   "verification": {
    "status": "미대조"
   }
@@ -16340,7 +16870,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 334,
+    "line": 336,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "default"
@@ -16366,6 +16896,7 @@
   "article": "제40조",
   "raw": [
    "제40조",
+   "제40조 제2항",
    "제40조 제3항"
   ],
   "occurrences": [
@@ -16426,6 +16957,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 304,
+    "section": "5. 현금청산과 수용재결 > 5-3. 재결부터 취득까지(토지보상법§40, §42, §83~§85)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/redev/07-관리처분계획인가.md",
     "line": 29,
     "section": "1. 쉽게 이해하기",
@@ -16438,6 +16976,7 @@
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/redev/03-조합설립.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/07-관리처분계획인가.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/09-일반분양.md"
@@ -16447,7 +16986,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 9,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -16559,16 +17098,25 @@
     "section": "2. 입주 > 2-3. 하자의 책임과 보증금",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 302,
+    "section": "5. 현금청산과 수용재결 > 5-3. 재결부터 취득까지(토지보상법§40, §42, §83~§85)",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "재개발",
    "재건축"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -19507,12 +20055,20 @@
     "section": "② 법률 해설 > 인가의 효력(도정법§81)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 428,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -19522,9 +20078,10 @@
   "tracks": [
    "가로주택",
    "공통",
+   "재개발",
    "재건축"
   ],
-  "count": 27,
+  "count": 28,
   "verification": {
    "status": "미대조"
   }
@@ -19689,17 +20246,29 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 56,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
-    "in_check_box": false,
-    "law_inferred": "default"
+    "line": 282,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 59,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "line": 284,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 378,
+    "section": "7. 조합의 세금 > 7-2. 지연이자의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 428,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/redev/13-청산금-현금청산.md",
@@ -19743,7 +20312,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 26,
+  "count": 28,
   "verification": {
    "status": "미대조"
   }
@@ -19825,7 +20394,6 @@
    "도정법 제74조 제4항",
    "제74조",
    "제74조 제1항",
-   "제74조 제4항",
    "제74조제1항",
    "제74조제4항"
   ],
@@ -20148,10 +20716,22 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 32,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 감정평가법인등 선정(도정법§74④)",
+    "line": 161,
+    "section": "3. 평가 > 3-1. 종전자산 평가와 보상 평가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 427,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 430,
+    "section": "10. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/redev/07-관리처분계획인가.md",
@@ -20213,7 +20793,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 53,
+  "count": 55,
   "verification": {
    "status": "미대조"
   }
@@ -20329,9 +20909,23 @@
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 46,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
+    "line": 58,
+    "section": "2. 분양대상자 > 2-1. 조합원과 분양대상자의 차이(도정령§63①3호)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 427,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 432,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/owner/02-갖고-있을-때.md",
@@ -20376,7 +20970,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 11,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -21245,7 +21839,8 @@
   "law": "도시 및 주거환경정비법",
   "article": "제85조",
   "raw": [
-   "제85조"
+   "제85조",
+   "제85조 제1항"
   ],
   "occurrences": [
    {
@@ -21275,18 +21870,27 @@
     "section": "1. 해산 > 1-5. 등기와 신고",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 311,
+    "section": "5. 현금청산과 수용재결 > 5-3. 재결부터 취득까지(토지보상법§40, §42, §83~§85)",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/12-준공-입주.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택",
+   "재개발",
    "재건축"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -21777,6 +22381,13 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 311,
+    "section": "5. 현금청산과 수용재결 > 5-3. 재결부터 취득까지(토지보상법§40, §42, §83~§85)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/housing/15-리모델링주택조합.md",
     "line": 52,
     "section": "2. 실무: 조합이 할 일 > 2-2. 2026년 개정과 미통과 법안",
@@ -21820,16 +22431,18 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/housing/15-리모델링주택조합.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
    "리모델링",
+   "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 22,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -22070,7 +22683,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 483,
+    "line": 488,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -23386,7 +23999,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 599,
+    "line": 604,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -24621,7 +25234,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 138,
+    "line": 140,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -46025,7 +46638,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 337,
+    "line": 339,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -46393,6 +47006,12 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 347,
+    "section": "7. 조합의 세금 > 7-1. 수용으로 산 부동산의 취득세",
+    "in_check_box": false
+   },
+   {
     "file": "docs/housing/06-토지확보-매도청구.md",
     "line": 75,
     "section": "4. 조합의 세금 > 4-1. 토지 취득세",
@@ -46421,7 +47040,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 335,
+    "line": 337,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -46453,6 +47072,7 @@
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/index.md",
    "docs/redev/03-조합설립.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/03-조합설립.md",
@@ -46467,7 +47087,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 17,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -46793,7 +47413,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 449,
+    "line": 451,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false,
     "law_inferred": "section"
@@ -47598,7 +48218,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 452,
+    "line": 454,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -49831,6 +50451,12 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 353,
+    "section": "7. 조합의 세금 > 7-1. 수용으로 산 부동산의 취득세",
+    "in_check_box": false
+   },
+   {
     "file": "docs/redev/11-준공-입주.md",
     "line": 39,
     "section": "4. 조합의 세금 > 4-1. 지특법 제74조 제5항(재개발)",
@@ -49899,6 +50525,7 @@
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/05-사업시행계획인가.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/11-준공-입주.md",
    "docs/redev/12-이전고시.md",
    "docs/redev/15-도시정비형-재개발.md",
@@ -49913,7 +50540,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 36,
+  "count": 37,
   "verification": {
    "status": "미대조"
   }
@@ -50475,7 +51102,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 298,
+    "line": 300,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50534,7 +51161,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 221,
+    "line": 223,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50588,7 +51215,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 190,
+    "line": 192,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50624,7 +51251,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 227,
+    "line": 229,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50704,7 +51331,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 208,
+    "line": 210,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50746,7 +51373,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 203,
+    "line": 205,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50787,7 +51414,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 237,
+    "line": 239,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50852,7 +51479,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 222,
+    "line": 224,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -50895,7 +51522,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 423,
+    "line": 425,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -50948,7 +51575,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 226,
+    "line": 228,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51068,7 +51695,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 272,
+    "line": 274,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51175,7 +51802,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 223,
+    "line": 225,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51226,7 +51853,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 421,
+    "line": 423,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -51279,7 +51906,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 218,
+    "line": 220,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51321,7 +51948,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 238,
+    "line": 240,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51362,7 +51989,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 234,
+    "line": 236,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51439,13 +52066,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 215,
+    "line": 217,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 225,
+    "line": 227,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51500,7 +52127,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 220,
+    "line": 222,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51601,7 +52228,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 269,
+    "line": 271,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51666,7 +52293,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 230,
+    "line": 232,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51731,7 +52358,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 219,
+    "line": 221,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -51857,7 +52484,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 231,
+    "line": 233,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
@@ -52072,7 +52699,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 216,
+    "line": 218,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52115,7 +52742,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 160,
+    "line": 162,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -52156,7 +52783,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 225,
+    "line": 227,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52197,7 +52824,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 432,
+    "line": 434,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52232,7 +52859,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 433,
+    "line": 435,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52273,7 +52900,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 422,
+    "line": 424,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52326,7 +52953,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 199,
+    "line": 201,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52368,7 +52995,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 430,
+    "line": 432,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52463,13 +53090,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 316,
+    "line": 318,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 317,
+    "line": 319,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52522,7 +53149,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 112,
+    "line": 114,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -52616,7 +53243,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 202,
+    "line": 204,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52694,7 +53321,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 224,
+    "line": 226,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52736,7 +53363,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 154,
+    "line": 156,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -52789,7 +53416,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 244,
+    "line": 246,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52831,7 +53458,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 283,
+    "line": 285,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52879,7 +53506,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 261,
+    "line": 263,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -52920,7 +53547,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 358,
+    "line": 360,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -52961,7 +53588,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 201,
+    "line": 203,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53003,7 +53630,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 148,
+    "line": 150,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -53050,7 +53677,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 142,
+    "line": 144,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -53093,7 +53720,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 284,
+    "line": 286,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53188,7 +53815,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 341,
+    "line": 343,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -53236,7 +53863,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 121,
+    "line": 123,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -53324,7 +53951,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 210,
+    "line": 212,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53365,7 +53992,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 128,
+    "line": 130,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -53406,7 +54033,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 438,
+    "line": 440,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53441,7 +54068,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 350,
+    "line": 352,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53494,7 +54121,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 427,
+    "line": 429,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53535,7 +54162,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 149,
+    "line": 151,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -53576,7 +54203,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 500,
+    "line": 505,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -53641,7 +54268,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 198,
+    "line": 200,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53726,7 +54353,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 181,
+    "line": 183,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -53771,7 +54398,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 458,
+    "line": 460,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -53818,7 +54445,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 374,
+    "line": 376,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -54089,7 +54716,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 101,
+    "line": 103,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -54136,7 +54763,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 200,
+    "line": 202,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54196,7 +54823,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 235,
+    "line": 237,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54290,7 +54917,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 380,
+    "line": 382,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -54326,7 +54953,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 439,
+    "line": 441,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -54373,7 +55000,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 429,
+    "line": 431,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -54414,7 +55041,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 405,
+    "line": 407,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -54455,7 +55082,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 106,
+    "line": 108,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -54557,7 +55184,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 480,
+    "line": 485,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -54650,7 +55277,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 184,
+    "line": 186,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -54712,7 +55339,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 141,
+    "line": 143,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -54913,7 +55540,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 440,
+    "line": 442,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -54927,6 +55554,47 @@
    "재건축"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2022지1438",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2022지1438"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 349,
+    "section": "7. 조합의 세금 > 7-1. 수용으로 산 부동산의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 479,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 470,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통",
+   "재개발"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -55032,7 +55700,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 475,
+    "line": 480,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -55083,7 +55751,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 107,
+    "line": 109,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -55148,13 +55816,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 103,
+    "line": 105,
     "section": "1. 법인세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 107,
+    "line": 109,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -55208,7 +55876,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 387,
+    "line": 389,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -55262,7 +55930,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 501,
+    "line": 506,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -55304,7 +55972,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 134,
+    "line": 136,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -55351,7 +56019,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 209,
+    "line": 211,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55393,7 +56061,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 204,
+    "line": 206,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -55434,7 +56102,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 409,
+    "line": 411,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -55481,7 +56149,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 362,
+    "line": 364,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -55524,7 +56192,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 377,
+    "line": 379,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -55591,7 +56259,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 369,
+    "line": 371,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -55754,7 +56422,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 381,
+    "line": 383,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -55795,7 +56463,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 462,
+    "line": 464,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -55842,7 +56510,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 340,
+    "line": 342,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -55912,7 +56580,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 425,
+    "line": 427,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56033,7 +56701,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 413,
+    "line": 415,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56089,7 +56757,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 465,
+    "line": 467,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56160,7 +56828,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 460,
+    "line": 462,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56209,7 +56877,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 435,
+    "line": 437,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56274,7 +56942,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 363,
+    "line": 365,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56332,7 +57000,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 337,
+    "line": 339,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -56464,7 +57132,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 491,
+    "line": 496,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -56517,7 +57185,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 474,
+    "line": 479,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -56581,7 +57249,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 105,
+    "line": 107,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -56635,7 +57303,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 104,
+    "line": 106,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -56749,7 +57417,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 492,
+    "line": 497,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -56845,7 +57513,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 485,
+    "line": 490,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -56916,7 +57584,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 240,
+    "line": 242,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57011,12 +57679,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 115,
-    "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
-    "in_check_box": false
-   },
-   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 871,
     "section": "7. 분담금 수납과 연체 관리 > 7-4. 연체 단계별 조치",
@@ -57032,7 +57694,6 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
-   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -57040,10 +57701,9 @@
   ],
   "tracks": [
    "공통",
-   "재개발",
    "재건축"
   ],
-  "count": 14,
+  "count": 13,
   "verification": {
    "status": "일부 확인",
    "verified_number": "조심2024서6002",
@@ -57077,7 +57737,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 189,
+    "line": 191,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57154,7 +57814,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 258,
+    "line": 260,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -57210,7 +57870,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 386,
+    "line": 388,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57258,7 +57918,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 132,
+    "line": 134,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -57299,7 +57959,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 403,
+    "line": 405,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57340,7 +58000,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 400,
+    "line": 402,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57428,7 +58088,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 351,
+    "line": 353,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57487,7 +58147,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 441,
+    "line": 443,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57528,13 +58188,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 454,
+    "line": 456,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 458,
+    "line": 460,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57575,7 +58235,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 361,
+    "line": 363,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57666,7 +58326,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 373,
+    "line": 375,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57742,7 +58402,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 461,
+    "line": 463,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57783,7 +58443,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 378,
+    "line": 380,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57836,7 +58496,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 334,
+    "line": 336,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57898,7 +58558,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 412,
+    "line": 414,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -57997,7 +58657,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 144,
+    "line": 146,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58048,7 +58708,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 404,
+    "line": 406,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -58089,7 +58749,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 509,
+    "line": 514,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -58148,7 +58808,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 476,
+    "line": 481,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -58211,7 +58871,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 503,
+    "line": 508,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -58289,7 +58949,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 179,
+    "line": 181,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -58393,13 +59053,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 485,
+    "line": 490,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 490,
+    "line": 495,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -58463,7 +59123,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 109,
+    "line": 111,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58499,7 +59159,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 123,
+    "line": 125,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58540,7 +59200,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 119,
+    "line": 121,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58575,7 +59235,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 118,
+    "line": 120,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58622,7 +59282,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 143,
+    "line": 145,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58657,7 +59317,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 120,
+    "line": 122,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58716,7 +59376,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 502,
+    "line": 507,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -58759,7 +59419,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 122,
+    "line": 124,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58794,7 +59454,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 117,
+    "line": 119,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -58865,7 +59525,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 494,
+    "line": 499,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -58964,13 +59624,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 336,
+    "line": 338,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 339,
+    "line": 341,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -59033,7 +59693,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 449,
+    "line": 451,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59080,7 +59740,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 353,
+    "line": 355,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -59143,7 +59803,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 442,
+    "line": 444,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59220,7 +59880,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 332,
+    "line": 334,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59330,7 +59990,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 375,
+    "line": 377,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59379,7 +60039,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 428,
+    "line": 430,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59498,7 +60158,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 354,
+    "line": 356,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59540,7 +60200,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 364,
+    "line": 366,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59626,7 +60286,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 436,
+    "line": 438,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59673,7 +60333,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 463,
+    "line": 465,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59744,7 +60404,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 368,
+    "line": 370,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59807,7 +60467,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 379,
+    "line": 381,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59858,7 +60518,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 352,
+    "line": 354,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59911,7 +60571,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 376,
+    "line": 378,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -59965,7 +60625,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 335,
+    "line": 337,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -60032,7 +60692,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 338,
+    "line": 340,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60098,7 +60758,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 444,
+    "line": 446,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60151,7 +60811,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 372,
+    "line": 374,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60199,13 +60859,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 456,
+    "line": 458,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 458,
+    "line": 460,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60252,7 +60912,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 359,
+    "line": 361,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60305,7 +60965,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 382,
+    "line": 384,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60353,7 +61013,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 464,
+    "line": 466,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60418,7 +61078,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 414,
+    "line": 416,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60466,13 +61126,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 455,
+    "line": 457,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 458,
+    "line": 460,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60525,7 +61185,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 445,
+    "line": 447,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60576,7 +61236,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 450,
+    "line": 452,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60617,7 +61277,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 443,
+    "line": 445,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60716,7 +61376,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 426,
+    "line": 428,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60769,7 +61429,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 360,
+    "line": 362,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60824,7 +61484,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 260,
+    "line": 262,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -60867,7 +61527,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 408,
+    "line": 410,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -60920,7 +61580,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 504,
+    "line": 509,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -60962,7 +61622,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 488,
+    "line": 493,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -60996,7 +61656,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 124,
+    "line": 126,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -61067,7 +61727,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 493,
+    "line": 498,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -61150,7 +61810,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 339,
+    "line": 341,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -61202,13 +61862,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 457,
+    "line": 459,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 458,
+    "line": 460,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -61249,7 +61909,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 342,
+    "line": 344,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -61310,7 +61970,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 415,
+    "line": 417,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -61538,7 +62198,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 243,
+    "line": 245,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -61579,7 +62239,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 520,
+    "line": 525,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -61638,7 +62298,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 477,
+    "line": 482,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -61709,7 +62369,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 287,
+    "line": 289,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -61824,7 +62484,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 150,
+    "line": 152,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -61898,7 +62558,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 344,
+    "line": 346,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -62007,7 +62667,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 276,
+    "line": 278,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -62050,7 +62710,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 256,
+    "line": 258,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -62109,7 +62769,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 182,
+    "line": 184,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -62184,7 +62844,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 481,
+    "line": 486,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -62340,7 +63000,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 125,
+    "line": 127,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -62636,12 +63296,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 115,
-    "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
-    "in_check_box": false
-   },
-   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 748,
     "section": "6. 계정과목과 세무태그",
@@ -62657,7 +63311,6 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/garo/06-분양신청-종전자산평가.md",
-   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md"
@@ -62665,10 +63318,9 @@
   "tracks": [
    "가로주택",
    "공통",
-   "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 6,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 63,
@@ -62731,7 +63383,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 147,
+    "line": 149,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -62819,12 +63471,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 115,
-    "section": "4. 조합의 세금 > 4-1. 추가부담금과 법인세",
-    "in_check_box": false
-   },
-   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 748,
     "section": "6. 계정과목과 세무태그",
@@ -62871,7 +63517,6 @@
    "docs/accounting/회계처리-기준.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/redev/03-조합설립.md",
-   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md"
@@ -62882,7 +63527,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 18,
+  "count": 17,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "기획재정부 법인세제과-279(2021.6.4.) — 재개발조합 추가부담금은 수익사업 아님(이후 관리처분인가분부터) — ",
@@ -62904,7 +63549,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 481,
+    "line": 486,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -62943,7 +63588,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 295,
+    "line": 297,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -62984,7 +63629,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 296,
+    "line": 298,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63031,13 +63676,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 249,
+    "line": 251,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 250,
+    "line": 252,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63078,7 +63723,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 319,
+    "line": 321,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63155,7 +63800,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 178,
+    "line": 180,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63202,7 +63847,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 236,
+    "line": 238,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63255,7 +63900,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 277,
+    "line": 279,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63297,7 +63942,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 297,
+    "line": 299,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63338,7 +63983,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 251,
+    "line": 253,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63379,7 +64024,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 302,
+    "line": 304,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63414,7 +64059,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 229,
+    "line": 231,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63451,7 +64096,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 185,
+    "line": 187,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63516,7 +64161,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 248,
+    "line": 250,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63558,7 +64203,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 254,
+    "line": 256,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63677,7 +64322,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 232,
+    "line": 234,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63737,7 +64382,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 176,
+    "line": 178,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63767,7 +64412,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 186,
+    "line": 188,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63842,7 +64487,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 233,
+    "line": 235,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63886,13 +64531,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 265,
+    "line": 267,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 267,
+    "line": 269,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63933,7 +64578,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 195,
+    "line": 197,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -63974,7 +64619,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 239,
+    "line": 241,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64015,7 +64660,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 308,
+    "line": 310,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64056,7 +64701,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 175,
+    "line": 177,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64097,7 +64742,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 320,
+    "line": 322,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64138,7 +64783,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 241,
+    "line": 243,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64240,7 +64885,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 411,
+    "line": 413,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64281,7 +64926,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 398,
+    "line": 400,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64322,7 +64967,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 410,
+    "line": 412,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64375,7 +65020,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 420,
+    "line": 422,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64417,7 +65062,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 431,
+    "line": 433,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64458,7 +65103,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 451,
+    "line": 453,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64499,7 +65144,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 452,
+    "line": 454,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64564,25 +65209,25 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 362,
-    "section": "3. 취득세·재산세·종합부동산세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 363,
-    "section": "3. 취득세·재산세·종합부동산세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
     "line": 364,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 370,
+    "line": 365,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 366,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 372,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64653,7 +65298,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 397,
+    "line": 399,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -64706,7 +65351,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 153,
+    "line": 155,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -64755,7 +65400,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 300,
+    "line": 302,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -64808,7 +65453,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 262,
+    "line": 264,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -65000,6 +65645,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 374,
+    "section": "7. 조합의 세금 > 7-2. 지연이자의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 481,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/redev/13-청산금-현금청산.md",
     "line": 39,
     "section": "4. 조합의 세금",
@@ -65012,6 +65669,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/reference/예규-판례.md",
+    "line": 100,
+    "section": "1. 법인세",
+    "in_check_box": false
+   },
+   {
     "file": "docs/owner/04-팔-때.md",
     "line": 302,
     "section": "8. 현금청산·매도청구로 나갈 때",
@@ -65021,14 +65684,16 @@
   "pages": [
    "docs/garo/08-매도청구-현금청산.md",
    "docs/owner/04-팔-때.md",
-   "docs/redev/13-청산금-현금청산.md"
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/redev/13-청산금-현금청산.md",
+   "docs/reference/예규-판례.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
    "재개발"
   ],
-  "count": 7,
+  "count": 10,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 76,
@@ -65251,7 +65916,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 506,
+    "line": 511,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -65437,39 +66102,6 @@
   }
  },
  {
-  "key": "사전-2018-법령해석재산-0107",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "사전-2018-법령해석재산-0107"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 122,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/redev/06-분양신청-종전자산평가.md"
-  ],
-  "tracks": [
-   "재개발"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "재개발 대조에서 확인(열어 본 페이지)",
-   "conclusion": "주택 부수토지만 가진 사람의 현금청산은 1세대1주택 비과세 아님",
-   "sources": [
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=6203"
-   ],
-   "checked": "2026-12-20",
-   "from": "재개발 대조 B-조합원-세입자-세금.md"
-  }
- },
- {
   "key": "사전-2019-법령해석법인-0554",
   "type": "예규",
   "law": "",
@@ -65551,7 +66183,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 165,
+    "line": 167,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -65599,7 +66231,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 263,
+    "line": 265,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -66033,7 +66665,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 483,
+    "line": 488,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -66284,39 +66916,6 @@
   }
  },
  {
-  "key": "사전-2021-법령해석재산-0192",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "사전-2021-법령해석재산-0192"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 123,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/redev/06-분양신청-종전자산평가.md"
-  ],
-  "tracks": [
-   "재개발"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "재개발 대조에서 확인(열어 본 페이지)",
-   "conclusion": "재결 불복 공탁 시 공탁일·수용개시일·등기접수일 중 빠른 날",
-   "sources": [
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=11676"
-   ],
-   "checked": "2026-12-20",
-   "from": "재개발 대조 B-조합원-세입자-세금.md"
-  }
- },
- {
   "key": "사전-2021-법령해석재산-0280",
   "type": "예규",
   "law": "",
@@ -66447,7 +67046,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 497,
+    "line": 502,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -66494,7 +67093,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 306,
+    "line": 308,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -66802,7 +67401,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 478,
+    "line": 483,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -66976,7 +67575,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 290,
+    "line": 292,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67016,6 +67615,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 375,
+    "section": "7. 조합의 세금 > 7-2. 지연이자의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 483,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 99,
     "section": "1. 법인세",
@@ -67023,14 +67634,16 @@
    }
   ],
   "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
+   "재개발",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -67164,7 +67777,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 166,
+    "line": 168,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -67273,7 +67886,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 288,
+    "line": 290,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67350,7 +67963,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 257,
+    "line": 259,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67466,7 +68079,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 185,
+    "line": 187,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67519,13 +68132,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 266,
+    "line": 268,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 267,
+    "line": 269,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67620,7 +68233,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 270,
+    "line": 272,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67655,23 +68268,15 @@
     "line": 307,
     "section": "5. 예규·판례",
     "in_check_box": false
-   },
-   {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 121,
-    "section": "5. 예규·판례",
-    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/garo/08-매도청구-현금청산.md",
-   "docs/redev/06-분양신청-종전자산평가.md"
+   "docs/garo/08-매도청구-현금청산.md"
   ],
   "tracks": [
-   "가로주택",
-   "재개발"
+   "가로주택"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "재개발조합에 주택·부수토지를 내고 현금청산 받으면 양도, 예정신고는 말일부터 2개월",
@@ -67705,7 +68310,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 324,
+    "line": 326,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67746,7 +68351,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 113,
+    "line": 115,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -67795,7 +68400,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 322,
+    "line": 324,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67830,7 +68435,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 268,
+    "line": 270,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -67883,7 +68488,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 275,
+    "line": 277,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68030,7 +68635,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 192,
+    "line": 194,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68105,13 +68710,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 185,
+    "line": 187,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 186,
+    "line": 188,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68159,7 +68764,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 196,
+    "line": 198,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68454,7 +69059,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 110,
+    "line": 112,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -68498,7 +69103,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 264,
+    "line": 266,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68545,7 +69150,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 187,
+    "line": 189,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68643,7 +69248,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 479,
+    "line": 484,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -68668,6 +69273,55 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=8581",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=4296",
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=9843"
+   ]
+  }
+ },
+ {
+  "key": "서면-2017-소득-1333",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "서면-2017-소득-1333"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 374,
+    "section": "7. 조합의 세금 > 7-2. 지연이자의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 482,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 101,
+    "section": "1. 법인세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통",
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "상자 대조에서 확인: 일부 확인",
+   "box_id": 76,
+   "note": "\"서면법규과-487\"은 검색으로 찾지 못했습니다. 도정법 제73조 지연이자 자체를 다룬 예규도 찾지 못했지만, 가장 가까운 해석을 확인했습니다. 국세청은 재개발조합이 재결신청을 지연해 토지소유자에게 지급하는 지연가산금(토지보상법 성격)은 소득세법 제21조 제1항 제10호의 기타소득(위약·해약 배상금)에 해당하지 않는다고 회신했습니다(서면-2017-소득-1333, 2017.11.3.). 같은 회신이 인용한 법인46013-918(1997.4.2.)은 수용 보상금에 대한 판결상 지연손해금이 기타소득이 아니며 원천징수 대상도 아니라고 했습",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9373",
+    "https://albup.co.kr/page/interpretation_detail.php?com_idx=1476",
+    "https://www.nepla.ai/wiki/세금/소득세/기타소득-중-계약의-위약-또는-해약으로-인하여-받는-소득-위약금-배상금-부당이득-반환-시-지급이자/계약위반과-무관한-약정이자-및-법정이자의-경우-j21nm0x4973x"
    ]
   }
  },
@@ -68773,7 +69427,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 175,
+    "line": 177,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -68942,7 +69596,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 252,
+    "line": 254,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -69017,7 +69671,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 481,
+    "line": 486,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -69220,13 +69874,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 321,
+    "line": 323,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 322,
+    "line": 324,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -69267,7 +69921,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 294,
+    "line": 296,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -69442,7 +70096,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 197,
+    "line": 199,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -69490,7 +70144,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 303,
+    "line": 305,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -69570,7 +70224,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 507,
+    "line": 512,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -69780,7 +70434,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 126,
+    "line": 128,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -69873,7 +70527,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 152,
+    "line": 154,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -70302,7 +70956,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 167,
+    "line": 169,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -70355,7 +71009,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 496,
+    "line": 501,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -70463,7 +71117,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 495,
+    "line": 500,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -70525,7 +71179,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 519,
+    "line": 524,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -70584,7 +71238,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 127,
+    "line": 129,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -70722,7 +71376,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 307,
+    "line": 309,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -70835,7 +71489,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 343,
+    "line": 345,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -70906,7 +71560,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 516,
+    "line": 521,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -70958,22 +71612,43 @@
     "in_check_box": false
    },
    {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 376,
+    "section": "7. 조합의 세금 > 7-2. 지연이자의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 484,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 97,
     "section": "1. 법인세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/owner/04-팔-때.md",
+    "line": 302,
+    "section": "8. 현금청산·매도청구로 나갈 때",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/owner/04-팔-때.md",
+   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "공통",
+   "재개발",
    "재건축"
   ],
-  "count": 5,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -71211,7 +71886,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 384,
+    "line": 386,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -71252,7 +71927,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 305,
+    "line": 307,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -71353,7 +72028,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 385,
+    "line": 387,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -71406,7 +72081,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 355,
+    "line": 357,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -71483,7 +72158,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 114,
+    "line": 116,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -71536,7 +72211,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 242,
+    "line": 244,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -71587,7 +72262,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 267,
+    "line": 269,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -71634,7 +72309,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 484,
+    "line": 489,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -72001,7 +72676,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 108,
+    "line": 110,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -72042,7 +72717,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 162,
+    "line": 164,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -72083,7 +72758,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 133,
+    "line": 135,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -72182,7 +72857,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 111,
+    "line": 113,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -72225,7 +72900,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 102,
+    "line": 104,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -72326,7 +73001,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 163,
+    "line": 165,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -72367,7 +73042,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 161,
+    "line": 163,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -72408,7 +73083,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 253,
+    "line": 255,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72449,7 +73124,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 289,
+    "line": 291,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72490,7 +73165,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 205,
+    "line": 207,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72549,7 +73224,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 193,
+    "line": 195,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72637,7 +73312,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 274,
+    "line": 276,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72673,7 +73348,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 271,
+    "line": 273,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72714,7 +73389,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 292,
+    "line": 294,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72755,7 +73430,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 299,
+    "line": 301,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72796,7 +73471,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 207,
+    "line": 209,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72831,7 +73506,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 194,
+    "line": 196,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72902,7 +73577,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 273,
+    "line": 275,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72946,7 +73621,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 255,
+    "line": 257,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -72987,7 +73662,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 301,
+    "line": 303,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -73040,7 +73715,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 247,
+    "line": 249,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -73100,7 +73775,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 183,
+    "line": 185,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -73143,7 +73818,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 206,
+    "line": 208,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -73391,7 +74066,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 156,
+    "line": 158,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -73432,7 +74107,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 291,
+    "line": 293,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -73473,7 +74148,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 164,
+    "line": 166,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -73586,7 +74261,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 140,
+    "line": 142,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -73627,7 +74302,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 518,
+    "line": 523,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -73802,7 +74477,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 505,
+    "line": 510,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -73855,7 +74530,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 515,
+    "line": 520,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -73917,7 +74592,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 228,
+    "line": 230,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -73971,7 +74646,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 191,
+    "line": 193,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -74021,7 +74696,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 309,
+    "line": 311,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -74843,7 +75518,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 100,
+    "line": 102,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -75179,7 +75854,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 383,
+    "line": 385,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -75377,7 +76052,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 508,
+    "line": 513,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -75460,7 +76135,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 401,
+    "line": 403,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -75715,6 +76390,39 @@
   ],
   "pages": [
    "docs/redev/05-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-10794",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-10794"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 74,
+    "section": "2. 분양대상자 > 2-2. 서울시의 분양대상 기준(서울 조례§36①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 507,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발"
@@ -76079,6 +76787,39 @@
    "재건축"
   ],
   "count": 4,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-12145",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-12145"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 94,
+    "section": "2. 분양대상자 > 2-3. 면적과 가액을 셀 때 빼는 토지(서울 조례§36③)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 511,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -76973,6 +77714,39 @@
   }
  },
  {
+  "key": "주거정비과-14235",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-14235"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 116,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 520,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-1431",
   "type": "예규",
   "law": "",
@@ -77446,6 +78220,39 @@
   }
  },
  {
+  "key": "주거정비과-15662",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-15662"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 133,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 528,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-15783",
   "type": "예규",
   "law": "",
@@ -77620,6 +78427,39 @@
   }
  },
  {
+  "key": "주거정비과-16889",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-16889"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 259,
+    "section": "5. 현금청산과 수용재결 > 5-1. 재건축과 다른 점",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 535,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-17116",
   "type": "예규",
   "law": "",
@@ -77752,6 +78592,39 @@
   }
  },
  {
+  "key": "주거정비과-17503",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-17503"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 74,
+    "section": "2. 분양대상자 > 2-2. 서울시의 분양대상 기준(서울 조례§36①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 506,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-1768",
   "type": "예규",
   "law": "",
@@ -77840,6 +78713,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-17767",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-17767"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 114,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 519,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -78083,6 +78989,39 @@
   }
  },
  {
+  "key": "주거정비과-18643",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-18643"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 134,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 529,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-18659",
   "type": "예규",
   "law": "",
@@ -78275,6 +79214,39 @@
   }
  },
  {
+  "key": "주거정비과-18902",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-18902"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 94,
+    "section": "2. 분양대상자 > 2-3. 면적과 가액을 셀 때 빼는 토지(서울 조례§36③)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 510,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-1900",
   "type": "예규",
   "law": "",
@@ -78428,6 +79400,39 @@
   }
  },
  {
+  "key": "주거정비과-19472",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-19472"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 109,
+    "section": "2. 분양대상자 > 2-4. 여러 명을 한 명으로 보는 경우(서울 조례§36②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 517,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-19474",
   "type": "예규",
   "law": "",
@@ -78454,6 +79459,39 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-19475",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-19475"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 92,
+    "section": "2. 분양대상자 > 2-3. 면적과 가액을 셀 때 빼는 토지(서울 조례§36③)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 509,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 2,
   "verification": {
@@ -78631,6 +79669,39 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-1991",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-1991"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 140,
+    "section": "2. 분양대상자 > 2-6. 무허가건축물의 소유자",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 530,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 2,
   "verification": {
@@ -78851,6 +79922,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-2027",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-2027"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 132,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 527,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -79445,6 +80549,39 @@
   }
  },
  {
+  "key": "주거정비과-2346",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-2346"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 124,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 525,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-23823",
   "type": "예규",
   "law": "",
@@ -79677,6 +80814,39 @@
   }
  },
  {
+  "key": "주거정비과-24750",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-24750"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 230,
+    "section": "4. 주택과 상가의 공급 > 4-3. 상가의 순위(서울 조례§38②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 534,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-25336",
   "type": "예규",
   "law": "",
@@ -79703,6 +80873,72 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-25414",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-25414"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 108,
+    "section": "2. 분양대상자 > 2-4. 여러 명을 한 명으로 보는 경우(서울 조례§36②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 514,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-25415",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-25415"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 118,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 524,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 2,
   "verification": {
@@ -79765,6 +81001,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-2681",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-2681"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 76,
+    "section": "2. 분양대상자 > 2-2. 서울시의 분양대상 기준(서울 조례§36①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 508,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -79895,6 +81164,39 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-2699",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-2699"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 109,
+    "section": "2. 분양대상자 > 2-4. 여러 명을 한 명으로 보는 경우(서울 조례§36②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 515,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 2,
   "verification": {
@@ -80394,6 +81696,39 @@
   }
  },
  {
+  "key": "주거정비과-3240",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-3240"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 69,
+    "section": "2. 분양대상자 > 2-2. 서울시의 분양대상 기준(서울 조례§36①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 505,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-3368",
   "type": "예규",
   "law": "",
@@ -80652,6 +81987,39 @@
   }
  },
  {
+  "key": "주거정비과-3770",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-3770"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 110,
+    "section": "2. 분양대상자 > 2-4. 여러 명을 한 명으로 보는 경우(서울 조례§36②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 518,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-3776",
   "type": "예규",
   "law": "",
@@ -80797,6 +82165,39 @@
   }
  },
  {
+  "key": "주거정비과-4121",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-4121"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 116,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 522,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-4125",
   "type": "예규",
   "law": "",
@@ -80819,6 +82220,72 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-416",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-416"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 209,
+    "section": "4. 주택과 상가의 공급 > 4-2. 주택을 배정하는 순서(서울 조례§38①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 531,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-4177",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-4177"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 109,
+    "section": "2. 분양대상자 > 2-4. 여러 명을 한 명으로 보는 경우(서울 조례§36②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 516,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -80956,6 +82423,39 @@
   }
  },
  {
+  "key": "주거정비과-4354",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-4354"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 209,
+    "section": "4. 주택과 상가의 공급 > 4-2. 주택을 배정하는 순서(서울 조례§38①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 532,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-4407",
   "type": "예규",
   "law": "",
@@ -81009,6 +82509,72 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-4450",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-4450"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 230,
+    "section": "4. 주택과 상가의 공급 > 4-3. 상가의 순위(서울 조례§38②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 533,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-4853",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-4853"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 125,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 526,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 2,
   "verification": {
@@ -81512,15 +83078,28 @@
     "line": 410,
     "section": "9. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 56,
+    "section": "2. 분양대상자 > 2-1. 조합원과 분양대상자의 차이(도정령§63①3호)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 504,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/redev/02-추진위원회.md"
+   "docs/redev/02-추진위원회.md",
+   "docs/redev/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "재개발"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -81552,6 +83131,39 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-5727",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-5727"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 116,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 521,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 2,
   "verification": {
@@ -82051,6 +83663,39 @@
   }
  },
  {
+  "key": "주거정비과-7110",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-7110"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 116,
+    "section": "2. 분양대상자 > 2-5. 종전 조례를 적용하는 구역",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 523,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-7132",
   "type": "예규",
   "law": "",
@@ -82216,6 +83861,39 @@
   }
  },
  {
+  "key": "주거정비과-7589",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-7589"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 110,
+    "section": "2. 분양대상자 > 2-4. 여러 명을 한 명으로 보는 경우(서울 조례§36②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 518,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주거정비과-7593",
   "type": "예규",
   "law": "",
@@ -82275,6 +83953,39 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-7660",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-7660"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 95,
+    "section": "2. 분양대상자 > 2-3. 면적과 가액을 셀 때 빼는 토지(서울 조례§36③)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 512,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
   ],
   "count": 2,
   "verification": {
@@ -82558,6 +84269,39 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주거정비과-8545",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "주거정비과-8545"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 108,
+    "section": "2. 분양대상자 > 2-4. 여러 명을 한 명으로 보는 경우(서울 조례§36②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 513,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "재개발"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -83785,6 +85529,47 @@
   }
  },
  {
+  "key": "지방세운영과-2520",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "지방세운영과-2520"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 347,
+    "section": "7. 조합의 세금 > 7-1. 수용으로 산 부동산의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 478,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 469,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통",
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "지방세운영과-3487",
   "type": "예규",
   "law": "",
@@ -83807,7 +85592,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 459,
+    "line": 461,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -83893,6 +85678,47 @@
   }
  },
  {
+  "key": "지방세운영과-416",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "지방세운영과-416"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 351,
+    "section": "7. 조합의 세금 > 7-1. 수용으로 산 부동산의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 480,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 471,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통",
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "지방세운영과-512",
   "type": "예규",
   "law": "",
@@ -83909,7 +85735,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 434,
+    "line": 436,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -83950,7 +85776,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 466,
+    "line": 468,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -83997,7 +85823,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 371,
+    "line": 373,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -84120,7 +85946,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 521,
+    "line": 526,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -84161,7 +85987,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 188,
+    "line": 190,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -84447,7 +86273,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 180,
+    "line": 182,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -84499,7 +86325,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 605,
+    "line": 610,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84653,7 +86479,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 609,
+    "line": 614,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84707,7 +86533,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 545,
+    "line": 550,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84757,7 +86583,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 624,
+    "line": 629,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84805,7 +86631,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 607,
+    "line": 612,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -84860,7 +86686,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 586,
+    "line": 591,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84914,7 +86740,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 530,
+    "line": 535,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84963,7 +86789,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 549,
+    "line": 554,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85013,7 +86839,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 566,
+    "line": 571,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85055,7 +86881,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 604,
+    "line": 609,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85263,7 +87089,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 203,
+    "line": 205,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -85305,7 +87131,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 531,
+    "line": 536,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85389,7 +87215,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 548,
+    "line": 553,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85443,7 +87269,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 529,
+    "line": 534,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85493,7 +87319,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 614,
+    "line": 619,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85535,7 +87361,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 591,
+    "line": 596,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85576,19 +87402,19 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 510,
+    "line": 515,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 511,
+    "line": 516,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 512,
+    "line": 517,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -85654,7 +87480,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 594,
+    "line": 599,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85734,7 +87560,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 589,
+    "line": 594,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85783,7 +87609,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 623,
+    "line": 628,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85843,7 +87669,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 606,
+    "line": 611,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -85921,13 +87747,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 214,
+    "line": 216,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 227,
+    "line": 229,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -85969,7 +87795,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 543,
+    "line": 548,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86055,7 +87881,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 437,
+    "line": 439,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -86108,7 +87934,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 567,
+    "line": 572,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86150,7 +87976,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 511,
+    "line": 516,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -86198,13 +88024,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 138,
+    "line": 140,
     "section": "1. 법인세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 139,
+    "line": 141,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -86352,7 +88178,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 610,
+    "line": 615,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86394,7 +88220,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 600,
+    "line": 605,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86436,7 +88262,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 587,
+    "line": 592,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86478,7 +88304,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 560,
+    "line": 565,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86622,7 +88448,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 554,
+    "line": 559,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -86715,7 +88541,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 540,
+    "line": 545,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86790,7 +88616,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 617,
+    "line": 622,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86833,7 +88659,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 139,
+    "line": 141,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -86875,7 +88701,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 590,
+    "line": 595,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86917,7 +88743,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 568,
+    "line": 573,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -86971,7 +88797,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 588,
+    "line": 593,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87111,7 +88937,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 212,
+    "line": 214,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -87162,13 +88988,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 540,
+    "line": 545,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 541,
+    "line": 546,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87218,7 +89044,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 512,
+    "line": 517,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -87341,7 +89167,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 544,
+    "line": 549,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87392,7 +89218,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 598,
+    "line": 603,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87434,7 +89260,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 407,
+    "line": 409,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -87521,7 +89347,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 542,
+    "line": 547,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87584,7 +89410,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 608,
+    "line": 613,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87658,13 +89484,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 216,
+    "line": 218,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 217,
+    "line": 219,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -87708,7 +89534,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 211,
+    "line": 213,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -87796,7 +89622,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 631,
+    "line": 636,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87850,7 +89676,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 550,
+    "line": 555,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87901,7 +89727,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 597,
+    "line": 602,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87943,7 +89769,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 619,
+    "line": 624,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -87985,7 +89811,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 603,
+    "line": 608,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -88075,13 +89901,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 213,
+    "line": 215,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 215,
+    "line": 217,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -88125,7 +89951,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 310,
+    "line": 312,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -88167,13 +89993,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 322,
+    "line": 324,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 323,
+    "line": 325,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -88227,13 +90053,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 314,
+    "line": 316,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 315,
+    "line": 317,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -88307,13 +90133,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 309,
+    "line": 311,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 311,
+    "line": 313,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -88369,7 +90195,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 547,
+    "line": 552,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -88440,13 +90266,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 313,
+    "line": 315,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 314,
+    "line": 316,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -88514,7 +90340,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 552,
+    "line": 557,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -88574,7 +90400,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 399,
+    "line": 401,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -88608,28 +90434,127 @@
   }
  },
  {
+  "key": "2015두48877",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2015두48877",
+   "대법원 2015두48877"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 180,
+    "section": "3. 평가 > 3-2. 현금청산 대상자와 토지보상법의 협의절차",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 491,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 656,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통",
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "2015두50535",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2015두50535",
+   "대법원 2015두50535"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 290,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 492,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 657,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통",
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "2015두51309",
   "type": "판례",
   "law": "",
   "article": "",
   "raw": [
-   "2015두51309"
+   "2015두51309",
+   "대법원 2015두51309"
   ],
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 124,
-    "section": "5. 예규·판례",
+    "line": 257,
+    "section": "5. 현금청산과 수용재결 > 5-1. 재건축과 다른 점",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 493,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 658,
+    "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
   ],
   "pages": [
-   "docs/redev/06-분양신청-종전자산평가.md"
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
   ],
   "tracks": [
+   "공통",
    "재개발"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "재개발 현금청산 협의 불성립 시 수용재결로 취득, 보상금 가격산정기준일은 수용재결일. 분양계약 미체결 현금청산 조항의 의미",
@@ -88664,13 +90589,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 625,
+    "line": 630,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 626,
+    "line": 631,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -88724,13 +90649,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 316,
+    "line": 318,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 317,
+    "line": 319,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -88756,23 +90681,38 @@
   "law": "",
   "article": "",
   "raw": [
-   "2016다51170"
+   "2016다51170",
+   "대법원 2016다51170"
   ],
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 63,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "line": 288,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 495,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 660,
+    "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
   ],
   "pages": [
-   "docs/redev/06-분양신청-종전자산평가.md"
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
   ],
   "tracks": [
+   "공통",
    "재개발"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -88801,7 +90741,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 593,
+    "line": 598,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -88857,7 +90797,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 627,
+    "line": 632,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -88911,7 +90851,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 315,
+    "line": 317,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -88955,7 +90895,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 628,
+    "line": 633,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -88997,7 +90937,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 136,
+    "line": 138,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -89074,7 +91014,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 281,
+    "line": 283,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -89123,7 +91063,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 561,
+    "line": 566,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -89177,7 +91117,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 539,
+    "line": 544,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -89240,13 +91180,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 595,
+    "line": 600,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 596,
+    "line": 601,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -89303,7 +91243,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 616,
+    "line": 621,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -89345,7 +91285,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 626,
+    "line": 631,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -89387,7 +91327,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 574,
+    "line": 579,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -89428,7 +91368,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 487,
+    "line": 492,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -89489,7 +91429,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 312,
+    "line": 314,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -89533,7 +91473,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 137,
+    "line": 139,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -89574,7 +91514,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 486,
+    "line": 491,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -89656,7 +91596,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 551,
+    "line": 556,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -89751,7 +91691,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 318,
+    "line": 320,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -89819,7 +91759,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 356,
+    "line": 358,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -89978,7 +91918,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 282,
+    "line": 284,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -90032,19 +91972,19 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 414,
+    "line": 416,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 415,
+    "line": 417,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 424,
+    "line": 426,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -90203,6 +92143,48 @@
   }
  },
  {
+  "key": "2018두62027",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2018두62027",
+   "대법원 2018두62027"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 289,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 496,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 661,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통",
+   "재개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "2019누32001",
   "type": "판례",
   "law": "",
@@ -90294,7 +92276,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 570,
+    "line": 575,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -90397,7 +92379,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 573,
+    "line": 578,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -90439,7 +92421,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 572,
+    "line": 577,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -90468,13 +92450,13 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 281,
+    "line": 283,
     "section": "2. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 282,
+    "line": 284,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -90502,24 +92484,44 @@
   "occurrences": [
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 61,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "line": 284,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
     "in_check_box": false
    },
    {
     "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 63,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 현금청산 대상자와 기한(도정법§73)",
+    "line": 288,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 289,
+    "section": "5. 현금청산과 수용재결 > 5-2. 재결 신청이 늦은 때의 이자(도정법§73③, 시행령§60②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 494,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 659,
+    "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
   ],
   "pages": [
-   "docs/redev/06-분양신청-종전자산평가.md"
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
   ],
   "tracks": [
+   "공통",
    "재개발"
   ],
-  "count": 2,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -90548,7 +92550,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 357,
+    "line": 359,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -90645,13 +92647,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 129,
+    "line": 131,
     "section": "1. 법인세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 130,
+    "line": 132,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -90693,7 +92695,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 538,
+    "line": 543,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -90735,7 +92737,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 563,
+    "line": 568,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -90789,7 +92791,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 596,
+    "line": 601,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -90832,7 +92834,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 622,
+    "line": 627,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -90886,7 +92888,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 592,
+    "line": 597,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -90930,13 +92932,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 629,
+    "line": 634,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 630,
+    "line": 635,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91025,7 +93027,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 533,
+    "line": 538,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91072,13 +93074,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 130,
+    "line": 132,
     "section": "1. 법인세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 131,
+    "line": 133,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -91120,7 +93122,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 390,
+    "line": 392,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -91162,7 +93164,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 563,
+    "line": 568,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91258,7 +93260,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 571,
+    "line": 576,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91301,7 +93303,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 620,
+    "line": 625,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91342,7 +93344,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 200,
+    "line": 202,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -91390,13 +93392,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 439,
+    "line": 441,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 446,
+    "line": 448,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -91443,7 +93445,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 564,
+    "line": 569,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91485,7 +93487,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 285,
+    "line": 287,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -91533,7 +93535,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 279,
+    "line": 281,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -91575,7 +93577,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 286,
+    "line": 288,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -91617,7 +93619,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 615,
+    "line": 620,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91677,7 +93679,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 602,
+    "line": 607,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91729,7 +93731,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 599,
+    "line": 604,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91771,7 +93773,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 533,
+    "line": 538,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91819,7 +93821,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 278,
+    "line": 280,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -91861,7 +93863,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 556,
+    "line": 561,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -91966,7 +93968,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 391,
+    "line": 393,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -92034,7 +94036,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 553,
+    "line": 558,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -92098,7 +94100,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 131,
+    "line": 133,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -92165,7 +94167,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 569,
+    "line": 574,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -92228,7 +94230,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 489,
+    "line": 494,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -92285,7 +94287,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 612,
+    "line": 617,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -92327,7 +94329,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 613,
+    "line": 618,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -92450,7 +94452,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 402,
+    "line": 404,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -92492,7 +94494,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 280,
+    "line": 282,
     "section": "2. 부가가치세",
     "in_check_box": false
    }
@@ -92521,7 +94523,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 348,
+    "line": 350,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -92585,7 +94587,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 482,
+    "line": 487,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -92638,7 +94640,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 546,
+    "line": 551,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -92683,7 +94685,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 447,
+    "line": 449,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -92749,7 +94751,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 498,
+    "line": 503,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -92817,13 +94819,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 388,
+    "line": 390,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 389,
+    "line": 391,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -92904,13 +94906,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 115,
+    "line": 117,
     "section": "1. 법인세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 482,
+    "line": 487,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -93048,7 +95050,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 621,
+    "line": 626,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -93258,7 +95260,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 448,
+    "line": 450,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -93301,7 +95303,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 575,
+    "line": 580,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -93343,7 +95345,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 345,
+    "line": 347,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -93393,7 +95395,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 565,
+    "line": 570,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -93441,7 +95443,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 396,
+    "line": 398,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -93551,7 +95553,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 630,
+    "line": 635,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -93587,7 +95589,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 562,
+    "line": 567,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -93629,7 +95631,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 365,
+    "line": 367,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -93671,7 +95673,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 349,
+    "line": 351,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -93733,13 +95735,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 416,
+    "line": 418,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 417,
+    "line": 419,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -93824,7 +95826,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 532,
+    "line": 537,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -93957,34 +95959,21 @@
     "in_check_box": false
    },
    {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 49,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 분양대상 기준",
-    "in_check_box": true
-   },
-   {
-    "file": "docs/redev/06-분양신청-종전자산평가.md",
-    "line": 125,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/reference/예규-판례.md",
-    "line": 632,
+    "line": 637,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/redev/01-정비구역-지정.md",
-   "docs/redev/06-분양신청-종전자산평가.md",
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
    "공통",
    "재개발"
   ],
-  "count": 5,
+  "count": 3,
   "verification": {
    "status": "재개발 대조에서 확인(열어 본 페이지)",
    "conclusion": "서울 구 조례 제27조 제2항 제3호 단서(2003.12.30. 전 공유지분 90㎡ 이상)와 상속: 기준일 전 상속 개시면 등기가 늦어도 적용 가능, 쪼개기 목적이면 예외",
@@ -94037,37 +96026,37 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 474,
+    "line": 479,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 475,
+    "line": 480,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 476,
+    "line": 481,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 499,
+    "line": 504,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 502,
+    "line": 507,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 503,
+    "line": 508,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -94131,7 +96120,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 392,
+    "line": 394,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94185,19 +96174,19 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 386,
-    "section": "3. 취득세·재산세·종합부동산세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 387,
+    "line": 388,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
     "line": 389,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 391,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94246,7 +96235,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 393,
+    "line": 395,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94288,7 +96277,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 537,
+    "line": 542,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -94348,7 +96337,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 116,
+    "line": 118,
     "section": "1. 법인세",
     "in_check_box": false
    }
@@ -94392,7 +96381,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 513,
+    "line": 518,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -94445,13 +96434,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 418,
+    "line": 420,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 419,
+    "line": 421,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94512,7 +96501,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 346,
+    "line": 348,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94555,7 +96544,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 406,
+    "line": 408,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94603,7 +96592,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 611,
+    "line": 616,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -94678,7 +96667,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 618,
+    "line": 623,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -94720,13 +96709,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 365,
+    "line": 367,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 366,
+    "line": 368,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94786,7 +96775,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 453,
+    "line": 455,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94848,19 +96837,19 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 414,
-    "section": "3. 취득세·재산세·종합부동산세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 415,
+    "line": 416,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
     "line": 417,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 419,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -94975,19 +96964,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 333,
-    "section": "3. 취득세·재산세·종합부동산세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 350,
-    "section": "3. 취득세·재산세·종합부동산세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 351,
+    "line": 335,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -95011,19 +96988,31 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 414,
+    "line": 355,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 425,
+    "line": 356,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 426,
+    "line": 416,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 427,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 428,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -95163,7 +97152,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 394,
+    "line": 396,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -95217,19 +97206,19 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 414,
+    "line": 416,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 415,
+    "line": 417,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 419,
+    "line": 421,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -95308,19 +97297,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 347,
-    "section": "3. 취득세·재산세·종합부동산세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 350,
-    "section": "3. 취득세·재산세·종합부동산세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 351,
+    "line": 349,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
@@ -95344,19 +97321,31 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 414,
+    "line": 355,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 425,
+    "line": 356,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 426,
+    "line": 416,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 427,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 428,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -95430,7 +97419,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 601,
+    "line": 606,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -95599,7 +97588,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 555,
+    "line": 560,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -95670,13 +97659,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 395,
+    "line": 397,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 396,
+    "line": 398,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -95749,7 +97738,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 367,
+    "line": 369,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
    }
@@ -95793,7 +97782,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 582,
+    "line": 587,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -95834,7 +97823,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 578,
+    "line": 583,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -95869,7 +97858,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 639,
+    "line": 644,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -95904,7 +97893,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 638,
+    "line": 643,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -95945,7 +97934,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 583,
+    "line": 588,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -95980,7 +97969,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 640,
+    "line": 645,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96021,7 +98010,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 648,
+    "line": 653,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96056,7 +98045,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 641,
+    "line": 646,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96103,7 +98092,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 635,
+    "line": 640,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96196,7 +98185,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 633,
+    "line": 638,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96239,7 +98228,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 534,
+    "line": 539,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96274,7 +98263,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 642,
+    "line": 647,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96315,7 +98304,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 535,
+    "line": 540,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96356,7 +98345,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 637,
+    "line": 642,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96397,7 +98386,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 580,
+    "line": 585,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96450,7 +98439,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 536,
+    "line": 541,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96486,7 +98475,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 557,
+    "line": 562,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96521,7 +98510,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 559,
+    "line": 564,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96556,7 +98545,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 585,
+    "line": 590,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96597,7 +98586,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 581,
+    "line": 586,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96609,6 +98598,47 @@
   "tracks": [
    "공통",
    "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처21-0106",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 21-0106"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 46,
+    "section": "1. 기한 > 1-2. 고시일부터 재결 신청까지",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/redev/06-분양신청-종전자산평가.md",
+    "line": 490,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 655,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/redev/06-분양신청-종전자산평가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통",
+   "재개발"
   ],
   "count": 3,
   "verification": {
@@ -96638,7 +98668,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 584,
+    "line": 589,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96713,7 +98743,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 645,
+    "line": 650,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96748,7 +98778,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 643,
+    "line": 648,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96789,7 +98819,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 649,
+    "line": 654,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96830,7 +98860,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 579,
+    "line": 584,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -96919,7 +98949,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 558,
+    "line": 563,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -97056,7 +99086,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 647,
+    "line": 652,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -97097,7 +99127,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 646,
+    "line": 651,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -97138,7 +99168,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 576,
+    "line": 581,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -97375,7 +99405,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 634,
+    "line": 639,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -97417,7 +99447,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 636,
+    "line": 641,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -97458,7 +99488,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 577,
+    "line": 582,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -97511,7 +99541,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 644,
+    "line": 649,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
