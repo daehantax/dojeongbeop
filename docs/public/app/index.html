@@ -435,7 +435,7 @@ const BOOKS = [['사업 한눈에 보기', 'guide/사업-한눈에'], ['회계�
 // 메뉴 안에 든 기능 낱말(찾기용)
 const MENU_KEYS = { close: '마감 점검 잠금 결산 분개 빨강 노랑', upload: '통장 은행 거래내역 엑셀 올리기 분류 꼬리표', card: '법인카드 카드 사용내역 업무추진비', invoice: '세금계산서 계산서 매입 매출 부가세',
   journal: '전표 결의서 대체전표 분개 결재 취소전표 자주 쓰는 분개', books: '시산표 계정별원장 거래처원장 금전출납부 잔액', report: '재무상태표 운영계산서 자금수지계산서 공사원가명세서 사업비명세서 예산결산대비표 구분경리 주석',
-  brief: '조합장 총회 보고서 요약', tax: '부가세 안분 원천세 수익 원가 인식 진행기준 진행률 법정 기한 취득세 설정값 미분양 대체 완성주택', plan: '사업비 계획 예산 편성 전용 예비비 준예산 비례율', disclose: '정보공개 분기 자금수지보고서 업무추진비 공개',
+  brief: '조합장 총회 보고서 요약', tax: '부가세 안분 원천세 수익 원가 인식 진행기준 진행률 법정 기한 취득세 설정값 미분양 대체 완성주택 예정사용면적 공통매입세액 안분 정산 과세 비율', plan: '사업비 계획 예산 편성 전용 예비비 준예산 비례율', disclose: '정보공개 분기 자금수지보고서 업무추진비 공개',
   export: '더존 내보내기 신고 자료', roster: '명부 조합원 물건 지분 공유 대표조합원 엑셀', sale: '수납대장 분양대금 계약 중도금 잔금 미분양 해약 납부 확인서 미납 안내문', levy: '분담금 추가분담금 가상계좌 입금 충당 비례율 변경 차액 부과',
   late: '연체 연체료 미납', consent: '동의서 동의율', meeting: '총회 의결 정족수', transfer: '조합원 변동 승계 매매 상속 증여 명의변경', reloc: '이주 이주 현황 세입자', comp: '보상 세입자 주거이전비 이사비 영업손실보상 명도 합의금 현금청산 수용재결 공탁 지연가산금', remodel: '리모델링 전후 면적 분담금 배분 권리변동계획 공사원가 배부 증축 개수 공통 취득세 부가세 면세', sell: '매도청구 촉구 회답 공탁 반대 소유자 시가', join: '가입 계약 가입비 예치 청약 철회 신탁 조합원 모집 승계 자격', refund: '탈퇴 환급 제명 자격 상실 공제 지연손해금 원천세 보류', land: '토지 확보 필지 사용승낙 매매계약 소유권 확보율 잔금 계약금', trust: '신탁 인출 요청서 자금관리 대리사무 자금 집행', move: '이주비 대출 이자 대납 상계 정산 공유자 배분 은행 대조',
   contract: '계약 대장 용역 공사 견적 입찰', giseong: '기성 공사비', rental: '임대주택 임대', sim: '사업성 비례율 시뮬레이터 추정', rebuild: '부담금 청산금 재건축부담금 확정 비례율', wizard: '조합 개설 처음 준비', stage: '단계 기수 추진위 조합 청산 넘겨오기 기초 금액',
@@ -2833,10 +2833,52 @@ async function vConsent() {
     하자: iss.map(x => ({ 동: x.dong, 호: x.ho, 소유자: x.owner_name, 하자: x.issue })) });
 }
 
+/* ===== 세무 > 부가세: 공통매입세액 예정사용면적 표 ===== */
+const VAT_AREA = [['member_house', '조합원 주택', 0], ['member_store', '조합원 상가', 0], ['gen_small', '일반분양 85㎡ 이하', 0], ['gen_large', '일반분양 85㎡ 초과', 1], ['gen_store', '일반분양 상가', 1], ['rental', '임대주택', 0], ['etc_exempt', '기타 면세', 0], ['etc_tax', '기타 과세', 1]];
+const VAT_STAGE = { plan: '사업시행계획', mgmt: '관리처분계획', change: '변경', final: '확정(사용검사)' };
+async function vatAreaCard(el, W) {
+  const rows = await call('vat_area_list', { p_union: S.U }), T = today(), m2 = v => (+v || 0).toLocaleString('ko-KR', { maximumFractionDigits: 2 }), pc = v => (+v).toFixed(2).replace(/\.?0+$/, '') + '%';
+  const ed = S.vaEdit ? rows.find(r => r.id === S.vaEdit) : null, last = rows[rows.length - 1];
+  el.insertAdjacentHTML('beforeend', `<div class="card" id="vacard"><h2>공통매입세액 예정사용면적 표</h2>`
+    + footList(['과세와 면세에 함께 쓰는 비용(설계, 감리, 감정평가 등)의 매입세액을 나누는 기준입니다.', '면적은 전용면적으로 넣습니다. 공유면적은 넣지 않습니다(서면-2019-부가-2604).', '과세는 일반분양 85㎡ 초과, 일반분양 상가, 기타 과세입니다. 조합원분과 85㎡ 이하, 임대주택은 공제받지 못하는 쪽입니다.', '계획이 바뀌면 고치지 말고 새 시작일로 한 줄을 더 넣습니다. 전표 날짜에 맞는 표의 비율을 씁니다.', '면적이 확정되면 "확정" 단계로 넣고 [정산]을 누릅니다. 앞 기간에 예정 비율로 나눈 금액을 확정 비율로 다시 계산해 차액 전표를 만듭니다(부가세법 시행령 제81조 제4항·제5항, 제82조).'])
+    + table([{ h: '시작일', k: 'asof' }, { h: '단계', f: r => VAT_STAGE[r.stage] }, ...VAT_AREA.map(([k, l, t]) => ({ h: l + (t ? ' ●' : ''), n: 1, f: r => +r[k] ? m2(r[k]) : '' })), { h: '합계', n: 1, f: r => m2(r.total) }, { h: '과세 비율', n: 1, f: r => `<b>${pc(r.pct)}</b>` }, { h: '근거', k: 'basis' },
+      { h: '정산', f: r => r.settled ? `<span class="chip c-ok">${r.settle_on}</span>` : '' },
+      { h: '', f: r => !W ? '' : `<span style="white-space:nowrap">${r.settled ? '' : `<button class="btn sm vast" data-id="${r.id}">정산</button> <button class="btn sm vaed" data-id="${r.id}">고치기</button> <button class="btn sm vadel" data-id="${r.id}">지우기</button>`}</span>` }], rows, { empty: '면적 표가 없습니다. 지금은 설정·계산값의 "공통매입세액 과세 비율"을 씁니다.' })
+    + `<p class="mute">● 표시가 과세 면적입니다.</p><div id="vapv"></div>`
+    + (W ? `<h2 style="margin-top:14px">${ed ? ed.asof + ' 표 고치기' : '면적 표 넣기'}</h2><div class="bar"><label class="f">시작일<input type="date" id="vad" value="${ed ? ed.asof : T}"></label><label class="f">단계<select id="vas">${Object.entries(VAT_STAGE).map(([k, l]) => `<option value="${k}" ${(ed ? ed.stage : rows.length ? 'change' : 'plan') === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+        ${VAT_AREA.map(([k, l, t]) => `<label class="f">${l}${t ? ' ●' : ''}<input class="vain" id="va_${k}" inputmode="decimal" style="width:104px;text-align:right" value="${ed ? +ed[k] || '' : ''}"></label>`).join('')}</div>
+        <div class="bar"><label class="f" style="flex:1;min-width:220px">근거<input id="vab" placeholder="관리처분계획서 2027.6. 인가분 면적표" value="${ed ? esc(ed.basis || '') : ''}"></label><span id="vapct" class="mute"></span><span class="sp"></span><button class="btn" id="vasg">수납대장 면적 가져오기</button>${last && !ed ? '<button class="btn" id="vacp">앞 표 복사</button>' : ''}${ed ? '<button class="btn" id="vacl">그만두기</button>' : ''}<button class="btn pri" id="vasv">${ed ? '고친 내용 저장' : '넣기'}</button></div>` : '') + `</div>`);
+  if (!W) return;
+  const val = k => parseFloat(($('#va_' + k).value || '').replace(/[^0-9.]/g, '')) || 0;
+  const live = () => { const tot = VAT_AREA.reduce((a, [k]) => a + val(k), 0), tx = VAT_AREA.filter(x => x[2]).reduce((a, [k]) => a + val(k), 0); $('#vapct').textContent = tot > 0 ? `합계 ${m2(tot)}㎡ · 과세 ${m2(tx)}㎡ · 과세 비율 ${pc(100 * tx / tot)}` : '면적을 넣으면 과세 비율을 보여 줍니다.'; };
+  document.querySelectorAll('.vain').forEach(i => i.addEventListener('input', live)); live();
+  const fill = o => { VAT_AREA.forEach(([k]) => { $('#va_' + k).value = +o[k] ? +o[k] : ''; }); live(); };
+  $('#vasg').onclick = async () => { const s = await call('vat_area_suggest', { p_union: S.U }); if (!s || !s.n) return toast('수납대장에 계약이 없습니다. 면적을 직접 넣습니다.', true); fill({ ...Object.fromEntries(VAT_AREA.map(([k]) => [k, val(k)])), ...s });
+    toast(`수납대장 계약 ${s.n}건의 면적을 넣었습니다.${s.no_area ? ` 면적이 없는 계약이 ${s.no_area}건 있습니다.` : ''} 전용면적이 맞는지 확인합니다.`, s.no_area > 0); };
+  if ($('#vacp')) $('#vacp').onclick = () => fill(last);
+  if ($('#vacl')) $('#vacl').onclick = () => { S.vaEdit = null; vTax(); };
+  const save = async () => { if (!$('#vad').value) return toast('시작일을 넣습니다.', true); if (!VAT_AREA.some(([k]) => val(k) > 0)) return toast('면적을 하나 이상 넣습니다.', true);
+    await call('vat_area_save', { p_union: S.U, p_asof: $('#vad').value, p_stage: $('#vas').value, p_areas: Object.fromEntries(VAT_AREA.map(([k]) => [k, String(val(k))])), p_basis: $('#vab').value.trim() || null, p_note: null, p_id: ed ? ed.id : null });
+    S.vaEdit = null; toast('면적 표를 저장했습니다. 이 날짜부터의 공통매입세액에 새 비율을 씁니다.'); vTax(); };
+  $('#vasv').onclick = save;
+  const ids = ['vad', ...VAT_AREA.map(([k]) => 'va_' + k), 'vab'];
+  ids.forEach((id, i) => { $('#' + id).onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); if (e.ctrlKey || !ids[i + 1]) save(); else $('#' + ids[i + 1]).focus(); } }; });
+  document.querySelectorAll('.vaed').forEach(b => b.onclick = () => { S.vaEdit = b.dataset.id; vTax(); });
+  document.querySelectorAll('.vadel').forEach(b => b.onclick = () => { const r = rows.find(x => x.id === b.dataset.id), tr = b.closest('tr'); tr.style.display = 'none';
+    undoToast(`${r.asof} 면적 표를 지웠습니다.`, () => { tr.style.display = ''; }, async () => { await call('vat_area_delete', { p_id: r.id }); vTax(); }); });
+  document.querySelectorAll('.vast').forEach(b => b.onclick = async () => { const r = rows.find(x => x.id === b.dataset.id), pv = await call('vat_settle_preview', { p_plan: r.id }), net = pv.reduce((a, x) => a + +x.diff, 0);
+    $('#vapv').innerHTML = `<h2 style="margin-top:14px">정산 미리보기 · ${r.asof} 표(과세 ${pc(r.pct)})</h2>`
+      + table([{ h: '원가 계정', f: x => `${esc(x.account)} ${esc(x.account_name || '')}` }, { h: '공통매입세액', k: 'vat', n: 1 }, { h: '이미 공제한 금액', k: 'applied', n: 1 }, { h: '이 표로 공제할 금액', k: 'should', n: 1 }, { h: '차액', n: 1, f: x => `<b class="${+x.diff < 0 ? 'c-bad' : 'c-ok'}">${fmt(x.diff)}</b>` }], pv, { empty: '이 표의 시작일 전에 결재된 공통매입세액 전표가 없습니다.' })
+      + (pv.some(x => +x.diff !== 0) ? `<div class="bar"><span class="mute">${net > 0 ? `더 공제받을 금액 ${fmt(net)}. (차) 135 부가세대급금 / (대) 원가` : net < 0 ? `공제를 줄일 금액 ${fmt(-net)}. (차) 원가 / (대) 135 부가세대급금` : '계정 사이에서만 옮깁니다.'}</span><span class="sp"></span><label class="f">정산일<input type="date" id="vasd" value="${r.asof > T ? r.asof : T}"></label><button class="btn pri" id="vasp">정산 전표 초안 만들기</button></div>` : '<p class="mute">정산할 차액이 없습니다.</p>')
+      + footList(['결재된 전표만 계산합니다. 초안 전표는 결재한 뒤에 정산합니다.', '정산일은 면적이 확정된 과세기간 안의 날짜로 넣습니다. 신고서에는 더존에서 공통매입세액 정산 내역으로 넣습니다.', '정산을 되돌리려면 전표 화면에서 취소전표를 넣습니다. 그 뒤에 표를 고치거나 다시 정산할 수 있습니다.']);
+    if ($('#vasp')) $('#vasp').onclick = async () => { await call('vat_settle_post', { p_plan: r.id, p_date: $('#vasd').value }); toast('정산 전표 초안을 만들었습니다. 전표 화면에서 확인하고 결재를 받습니다.'); vTax(); };
+    $('#vapv').scrollIntoView({ block: 'nearest' }); });
+}
+
 /* ===== 세무 엔진 (블록 4) ===== */
 let taxView = 'vat';
 const TPARAMS = [
-  ['vat_taxable_pct', '공통매입세액 과세 비율(%)', '공통으로 쓴 비용(설계·감정평가 등)의 매입세액 중 공제받는 비율입니다. 공급가액이 정해지기 전에는 예정사용면적 비율로 나누고, 확정되면 정산합니다(부가세법 시행령 제81조).'],
+  ['vat_taxable_pct', '공통매입세액 과세 비율(%)', '공통으로 쓴 비용(설계·감정평가 등)의 매입세액 중 공제받는 비율입니다. 세무 > 부가세의 예정사용면적 표를 넣으면 이 값은 가장 최근 표의 비율로 자동으로 바뀝니다. 표가 없을 때만 여기 넣은 값을 씁니다(부가세법 시행령 제81조).'],
   ['general_pct', '일반분양 비율(%)', '법인세·취득세에서 일반분양분 몫을 나누는 비율입니다. 보통 일반분양 면적(또는 가액) ÷ 전체입니다.'],
   ['apt_over85_pct', '일반분양 아파트 중 85㎡ 초과 비율(%)', '국민주택규모(85㎡) 이하는 부가세 면세, 초과분만 과세입니다. 분양가액 기준 비율을 넣습니다.'],
   ['apt_bldg_pct', '분양가 중 건물분 비율(%)', '토지분은 면세이므로 건물분만 과세합니다. 감정가액 등 기준 비율입니다.'],
@@ -2861,13 +2903,14 @@ async function vTax() {
     const r = await call('vat_allocation', { p_union: S.U, p_from: f, p_to: t });
     const sum = (b, k) => r.filter(x => !b || x.bucket === b).reduce((a, x) => a + +x[k], 0);
     const BK = { deduct: '공제', nondeduct: '불공제', common: '공통 안분', review: '검토 필요' };
-    el.innerHTML = foot(['매입세액(부가세대급금 135)이 있는 전표마다, 원가 줄의 꼬리표 T3로 공제·불공제·공통을 나눕니다.', `공통분은 설정값의 과세 비율(${(await call('tparam', { p_union: S.U, p_key: 'vat_taxable_pct', p_default: 0 }))}%)만큼 공제하고 나머지는 불공제합니다.`, '불공제분은 원가(건설중인자산 등)로 옮기는 대체전표를 만들어 결재받습니다. 신고는 더존에서 합니다.', '"검토 필요"가 남아 있으면 대체전표를 만들 수 없습니다.'])
+    el.innerHTML = foot(['매입세액(부가세대급금 135)이 있는 전표마다, 원가 줄의 꼬리표 T3로 공제·불공제·공통을 나눕니다.', `공통분은 전표 날짜에 맞는 예정사용면적 표(아래)의 과세 비율만큼 공제합니다. 표가 없으면 설정값(${(await call('tparam', { p_union: S.U, p_key: 'vat_taxable_pct', p_default: 0 }))}%)을 씁니다. 나머지는 불공제합니다.`, '불공제분은 원가(건설중인자산 등)로 옮기는 대체전표를 만들어 결재받습니다. 신고는 더존에서 합니다.', '"검토 필요"가 남아 있으면 대체전표를 만들 수 없습니다.'])
       + `<div class="bar"><label class="f">기간<input type="date" id="tf" value="${f}"></label><label class="f">~<input type="date" id="tt" value="${t}"></label>${W ? '<button class="btn pri" id="tpost">불공제분 대체전표 만들기</button>' : ''}</div>
       <div class="panel" style="display:flex;gap:26px;flex-wrap:wrap">${['deduct', 'common', 'nondeduct', 'review'].map(b => `<div><div class="mute">${BK[b]}</div><b style="font-size:18px">${fmt(sum(b, 'vat'))}</b></div>`).join('')}<div><div class="mute">공제 합계</div><b style="font-size:18px" class="c-ok">${fmt(sum(null, 'deductible'))}</b></div><div><div class="mute">불공제 합계</div><b style="font-size:18px" class="c-bad">${fmt(sum(null, 'nondeductible'))}</b></div></div>`
       + table([{ h: '구분', f: x => `<b class="${x.bucket === 'review' ? 'c-bad' : ''}">${BK[x.bucket]}</b>` }, { h: '날짜', k: 'jdate' }, { h: '계정', k: 'account_name' }, { h: '거래처', k: 'partner' }, { h: '적요', k: 'memo' }, { h: '원가', k: 'cost', n: 1 }, { h: '매입세액', k: 'vat', n: 1 }, { h: '공제', k: 'deductible', n: 1 }, { h: '불공제', k: 'nondeductible', n: 1 }], r, { empty: '이 기간 매입세액이 있는 전표가 없습니다.' });
     const re = () => { S.taxFrom = $('#tf').value; S.taxTo = $('#tt').value; vTax(); };
     $('#tf').onchange = re; $('#tt').onchange = re;
     if ($('#tpost')) $('#tpost').onclick = async () => { await call('vat_alloc_post', { p_union: S.U, p_from: f, p_to: t }); toast('불공제분 대체전표를 만들었습니다. 전표 화면에서 결재를 받습니다.'); vTax(); };
+    await vatAreaCard(el, W);
     return;
   }
   if (taxView === 'wh') {
