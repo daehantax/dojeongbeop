@@ -207,6 +207,11 @@ def changed_laws(client, days, watched_names, renamed=None):
             name = pick(rec, "법령명한글", "법령명")
             if norm_name(name) not in watched:
                 continue
+            # 이력을 다시 정리한 날에는 수십 년 전 개정까지 한꺼번에 옵니다. 기간 안에 공포됐거나 시행되는 것만 남깁니다.
+            first, last = ymd(days[0]), ymd(days[-1])
+            dates = [re.sub(r"\D", "", pick(rec, k)) for k in ("공포일자", "시행일자")]
+            if any(dates) and not any(first <= x <= last for x in dates if x):
+                continue
             key = (watched[norm_name(name)], pick(rec, "법령일련번호", "MST"))
             found[key] = {
                 "law": watched[norm_name(name)],
@@ -283,6 +288,13 @@ def public_link(target, rec):
     return ""
 
 
+def on_topic(item):
+    """'주택법'으로 찾으면 민간임대주택법, 공공주택 매입약정 같은 다른 이야기가 함께 나옵니다. 그 말로만 걸린 것은 뺍니다."""
+    if item["keywords"] != ["주택법"]:
+        return True
+    return not re.search(r"민간임대주택|임대사업자|매입임대|합산배제|매도약정|공공주택사업자", item["title"])
+
+
 def new_rulings(client, targets, keywords, since, known_numbers):
     seen = {}
     pairs = [(target, label, kw) for target, label in targets.items() for kw in keywords]
@@ -307,7 +319,7 @@ def new_rulings(client, targets, keywords, since, known_numbers):
                 })
                 if kw not in item["keywords"]:
                     item["keywords"].append(kw)
-    return sorted(seen.values(), key=lambda x: x["date"], reverse=True)
+    return sorted((x for x in seen.values() if on_topic(x)), key=lambda x: x["date"], reverse=True)
 
 # ---------- 영향받는 장 ----------
 
