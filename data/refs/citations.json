@@ -1,5 +1,33 @@
 [
  {
+  "key": "[기타] 같은 기준 제17조",
+  "type": "기타 규범",
+  "law": "같은 기준",
+  "article": "제17조",
+  "raw": [
+   "제17조 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 58,
+    "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "[기타] 같은 조례 제24조의2",
   "type": "기타 규범",
   "law": "같은 조례",
@@ -38,7 +66,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 296,
+    "line": 304,
     "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -66,7 +94,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 303,
+    "line": 313,
     "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -94,7 +122,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 304,
+    "line": 314,
     "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -122,7 +150,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 305,
+    "line": 315,
     "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -409,7 +437,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 626,
+    "line": 639,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "other"
@@ -1370,17 +1398,17 @@
   }
  },
  {
-  "key": "[기타] 서울시 선정기준 제4조",
+  "key": "[기타] 서울시 선정기준 제11조",
   "type": "기타 규범",
   "law": "서울시 선정기준",
-  "article": "제4조",
+  "article": "제11조",
   "raw": [
-   "제4조"
+   "제11조 제1항"
   ],
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 66,
+    "line": 71,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
@@ -1393,6 +1421,253 @@
    "재건축"
   ],
   "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 선정기준 제15조",
+  "type": "기타 규범",
+  "law": "서울시 선정기준",
+  "article": "제15조",
+  "raw": [
+   "제15조 제10항",
+   "제15조 제5항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 58,
+    "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
+    "in_check_box": false,
+    "law_inferred": "other"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 143,
+    "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 선정기준 제19조",
+  "type": "기타 규범",
+  "law": "서울시 선정기준",
+  "article": "제19조",
+  "raw": [
+   "제19조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 112,
+    "section": "2. 입찰에서 총회까지 > 2-3. 입찰보증금(처리기준§10의2)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 선정기준 제2조",
+  "type": "기타 규범",
+  "law": "서울시 선정기준",
+  "article": "제2조",
+  "raw": [
+   "제2조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 103,
+    "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 선정기준 제4조",
+  "type": "기타 규범",
+  "law": "서울시 선정기준",
+  "article": "제4조",
+  "raw": [
+   "제4조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 68,
+    "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 선정기준 제4조의2",
+  "type": "기타 규범",
+  "law": "서울시 선정기준",
+  "article": "제4조의2",
+  "raw": [
+   "제4조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 92,
+    "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 선정기준 제5조",
+  "type": "기타 규범",
+  "law": "서울시 선정기준",
+  "article": "제5조",
+  "raw": [
+   "제5조 제6항",
+   "제5조 제9항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 312,
+    "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 313,
+    "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 선정기준 제7조",
+  "type": "기타 규범",
+  "law": "서울시 선정기준",
+  "article": "제7조",
+  "raw": [
+   "제7조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 78,
+    "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "[기타] 서울시 선정기준 제9조",
+  "type": "기타 규범",
+  "law": "서울시 선정기준",
+  "article": "제9조",
+  "raw": [
+   "제9조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 103,
+    "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
+    "in_check_box": false,
+    "law_inferred": "other"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 213,
+    "section": "3. 도급계약 > 3-1. 계약서의 내용",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -1927,6 +2202,34 @@
   }
  },
  {
+  "key": "[기타] 처리기준 제10조의2",
+  "type": "기타 규범",
+  "law": "처리기준",
+  "article": "제10조의2",
+  "raw": [
+   "제10조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 768,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "other"
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "[기타] 처리기준 제16조",
   "type": "기타 규범",
   "law": "처리기준",
@@ -1937,7 +2240,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 141,
+    "line": 147,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false,
     "law_inferred": "other"
@@ -1983,34 +2286,6 @@
   }
  },
  {
-  "key": "[기타] 처리기준 제27조",
-  "type": "기타 규범",
-  "law": "처리기준",
-  "article": "제27조",
-  "raw": [
-   "제27조"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/stages/04-시공자-선정.md",
-    "line": 48,
-    "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
-    "in_check_box": false,
-    "law_inferred": "other"
-   }
-  ],
-  "pages": [
-   "docs/stages/04-시공자-선정.md"
-  ],
-  "tracks": [
-   "재건축"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
   "key": "[기타] 처리기준 제28조",
   "type": "기타 규범",
   "law": "처리기준",
@@ -2021,7 +2296,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 68,
+    "line": 70,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2050,14 +2325,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 81,
+    "line": 84,
     "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 130,
+    "line": 136,
     "section": "2. 입찰에서 총회까지 > 2-4. 제안할 수 없는 것(도정법§132②, 시행령§96의2)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2085,7 +2360,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 69,
+    "line": 71,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2113,14 +2388,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 70,
+    "line": 72,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 91,
+    "line": 94,
     "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2156,14 +2431,14 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 71,
+    "line": 73,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 77,
+    "line": 80,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2191,7 +2466,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 177,
+    "line": 183,
     "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2220,26 +2495,42 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 156,
+    "line": 162,
     "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 175,
+    "line": 181,
     "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
+    "in_check_box": false,
+    "law_inferred": "other"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 777,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "other"
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 485,
+    "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "other"
    }
   ],
   "pages": [
+   "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
+   "공통",
    "재건축"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -2258,28 +2549,28 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 74,
+    "line": 76,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 201,
+    "line": 207,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 302,
+    "line": 312,
     "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
     "in_check_box": false,
     "law_inferred": "other"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 306,
+    "line": 316,
     "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2307,7 +2598,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 75,
+    "line": 77,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2335,7 +2626,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 67,
+    "line": 69,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2701,7 +2992,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 252,
+    "line": 260,
     "section": "4. 자금의 차입",
     "in_check_box": false,
     "law_inferred": "other"
@@ -2905,25 +3196,25 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 330,
+    "line": 340,
     "section": "5. 공사비의 증액 > 5-3. 물가변동 조항",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 648,
+    "line": 661,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 657,
+    "line": 670,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 736,
+    "line": 752,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -4094,7 +4385,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 72,
+    "line": 74,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "line"
@@ -4876,13 +5167,29 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제24조",
   "raw": [
+   "제24조 제1항",
+   "제24조 제2항",
    "제24조 제3항"
   ],
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
+    "line": 48,
+    "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
     "line": 50,
     "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 70,
+    "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "line"
    }
@@ -4893,7 +5200,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -5729,7 +6036,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 267,
+    "line": 275,
     "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
     "in_check_box": false,
     "law_inferred": "default"
@@ -5780,7 +6087,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 251,
+    "line": 259,
     "section": "4. 자금의 차입",
     "in_check_box": false,
     "law_inferred": "line"
@@ -6624,7 +6931,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 209,
+    "line": 217,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
     "in_check_box": false,
     "law_inferred": "line"
@@ -6986,7 +7293,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 253,
+    "line": 261,
     "section": "4. 자금의 차입",
     "in_check_box": false,
     "law_inferred": "line"
@@ -7325,7 +7632,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 181,
+    "line": 187,
     "section": "2. 입찰에서 총회까지 > 2-7. 정비업체와 함께하는 일",
     "in_check_box": false,
     "law_inferred": "line"
@@ -7372,7 +7679,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 193,
+    "line": 199,
     "section": "2. 입찰에서 총회까지 > 2-7. 정비업체와 함께하는 일",
     "in_check_box": false,
     "law_inferred": "default"
@@ -7612,7 +7919,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 627,
+    "line": 640,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -7787,7 +8094,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 253,
+    "line": 261,
     "section": "4. 자금의 차입",
     "in_check_box": false
    },
@@ -8168,7 +8475,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 143,
+    "line": 149,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false
    }
@@ -8255,7 +8562,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 143,
+    "line": 149,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false,
     "law_inferred": "line"
@@ -8287,7 +8594,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 603,
+    "line": 616,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -8384,6 +8691,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 219,
+    "section": "3. 도급계약 > 3-1. 계약서의 내용",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/09-일반분양.md",
     "line": 54,
     "section": "1. 분양가의 결정 > 1-3. 택지의 감정평가(분양가격 산정규칙§10~§12)",
@@ -8406,13 +8720,14 @@
    }
   ],
   "pages": [
+   "docs/stages/04-시공자-선정.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -8727,6 +9042,7 @@
    "제12조",
    "제12조 제1항",
    "제12조 제2항",
+   "제12조 제3항",
    "제12조 제5항",
    "제12조 제6항"
   ],
@@ -8788,6 +9104,27 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 179,
+    "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 209,
+    "section": "3. 도급계약 > 3-1. 계약서의 내용",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 306,
+    "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/stages/09-일반분양.md",
     "line": 56,
     "section": "1. 분양가의 결정 > 1-3. 택지의 감정평가(분양가격 산정규칙§10~§12)",
@@ -8797,12 +9134,13 @@
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md",
+   "docs/stages/04-시공자-선정.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 9,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -8878,20 +9216,20 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 139,
+    "line": 145,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 596,
+    "line": 609,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 619,
+    "line": 632,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -8925,7 +9263,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 143,
+    "line": 149,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false,
     "law_inferred": "line"
@@ -9041,7 +9379,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 139,
+    "line": 145,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false,
     "law_inferred": "line"
@@ -9085,13 +9423,13 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 58,
+    "line": 60,
     "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 206,
+    "line": 214,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
     "in_check_box": false,
     "law_inferred": "line"
@@ -9243,7 +9581,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 273,
+    "line": 281,
     "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
     "in_check_box": false,
     "law_inferred": "section"
@@ -9551,6 +9889,13 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 78,
+    "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 216,
     "section": "2. 재건축부담금 > 2-6. 일정",
@@ -9576,13 +9921,14 @@
    "docs/owner/04-팔-때.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
+   "docs/stages/04-시공자-선정.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 12,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -9720,6 +10066,13 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 13,
+    "section": "",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 38,
     "section": "1. 예산과 지출 > 1-2. 예산의 편성과 의결(도정법§45)",
@@ -9780,6 +10133,7 @@
    "docs/accounting/회계처리-기준.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
+   "docs/stages/04-시공자-선정.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md"
@@ -9788,7 +10142,7 @@
    "공통",
    "재건축"
   ],
-  "count": 21,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -9831,6 +10185,7 @@
    "제16조 제1항",
    "제16조 제2항",
    "제16조 제3항",
+   "제16조 제4항",
    "제16조제2항"
   ],
   "occurrences": [
@@ -9933,6 +10288,20 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 78,
+    "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 179,
+    "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 222,
     "section": "2. 재건축부담금 > 2-6. 일정",
@@ -9951,12 +10320,13 @@
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
+   "docs/stages/04-시공자-선정.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 16,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -10698,17 +11068,25 @@
     "section": "2. 동의에서 인가까지 > 2-8. 인가받은 내용의 변경(도정법§35⑤, 시행령§31)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 78,
+    "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
    "재건축"
   ],
-  "count": 17,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -10823,14 +11201,14 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 70,
+    "line": 72,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 147,
+    "line": 153,
     "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
     "in_check_box": false,
     "law_inferred": "default"
@@ -11003,7 +11381,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 141,
+    "line": 147,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false,
     "law_inferred": "section"
@@ -11216,6 +11594,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 48,
+    "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/05-사업시행계획인가.md",
     "line": 228,
     "section": "3. 용적률과 국민주택규모 주택 > 3-3. 세입자 보상에 따른 완화(도정법§66)",
@@ -11268,6 +11653,7 @@
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/stages/01-정비구역-지정.md",
+   "docs/stages/04-시공자-선정.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
@@ -11275,7 +11661,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 14,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -11332,6 +11718,7 @@
    "도정법 제29조",
    "도정법 제29조 제11항",
    "도정법 제29조 제1항",
+   "도정법 제29조 제2항",
    "도정법 제29조 제4항",
    "도정법 제29조 제8항",
    "제29조",
@@ -11394,6 +11781,12 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
+    "line": 48,
+    "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
     "line": 49,
     "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
     "in_check_box": false
@@ -11406,39 +11799,45 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 58,
+    "line": 60,
     "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 72,
+    "line": 70,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 206,
+    "line": 74,
+    "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 214,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 596,
+    "line": 609,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 597,
+    "line": 610,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 619,
+    "line": 632,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -11485,7 +11884,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 20,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -11534,14 +11933,14 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 596,
+    "line": 609,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 603,
+    "line": 616,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -11768,14 +12167,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 626,
+    "line": 639,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 631,
+    "line": 644,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -12112,14 +12511,14 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 626,
+    "line": 639,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 635,
+    "line": 648,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -12537,13 +12936,6 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 626,
-    "section": "10. 펼쳐보기",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/stages/04-시공자-선정.md",
     "line": 639,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
@@ -12551,7 +12943,14 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 643,
+    "line": 652,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 656,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -12826,14 +13225,14 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 626,
+    "line": 639,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 643,
+    "line": 656,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -13894,7 +14293,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 153,
+    "line": 159,
     "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
     "in_check_box": false,
     "law_inferred": "section"
@@ -14057,70 +14456,70 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 73,
+    "line": 75,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/04-시공자-선정.md",
-    "line": 152,
-    "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
     "line": 158,
     "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 164,
+    "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 173,
+    "line": 179,
     "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 251,
+    "line": 259,
     "section": "4. 자금의 차입",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 269,
+    "line": 277,
     "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 280,
+    "line": 288,
     "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 346,
+    "line": 356,
     "section": "5. 공사비의 증액 > 5-4. 시공자를 바꾸는 경우",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 596,
+    "line": 609,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 615,
+    "line": 628,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 639,
+    "line": 652,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -15340,7 +15739,21 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 303,
+    "line": 13,
+    "section": "",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 306,
+    "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 313,
     "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
     "in_check_box": false,
     "law_inferred": "default"
@@ -15370,7 +15783,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 15,
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -16155,7 +16568,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 615,
+    "line": 628,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -17272,7 +17685,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 66,
+    "line": 68,
     "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
     "in_check_box": false,
     "law_inferred": "default"
@@ -17519,7 +17932,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 209,
+    "line": 217,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
     "in_check_box": false
    },
@@ -18589,6 +19002,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 70,
+    "section": "2. 입찰에서 총회까지 > 2-1. 절차와 기한",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/11-준공-입주.md",
     "line": 63,
     "section": "1. 준공인가 > 1-4. 재건축부담금의 자료 제출(재건축이익환수법§20)",
@@ -18620,6 +19040,7 @@
   "pages": [
    "docs/owner/02-갖고-있을-때.md",
    "docs/stages/01-정비구역-지정.md",
+   "docs/stages/04-시공자-선정.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
@@ -18627,7 +19048,7 @@
    "공통",
    "재건축"
   ],
-  "count": 9,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -19679,6 +20100,33 @@
   }
  },
  {
+  "key": "민법 제60조의2",
+  "type": "법령",
+  "law": "민법",
+  "article": "제60조의2",
+  "raw": [
+   "민법 제60조의2 제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 41,
+    "section": "1. 시공자를 선정하는 때와 권한 > 1-2. 선정할 수 있는 기관",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "민법 제673조",
   "type": "법령",
   "law": "민법",
@@ -19689,25 +20137,25 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 347,
+    "line": 357,
     "section": "5. 공사비의 증액 > 5-4. 시공자를 바꾸는 경우",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 348,
+    "line": 358,
     "section": "5. 공사비의 증액 > 5-4. 시공자를 바꾸는 경우",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 735,
+    "line": 751,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 530,
+    "line": 531,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -20414,41 +20862,63 @@
   "raw": [
    "법인세법 시행령 제111조",
    "법인세법 시행령 제111조 제1항",
-   "법인세법 시행령 제111조 제4항"
+   "법인세법 시행령 제111조 제4항",
+   "법인세법 시행령 제111조 제6항"
   ],
   "occurrences": [
    {
+    "file": "docs/stages/02-추진위원회.md",
+    "line": 884,
+    "section": "7. 추진위원회의 세금 > 7-6. 정비업체 차입금의 이자",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 419,
+    "line": 431,
     "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 434,
+    "line": 439,
     "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 648,
+    "line": 446,
+    "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 661,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 649,
+    "line": 662,
     "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/accounting/회계처리-기준.md",
+    "line": 335,
+    "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    }
   ],
   "pages": [
+   "docs/accounting/회계처리-기준.md",
+   "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
+   "공통",
    "재건축"
   ],
-  "count": 4,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -20986,14 +21456,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 649,
+    "line": 662,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 653,
+    "line": 666,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -21021,7 +21491,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 653,
+    "line": 666,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
@@ -21836,7 +22306,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 456,
+    "line": 468,
     "section": "7. 조합의 세금 > 7-2. 입찰보증금과 이자의 법인세",
     "in_check_box": false
    },
@@ -21968,7 +22438,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 417,
+    "line": 429,
     "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
     "in_check_box": false
    },
@@ -32373,24 +32843,46 @@
   "law": "소득세법 시행령",
   "article": "제190조",
   "raw": [
+   "소득세법 시행령 제190조",
    "제190조"
   ],
   "occurrences": [
    {
+    "file": "docs/stages/02-추진위원회.md",
+    "line": 884,
+    "section": "7. 추진위원회의 세금 > 7-6. 정비업체 차입금의 이자",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 653,
+    "line": 439,
+    "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 666,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/accounting/회계처리-기준.md",
+    "line": 335,
+    "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
+    "in_check_box": false
    }
   ],
   "pages": [
+   "docs/accounting/회계처리-기준.md",
+   "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
+   "공통",
    "재건축"
   ],
-  "count": 1,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -32452,29 +32944,60 @@
   "law": "소득세법 시행령",
   "article": "제45조",
   "raw": [
-   "소득세법 시행령 제45조"
+   "소득세법 시행령 제45조",
+   "제45조"
   ],
   "occurrences": [
    {
+    "file": "docs/stages/02-추진위원회.md",
+    "line": 884,
+    "section": "7. 추진위원회의 세금 > 7-6. 정비업체 차입금의 이자",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 648,
+    "line": 439,
+    "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 440,
+    "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 661,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 655,
+    "line": 668,
     "section": "10. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/accounting/회계처리-기준.md",
+    "line": 335,
+    "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
+   "docs/accounting/회계처리-기준.md",
+   "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
+   "공통",
    "재건축"
   ],
-  "count": 2,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -32593,7 +33116,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 655,
+    "line": 668,
     "section": "10. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -32720,12 +33243,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/stages/04-시공자-선정.md",
-    "line": 427,
-    "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 402,
     "section": "4. 조합의 세금 > 4-9. 원천징수",
@@ -32757,22 +33274,10 @@
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
-    "line": 335,
-    "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/accounting/회계처리-기준.md",
     "line": 603,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false,
     "law_inferred": "line"
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 59,
-    "section": "1. 법인세",
-    "in_check_box": false
    }
   ],
   "pages": [
@@ -32780,9 +33285,7 @@
    "docs/garo/14-해산-청산.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
-   "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md",
-   "docs/stages/04-시공자-선정.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
@@ -32791,7 +33294,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 13,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -32841,7 +33344,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 418,
+    "line": 430,
     "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
     "in_check_box": false
    }
@@ -45018,13 +45521,13 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 543,
+    "line": 556,
     "section": "7. 조합의 세금 > 7-5. 도급계약을 해지할 때",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 676,
+    "line": 689,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -47562,13 +48065,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 473,
+    "line": 485,
     "section": "7. 조합의 세금 > 7-3. 조합원에게 무상으로 주는 품목",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 695,
+    "line": 709,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -48416,13 +48919,13 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 194,
+    "line": 200,
     "section": "2. 입찰에서 총회까지 > 2-7. 정비업체와 함께하는 일",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 722,
+    "line": 737,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -51514,13 +52017,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 470,
+    "line": 482,
     "section": "7. 조합의 세금 > 7-3. 조합원에게 무상으로 주는 품목",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 691,
+    "line": 705,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -55490,13 +55993,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 473,
+    "line": 485,
     "section": "7. 조합의 세금 > 7-3. 조합원에게 무상으로 주는 품목",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 694,
+    "line": 708,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -55929,13 +56432,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 225,
+    "line": 233,
     "section": "3. 도급계약 > 3-2. 도급제와 지분제",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 719,
+    "line": 734,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -56926,13 +57429,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 529,
+    "line": 542,
     "section": "7. 조합의 세금 > 7-4. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 706,
+    "line": 721,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -57096,6 +57599,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 245,
+    "section": "3. 도급계약 > 3-3. 세금에 영향을 주는 조항",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 720,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 382,
     "section": "6. 조합의 세금 > 6-6. 철거와 이주관리의 부가가치세",
@@ -57116,13 +57631,14 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md",
+   "docs/stages/04-시공자-선정.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -57179,13 +57695,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 528,
+    "line": 541,
     "section": "7. 조합의 세금 > 7-4. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 709,
+    "line": 724,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -57339,13 +57855,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 237,
+    "line": 245,
     "section": "3. 도급계약 > 3-3. 세금에 영향을 주는 조항",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 705,
+    "line": 719,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -57399,13 +57915,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 530,
+    "line": 543,
     "section": "7. 조합의 세금 > 7-4. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 712,
+    "line": 727,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -57832,13 +58348,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 472,
+    "line": 484,
     "section": "7. 조합의 세금 > 7-3. 조합원에게 무상으로 주는 품목",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 692,
+    "line": 706,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -60776,13 +61292,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 225,
+    "line": 233,
     "section": "3. 도급계약 > 3-2. 도급제와 지분제",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 720,
+    "line": 735,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -61749,13 +62265,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 528,
+    "line": 541,
     "section": "7. 조합의 세금 > 7-4. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 708,
+    "line": 723,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -62134,19 +62650,19 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 462,
+    "line": 474,
     "section": "7. 조합의 세금 > 7-2. 입찰보증금과 이자의 법인세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 544,
+    "line": 557,
     "section": "7. 조합의 세금 > 7-5. 도급계약을 해지할 때",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 710,
+    "line": 725,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -64240,8 +64756,14 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 458,
+    "line": 470,
     "section": "7. 조합의 세금 > 7-2. 입찰보증금과 이자의 법인세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 698,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -64288,7 +64810,7 @@
    "리모델링",
    "재건축"
   ],
-  "count": 8,
+  "count": 9,
   "verification": {
    "status": "못 찾음",
    "conclusion": "이번 조사에서 열어 보지 못함(검색 한도).",
@@ -64628,13 +65150,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 472,
+    "line": 484,
     "section": "7. 조합의 세금 > 7-3. 조합원에게 무상으로 주는 품목",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 693,
+    "line": 707,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -64836,20 +65358,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 428,
+    "line": 439,
     "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 671,
+    "line": 683,
     "section": "10. 펼쳐보기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 59,
-    "section": "1. 법인세",
     "in_check_box": false
    },
    {
@@ -64867,7 +65383,7 @@
    "공통",
    "재건축"
   ],
-  "count": 4,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -64956,32 +65472,14 @@
   "occurrences": [
    {
     "file": "docs/stages/02-추진위원회.md",
-    "line": 884,
-    "section": "7. 추진위원회의 세금 > 7-6. 정비업체 차입금의 이자",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/02-추진위원회.md",
     "line": 1174,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 427,
-    "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/stages/04-시공자-선정.md",
-    "line": 670,
+    "line": 684,
     "section": "10. 펼쳐보기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/accounting/회계처리-기준.md",
-    "line": 335,
-    "section": "3. 확정 규칙 10개 > 규칙 4. 이자비용과 조합원부담이자",
     "in_check_box": false
    },
    {
@@ -64992,7 +65490,6 @@
    }
   ],
   "pages": [
-   "docs/accounting/회계처리-기준.md",
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md"
@@ -65001,7 +65498,7 @@
    "공통",
    "재건축"
   ],
-  "count": 6,
+  "count": 3,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 82,
@@ -65476,13 +65973,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 541,
+    "line": 554,
     "section": "7. 조합의 세금 > 7-5. 도급계약을 해지할 때",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 711,
+    "line": 726,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -65981,13 +66478,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 225,
+    "line": 233,
     "section": "3. 도급계약 > 3-2. 도급제와 지분제",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 718,
+    "line": 733,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -66063,13 +66560,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 506,
+    "line": 519,
     "section": "7. 조합의 세금 > 7-4. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 703,
+    "line": 717,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -67074,13 +67571,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 430,
+    "line": 442,
     "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 673,
+    "line": 686,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -67186,19 +67683,19 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 413,
+    "line": 425,
     "section": "7. 조합의 세금 > 7-1. 대여금 이자의 원천징수(법인법§73)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 542,
+    "line": 555,
     "section": "7. 조합의 세금 > 7-5. 도급계약을 해지할 때",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 669,
+    "line": 682,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -68725,13 +69222,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 128,
+    "line": 134,
     "section": "2. 입찰에서 총회까지 > 2-4. 제안할 수 없는 것(도정법§132②, 시행령§96의2)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 750,
+    "line": 769,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -69143,7 +69640,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 749,
+    "line": 767,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -69696,7 +70193,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 753,
+    "line": 772,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -69937,13 +70434,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 139,
+    "line": 145,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 756,
+    "line": 776,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -70613,25 +71110,25 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 89,
+    "line": 92,
     "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 100,
+    "line": 103,
     "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 138,
+    "line": 144,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 747,
+    "line": 765,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -70691,13 +71188,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 326,
+    "line": 336,
     "section": "5. 공사비의 증액 > 5-2. 공사비 검증(도정법§29의2)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 762,
+    "line": 785,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -70757,13 +71254,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 252,
+    "line": 260,
     "section": "4. 자금의 차입",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 760,
+    "line": 782,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -70869,13 +71366,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 207,
+    "line": 215,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 758,
+    "line": 779,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -70942,13 +71439,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 136,
+    "line": 142,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 754,
+    "line": 774,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -71041,8 +71538,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 128,
+    "line": 134,
     "section": "2. 입찰에서 총회까지 > 2-4. 제안할 수 없는 것(도정법§132②, 시행령§96의2)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 773,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    }
   ],
@@ -71052,7 +71555,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -71227,7 +71730,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 743,
+    "line": 761,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -71333,7 +71836,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 744,
+    "line": 762,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -71519,13 +72022,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 89,
+    "line": 92,
     "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 746,
+    "line": 764,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -71585,8 +72088,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 252,
+    "line": 260,
     "section": "4. 자금의 차입",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 783,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -71609,7 +72118,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -72514,13 +73023,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 138,
+    "line": 144,
     "section": "2. 입찰에서 총회까지 > 2-5. 홍보와 금품",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 755,
+    "line": 775,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -72580,13 +73089,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 210,
+    "line": 218,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 759,
+    "line": 780,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -73010,13 +73519,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 128,
+    "line": 134,
     "section": "2. 입찰에서 총회까지 > 2-4. 제안할 수 없는 것(도정법§132②, 시행령§96의2)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 751,
+    "line": 770,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -73116,13 +73625,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 100,
+    "line": 103,
     "section": "2. 입찰에서 총회까지 > 2-2. 입찰공고와 예정가격",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 748,
+    "line": 766,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -73248,8 +73757,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 110,
+    "line": 116,
     "section": "2. 입찰에서 총회까지 > 2-3. 입찰보증금(처리기준§10의2)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 768,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    }
   ],
@@ -73259,7 +73774,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -73374,7 +73889,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 742,
+    "line": 760,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -73654,8 +74169,14 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 211,
+    "line": 219,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 781,
+    "section": "10. 펼쳐보기",
     "in_check_box": false
    }
   ],
@@ -73665,7 +74186,7 @@
   "tracks": [
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -73714,13 +74235,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 205,
+    "line": 213,
     "section": "3. 도급계약 > 3-1. 계약서의 내용",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 757,
+    "line": 778,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -73912,7 +74433,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 745,
+    "line": 763,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -74391,7 +74912,7 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 761,
+    "line": 784,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -74656,13 +75177,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 128,
+    "line": 134,
     "section": "2. 입찰에서 총회까지 > 2-4. 제안할 수 없는 것(도정법§132②, 시행령§96의2)",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 752,
+    "line": 771,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    }
@@ -75766,19 +76287,19 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 239,
+    "line": 247,
     "section": "3. 도급계약 > 3-3. 세금에 영향을 주는 조항",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 506,
+    "line": 519,
     "section": "7. 조합의 세금 > 7-4. 부가가치세",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 704,
+    "line": 718,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -75854,7 +76375,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 536,
+    "line": 537,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76008,7 +76529,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 540,
+    "line": 541,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76038,25 +76559,25 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 227,
+    "line": 235,
     "section": "3. 도급계약 > 3-2. 도급제와 지분제",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 268,
+    "line": 276,
     "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 271,
+    "line": 279,
     "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 731,
+    "line": 747,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -76118,7 +76639,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 538,
+    "line": 539,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76214,7 +76735,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 728,
+    "line": 743,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -76361,7 +76882,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 535,
+    "line": 536,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76804,7 +77325,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 545,
+    "line": 546,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76929,7 +77450,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 553,
+    "line": 554,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -76998,7 +77519,13 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 734,
+    "line": 281,
+    "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 750,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -77018,7 +77545,7 @@
    "공통",
    "재건축"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -77077,7 +77604,7 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 729,
+    "line": 744,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -77150,7 +77677,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 537,
+    "line": 538,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77264,13 +77791,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 268,
+    "line": 276,
     "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 732,
+    "line": 748,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -77589,7 +78116,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 541,
+    "line": 542,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -77631,7 +78158,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 531,
+    "line": 532,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78000,7 +78527,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 548,
+    "line": 549,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78393,13 +78920,13 @@
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 273,
+    "line": 281,
     "section": "5. 공사비의 증액 > 5-1. 필요한 의결",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 733,
+    "line": 749,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -78444,19 +78971,19 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 58,
+    "line": 60,
     "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 730,
+    "line": 746,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 529,
+    "line": 530,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78636,7 +79163,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 539,
+    "line": 540,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -78880,6 +79407,48 @@
   }
  },
  {
+  "key": "2014다61340",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2014다61340",
+   "대법원 2014다61340"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 60,
+    "section": "1. 시공자를 선정하는 때와 권한 > 1-3. 선정의 방법",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 745,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 529,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/stages/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "공통",
+   "재건축"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "2014두15528",
   "type": "판례",
   "law": "",
@@ -78903,7 +79472,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 534,
+    "line": 535,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79399,7 +79968,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 554,
+    "line": 555,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79441,7 +80010,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 555,
+    "line": 556,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -79774,7 +80343,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 547,
+    "line": 548,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -80949,7 +81518,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 552,
+    "line": 553,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81060,7 +81629,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 556,
+    "line": 557,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81309,7 +81878,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 550,
+    "line": 551,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81428,7 +81997,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 557,
+    "line": 558,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81559,7 +82128,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 546,
+    "line": 547,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81619,7 +82188,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 533,
+    "line": 534,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -81659,19 +82228,19 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 348,
+    "line": 358,
     "section": "5. 공사비의 증액 > 5-4. 시공자를 바꾸는 경우",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 735,
+    "line": 751,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 530,
+    "line": 531,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82163,7 +82732,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 543,
+    "line": 544,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82205,7 +82774,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 544,
+    "line": 545,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -82333,13 +82902,13 @@
   "occurrences": [
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 332,
+    "line": 342,
     "section": "5. 공사비의 증액 > 5-3. 물가변동 조항",
     "in_check_box": false
    },
    {
     "file": "docs/stages/04-시공자-선정.md",
-    "line": 736,
+    "line": 752,
     "section": "10. 펼쳐보기",
     "in_check_box": false
    },
@@ -82662,7 +83231,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 551,
+    "line": 552,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -83771,7 +84340,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 542,
+    "line": 543,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -83846,7 +84415,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 549,
+    "line": 550,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84314,7 +84883,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 532,
+    "line": 533,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -84936,6 +85505,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 164,
+    "section": "2. 입찰에서 총회까지 > 2-6. 총회의 의결",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/stages/04-시공자-선정.md",
+    "line": 777,
+    "section": "10. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 485,
     "section": "5. 도정법·민사·행정",
@@ -84944,13 +85525,14 @@
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/stages/04-시공자-선정.md"
   ],
   "tracks": [
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
