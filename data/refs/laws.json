@@ -797,6 +797,7 @@
    "docs/housing/04-조합설립인가.md",
    "docs/housing/05-업무대행-자금관리.md",
    "docs/housing/06-토지확보-매도청구.md",
+   "docs/housing/08-시공자-계약-착공.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/04-시공자-선정.md",
@@ -861,7 +862,6 @@
    "docs/garo/index.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/04-조합설립인가.md",
-   "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/10-일반분양.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/13-탈퇴-제명-분쟁.md",
@@ -925,6 +925,7 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
    "docs/housing/01-사업구상-모집주체.md",
+   "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/10-일반분양.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/09-일반분양.md",
@@ -1013,7 +1014,6 @@
    "docs/housing/04-조합설립인가.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/07-사업계획승인.md",
-   "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/15-리모델링주택조합.md",
@@ -1259,7 +1259,6 @@
    "docs/garo/03-조합설립인가.md",
    "docs/housing/03-가입-가입비.md",
    "docs/housing/04-조합설립인가.md",
-   "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/09-분담금-중도금.md",
    "docs/housing/10-일반분양.md",
    "docs/housing/11-공사기간-조합운영.md",
@@ -1469,6 +1468,7 @@
    "제5조",
    "제6조",
    "제7조",
+   "제8조",
    "제9조",
    "제10조",
    "제10조의4",
@@ -1484,6 +1484,8 @@
    "제13조",
    "제14조의2",
    "제14조의3",
+   "제14조의4",
+   "제14조의5",
    "제15조",
    "제16조",
    "제17조",
@@ -1621,6 +1623,7 @@
    "제25조",
    "제25조의2",
    "제26조",
+   "제26조의2",
    "제27조",
    "제29조",
    "제30조",
@@ -1632,7 +1635,8 @@
    "제76조",
    "제77조",
    "제78조",
-   "제79조"
+   "제79조",
+   "제106조"
   ],
   "pages": [
    "docs/housing/01-사업구상-모집주체.md",
@@ -1688,6 +1692,7 @@
    "docs/housing/05-업무대행-자금관리.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/07-사업계획승인.md",
+   "docs/housing/08-시공자-계약-착공.md",
    "docs/stages/06-분양신청-종전자산평가.md"
   ]
  },
@@ -1713,9 +1718,11 @@
    "건설산업기본법"
   ],
   "articles_cited": [
-   "제22조"
+   "제22조",
+   "제69조"
   ],
   "pages": [
+   "docs/housing/08-시공자-계약-착공.md",
    "docs/reference/예규-판례.md",
    "docs/stages/04-시공자-선정.md"
   ]
