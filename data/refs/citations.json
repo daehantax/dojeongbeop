@@ -4934,6 +4934,7 @@
   "article": "제6조",
   "raw": [
    "제6조",
+   "제6조 제1항",
    "제6조제2항"
   ],
   "occurrences": [
@@ -4957,18 +4958,26 @@
     "section": "6. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 42,
+    "section": "1. 허가와 권리변동계획 > 1-2. 신청과 허가",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/housing/15-리모델링주택조합.md",
    "docs/remodel/01-사업검토-기본계획.md",
-   "docs/remodel/06-건축심의-안전성검토.md"
+   "docs/remodel/06-건축심의-안전성검토.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -50278,12 +50287,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 128,
-    "section": "4. 조합의 세금 > 4-1. 분담금은 익금인가",
-    "in_check_box": false
-   },
-   {
     "file": "docs/remodel/index.md",
     "line": 24,
     "section": "재건축과 무엇이 다른가",
@@ -50319,7 +50322,6 @@
    "docs/reference/용어-풀이.md",
    "docs/remodel/01-사업검토-기본계획.md",
    "docs/remodel/03-조합설립.md",
-   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/index.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -50337,7 +50339,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 81,
+  "count": 80,
   "verification": {
    "status": "미대조"
   }
@@ -52726,15 +52728,23 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 247,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/remodel/03-조합설립.md"
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
    "리모델링"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -53305,6 +53315,41 @@
   }
  },
  {
+  "key": "주택법 시행령 제23조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제23조",
+  "raw": [
+   "제23조",
+   "주택법 시행령 제23조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 246,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 247,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/remodel/07-권리변동계획-허가.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주택법 시행령 제24조의3",
   "type": "법령",
   "law": "주택법 시행령",
@@ -53678,27 +53723,6 @@
     "law_inferred": "section"
    },
    {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 47,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
-    "in_check_box": true,
-    "law_inferred": "section"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 64,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 74,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/remodel/11-공사기간-조합운영.md",
     "line": 41,
     "section": "2. 실무: 조합이 할 일 > 2-2. 회계감사·정보공개·실적보고",
@@ -53740,7 +53764,6 @@
    "docs/housing/07-사업계획승인.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/remodel/03-조합설립.md",
-   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/11-공사기간-조합운영.md",
    "docs/remodel/12-사용검사-입주.md"
   ],
@@ -53748,7 +53771,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 18,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -53878,24 +53901,10 @@
    },
    {
     "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 43,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
+    "line": 247,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 47,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
-    "in_check_box": true,
     "law_inferred": "section"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 72,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
-    "in_check_box": false,
-    "law_inferred": "default"
    }
   ],
   "pages": [
@@ -53912,7 +53921,7 @@
    "재개발",
    "주택조합"
   ],
-  "count": 13,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -53988,15 +53997,23 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 267,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/remodel/03-조합설립.md"
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
    "리모델링"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -54354,6 +54371,7 @@
   "law": "주택법 시행령",
   "article": "제66조",
   "raw": [
+   "제66조제1항",
    "제66조제2항"
   ],
   "occurrences": [
@@ -54363,15 +54381,44 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 247,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 249,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 251,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 253,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/remodel/03-조합설립.md"
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
    "리모델링"
   ],
-  "count": 1,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -54391,15 +54438,24 @@
     "section": "2. 입주자모집과 판매 > 2-1. 입주자모집승인(주택법§54, 주택공급규칙§15·§16)",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 255,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/stages/09-일반분양.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -54458,38 +54514,17 @@
    },
    {
     "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 24,
-    "section": "1. 쉽게 이해하기",
+    "line": 246,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "line"
    },
    {
     "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 38,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 허가 동의 받기",
+    "line": 249,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 70,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 71,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 150,
-    "section": "6. 쟁점 문답 > Q7-2. 동의를 철회한 사람이 있으면 어떻게 하나요?",
-    "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -54500,7 +54535,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 7,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -54570,58 +54605,22 @@
   "article": "제77조",
   "raw": [
    "제77조",
-   "제77조 제1항",
-   "제77조 제2항"
+   "제77조 제1항"
   ],
   "occurrences": [
    {
     "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 50,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "line": 246,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "line"
    },
    {
     "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 52,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "line": 255,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 60,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 73,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 88,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-1. 분담금 배분",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 92,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-1. 분담금 배분",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 156,
-    "section": "6. 쟁점 문답 > Q7-5. 분담금은 꼭 면적 비례로 나눠야 하나요?",
-    "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/remodel/10-일반분양.md",
@@ -54653,7 +54652,7 @@
   "tracks": [
    "리모델링"
   ],
-  "count": 10,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -55489,6 +55488,20 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 237,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 243,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/remodel/12-사용검사-입주.md",
     "line": 60,
     "section": "4. 조합의 세금 > 4-1. 일반분양 세대 취득세",
@@ -55517,6 +55530,7 @@
    "docs/remodel/02-추진위원회.md",
    "docs/remodel/03-조합설립.md",
    "docs/remodel/05-시공자-선정.md",
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/12-사용검사-입주.md",
    "docs/remodel/15-부록-입주자대표회의.md",
    "docs/stages/08-이주-철거-착공.md"
@@ -55526,7 +55540,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 51,
+  "count": 53,
   "verification": {
    "status": "미대조"
   }
@@ -56407,6 +56421,26 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 236,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 237,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 243,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/remodel/14-해산-청산.md",
     "line": 24,
     "section": "1. 쉽게 이해하기",
@@ -56436,13 +56470,14 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/housing/index.md",
    "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 28,
+  "count": 31,
   "verification": {
    "status": "미대조"
   }
@@ -57010,12 +57045,6 @@
     "section": "6. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 43,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
-    "in_check_box": false
    }
   ],
   "pages": [
@@ -57033,7 +57062,6 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/redev/10-공사기간-조합운영.md",
    "docs/remodel/06-건축심의-안전성검토.md",
-   "docs/remodel/07-권리변동계획-허가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
@@ -57044,7 +57072,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 39,
+  "count": 38,
   "verification": {
    "status": "미대조"
   }
@@ -57122,6 +57150,7 @@
    "제16조 제1항",
    "제16조 제2항",
    "제16조 제4항",
+   "제16조제1항",
    "제16조제2항"
   ],
   "occurrences": [
@@ -57187,18 +57216,27 @@
     "section": "2. 결의와 허가 > 2-3. 2027.3.9. 시행하는 개정",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 241,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/07-사업계획승인.md",
    "docs/housing/08-시공자-계약-착공.md",
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 9,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -57347,6 +57385,7 @@
   "law": "주택법",
   "article": "제19조",
   "raw": [
+   "제19조",
    "제19조제1항"
   ],
   "occurrences": [
@@ -57356,15 +57395,24 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 241,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/housing/06-토지확보-매도청구.md"
+   "docs/housing/06-토지확보-매도청구.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -57673,13 +57721,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 39,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 허가 동의 받기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/remodel/08-매도청구.md",
     "line": 22,
     "section": "1. 쉽게 이해하기",
@@ -57731,7 +57772,6 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/housing/index.md",
    "docs/remodel/01-사업검토-기본계획.md",
-   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/08-매도청구.md",
    "docs/remodel/15-부록-입주자대표회의.md",
    "docs/remodel/index.md"
@@ -57740,7 +57780,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 24,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -57994,6 +58034,7 @@
   "article": "제2조",
   "raw": [
    "제2조",
+   "제2조제1항",
    "주택법 제2조"
   ],
   "occurrences": [
@@ -58249,6 +58290,20 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 225,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 239,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/remodel/08-매도청구.md",
     "line": 93,
     "section": "4. 조합의 세금 > 4-2. 재산세와 종부세",
@@ -58282,6 +58337,7 @@
    "docs/remodel/01-사업검토-기본계획.md",
    "docs/remodel/03-조합설립.md",
    "docs/remodel/04-1차-안전진단.md",
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/08-매도청구.md",
    "docs/remodel/index.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -58294,7 +58350,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 40,
+  "count": 42,
   "verification": {
    "status": "미대조"
   }
@@ -59739,8 +59795,35 @@
    },
    {
     "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 44,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 허가인가, 사업계획승인인가",
+    "line": 224,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 225,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 236,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 237,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 239,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
@@ -59796,7 +59879,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 32,
+  "count": 36,
   "verification": {
    "status": "미대조"
   }
@@ -59841,24 +59924,17 @@
    },
    {
     "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 50,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "line": 224,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "line"
    },
    {
     "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 52,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 권리변동계획(제67조, 시행령 제77조)",
+    "line": 229,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 73,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 두 번째 회계감사",
-    "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
    },
    {
     "file": "docs/remodel/15-부록-입주자대표회의.md",
@@ -59879,7 +59955,7 @@
    "재개발",
    "주택조합"
   ],
-  "count": 8,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -60360,6 +60436,20 @@
     "in_check_box": false
    },
    {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 224,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 231,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/remodel/09-이주-착공-2차안전진단.md",
     "line": 39,
     "section": "2. 실무: 조합이 할 일 > 2-1. 이주와 임대차",
@@ -60431,6 +60521,7 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/remodel/01-사업검토-기본계획.md",
    "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/remodel/13-권리확정-등기-정산.md",
    "docs/remodel/14-해산-청산.md",
@@ -60440,7 +60531,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 20,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -60570,18 +60661,27 @@
     "section": "1. 지역·직장주택조합과 다른 점",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 243,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/14-해산-청산.md",
-   "docs/housing/15-리모델링주택조합.md"
+   "docs/housing/15-리모델링주택조합.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
+   "리모델링",
    "주택조합"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -68997,6 +69097,7 @@
   "law": "집합건물의 소유 및 관리에 관한 법률",
   "article": "제12조",
   "raw": [
+   "제12조",
    "제12조 제1항"
   ],
   "occurrences": [
@@ -69006,10 +69107,46 @@
     "section": "1. 결의와 설립인가 > 1-1. 결의의 비율(법§11③)",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 231,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
-   "docs/remodel/03-조합설립.md"
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/07-권리변동계획-허가.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "집합건물의 소유 및 관리에 관한 법률 제20조",
+  "type": "법령",
+  "law": "집합건물의 소유 및 관리에 관한 법률",
+  "article": "제20조",
+  "raw": [
+   "제20조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 231,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
    "리모델링"
@@ -69116,9 +69253,23 @@
   "law": "집합건물의 소유 및 관리에 관한 법률",
   "article": "제28조",
   "raw": [
+   "제28조",
    "집합건물법 제28조"
   ],
   "occurrences": [
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 119,
+    "section": "2. 비용분담과 대지지분 > 2-2. 대지지분(법§76①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 233,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
     "line": 30,
@@ -69127,12 +69278,13 @@
    }
   ],
   "pages": [
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/13-권리확정-등기-정산.md"
   ],
   "tracks": [
    "리모델링"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -69159,16 +69311,25 @@
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 231,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/03-조합설립.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -90196,6 +90357,24 @@
     "line": 212,
     "section": "6. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 152,
+    "section": "3. 권리변동계획과 세금 > 3-1. 분양계획의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 154,
+    "section": "3. 권리변동계획과 세금 > 3-1. 분양계획의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 279,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -90203,14 +90382,15 @@
    "docs/reference/예규-판례.md",
    "docs/remodel/02-추진위원회.md",
    "docs/remodel/03-조합설립.md",
-   "docs/remodel/04-1차-안전진단.md"
+   "docs/remodel/04-1차-안전진단.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
    "공통",
    "리모델링",
    "주택조합"
   ],
-  "count": 11,
+  "count": 14,
   "verification": {
    "status": "기록 없음",
    "conclusion": "",
@@ -91882,19 +92062,37 @@
     "line": 778,
     "section": "3. 취득세·재산세·종합부동산세",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 158,
+    "section": "3. 권리변동계획과 세금 > 3-2. 분담금과 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 280,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/15-리모델링주택조합.md",
-   "docs/reference/예규-판례.md"
+   "docs/reference/예규-판례.md",
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "주택조합"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
-   "status": "미대조"
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
@@ -96263,6 +96461,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 150,
+    "section": "3. 권리변동계획과 세금 > 3-1. 분양계획의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 278,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/remodel/10-일반분양.md",
     "line": 27,
     "section": "2. 실무: 조합이 할 일",
@@ -96291,6 +96501,7 @@
    "docs/housing/15-리모델링주택조합.md",
    "docs/reference/예규-판례.md",
    "docs/remodel/01-사업검토-기본계획.md",
+   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/10-일반분양.md"
   ],
   "tracks": [
@@ -96298,7 +96509,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 9,
+  "count": 11,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 87,
@@ -117331,12 +117542,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/remodel/07-권리변동계획-허가.md",
-    "line": 142,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/remodel/10-일반분양.md",
     "line": 85,
     "section": "4. 조합의 세금 > 4-2. 일반분양 이익의 법인세",
@@ -117359,7 +117564,6 @@
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
-   "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/10-일반분양.md",
    "docs/remodel/14-해산-청산.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -117371,7 +117575,7 @@
    "리모델링",
    "재건축"
   ],
-  "count": 18,
+  "count": 17,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2008두17479",
@@ -130603,6 +130807,51 @@
   "count": 2,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처11-0153",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 11-0153"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1090,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 36,
+    "section": "1. 허가와 권리변동계획 > 1-2. 신청과 허가",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/07-권리변동계획-허가.md",
+    "line": 277,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/remodel/07-권리변동계획-허가.md"
+  ],
+  "tracks": [
+   "공통",
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
