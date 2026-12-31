@@ -1,4 +1,4 @@
--- 자료 이전 준비(검토 14차): 사업 중간에 프로그램을 들여온 조합을 위한 고치기입니다.
+-- 검토 14차: 사업 중간에 프로그램을 들여온 조합의 자료 이전, 경기 표준 예산과목 고치기입니다.
 -- 하나라도 어긋나면 아무것도 바뀌지 않습니다. 두 번 실행하면 "이미 적용되어 있습니다"라고 나오고 멈춥니다.
 begin;
 do $chk$ begin
@@ -23,6 +23,12 @@ begin
   if c <> 1 then raise exception '% 에서 바꿀 줄이 %번 나옵니다', f, c; end if;
   execute replace(d, o, n);
 end $fx$;
+select pg_temp.fx('budget_item_catalog(text)', $o$  from al order by ord, n$o$, $n$  from al
+  -- 서울 시스템에만 있는 과목이다. 경기 별지 제10호·제11호의 표준항목에는 없다
+  where p_region is distinct from 'gyeonggi' or coalesce(mok, hang) not in ('기타조사측량비', '기타설계감리비', '기타각종보상비', '기타제세·공과금', '기타 금융비용', '기타상가사업비',
+                                                                             '기타일반운영비', '세금과공과금', '기타제세공과금', '기타상가운영비')
+  order by ord, n$n$);
+select pg_temp.fx('cash_std(uuid,date,date)', $o$ll then substr(i.code, length(i.parent_code) + 2) end, c.$o$, $n$ll then case when i.code like i.parent_code || '-%' then substr(i.code, length(i.parent_code) + 2) else regexp_replace(i.code, '^.*-', '') end end, c.$n$);
 select pg_temp.fx('fiscal_periods(uuid)', $o$  select seq, kind, (row_number() over (partition by seq order by yr))::int,
          stage_label(kind) || ' 제' || row_number() over (partition by seq order by yr) || '기',$o$, $n$  select seq, kind, (row_number() over (partition by seq order by yr))::int + first_n - 1,
          stage_label(kind) || ' 제' || (row_number() over (partition by seq order by yr) + first_n - 1) || '기',$n$);
@@ -46,6 +52,14 @@ select pg_temp.fx('sale_recon(uuid,date)', $o$         from journal_lines jl joi
          where jl.union_id = p_union),
   rv as (select coalesce(sum(rights_value) filter (where seg in ('member', 'member_store') and status = 'normal'), 0) v from l),
   o2 as (select op.g, op.m0, least(rv.v, greatest(op.land, 0), greatest(op.m0, 0)) r from op, rv),$n$);
+select pg_temp.fx('seed_budget_items(uuid)', $o$  get diagnostics n = row_count;$o$, $n$  get diagnostics n = row_count;
+  -- 경기: 표준항목에 없는데 쓰고 있는 과목은 "기타 사업비", "기타운영비" 아래 세부 과목으로 둔다
+  if rg = 'gyeonggi' then
+    update budget_items b set parent_code = case b.kind when 'project' then '사업비-기타사업비-기타 사업비' else '운영비-기타운영비' end
+    where b.union_id = p_union and not b.is_standard and b.parent_code is null and b.kind in ('project', 'operating')
+      and exists (select 1 from budget_item_catalog('seoul') c where c.code = b.code);
+  end if;$n$);
+select pg_temp.fx('seed_budget_items(uuid)', $o$= true, sort = e$o$, $n$= true, parent_code = null, sort = e$n$);
 CREATE OR REPLACE FUNCTION public.stage_set_first(p_stage uuid, p_n integer)
  RETURNS void
  LANGUAGE plpgsql
@@ -64,6 +78,9 @@ end $function$
 ;
 revoke all on function public.stage_set_first(uuid, int) from public, anon;
 grant execute on function public.stage_set_first(uuid, int) to authenticated, service_role;
+
+-- 경기 조합이 있으면 예산과목을 새 표준항목으로 맞춘다
+do $gg$ begin perform seed_budget_items(id) from unions where region = 'gyeonggi'; end $gg$;
 
 -- 새로 만든 함수에 남은 윈도우 줄바꿈 글자를 지운다
 do $cr$ declare r record; begin
