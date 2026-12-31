@@ -25,6 +25,7 @@
 --   도시개발 줄을 빼면 다섯 함수 모두 그날 md5와 같음. 454가 모든 조합의 임대주택 매각원가가 되어 체비지 매각원가를 455로 옮김.
 --   907은 재개발(폐지 기반시설 무상양수)과 같은 자산수증이익 계정이라 그대로 둠(재개발 조합에만 들어가므로 겹치지 않음).
 -- 2026-12-29 다시 대조: book_edits(12-28)·app_v44_housing_ledgers(12-29) 뒤 type_profile의 주택조합 경우만 바뀜(가입·환급·토지·신탁 기능). 그 정의를 옮김. 나머지 네 함수와 계정 번호는 그대로.
+-- 2026-12-31 다시 대조: 석제 님이 검토 2~13차를 적용한 뒤 init_union·set_project_type에 유형 잠금(_type_lock)과 주택조합 계정 줄이 생김. 그 정의를 옮기고 도시개발 줄만 더함. 다섯 함수 md5 일치.
 -- 모든 비율은 기본값입니다. 조합이 설정 화면에서 바꿀 수 있습니다(urban_land_pct, urban_owner_pct).
 
 begin;
@@ -76,6 +77,7 @@ create or replace function public.init_union(p_union uuid, p_type text, p_spec b
 as $function$
 begin
   if my_role(p_union) is distinct from 'tax' then raise exception '재무책임자만 할 수 있습니다.'; end if;
+  if p_type is not null and (select coalesce(project_type, 'rebuild') from unions where id = p_union) is distinct from p_type and _type_lock(p_union) is not null then raise exception '%', _type_lock(p_union); end if;
   update unions set project_type = coalesce(p_type, project_type), speculative_zone = coalesce(p_spec, false), est_date = p_est,
     contractor_timing = coalesce(p_ct, contractor_timing) where id = p_union;
   insert into tax_params(union_id, key, value, note) values (p_union, 'acq_rate_pct', 3.16, '기본값')
@@ -133,11 +135,11 @@ create or replace function public.set_project_type(p_union uuid, p_v text)
 as $function$
 begin
   if my_role(p_union) is distinct from 'tax' and my_role(p_union) is distinct from 'chair' then raise exception '조합장·재무책임자만 바꿀 수 있습니다.'; end if;
-  if (select project_type from unions where id = p_union) is distinct from p_v and exists (select 1 from journal_headers h where h.union_id = p_union) then
-    raise exception '전표가 생긴 뒤에는 사업 유형을 바꿀 수 없습니다. 유형마다 계정과 수익 인식 방법이 달라 장부가 어긋납니다.'; end if;
+  if (select coalesce(project_type, 'rebuild') from unions where id = p_union) is distinct from p_v and _type_lock(p_union) is not null then raise exception '%', _type_lock(p_union); end if;
   update unions set project_type = p_v where id = p_union;
   if p_v = 'garo' then perform seed_accounts_garo(p_union); end if;
   if p_v = 'redevelop' then perform seed_accounts_redevelop(p_union); end if;
+  if p_v = 'housing' then perform seed_accounts_housing(p_union); end if;
   if p_v = 'remodel' then
     if to_regprocedure('public.seed_accounts_housing(uuid)') is not null then
       execute 'select public.seed_accounts_housing($1)' using p_union;

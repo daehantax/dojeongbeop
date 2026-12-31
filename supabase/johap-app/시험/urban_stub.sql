@@ -45,5 +45,8 @@ grant usage on schema public, auth to authenticated; grant select, insert, updat
 alter default privileges in schema public grant select, insert, update, delete on tables to authenticated; -- Supabase처럼 새 표에도 권한(행 보안 정책이 실제로 막음)
 -- 2026-12-24 johap-test에 맞춤: 전표 머리(유형 바꾸기 막음·type_profile이 읽음), 리모델링 seed(적용됨)
 create table if not exists public.journal_headers(id uuid primary key default gen_random_uuid(), union_id uuid);
+-- 2026-12-31 johap-test처럼 유형 잠금 함수(전표가 있으면 막음, 나머지 대장 점검은 시험에 필요 없어 뺌)
+create or replace function public._type_lock(p uuid) returns text language plpgsql stable security definer set search_path to 'public' as $$ begin
+  if exists (select 1 from journal_headers where union_id = p) then return '전표가 생긴 뒤에는 사업 유형을 바꿀 수 없습니다. 유형마다 계정과 수익 인식 방법이 달라 장부가 어긋납니다.'; end if; return null; end $$;
 create or replace function public.seed_accounts_remodel(p uuid) returns void language plpgsql as $$ begin end $$;
 grant select, insert, update, delete on public.journal_headers to authenticated;

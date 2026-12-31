@@ -29,7 +29,7 @@
 ```
 select proname, md5(prosrc) from pg_proc where pronamespace='public'::regnamespace
  and proname in ('init_union','refresh_chart','set_project_type','type_profile','consent_status') order by 1;
--- 2026-12-29 값: consent_status c7e0d7d1…, init_union 28eb3f44…, refresh_chart 7f1fa09f…, set_project_type 078903aa…, type_profile 3ae041ab…
+-- 2026-12-31 값(검토 2~13차 적용 뒤, 함수 309개): consent_status c7e0d7d1…, init_union 5c870120…, refresh_chart 7f1fa09f…, set_project_type a4ba6424…, type_profile 3ae041ab…
 ```
 
 참고(가로주택 SQL): 가로주택 계정 중 `197 개발부담금`은 표준 계정 `197 앞 단계 승계 사업비`와 번호가 같아서, 표준 계정이 이미 있는 조합에는 들어가지 않습니다(on conflict do nothing). 도시개발은 개발부담금을 `158`에 두었습니다. 가로주택 쪽 번호는 바꾸지 않았습니다.
