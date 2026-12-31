@@ -4120,6 +4120,34 @@
   }
  },
  {
+  "key": "건축법 제26조",
+  "type": "법령",
+  "law": "건축법",
+  "article": "제26조",
+  "raw": [
+   "제26조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 250,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "건축법 제2조",
   "type": "법령",
   "law": "건축법",
@@ -4248,6 +4276,62 @@
   }
  },
  {
+  "key": "건축법 제48조",
+  "type": "법령",
+  "law": "건축법",
+  "article": "제48조",
+  "raw": [
+   "제48조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 250,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "건축법 제69조",
+  "type": "법령",
+  "law": "건축법",
+  "article": "제69조",
+  "raw": [
+   "제69조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 288,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "건축법 제6조",
   "type": "법령",
   "law": "건축법",
@@ -4269,6 +4353,62 @@
   ],
   "tracks": [
    "주택조합"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "건축법 제77조의2",
+  "type": "법령",
+  "law": "건축법",
+  "article": "제77조의2",
+  "raw": [
+   "제77조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 288,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "건축법 제77조의4",
+  "type": "법령",
+  "law": "건축법",
+  "article": "제77조의4",
+  "raw": [
+   "제77조의4"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 284,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
   ],
   "count": 1,
   "verification": {
@@ -10779,12 +10919,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 151,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false
-   },
-   {
     "file": "docs/redev/02-추진위원회.md",
     "line": 377,
     "section": "9. 펼쳐보기",
@@ -10858,7 +10992,6 @@
    }
   ],
   "pages": [
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/redev/02-추진위원회.md",
    "docs/redev/04-시공자-선정.md",
    "docs/redev/05-사업시행계획인가.md",
@@ -10866,10 +10999,9 @@
    "docs/redev/09-일반분양.md"
   ],
   "tracks": [
-   "가로주택",
    "재개발"
   ],
-  "count": 12,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -19980,12 +20112,6 @@
     "law_inferred": "line"
    },
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 82,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 건축심의(법§26)",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 55,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -20044,7 +20170,6 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/redev/07-관리처분계획인가.md",
@@ -20059,7 +20184,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 11,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -20224,13 +20349,6 @@
     "line": 262,
     "section": "7. 펼쳐보기",
     "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 82,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 건축심의(법§26)",
-    "in_check_box": false,
-    "law_inferred": "line"
    },
    {
     "file": "docs/garo/11-공사기간-조합운영.md",
@@ -20565,7 +20683,6 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/redev/03-조합설립.md",
@@ -20587,7 +20704,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 62,
+  "count": 61,
   "verification": {
    "status": "미대조"
   }
@@ -21448,12 +21565,6 @@
     "law_inferred": "line"
    },
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 150,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/10-일반분양.md",
     "line": 102,
     "section": "2. 실무: 조합이 할 일 > 2-3. 인수가격 산정(제49조 임대)",
@@ -21554,7 +21665,6 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/10-일반분양.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/02-추진위원회.md",
@@ -21566,7 +21676,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 17,
+  "count": 16,
   "verification": {
    "status": "미대조"
   }
@@ -21585,13 +21695,6 @@
    "제55조 제4항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 150,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
    {
     "file": "docs/garo/10-일반분양.md",
     "line": 102,
@@ -21715,7 +21818,6 @@
    }
   ],
   "pages": [
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/10-일반분양.md",
    "docs/redev/02-추진위원회.md",
    "docs/redev/05-사업시행계획인가.md",
@@ -21729,7 +21831,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 19,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -23109,12 +23211,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 35,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/06-분양신청-종전자산평가.md",
     "line": 73,
     "section": "2. 실무: 조합이 할 일 > 2-1. 분양공고·통지 시기(소규모주택정비법§28①)",
@@ -23328,7 +23424,6 @@
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/redev/06-분양신청-종전자산평가.md",
    "docs/redev/15-도시정비형-재개발.md",
@@ -23344,7 +23439,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 32,
+  "count": 31,
   "verification": {
    "status": "미대조"
   }
@@ -24577,6 +24672,34 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 308,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 310,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 358,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 358,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
+   },
+   {
     "file": "docs/stages/07-관리처분계획인가.md",
     "line": 178,
     "section": "3. 의결에서 고시까지 > 3-3. 타당성 검증(도정법§78③⑦)",
@@ -24697,17 +24820,19 @@
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 17,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -32799,6 +32924,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 363,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 376,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/garo/06-분양신청-종전자산평가.md",
     "line": 293,
     "section": "4. 조합의 세금 > 4-2. 부가가치세",
@@ -32970,6 +33107,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/issues/핵심-쟁점.md",
@@ -32985,7 +33123,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 26,
+  "count": 28,
   "verification": {
    "status": "미대조"
   }
@@ -33223,6 +33361,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 364,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 730,
     "section": "9. 펼쳐보기",
@@ -33261,6 +33406,7 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/housing/14-해산-청산.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/14-해산-청산.md"
@@ -33270,7 +33416,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 8,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -33546,14 +33692,8 @@
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 265,
-    "section": "4. 조합의 세금 > 4-1. 임대주택 매각의 법인세·부가세(미리 보기)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 285,
-    "section": "4. 조합의 세금 > 4-3. 멸실 목적 주택 취득",
+    "line": 191,
+    "section": "4. 조합의 세금 > 4-3. 임대주택의 매각",
     "in_check_box": false
    },
    {
@@ -33675,7 +33815,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 18,
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -33977,18 +34117,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 255,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-3. 공통매입세액 예정 비율",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 256,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-3. 공통매입세액 예정 비율",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/06-분양신청-종전자산평가.md",
     "line": 260,
     "section": "3. 회계: 장부에 이렇게 적는다",
@@ -34131,7 +34259,6 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/garo/02-조합설립-준비.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
@@ -34149,7 +34276,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 27,
+  "count": 25,
   "verification": {
    "status": "미대조"
   }
@@ -34753,6 +34880,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 364,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 730,
     "section": "9. 펼쳐보기",
@@ -34764,13 +34898,14 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/stages/03-조합설립.md"
   ],
   "tracks": [
    "가로주택",
    "재건축"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -35280,6 +35415,41 @@
   }
  },
  {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제24조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
+  "article": "제24조",
+  "raw": [
+   "제24조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 237,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 280,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제25조",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
@@ -35347,8 +35517,15 @@
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 122,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
+    "line": 299,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 332,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -35374,7 +35551,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -35547,29 +35724,8 @@
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 137,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 148,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 205,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 313,
-    "section": "6. 쟁점 문답 > Q5-5. 가로주택 임대주택은 기본형건축비 80%에 넘기는 것 아닌가요?",
+    "line": 334,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -35630,7 +35786,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 11,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -35642,7 +35798,8 @@
   "article": "제3조",
   "raw": [
    "소규모주택정비법 시행령 제3조",
-   "제3조"
+   "제3조",
+   "제3조 제1항"
   ],
   "occurrences": [
    {
@@ -35656,6 +35813,13 @@
     "file": "docs/garo/01-사업대상-확인.md",
     "line": 211,
     "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 21,
+    "section": "1. 심의 > 1-1. 건축심의와 총회의 의결(법§26, 시행령§24①)",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -35675,13 +35839,14 @@
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/index.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -35699,64 +35864,15 @@
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 48,
-    "section": "1. 쉽게 이해하기",
+    "line": 86,
+    "section": "1. 심의 > 1-3. 심의 결과를 통지받은 날",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 122,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 131,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 147,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 201,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 204,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 313,
-    "section": "6. 쟁점 문답 > Q5-5. 가로주택 임대주택은 기본형건축비 80%에 넘기는 것 아닌가요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 319,
-    "section": "6. 쟁점 문답 > Q5-7. 임대주택 부속토지는 언제 기준으로 평가하나요?",
+    "line": 344,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -35818,7 +35934,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 16,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -35833,20 +35949,6 @@
    "제41조의3 제3항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 138,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 149,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
    {
     "file": "docs/garo/10-일반분양.md",
     "line": 81,
@@ -35870,13 +35972,40 @@
    }
   ],
   "pages": [
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/10-일반분양.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 5,
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제41조의4",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
+  "article": "제41조의4",
+  "raw": [
+   "제41조의4"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 358,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -36196,6 +36325,20 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 302,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 354,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 106,
     "section": "2. 실무: 조합이 할 일 > 2-2. 수용(소규모주택정비법§35의2)",
@@ -36242,6 +36385,7 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/housing/04-조합설립인가.md",
@@ -36253,7 +36397,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 16,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -36334,6 +36478,27 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 278,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 302,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 354,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 78,
     "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
@@ -36401,6 +36566,7 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/11-공사기간-조합운영.md"
@@ -36408,7 +36574,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 18,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -36489,6 +36655,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 278,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 225,
     "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②, 조특령§104의4)",
@@ -36535,6 +36708,7 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
@@ -36547,7 +36721,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 15,
+  "count": 16,
   "verification": {
    "status": "미대조"
   }
@@ -36862,6 +37036,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 330,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/14-해산-청산.md",
     "line": 32,
     "section": "1. 쉽게 이해하기 > 1-1. 해산 기한이 없다는 뜻",
@@ -36881,12 +37062,13 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 10,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -37082,6 +37264,20 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 276,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 330,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 59,
     "section": "2. 실무: 조합이 할 일 > 2-1. 매도청구(소규모주택정비법§35)",
@@ -37160,6 +37356,7 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/11-공사기간-조합운영.md",
@@ -37174,7 +37371,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 36,
+  "count": 38,
   "verification": {
    "status": "미대조"
   }
@@ -37516,84 +37713,83 @@
   "raw": [
    "소규모주택정비법 제26조",
    "제26조",
-   "제26조 제1항",
-   "제26조 제2항"
+   "제26조 제2항",
+   "제26조제1항"
   ],
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 19,
-    "section": "",
+    "line": 237,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 238,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 34,
-    "section": "1. 쉽게 이해하기",
+    "line": 266,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 54,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 건축심의(법§26)",
+    "line": 268,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 56,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 건축심의(법§26)",
+    "line": 268,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 94,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
+    "line": 272,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 127,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
+    "line": 272,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 199,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
+    "line": 274,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 200,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
+    "line": 280,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 301,
-    "section": "6. 쟁점 문답 > Q5-1. 가로주택은 왜 사업시행계획인가 전에 건축심의를 받나요?",
+    "line": 332,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 304,
-    "section": "6. 쟁점 문답 > Q5-2. 건축심의 신청은 대의원회에서 의결해도 되나요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 319,
-    "section": "6. 쟁점 문답 > Q5-7. 임대주택 부속토지는 언제 기준으로 평가하나요?",
+    "line": 338,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -37716,10 +37912,7 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제27조",
   "raw": [
-   "제27조",
-   "제27조 제1항",
-   "제27조 제3항",
-   "제27조 제4항"
+   "제27조"
   ],
   "occurrences": [
    {
@@ -37731,71 +37924,29 @@
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 19,
-    "section": "",
+    "line": 237,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 248,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 88,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
+    "line": 252,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 90,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 95,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 107,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 108,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 171,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 202,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 310,
-    "section": "6. 쟁점 문답 > Q5-4. 통합심의는 언제부터 넓어졌나요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 322,
-    "section": "6. 쟁점 문답 > Q5-8. 1.2배 용적률 특례를 받으려면 언제부터 준비해야 하나요?",
+    "line": 324,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    }
@@ -37807,7 +37958,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 11,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -37857,36 +38008,43 @@
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 35,
-    "section": "1. 쉽게 이해하기",
+    "line": 83,
+    "section": "1. 심의 > 1-3. 심의 결과를 통지받은 날",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 45,
-    "section": "1. 쉽게 이해하기",
+    "line": 84,
+    "section": "1. 심의 > 1-3. 심의 결과를 통지받은 날",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 95,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
+    "line": 237,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 252,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 201,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
+    "line": 266,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 307,
-    "section": "6. 쟁점 문답 > Q5-3. 심의 결과를 받은 뒤 무엇부터 해야 하나요?",
+    "line": 270,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -38042,7 +38200,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 26,
+  "count": 27,
   "verification": {
    "status": "미대조"
   }
@@ -38153,13 +38311,6 @@
     "file": "docs/garo/03-조합설립인가.md",
     "line": 328,
     "section": "7. 펼쳐보기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 36,
-    "section": "1. 쉽게 이해하기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -38284,7 +38435,6 @@
   "pages": [
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
@@ -38296,7 +38446,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 23,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -38384,6 +38534,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 258,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 262,
     "section": "4. 조합의 세금 > 4-2. 취득세(지방세법§13의2, 지방령§28의2)",
@@ -38436,6 +38593,7 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/index.md",
@@ -38445,7 +38603,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 13,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -38459,6 +38617,8 @@
    "소규모주택정비법 제30조 제1항",
    "제30조",
    "제30조 제1항",
+   "제30조제1항",
+   "제30조제3항",
    "제30조제5항"
   ],
   "occurrences": [
@@ -38485,15 +38645,22 @@
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 36,
-    "section": "1. 쉽게 이해하기",
+    "line": 238,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 54,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 건축심의(법§26)",
+    "line": 270,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 280,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -38618,7 +38785,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 21,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -38695,64 +38862,36 @@
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 47,
-    "section": "1. 쉽게 이해하기",
+    "line": 84,
+    "section": "1. 심의 > 1-3. 심의 결과를 통지받은 날",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 48,
-    "section": "1. 쉽게 이해하기",
+    "line": 86,
+    "section": "1. 심의 > 1-3. 심의 결과를 통지받은 날",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
+    "line": 237,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 270,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 147,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 201,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 204,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 313,
-    "section": "6. 쟁점 문답 > Q5-5. 가로주택 임대주택은 기본형건축비 80%에 넘기는 것 아닌가요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 319,
-    "section": "6. 쟁점 문답 > Q5-7. 임대주택 부속토지는 언제 기준으로 평가하나요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 319,
-    "section": "6. 쟁점 문답 > Q5-7. 임대주택 부속토지는 언제 기준으로 평가하나요?",
+    "line": 356,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -38990,7 +39129,43 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 41,
+  "count": 37,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제34조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제34조",
+  "raw": [
+   "제34조제4항",
+   "제34조제5항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 332,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 338,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -39003,6 +39178,7 @@
   "raw": [
    "소규모주택정비법 제35조",
    "제35조",
+   "제35조 제1항",
    "제35조 제5항",
    "제35조제2항"
   ],
@@ -39016,36 +39192,22 @@
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 46,
-    "section": "1. 쉽게 이해하기",
+    "line": 85,
+    "section": "1. 심의 > 1-3. 심의 결과를 통지받은 날",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 201,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
+    "line": 237,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "line"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 293,
-    "section": "5. 예규·판례",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 293,
-    "section": "5. 예규·판례",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 307,
-    "section": "6. 쟁점 문답 > Q5-3. 심의 결과를 받은 뒤 무엇부터 해야 하나요?",
+    "line": 274,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -39246,7 +39408,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 33,
+  "count": 31,
   "verification": {
    "status": "미대조"
   }
@@ -39263,6 +39425,13 @@
    "제35조의2 제3항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 274,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 51,
@@ -39375,6 +39544,7 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
@@ -39383,7 +39553,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 16,
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -39419,36 +39589,15 @@
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 60,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 건축심의(법§26)",
+    "line": 35,
+    "section": "1. 심의 > 1-1. 건축심의와 총회의 의결(법§26, 시행령§24①)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 69,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 건축심의(법§26)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 293,
-    "section": "5. 예규·판례",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 304,
-    "section": "6. 쟁점 문답 > Q5-2. 건축심의 신청은 대의원회에서 의결해도 되나요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 307,
-    "section": "6. 쟁점 문답 > Q5-3. 심의 결과를 받은 뒤 무엇부터 해야 하나요?",
+    "line": 244,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -39775,7 +39924,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 52,
+  "count": 49,
   "verification": {
    "status": "미대조"
   }
@@ -39787,9 +39936,24 @@
   "article": "제37조",
   "raw": [
    "소규모주택정비법 제37조 제1항",
-   "제37조"
+   "제37조",
+   "제37조제3항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 268,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 272,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 127,
@@ -39812,13 +39976,42 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 3,
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제38조의6",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제38조의6",
+  "raw": [
+   "제38조의6"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 299,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -39838,6 +40031,13 @@
    {
     "file": "docs/garo/04-시공자-선정.md",
     "line": 328,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 332,
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
@@ -39904,13 +40104,14 @@
   ],
   "pages": [
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/12-준공-입주.md",
    "docs/garo/13-이전고시-청산금.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 10,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -39922,6 +40123,7 @@
   "article": "제3조",
   "raw": [
    "제3조",
+   "제3조제1항",
    "제3조제2항"
   ],
   "occurrences": [
@@ -39938,16 +40140,24 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 282,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
-   "docs/garo/03-조합설립인가.md"
+   "docs/garo/03-조합설립인가.md",
+   "docs/garo/05-건축심의-통합심의.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -40210,6 +40420,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 299,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 142,
     "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
@@ -40295,13 +40512,42 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 12,
+  "count": 13,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제41조의4",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제41조의4",
+  "raw": [
+   "제41조의4"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 299,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -40340,9 +40586,17 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제43조의4",
   "raw": [
-   "제43조의4 제4항"
+   "제43조의4 제4항",
+   "제43조의4제2항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 300,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
    {
     "file": "docs/garo/06-분양신청-종전자산평가.md",
     "line": 184,
@@ -40373,12 +40627,13 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -40389,50 +40644,73 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제43조의5",
   "raw": [
+   "소규모주택정비법 제43조의5",
    "제43조의5",
    "제43조의5 제1항",
-   "제43조의5 제3항"
+   "제43조의5 제3항",
+   "제43조의5제1항",
+   "제43조의5제3항"
   ],
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 137,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
+    "line": 105,
+    "section": "2. 임대주택과 용적률 > 2-1. 임대주택의 두 종류(법§49, §43의5)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 148,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
+    "line": 225,
+    "section": "6. 체크리스트",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 148,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
+    "line": 299,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 300,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 205,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
+    "line": 334,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 313,
-    "section": "6. 쟁점 문답 > Q5-5. 가로주택 임대주택은 기본형건축비 80%에 넘기는 것 아닌가요?",
+    "line": 336,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 338,
-    "section": "7. 체크리스트",
+    "line": 340,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 342,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 406,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -40549,7 +40827,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 21,
+  "count": 24,
   "verification": {
    "status": "미대조"
   }
@@ -40591,34 +40869,6 @@
   }
  },
  {
-  "key": "빈집 및 소규모주택 정비에 관한 특례법 제48조",
-  "type": "법령",
-  "law": "빈집 및 소규모주택 정비에 관한 특례법",
-  "article": "제48조",
-  "raw": [
-   "제48조"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 176,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   }
-  ],
-  "pages": [
-   "docs/garo/05-건축심의-통합심의.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 제49조",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
@@ -40630,104 +40880,72 @@
    "제49조 제1항",
    "제49조 제2항",
    "제49조 제3항",
-   "제49조 제4항"
+   "제49조 제4항",
+   "제49조제1항",
+   "제49조제2항",
+   "제49조제4항"
   ],
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 115,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
+    "line": 103,
+    "section": "2. 임대주택과 용적률 > 2-1. 임대주택의 두 종류(법§49, §43의5)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 120,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
+    "line": 105,
+    "section": "2. 임대주택과 용적률 > 2-1. 임대주택의 두 종류(법§49, §43의5)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 120,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
+    "line": 225,
+    "section": "6. 체크리스트",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 122,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
+    "line": 226,
+    "section": "6. 체크리스트",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 용적률 특례 ① 임대주택 건설(법§49)",
+    "line": 248,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 139,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
+    "line": 299,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 308,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 147,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
+    "line": 344,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 147,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 203,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 204,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 264,
-    "section": "4. 조합의 세금 > 4-1. 임대주택 매각의 법인세·부가세(미리 보기)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 313,
-    "section": "6. 쟁점 문답 > Q5-5. 가로주택 임대주택은 기본형건축비 80%에 넘기는 것 아닌가요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 313,
-    "section": "6. 쟁점 문답 > Q5-5. 가로주택 임대주택은 기본형건축비 80%에 넘기는 것 아닌가요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 338,
-    "section": "7. 체크리스트",
+    "line": 356,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -40948,7 +41166,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 44,
+  "count": 39,
   "verification": {
    "status": "미대조"
   }
@@ -40960,34 +41178,21 @@
   "article": "제49조의2",
   "raw": [
    "제49조의2",
-   "제49조의2 제7항"
+   "제49조의2제1항",
+   "제49조의2제4항"
   ],
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 138,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
+    "line": 248,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 138,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 149,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 기본형건축비 80%는 어디에 적용되나",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 313,
-    "section": "6. 쟁점 문답 > Q5-5. 가로주택 임대주택은 기본형건축비 80%에 넘기는 것 아닌가요?",
+    "line": 248,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -41041,7 +41246,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 10,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -41052,48 +41257,42 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제49조의3",
   "raw": [
-   "제49조의3"
+   "제49조의3",
+   "제49조의3제1항"
   ],
   "occurrences": [
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 171,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
+    "line": 248,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 192,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": true,
-    "law_inferred": "default"
+    "line": 299,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 206,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
+    "line": 324,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 223,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-1. 이 단계의 비용과 꼬리표",
+    "line": 358,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 322,
-    "section": "6. 쟁점 문답 > Q5-8. 1.2배 용적률 특례를 받으려면 언제부터 준비해야 하나요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 340,
-    "section": "7. 체크리스트",
+    "line": 360,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    }
@@ -41104,7 +41303,35 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 6,
+  "count": 5,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제4조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제4조",
+  "raw": [
+   "제4조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 260,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -41124,15 +41351,23 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 280,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/garo/01-사업대상-확인.md"
+   "docs/garo/01-사업대상-확인.md",
+   "docs/garo/05-건축심의-통합심의.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -41244,19 +41479,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 275,
-    "section": "4. 조합의 세금 > 4-2. 개발부담금 준비",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 286,
-    "section": "4. 조합의 세금 > 4-3. 멸실 목적 주택 취득",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 51,
     "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
@@ -41308,7 +41530,6 @@
    }
   ],
   "pages": [
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
    "docs/garo/11-공사기간-조합운영.md"
@@ -41316,7 +41537,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 10,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -41396,13 +41617,6 @@
     "file": "docs/garo/04-시공자-선정.md",
     "line": 234,
     "section": "7. 펼쳐보기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 82,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 건축심의(법§26)",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -41606,7 +41820,6 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
@@ -41617,7 +41830,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 40,
+  "count": 39,
   "verification": {
    "status": "미대조"
   }
@@ -41994,8 +42207,8 @@
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 96,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
+    "line": 254,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    }
@@ -47775,20 +47988,21 @@
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 257,
-    "section": "3. 회계: 장부에 이렇게 적는다 > 3-3. 공통매입세액 예정 비율",
+    "line": 190,
+    "section": "4. 조합의 세금 > 4-3. 임대주택의 매각",
     "in_check_box": false
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 264,
-    "section": "4. 조합의 세금 > 4-1. 임대주택 매각의 법인세·부가세(미리 보기)",
-    "in_check_box": false
+    "line": 363,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 285,
-    "section": "4. 조합의 세금 > 4-3. 멸실 목적 주택 취득",
+    "line": 370,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -48030,6 +48244,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 370,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 734,
     "section": "9. 펼쳐보기",
@@ -48060,6 +48281,7 @@
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/redev/09-일반분양.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -48070,7 +48292,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 5,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -48083,9 +48305,29 @@
   "raw": [
    "제106조제1항",
    "조세특례제한법 시행령 제106조",
+   "조세특례제한법 시행령 제106조 제4항",
    "조특법 시행령 제106조"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 168,
+    "section": "4. 조합의 세금 > 4-1. 심의 단계 용역비의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 372,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 372,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/housing/08-시공자-계약-착공.md",
     "line": 304,
@@ -48138,15 +48380,17 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/housing/08-시공자-계약-착공.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/remodel/05-시공자-선정.md"
   ],
   "tracks": [
+   "가로주택",
    "리모델링",
    "주택조합"
   ],
-  "count": 8,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -48324,6 +48568,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 370,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 734,
     "section": "9. 펼쳐보기",
@@ -48354,6 +48605,7 @@
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/redev/09-일반분양.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -48364,7 +48616,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 5,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -48679,6 +48931,24 @@
    {
     "file": "docs/garo/04-시공자-선정.md",
     "line": 296,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 193,
+    "section": "4. 조합의 세금 > 4-3. 임대주택의 매각",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 363,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 364,
     "section": "7. 펼쳐보기",
     "in_check_box": false
    },
@@ -49194,6 +49464,7 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
@@ -49231,7 +49502,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 95,
+  "count": 98,
   "verification": {
    "status": "미대조"
   }
@@ -49271,14 +49542,28 @@
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 265,
-    "section": "4. 조합의 세금 > 4-1. 임대주택 매각의 법인세·부가세(미리 보기)",
+    "line": 191,
+    "section": "4. 조합의 세금 > 4-3. 임대주택의 매각",
     "in_check_box": false
    },
    {
     "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 285,
-    "section": "4. 조합의 세금 > 4-3. 멸실 목적 주택 취득",
+    "line": 363,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 363,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 366,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -49441,7 +49726,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 27,
+  "count": 29,
   "verification": {
    "status": "미대조"
   }
@@ -55513,33 +55798,6 @@
   }
  },
  {
-  "key": "주택법 제18조",
-  "type": "법령",
-  "law": "주택법",
-  "article": "제18조",
-  "raw": [
-   "주택법 제18조 제3항"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 109,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/garo/05-건축심의-통합심의.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
   "key": "주택법 제18조의4",
   "type": "법령",
   "law": "주택법",
@@ -56139,34 +56397,6 @@
    "주택조합"
   ],
   "count": 3,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
-  "key": "주택법 제27조",
-  "type": "법령",
-  "law": "주택법",
-  "article": "제27조",
-  "raw": [
-   "제27조 제5항"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 109,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 통합심의 확대(법§27, 2026.2.27.)",
-    "in_check_box": false,
-    "law_inferred": "line"
-   }
-  ],
-  "pages": [
-   "docs/garo/05-건축심의-통합심의.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -57233,6 +57463,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 304,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/05-사업시행계획인가.md",
     "line": 23,
     "section": "1. 사업시행계획인가의 효과 > 1-1. 인가로 정해지는 것(도정법§50·§52·§57)",
@@ -57261,16 +57498,18 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/02-추진위원회.md",
    "docs/redev/09-일반분양.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발",
    "재건축"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -60494,18 +60733,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 279,
-    "section": "4. 조합의 세금 > 4-3. 멸실 목적 주택 취득",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 287,
-    "section": "4. 조합의 세금 > 4-3. 멸실 목적 주택 취득",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 262,
     "section": "4. 조합의 세금 > 4-2. 취득세(지방세법§13의2, 지방령§28의2)",
@@ -60635,7 +60862,6 @@
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/housing/06-토지확보-매도청구.md",
@@ -60651,7 +60877,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 23,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -65601,18 +65827,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 192,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": true
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 192,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 용적률 특례 ② 정비기반시설 제공(법§49의3, 2026.2.27.)",
-    "in_check_box": true
-   },
-   {
     "file": "docs/garo/13-이전고시-청산금.md",
     "line": 181,
     "section": "4. 조합의 세금 > 4-3. 정비기반시설 기부채납과 취득세 감면",
@@ -65694,7 +65908,6 @@
    }
   ],
   "pages": [
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/housing/07-사업계획승인.md",
    "docs/redev/05-사업시행계획인가.md",
@@ -65708,7 +65921,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 15,
+  "count": 13,
   "verification": {
    "status": "미대조"
   }
@@ -67326,6 +67539,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 172,
+    "section": "4. 조합의 세금 > 4-1. 심의 단계 용역비의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 394,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/01-정비구역-지정.md",
     "line": 836,
     "section": "5. 준비위원회의 세금 > 5-2. 세목별 처리",
@@ -67363,15 +67588,17 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/reference/예규-판례.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 6,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -84319,6 +84546,39 @@
   }
  },
  {
+  "key": "공동주택과-4582",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "공동주택과-4582"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 53,
+    "section": "1. 심의 > 1-1. 건축심의와 총회의 의결(법§26, 시행령§24①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 402,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "기준-2017-법령해석소득-0189",
   "type": "예규",
   "law": "",
@@ -91647,6 +91907,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 170,
+    "section": "4. 조합의 세금 > 4-1. 심의 단계 용역비의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 391,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/05-사업시행계획인가.md",
     "line": 376,
     "section": "7. 조합의 세금 > 7-1. 설계비와 감리비의 매입세액(부가법§39·§40, 조특법§106)",
@@ -91672,14 +91944,16 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 4,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -92752,6 +93026,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 168,
+    "section": "4. 조합의 세금 > 4-1. 심의 단계 용역비의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 390,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/05-사업시행계획인가.md",
     "line": 374,
     "section": "7. 조합의 세금 > 7-1. 설계비와 감리비의 매입세액(부가법§39·§40, 조특법§106)",
@@ -92771,14 +93057,16 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/reference/예규-판례.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -100944,6 +101232,72 @@
   }
  },
  {
+  "key": "전략주택공급과-12180",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-12180"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 106,
+    "section": "2. 임대주택과 용적률 > 2-1. 임대주택의 두 종류(법§49, §43의5)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 407,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "전략주택공급과-2123",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-2123"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 77,
+    "section": "1. 심의 > 1-2. 통합심의(법§27)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 404,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "전략주택공급과-3739",
   "type": "예규",
   "law": "",
@@ -100967,6 +101321,72 @@
   ],
   "pages": [
    "docs/garo/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "전략주택공급과-4726",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-4726"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 77,
+    "section": "1. 심의 > 1-2. 통합심의(법§27)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 405,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "전략주택공급과-4757",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-4757"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 105,
+    "section": "2. 임대주택과 용적률 > 2-1. 임대주택의 두 종류(법§49, §43의5)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 406,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md"
   ],
   "tracks": [
    "가로주택"
@@ -115356,6 +115776,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 172,
+    "section": "4. 조합의 세금 > 4-1. 심의 단계 용역비의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 395,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/01-정비구역-지정.md",
     "line": 839,
     "section": "5. 준비위원회의 세금 > 5-2. 세목별 처리",
@@ -115484,6 +115916,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/04-시공자-선정.md",
@@ -115496,12 +115929,13 @@
    "docs/stages/06-분양신청-종전자산평가.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 21,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -116759,6 +117193,24 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 171,
+    "section": "4. 조합의 세금 > 4-1. 심의 단계 용역비의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 183,
+    "section": "4. 조합의 세금 > 4-2. 예정사용면적의 변경",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 392,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/02-추진위원회.md",
     "line": 791,
     "section": "7. 추진위원회의 세금 > 7-4. 매입세액의 구분",
@@ -116814,16 +117266,18 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/redev/02-추진위원회.md",
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 9,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -118349,6 +118803,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 171,
+    "section": "4. 조합의 세금 > 4-1. 심의 단계 용역비의 부가가치세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 393,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/02-추진위원회.md",
     "line": 791,
     "section": "7. 추진위원회의 세금 > 7-4. 매입세액의 구분",
@@ -118380,16 +118846,18 @@
    }
   ],
   "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/redev/02-추진위원회.md",
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -128085,18 +128553,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 293,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 307,
-    "section": "6. 쟁점 문답 > Q5-3. 심의 결과를 받은 뒤 무엇부터 해야 하나요?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 32,
     "section": "1. 쉽게 이해하기",
@@ -128146,14 +128602,13 @@
    }
   ],
   "pages": [
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 10,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -128229,6 +128684,88 @@
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "가로주택",
+   "공통"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처23-0603",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 23-0603"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 75,
+    "section": "1. 심의 > 1-2. 통합심의(법§27)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 401,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1059,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "가로주택",
+   "공통"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처23-0618",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 23-0618"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 53,
+    "section": "1. 심의 > 1-1. 건축심의와 총회의 의결(법§26, 시행령§24①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/05-건축심의-통합심의.md",
+    "line": 403,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1060,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/05-건축심의-통합심의.md",
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
@@ -128713,30 +129250,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 275,
-    "section": "4. 조합의 세금 > 4-2. 개발부담금 준비",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 286,
-    "section": "4. 조합의 세금 > 4-3. 멸실 목적 주택 취득",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 294,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/05-건축심의-통합심의.md",
-    "line": 328,
-    "section": "6. 쟁점 문답 > Q5-12. 개발부담금은 언제 생각해야 하나요?",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 139,
     "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
@@ -128847,7 +129360,6 @@
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
-   "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/10-일반분양.md",
@@ -128860,7 +129372,7 @@
    "가로주택",
    "공통"
   ],
-  "count": 24,
+  "count": 20,
   "verification": {
    "status": "가로주택 대조에서 확인(열어 본 페이지)",
    "conclusion": "법제처 26-0112(2026.3.30.) | 가로주택정비사업은 개발이익환수법상 개발부담금 부과 대상(주택법 사업계획승인 의제) | law.go.kr 해석례",
