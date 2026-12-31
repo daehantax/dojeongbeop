@@ -339,6 +339,7 @@
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
    "docs/garo/07-사업시행계획인가.md",
+   "docs/garo/11-공사기간-조합운영.md",
    "docs/owner/01-살-때.md",
    "docs/owner/02-갖고-있을-때.md",
    "docs/owner/04-팔-때.md",
@@ -448,7 +449,6 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/housing/04-조합설립인가.md",
    "docs/housing/11-공사기간-조합운영.md",
@@ -517,7 +517,6 @@
    "docs/garo/04-시공자-선정.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
-   "docs/garo/11-공사기간-조합운영.md",
    "docs/housing/10-일반분양.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/09-일반분양.md",
@@ -678,6 +677,7 @@
    "제55조",
    "제64조",
    "제77조",
+   "제88조",
    "제89조",
    "제98조",
    "제104조의4",
@@ -708,6 +708,7 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/garo/04-시공자-선정.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/12-준공-입주.md",
    "docs/guide/사업-한눈에.md",
    "docs/housing/02-조합원-모집신고.md",
@@ -1192,7 +1193,6 @@
    "docs/garo/03-조합설립인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
-   "docs/garo/11-공사기간-조합운영.md",
    "docs/guide/사업-한눈에.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/04-조합설립인가.md",
@@ -1429,7 +1429,6 @@
    "제89조"
   ],
   "pages": [
-   "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/index.md",
    "docs/guide/사업-한눈에.md",
@@ -1666,6 +1665,7 @@
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/10-일반분양.md",
+   "docs/garo/11-공사기간-조합운영.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/03-가입-가입비.md",
@@ -2037,12 +2037,19 @@
   ],
   "articles_cited": [
    "제4조",
+   "제4조의3",
    "제6조",
+   "제7조",
    "제8조",
    "제9조",
+   "제11조",
+   "제12조",
    "제13조",
    "제14조",
-   "제18조"
+   "제18조",
+   "제20조",
+   "제24조",
+   "제29조"
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
@@ -2149,8 +2156,7 @@
    "제59조",
    "제60조",
    "제61조",
-   "제113조의2",
-   "제113조의3"
+   "제62조"
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
@@ -2187,7 +2193,6 @@
   ],
   "articles_cited": [
    "제3조",
-   "제4조",
    "제17조",
    "제18조",
    "제20조",
@@ -2220,7 +2225,6 @@
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/10-일반분양.md",
-   "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/garo/index.md"
   ]
