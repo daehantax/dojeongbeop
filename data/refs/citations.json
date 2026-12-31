@@ -7537,6 +7537,18 @@
     "line": 162,
     "section": "ㅈ",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 365,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 376,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -7545,16 +7557,18 @@
    "docs/redev/14-해산-청산.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 13,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -28867,6 +28881,41 @@
   }
  },
  {
+  "key": "민법 제32조",
+  "type": "법령",
+  "law": "민법",
+  "article": "제32조",
+  "raw": [
+   "민법 제32조",
+   "제32조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 158,
+    "section": "3. 세금 > 3-2. 청산소득(법인세법§4①, §79)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 324,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/remodel/14-해산-청산.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "민법 제379조",
   "type": "법령",
   "law": "민법",
@@ -29621,17 +29670,26 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 302,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/housing/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -32024,17 +32082,32 @@
     "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 321,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 322,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/housing/04-조합설립인가.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/02-추진위원회.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -32186,6 +32259,20 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 321,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 326,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -32194,6 +32281,7 @@
    "docs/housing/14-해산-청산.md",
    "docs/redev/09-일반분양.md",
    "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/10-공사기간-조합운영.md",
@@ -32206,7 +32294,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 15,
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -32233,17 +32321,26 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 332,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/housing/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -32888,17 +32985,26 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 334,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/housing/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -32911,7 +33017,8 @@
   "raw": [
    "법인세법 제79조",
    "법인세법 제79조 제6항",
-   "제79조"
+   "제79조",
+   "제79조제1항"
   ],
   "occurrences": [
    {
@@ -32945,19 +33052,42 @@
     "line": 141,
     "section": "3. 세금 > 3-1. 마지막 소득의 신고",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 321,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 344,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 354,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/garo/14-해산-청산.md",
    "docs/housing/14-해산-청산.md",
-   "docs/redev/14-해산-청산.md"
+   "docs/redev/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "주택조합"
   ],
-  "count": 5,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -32977,15 +33107,31 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 321,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 352,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/garo/14-해산-청산.md"
+   "docs/garo/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
-   "가로주택"
+   "가로주택",
+   "리모델링"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -33005,15 +33151,31 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 321,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 358,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/garo/14-해산-청산.md"
+   "docs/garo/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
-   "가로주택"
+   "가로주택",
+   "리모델링"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -33077,17 +33239,33 @@
     "line": 347,
     "section": "7. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 321,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 334,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/housing/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 7,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -44567,15 +44745,24 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 368,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
-   "docs/redev/14-해산-청산.md"
+   "docs/redev/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
+   "리모델링",
    "재개발"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -44710,17 +44897,32 @@
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 365,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 372,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재건축"
   ],
-  "count": 4,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -45087,19 +45289,40 @@
     "line": 576,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 365,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 368,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 374,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/redev/14-해산-청산.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 6,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -46404,6 +46627,18 @@
     "line": 576,
     "section": "3. 확정 규칙 10개 > 규칙 9. 잔여재산 분배와 청산금의 원천징수(소득법§17②)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 365,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 366,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -46411,15 +46646,17 @@
    "docs/garo/14-해산-청산.md",
    "docs/housing/11-공사기간-조합운영.md",
    "docs/issues/핵심-쟁점.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 9,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -50529,6 +50766,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 151,
+    "section": "3. 세금 > 3-2. 청산소득(법인세법§4①, §79)",
+    "in_check_box": false
+   },
+   {
     "file": "docs/remodel/index.md",
     "line": 24,
     "section": "재건축과 무엇이 다른가",
@@ -50566,6 +50809,7 @@
    "docs/remodel/03-조합설립.md",
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/remodel/index.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/03-조합설립.md",
@@ -50583,7 +50827,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 82,
+  "count": 83,
   "verification": {
    "status": "미대조"
   }
@@ -52871,7 +53115,8 @@
   "law": "주택법 시행령",
   "article": "제11조",
   "raw": [
-   "제11조"
+   "제11조",
+   "제11조제1항"
   ],
   "occurrences": [
    {
@@ -52880,15 +53125,23 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 312,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/remodel/03-조합설립.md"
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "리모델링"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -53020,6 +53273,34 @@
    "리모델링"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "주택법 시행령 제14조의2",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제14조의2",
+  "raw": [
+   "제14조의2제4항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 318,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/remodel/14-해산-청산.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -53501,6 +53782,19 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 311,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 312,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -53516,13 +53810,14 @@
    "docs/housing/14-해산-청산.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/remodel/02-추진위원회.md",
-   "docs/remodel/03-조합설립.md"
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 47,
+  "count": 49,
   "verification": {
    "status": "미대조"
   }
@@ -53977,6 +54272,20 @@
     "section": "1. 결의와 설립인가 > 1-4. 2027.3.9.부터 달라지는 것",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 311,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 318,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -53985,13 +54294,14 @@
    "docs/housing/07-사업계획승인.md",
    "docs/housing/14-해산-청산.md",
    "docs/housing/15-리모델링주택조합.md",
-   "docs/remodel/03-조합설립.md"
+   "docs/remodel/03-조합설립.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 9,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -55883,6 +56193,20 @@
     "law_inferred": "section"
    },
    {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 292,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 306,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/remodel/15-부록-입주자대표회의.md",
     "line": 34,
     "section": "2. 조합 방식과 비교",
@@ -55909,6 +56233,7 @@
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/remodel/10-일반분양.md",
    "docs/remodel/11-공사기간-조합운영.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/remodel/15-부록-입주자대표회의.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
@@ -55917,7 +56242,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 56,
+  "count": 58,
   "verification": {
    "status": "미대조"
   }
@@ -56810,23 +57135,30 @@
    },
    {
     "file": "docs/remodel/14-해산-청산.md",
-    "line": 24,
-    "section": "1. 쉽게 이해하기",
+    "line": 291,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/remodel/14-해산-청산.md",
-    "line": 43,
-    "section": "2. 실무: 조합이 할 일",
+    "line": 292,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
    {
     "file": "docs/remodel/14-해산-청산.md",
-    "line": 83,
-    "section": "6. 쟁점 문답 > Q14-1. 리모델링주택조합도 해산 총회 3년 규정이 있나요?",
+    "line": 306,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 308,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -56845,7 +57177,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 31,
+  "count": 32,
   "verification": {
    "status": "미대조"
   }
@@ -56996,20 +57328,6 @@
     "law_inferred": "section"
    },
    {
-    "file": "docs/remodel/14-해산-청산.md",
-    "line": 31,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/remodel/14-해산-청산.md",
-    "line": 42,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": false,
-    "law_inferred": "section"
-   },
-   {
     "file": "docs/remodel/15-부록-입주자대표회의.md",
     "line": 38,
     "section": "2. 조합 방식과 비교",
@@ -57032,14 +57350,13 @@
    "docs/housing/14-해산-청산.md",
    "docs/remodel/02-추진위원회.md",
    "docs/remodel/11-공사기간-조합운영.md",
-   "docs/remodel/14-해산-청산.md",
    "docs/remodel/15-부록-입주자대표회의.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 24,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -59622,6 +59939,27 @@
     "line": 221,
     "section": "7. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 294,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 308,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 308,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -59636,6 +59974,7 @@
    "docs/remodel/10-일반분양.md",
    "docs/remodel/11-공사기간-조합운영.md",
    "docs/remodel/12-사용검사-입주.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
@@ -59644,7 +59983,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 32,
+  "count": 35,
   "verification": {
    "status": "미대조"
   }
@@ -60653,6 +60992,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 292,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/remodel/15-부록-입주자대표회의.md",
     "line": 15,
     "section": "",
@@ -60687,13 +61033,14 @@
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/remodel/11-공사기간-조합운영.md",
    "docs/remodel/12-사용검사-입주.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/remodel/15-부록-입주자대표회의.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 47,
+  "count": 48,
   "verification": {
    "status": "미대조"
   }
@@ -61330,18 +61677,6 @@
     "law_inferred": "section"
    },
    {
-    "file": "docs/remodel/14-해산-청산.md",
-    "line": 22,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/remodel/14-해산-청산.md",
-    "line": 41,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": false
-   },
-   {
     "file": "docs/remodel/15-부록-입주자대표회의.md",
     "line": 35,
     "section": "2. 조합 방식과 비교",
@@ -61361,14 +61696,13 @@
    "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/09-이주-착공-2차안전진단.md",
    "docs/remodel/13-권리확정-등기-정산.md",
-   "docs/remodel/14-해산-청산.md",
    "docs/remodel/15-부록-입주자대표회의.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 20,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -61446,6 +61780,7 @@
   "article": "제7조",
   "raw": [
    "제7조",
+   "제7조 제1항",
    "제7조 제2항",
    "제7조 제8항"
   ],
@@ -61505,6 +61840,27 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 29,
+    "section": "1. 해산 > 1-1. 해산총회를 여는 때(법§14의2, 시행령§25의2①)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 291,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 306,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -61512,13 +61868,14 @@
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/14-해산-청산.md",
    "docs/housing/15-리모델링주택조합.md",
-   "docs/remodel/07-권리변동계획-허가.md"
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 8,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -98633,25 +98990,17 @@
     "line": 846,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
-   },
-   {
-    "file": "docs/remodel/14-해산-청산.md",
-    "line": 77,
-    "section": "5. 예규·판례",
-    "in_check_box": false
    }
   ],
   "pages": [
    "docs/reference/예규-판례.md",
-   "docs/remodel/14-해산-청산.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
   "tracks": [
    "공통",
-   "리모델링",
    "재건축"
   ],
-  "count": 4,
+  "count": 3,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 42,
@@ -99340,6 +99689,18 @@
     "line": 317,
     "section": "7. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 175,
+    "section": "3. 세금 > 3-3. 나누는 돈의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 384,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -99349,6 +99710,7 @@
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
    "docs/remodel/13-권리확정-등기-정산.md",
+   "docs/remodel/14-해산-청산.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
@@ -99359,7 +99721,7 @@
    "리모델링",
    "재건축"
   ],
-  "count": 17,
+  "count": 19,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 160,
@@ -119233,29 +119595,21 @@
     "line": 49,
     "section": "1. 법인세",
     "in_check_box": false
-   },
-   {
-    "file": "docs/remodel/14-해산-청산.md",
-    "line": 78,
-    "section": "5. 예규·판례",
-    "in_check_box": false
    }
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
-   "docs/remodel/14-해산-청산.md",
    "docs/stages/05-사업시행계획인가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
   "tracks": [
    "공통",
-   "리모델링",
    "재건축"
   ],
-  "count": 15,
+  "count": 14,
   "verification": {
    "status": "고칠 것",
    "verified_number": "대법원 2008두17479",
@@ -124161,19 +124515,37 @@
     "line": 1070,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 126,
+    "section": "2. 청산 > 2-3. 돈이 모자랄 때",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 385,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/14-해산-청산.md",
-   "docs/reference/예규-판례.md"
+   "docs/reference/예규-판례.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "주택조합"
   ],
-  "count": 4,
+  "count": 6,
   "verification": {
-   "status": "미대조"
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
@@ -132978,19 +133350,37 @@
     "line": 1072,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 62,
+    "section": "1. 해산 > 1-3. 해산인가(법§11①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 387,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/14-해산-청산.md",
-   "docs/reference/예규-판례.md"
+   "docs/reference/예규-판례.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "주택조합"
   ],
-  "count": 4,
+  "count": 6,
   "verification": {
-   "status": "미대조"
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
@@ -135275,19 +135665,37 @@
     "line": 1073,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 25,
+    "section": "1. 해산 > 1-1. 해산총회를 여는 때(법§14의2, 시행령§25의2①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/14-해산-청산.md",
+    "line": 386,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
    "docs/housing/14-해산-청산.md",
-   "docs/reference/예규-판례.md"
+   "docs/reference/예규-판례.md",
+   "docs/remodel/14-해산-청산.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "주택조합"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
-   "status": "미대조"
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
