@@ -1,4 +1,4 @@
--- 검토 14차: 사업 중간에 프로그램을 들여온 조합의 자료 이전, 경기 표준 예산과목 고치기입니다.
+-- 검토 14차: 사업 중간에 프로그램을 들여온 조합의 자료 이전, 경기 표준 예산과목, 손실보상비 세목 고치기입니다.
 -- 하나라도 어긋나면 아무것도 바뀌지 않습니다. 두 번 실행하면 "이미 적용되어 있습니다"라고 나오고 멈춥니다.
 begin;
 do $chk$ begin
@@ -29,6 +29,7 @@ select pg_temp.fx('budget_item_catalog(text)', $o$  from al order by ord, n$o$, 
                                                                              '기타일반운영비', '세금과공과금', '기타제세공과금', '기타상가운영비')
   order by ord, n$n$);
 select pg_temp.fx('cash_std(uuid,date,date)', $o$ll then substr(i.code, length(i.parent_code) + 2) end, c.$o$, $n$ll then case when i.code like i.parent_code || '-%' then substr(i.code, length(i.parent_code) + 2) else regexp_replace(i.code, '^.*-', '') end end, c.$n$);
+select pg_temp.fx('comp_pay(uuid,date,text)', $o$ 0 then a.budget_code end, ca$o$, $n$ 0 then case when a.code = '179' then '사업비-각종보상비-손실보상비-' || case c.kind when 'business' then '영업손실보상' else '기타손실보상' end else a.budget_code end end, ca$n$);
 select pg_temp.fx('fiscal_periods(uuid)', $o$  select seq, kind, (row_number() over (partition by seq order by yr))::int,
          stage_label(kind) || ' 제' || row_number() over (partition by seq order by yr) || '기',$o$, $n$  select seq, kind, (row_number() over (partition by seq order by yr))::int + first_n - 1,
          stage_label(kind) || ' 제' || (row_number() over (partition by seq order by yr) + first_n - 1) || '기',$n$);
