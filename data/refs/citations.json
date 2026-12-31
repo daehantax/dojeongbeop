@@ -3059,7 +3059,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 870,
+    "line": 871,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "other"
@@ -4179,7 +4179,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 880,
+    "line": 881,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -6459,7 +6459,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 986,
+    "line": 987,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -7219,7 +7219,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 833,
+    "line": 834,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -7494,6 +7494,12 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 75,
+    "section": "2. 새 건축물의 취득세 > 2-2. 세율과 감면",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/11-준공-입주.md",
     "line": 256,
     "section": "4. 조합의 세금 > 4-2. 신축 건물의 취득세: 세율과 감면",
@@ -7532,6 +7538,7 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/redev/12-이전고시.md",
@@ -7539,11 +7546,12 @@
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -7559,6 +7567,13 @@
    "제5조 제1항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 75,
+    "section": "2. 새 건축물의 취득세 > 2-2. 세율과 감면",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/stages/11-준공-입주.md",
     "line": 256,
@@ -7587,17 +7602,19 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/redev/11-준공-입주.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -8860,7 +8877,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1051,
+    "line": 1052,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "line"
@@ -11751,6 +11768,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 349,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/06-분양신청-종전자산평가.md",
     "line": 659,
     "section": "10. 펼쳐보기",
@@ -11801,16 +11825,18 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/redev/13-청산금-현금청산.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -12885,7 +12911,6 @@
   "law": "도시 및 주거환경정비법",
   "article": "제104조의7",
   "raw": [
-   "제104조의7 제3항",
    "제104조의7 제4항",
    "제104조의7제2항"
   ],
@@ -12898,13 +12923,6 @@
     "law_inferred": "range"
    },
    {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 156,
-    "section": "4. 조합의 세금 > 4-6. 조합원분 공급과 부가가치세",
-    "in_check_box": true,
-    "law_inferred": "range"
-   },
-   {
     "file": "docs/garo/14-해산-청산.md",
     "line": 218,
     "section": "4. 조합의 세금 > 4-3. 2차 납세의무(조특법 제104조의7 제4항)",
@@ -12914,13 +12932,12 @@
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
-   "docs/garo/12-준공-입주.md",
    "docs/garo/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -13043,7 +13060,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 988,
+    "line": 989,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -13173,13 +13190,6 @@
     "law_inferred": "line"
    },
    {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 67,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 준공 회계감사와 입주 관리",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
     "file": "docs/garo/14-해산-청산.md",
     "line": 83,
     "section": "2. 실무: 조합이 할 일 > 2-1. 재건축 장에서 옮기면 안 되는 것",
@@ -13201,7 +13211,6 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/12-준공-입주.md",
    "docs/garo/14-해산-청산.md",
    "docs/stages/14-해산-청산.md"
   ],
@@ -13209,7 +13218,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 7,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -13354,19 +13363,6 @@
     "law_inferred": "range"
    },
    {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 67,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 준공 회계감사와 입주 관리",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 88,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
     "file": "docs/stages/02-추진위원회.md",
     "line": 299,
     "section": "3. 추진위원회의 운영 > 3-4. 주민총회(운영규정안§20~§22)",
@@ -13464,7 +13460,6 @@
    "docs/accounting/회계처리-기준.md",
    "docs/articles/038-조합의-법인격.md",
    "docs/garo/11-공사기간-조합운영.md",
-   "docs/garo/12-준공-입주.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/05-사업시행계획인가.md",
@@ -13477,7 +13472,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 22,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -13522,13 +13517,6 @@
     "law_inferred": "line"
    },
    {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 67,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 준공 회계감사와 입주 관리",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
     "file": "docs/garo/14-해산-청산.md",
     "line": 83,
     "section": "2. 실무: 조합이 할 일 > 2-1. 재건축 장에서 옮기면 안 되는 것",
@@ -13560,7 +13548,6 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/12-준공-입주.md",
    "docs/garo/14-해산-청산.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/14-해산-청산.md"
@@ -13569,7 +13556,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 9,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -14079,13 +14066,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 887,
+    "line": 888,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 906,
+    "line": 907,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "section"
@@ -14654,7 +14641,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1063,
+    "line": 1064,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -16177,7 +16164,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 896,
+    "line": 897,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "section"
@@ -19166,7 +19153,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1055,
+    "line": 1056,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -23946,14 +23933,14 @@
   "occurrences": [
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 184,
+    "line": 178,
     "section": "4. 조합의 세금 > 4-3. 정비기반시설 기부채납과 취득세 감면",
     "in_check_box": true,
     "law_inferred": "range"
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 199,
+    "line": 192,
     "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
     "in_check_box": false,
     "law_inferred": "range"
@@ -24036,13 +24023,6 @@
     "line": 358,
     "section": "8. 펼쳐보기",
     "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 137,
-    "section": "4. 조합의 세금 > 4-4. 지특법 감면이 없는 이유",
-    "in_check_box": false,
-    "law_inferred": "range"
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
@@ -24501,7 +24481,6 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/garo/04-시공자-선정.md",
    "docs/garo/06-분양신청-종전자산평가.md",
-   "docs/garo/12-준공-입주.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/guide/이-책을-보는-법.md",
    "docs/owner/05-물려줄-때.md",
@@ -24527,35 +24506,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 72,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
-  "key": "도시 및 주거환경정비법 제74조의2",
-  "type": "법령",
-  "law": "도시 및 주거환경정비법",
-  "article": "제74조의2",
-  "raw": [
-   "제74조의2"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 135,
-    "section": "4. 조합의 세금 > 4-4. 지특법 감면이 없는 이유",
-    "in_check_box": false,
-    "law_inferred": "line"
-   }
-  ],
-  "pages": [
-   "docs/garo/12-준공-입주.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
+  "count": 71,
   "verification": {
    "status": "미대조"
   }
@@ -25665,15 +25616,17 @@
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 63,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 준공인가(제39조)",
-    "in_check_box": false
+    "line": 291,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 88,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
-    "in_check_box": false
+    "line": 293,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
    },
    {
     "file": "docs/stages/02-추진위원회.md",
@@ -25831,6 +25784,7 @@
   "law": "도시 및 주거환경정비법",
   "article": "제85조",
   "raw": [
+   "도정법 제85조",
    "제85조",
    "제85조 제1항",
    "제85조 제2항",
@@ -25853,17 +25807,16 @@
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 63,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 준공인가(제39조)",
-    "in_check_box": false,
-    "law_inferred": "line"
+    "line": 290,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 88,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
+    "line": 291,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "line"
+    "law_inferred": "range"
    },
    {
     "file": "docs/stages/14-해산-청산.md",
@@ -25975,7 +25928,7 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 213,
+    "line": 206,
     "section": "6. 쟁점 문답 > Q13-1. 가로주택 이전고시도 도정법 제86조를 따르나요?",
     "in_check_box": false
    },
@@ -26810,7 +26763,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 795,
+    "line": 796,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -27008,7 +26961,7 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 232,
+    "line": 225,
     "section": "6. 쟁점 문답 > Q13-8. 청산금을 5년 안에 안 받으면 사라지나요?",
     "in_check_box": false
    },
@@ -27951,6 +27904,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 349,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/11-준공-입주.md",
     "line": 546,
     "section": "7. 펼쳐보기",
@@ -27959,12 +27919,14 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -28474,7 +28436,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1010,
+    "line": 1011,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -28676,7 +28638,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 933,
+    "line": 934,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -33577,7 +33539,6 @@
   "article": "제82조",
   "raw": [
    "부가가치세법 시행령 제82조",
-   "부가세법 시행령 제82조",
    "제82조"
   ],
   "occurrences": [
@@ -33598,12 +33559,6 @@
     "file": "docs/garo/07-사업시행계획인가.md",
     "line": 412,
     "section": "8. 펼쳐보기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 161,
-    "section": "4. 조합의 세금 > 4-7. 준공 연도 법인세·부가세 정산",
     "in_check_box": false
    },
    {
@@ -33656,7 +33611,6 @@
    "docs/accounting/회계처리-기준.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
-   "docs/garo/12-준공-입주.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/issues/핵심-쟁점.md",
    "docs/stages/07-관리처분계획인가.md",
@@ -33669,7 +33623,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 11,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -35489,6 +35443,76 @@
   }
  },
  {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 시행규칙 제7조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법 시행규칙",
+  "article": "제7조",
+  "raw": [
+   "제7조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 246,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/12-준공-입주.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제13조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
+  "article": "제13조",
+  "raw": [
+   "제13조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 246,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 259,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/12-준공-입주.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제17조",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
@@ -35574,16 +35598,24 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 319,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/garo/02-조합설립-준비.md",
-   "docs/garo/04-시공자-선정.md"
+   "docs/garo/04-시공자-선정.md",
+   "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 5,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -35595,6 +35627,7 @@
   "article": "제20조",
   "raw": [
    "소규모주택정비법 시행령 제20조",
+   "제20조",
    "제20조 제2항",
    "제20조 제4항",
    "제20조제2항"
@@ -35632,15 +35665,23 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 349,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/garo/02-조합설립-준비.md"
+   "docs/garo/02-조합설립-준비.md",
+   "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 5,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -36231,6 +36272,34 @@
   }
  },
  {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제36조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
+  "article": "제36조",
+  "raw": [
+   "제36조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 273,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/12-준공-입주.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제38조의6",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
@@ -36418,6 +36487,34 @@
   }
  },
  {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제10조의3",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제10조의3",
+  "raw": [
+   "제10조의3제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 319,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/12-준공-입주.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 제11조",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
@@ -36534,7 +36631,8 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제13조",
   "raw": [
-   "제13조"
+   "제13조",
+   "제13조제1항"
   ],
   "occurrences": [
    {
@@ -36543,15 +36641,30 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 273,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/garo/01-사업대상-확인.md"
+   "docs/garo/01-사업대상-확인.md",
+   "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -36590,7 +36703,8 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제14조",
   "raw": [
-   "제14조"
+   "제14조",
+   "제14조제1항"
   ],
   "occurrences": [
    {
@@ -36599,15 +36713,23 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 259,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/garo/11-공사기간-조합운영.md"
+   "docs/garo/11-공사기간-조합운영.md",
+   "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -38802,6 +38924,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 279,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/stages/12-이전고시.md",
     "line": 461,
     "section": "7. 펼쳐보기",
@@ -38818,13 +38947,14 @@
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/10-일반분양.md",
    "docs/garo/11-공사기간-조합운영.md",
+   "docs/garo/12-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
    "재건축"
   ],
-  "count": 24,
+  "count": 25,
   "verification": {
    "status": "미대조"
   }
@@ -38968,6 +39098,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 257,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/13-이전고시-청산금.md",
     "line": 165,
     "section": "4. 조합의 세금 > 4-1. 재건축부담금은 없습니다",
@@ -38976,7 +39113,7 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 195,
+    "line": 189,
     "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
     "in_check_box": false,
     "law_inferred": "default"
@@ -39019,6 +39156,7 @@
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/10-일반분양.md",
    "docs/garo/11-공사기간-조합운영.md",
+   "docs/garo/12-준공-입주.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/index.md",
    "docs/stages/13-청산금-재건축부담금.md"
@@ -39027,7 +39165,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 20,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -39173,12 +39311,6 @@
     "law_inferred": "default"
    },
    {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 152,
-    "section": "4. 조합의 세금 > 4-6. 조합원분 공급과 부가가치세",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/14-해산-청산.md",
     "line": 56,
     "section": "1. 쉽게 이해하기 > 1-3. 남은 돈의 세 가지 이름(재건축과 같음)",
@@ -39205,14 +39337,13 @@
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
-   "docs/garo/12-준공-입주.md",
    "docs/garo/14-해산-청산.md",
    "docs/garo/index.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 22,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -39393,13 +39524,6 @@
     "law_inferred": "default"
    },
    {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 152,
-    "section": "4. 조합의 세금 > 4-6. 조합원분 공급과 부가가치세",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
     "file": "docs/garo/13-이전고시-청산금.md",
     "line": 95,
     "section": "2. 실무: 조합이 할 일 > 2-4. 1+1 조합원의 60㎡ 소형주택 전매 제한",
@@ -39414,14 +39538,14 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 226,
+    "line": 219,
     "section": "6. 쟁점 문답 > Q13-6. 1+1로 받은 59㎡는 언제부터 팔 수 있나요?",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 229,
+    "line": 222,
     "section": "6. 쟁점 문답 > Q13-7. 다가구주택을 가졌는데 몇 채까지 받을 수 있나요?",
     "in_check_box": false,
     "law_inferred": "default"
@@ -39431,13 +39555,12 @@
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
-   "docs/garo/12-준공-입주.md",
    "docs/garo/13-이전고시-청산금.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 19,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -39705,13 +39828,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1068,
+    "line": 1069,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1068,
+    "line": 1069,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "line"
@@ -39988,6 +40111,20 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 246,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/14-해산-청산.md",
     "line": 99,
     "section": "2. 실무: 조합이 할 일 > 2-3. 매도청구 공탁금 정리",
@@ -40050,14 +40187,14 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1068,
+    "line": 1069,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1068,
+    "line": 1069,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "line"
@@ -40069,6 +40206,7 @@
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
+   "docs/garo/12-준공-입주.md",
    "docs/garo/14-해산-청산.md",
    "docs/reference/예규-판례.md"
   ],
@@ -40076,7 +40214,7 @@
    "가로주택",
    "공통"
   ],
-  "count": 31,
+  "count": 33,
   "verification": {
    "status": "미대조"
   }
@@ -40271,8 +40409,8 @@
   "raw": [
    "소규모주택정비법 제39조",
    "제39조",
-   "제39조 제5항",
-   "제39조 제6항"
+   "제39조제3항",
+   "제39조제5항"
   ],
   "occurrences": [
    {
@@ -40291,48 +40429,37 @@
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 18,
-    "section": "",
+    "line": 246,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 46,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 53,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 준공인가(제39조)",
+    "line": 247,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 55,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 준공인가(제39조)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 60,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 준공인가(제39조)",
+    "line": 257,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 61,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 준공인가(제39조)",
+    "line": 273,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 87,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
-    "in_check_box": false
+    "line": 275,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
@@ -40358,7 +40485,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 11,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -40449,7 +40576,6 @@
   "raw": [
    "소규모주택정비법 제40조",
    "소규모주택정비법 제40조 제2항",
-   "소규모주택정비법 제40조 제5항",
    "제40조",
    "제40조 제1항",
    "제40조 제2항",
@@ -40496,14 +40622,15 @@
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 193,
-    "section": "6. 쟁점 문답 > Q12-4. 소규모주택정비법 제40조 제5항의 환지 의제로 해결되지 않나요?",
-    "in_check_box": false
+    "line": 246,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 194,
-    "section": "6. 쟁점 문답 > Q12-4. 소규모주택정비법 제40조 제5항의 환지 의제로 해결되지 않나요?",
+    "line": 257,
+    "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -40660,20 +40787,20 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 214,
+    "line": 207,
     "section": "6. 쟁점 문답 > Q13-1. 가로주택 이전고시도 도정법 제86조를 따르나요?",
     "in_check_box": false
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 217,
+    "line": 210,
     "section": "6. 쟁점 문답 > Q13-2. 이전고시가 나면 조합원은 언제 새 집 주인이 되나요?",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 248,
+    "line": 241,
     "section": "7. 체크리스트",
     "in_check_box": false,
     "law_inferred": "default"
@@ -40822,7 +40949,7 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 220,
+    "line": 213,
     "section": "6. 쟁점 문답 > Q13-3. 청산금을 미리 나눠 받을 수 있나요?",
     "in_check_box": false,
     "law_inferred": "default"
@@ -41093,6 +41220,34 @@
   }
  },
  {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제47조의2",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제47조의2",
+  "raw": [
+   "제47조의2"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 80,
+    "section": "2. 새 건축물의 취득세 > 2-2. 세율과 감면",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/12-준공-입주.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 제49조",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
@@ -41301,6 +41456,7 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제4조",
   "raw": [
+   "제4조",
    "제4조제1항",
    "제4조제5항"
   ],
@@ -41325,16 +41481,24 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 307,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/garo/05-건축심의-통합심의.md",
-   "docs/garo/08-매도청구-현금청산.md"
+   "docs/garo/08-매도청구-현금청산.md",
+   "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -41584,15 +41748,23 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 255,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md"
+   "docs/garo/07-사업시행계획인가.md",
+   "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -41729,19 +41901,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 63,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 준공인가(제39조)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 88,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/garo/13-이전고시-청산금.md",
     "line": 28,
     "section": "1. 쉽게 이해하기",
@@ -41835,14 +41994,13 @@
    "docs/garo/06-분양신청-종전자산평가.md",
    "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
-   "docs/garo/12-준공-입주.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 32,
+  "count": 30,
   "verification": {
    "status": "미대조"
   }
@@ -41853,6 +42011,7 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제57조",
   "raw": [
+   "제57조",
    "제57조제2항"
   ],
   "occurrences": [
@@ -41862,15 +42021,23 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 293,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/garo/10-일반분양.md"
+   "docs/garo/10-일반분양.md",
+   "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -42169,8 +42336,6 @@
   "article": "제7조",
   "raw": [
    "제7조",
-   "제7조 제16항",
-   "제7조 제8항",
    "제7조제1항"
   ],
   "occurrences": [
@@ -42194,81 +42359,16 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 28,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 29,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 37,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 37,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 40,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 40,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 123,
-    "section": "4. 조합의 세금 > 4-1. 일반분양분·미분양분 신축 건물",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 173,
-    "section": "4. 조합의 세금 > 4-2. 조합 몫 토지의 취득세",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 197,
-    "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
-    "in_check_box": false,
-    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
-   "docs/garo/11-공사기간-조합운영.md",
-   "docs/garo/12-준공-입주.md",
-   "docs/garo/13-이전고시-청산금.md"
+   "docs/garo/11-공사기간-조합운영.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 12,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -42434,17 +42534,25 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 325,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/10-일반분양.md",
-   "docs/garo/11-공사기간-조합운영.md"
+   "docs/garo/11-공사기간-조합운영.md",
+   "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -43353,34 +43461,6 @@
   ],
   "tracks": [
    "공통"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
-  "key": "소득세법 시행령 제166조",
-  "type": "법령",
-  "law": "소득세법 시행령",
-  "article": "제166조",
-  "raw": [
-   "제166조 제1항"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 181,
-    "section": "5. 예규·판례",
-    "in_check_box": false,
-    "law_inferred": "range"
-   }
-  ],
-  "pages": [
-   "docs/garo/12-준공-입주.md"
-  ],
-  "tracks": [
-   "가로주택"
   ],
   "count": 1,
   "verification": {
@@ -47408,13 +47488,13 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 195,
+    "line": 189,
     "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
     "in_check_box": false
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 223,
+    "line": 216,
     "section": "6. 쟁점 문답 > Q13-4. 가로주택에도 재건축부담금이 나오나요?",
     "in_check_box": false
    },
@@ -48996,20 +49076,8 @@
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 149,
-    "section": "4. 조합의 세금 > 4-6. 조합원분 공급과 부가가치세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 172,
-    "section": "4. 조합의 세금 > 4-7. 준공 연도 법인세·부가세 정산",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 197,
-    "section": "6. 쟁점 문답 > Q12-9. 조합원분 아파트에 세금계산서를 발행하나요?",
+    "line": 190,
+    "section": "4. 준공한 해의 다른 세금",
     "in_check_box": false
    },
    {
@@ -49413,7 +49481,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 86,
+  "count": 84,
   "verification": {
    "status": "미대조"
   }
@@ -49864,13 +49932,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 834,
-    "section": "4. 배당·청산·경정청구",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 838,
+    "line": 835,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -49882,13 +49944,19 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 841,
+    "line": 840,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 841,
+    "line": 842,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 842,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false,
     "law_inferred": "line"
@@ -60397,6 +60465,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 300,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 375,
     "section": "6. 조합의 세금 > 6-5. 이주비와 취득세",
@@ -60563,6 +60638,7 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/07-사업계획승인.md",
@@ -60576,11 +60652,12 @@
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 26,
+  "count": 27,
   "verification": {
    "status": "미대조"
   }
@@ -62238,6 +62315,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 309,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/05-사업시행계획인가.md",
     "line": 510,
     "section": "7. 조합의 세금 > 7-6. 취득세",
@@ -62252,14 +62336,16 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "재건축",
    "주택조합"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -62303,6 +62389,19 @@
    "지방세법 제10조의4 제1항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 300,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 305,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
    {
     "file": "docs/stages/11-준공-입주.md",
     "line": 266,
@@ -62383,6 +62482,7 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/07-사업계획승인.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/15-리모델링주택조합.md",
@@ -62390,11 +62490,12 @@
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "리모델링",
    "재건축",
    "주택조합"
   ],
-  "count": 12,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -62439,6 +62540,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 309,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/housing/12-사용검사-입주.md",
     "line": 369,
     "section": "8. 펼쳐보기",
@@ -62482,15 +62590,17 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/remodel/12-사용검사-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "리모델링",
    "주택조합"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -62586,15 +62696,36 @@
   "occurrences": [
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 121,
-    "section": "4. 조합의 세금 > 4-1. 일반분양분·미분양분 신축 건물",
+    "line": 75,
+    "section": "2. 새 건축물의 취득세 > 2-2. 세율과 감면",
     "in_check_box": false
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 167,
-    "section": "4. 조합의 세금 > 4-7. 준공 연도 법인세·부가세 정산",
+    "line": 300,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 301,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 309,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 315,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/stages/05-사업시행계획인가.md",
@@ -62755,7 +62886,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 23,
+  "count": 26,
   "verification": {
    "status": "미대조"
   }
@@ -62852,6 +62983,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 315,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/redev/05-사업시행계획인가.md",
     "line": 319,
     "section": "6. 세금 > 6-3. 대지 조성용 부동산의 취득세 감면(지특법§74⑤)",
@@ -62895,6 +63033,7 @@
   ],
   "pages": [
    "docs/garo/08-매도청구-현금청산.md",
+   "docs/garo/12-준공-입주.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/12-사용검사-입주.md",
@@ -62905,7 +63044,7 @@
    "재개발",
    "주택조합"
   ],
-  "count": 8,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -62940,6 +63079,13 @@
    {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 289,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 315,
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
@@ -63001,6 +63147,7 @@
   ],
   "pages": [
    "docs/garo/08-매도청구-현금청산.md",
+   "docs/garo/12-준공-입주.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/reference/예규-판례.md",
@@ -63012,7 +63159,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 11,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -63027,6 +63174,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 315,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/housing/12-사용검사-입주.md",
     "line": 375,
     "section": "8. 펼쳐보기",
@@ -63035,12 +63189,14 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/12-사용검사-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "주택조합"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -63055,6 +63211,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 315,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/housing/12-사용검사-입주.md",
     "line": 375,
     "section": "8. 펼쳐보기",
@@ -63063,12 +63226,14 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/12-사용검사-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "주택조합"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -63103,6 +63268,13 @@
     "line": 410,
     "section": "7. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 75,
+    "section": "2. 새 건축물의 취득세 > 2-2. 세율과 감면",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/stages/11-준공-입주.md",
@@ -63140,6 +63312,7 @@
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
+   "docs/garo/12-준공-입주.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/redev/11-준공-입주.md",
@@ -63152,7 +63325,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 8,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -63170,6 +63343,13 @@
    "지방세법 제15조 제2항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 315,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/redev/05-사업시행계획인가.md",
     "line": 399,
@@ -63239,6 +63419,7 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/housing/15-리모델링주택조합.md",
@@ -63248,11 +63429,12 @@
    "docs/remodel/index.md"
   ],
   "tracks": [
+   "가로주택",
    "리모델링",
    "재개발",
    "주택조합"
   ],
-  "count": 10,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -63354,6 +63536,26 @@
    {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 289,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 300,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 300,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 315,
     "section": "7. 펼쳐보기",
     "in_check_box": false
    },
@@ -63505,6 +63707,7 @@
   ],
   "pages": [
    "docs/garo/08-매도청구-현금청산.md",
+   "docs/garo/12-준공-입주.md",
    "docs/guide/사업-한눈에.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/06-토지확보-매도청구.md",
@@ -63524,7 +63727,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 25,
+  "count": 28,
   "verification": {
    "status": "미대조"
   }
@@ -63595,6 +63798,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 301,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/11-준공-입주.md",
     "line": 512,
     "section": "7. 펼쳐보기",
@@ -63624,17 +63834,19 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/redev/03-조합설립.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -63954,6 +64166,13 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 301,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/11-준공-입주.md",
     "line": 512,
     "section": "7. 펼쳐보기",
@@ -63983,17 +64202,19 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/redev/03-조합설립.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -64505,68 +64726,26 @@
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 40,
-    "section": "1. 쉽게 이해하기",
+    "line": 53,
+    "section": "2. 새 건축물의 취득세 > 2-1. 신고할 사람과 기한",
     "in_check_box": false
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 47,
-    "section": "1. 쉽게 이해하기",
+    "line": 300,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 89,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
+    "line": 301,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 115,
-    "section": "3. 회계: 장부에 이렇게 적는다",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 127,
-    "section": "4. 조합의 세금 > 4-2. 조합원분 신축 건물 — 조합 쪽",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 168,
-    "section": "4. 조합의 세금 > 4-7. 준공 연도 법인세·부가세 정산",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 188,
-    "section": "6. 쟁점 문답 > Q12-1. 가로주택 조합원도 재건축처럼 새 집을 원시취득하나요?",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 194,
-    "section": "6. 쟁점 문답 > Q12-4. 소규모주택정비법 제40조 제5항의 환지 의제로 해결되지 않나요?",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 171,
-    "section": "4. 조합의 세금 > 4-2. 조합 몫 토지의 취득세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 197,
-    "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 235,
-    "section": "6. 쟁점 문답 > Q13-9. 조합이 일반분양분 대지 취득세를 이전고시 다음 날 내야 하나요?",
+    "line": 357,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -64852,7 +65031,6 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/12-준공-입주.md",
-   "docs/garo/13-이전고시-청산금.md",
    "docs/garo/index.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/12-사용검사-입주.md",
@@ -64879,7 +65057,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 62,
+  "count": 55,
   "verification": {
    "status": "미대조"
   }
@@ -65100,18 +65278,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 173,
-    "section": "4. 조합의 세금 > 4-2. 조합 몫 토지의 취득세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 198,
-    "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/03-조합설립.md",
     "line": 590,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
@@ -65259,7 +65425,6 @@
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
-   "docs/garo/13-이전고시-청산금.md",
    "docs/housing/02-조합원-모집신고.md",
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/07-사업계획승인.md",
@@ -65276,7 +65441,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 29,
+  "count": 27,
   "verification": {
    "status": "미대조"
   }
@@ -66247,13 +66412,13 @@
   "occurrences": [
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 181,
+    "line": 175,
     "section": "4. 조합의 세금 > 4-3. 정비기반시설 기부채납과 취득세 감면",
     "in_check_box": false
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 199,
+    "line": 192,
     "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
     "in_check_box": false
    },
@@ -66372,80 +66537,8 @@
    },
    {
     "file": "docs/garo/12-준공-입주.md",
-    "line": 31,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 39,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 40,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 40,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 48,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 48,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 76,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 90,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 90,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 조합원분 취득세 방식을 미리 정하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 131,
-    "section": "4. 조합의 세금 > 4-3. 보류지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 135,
-    "section": "4. 조합의 세금 > 4-4. 지특법 감면이 없는 이유",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 169,
-    "section": "4. 조합의 세금 > 4-7. 준공 연도 법인세·부가세 정산",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 170,
-    "section": "4. 조합의 세금 > 4-7. 준공 연도 법인세·부가세 정산",
+    "line": 79,
+    "section": "2. 새 건축물의 취득세 > 2-2. 세율과 감면",
     "in_check_box": false
    },
    {
@@ -66768,7 +66861,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 60,
+  "count": 48,
   "verification": {
    "status": "미대조"
   }
@@ -67671,7 +67764,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 847,
+    "line": 848,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -69886,7 +69979,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 842,
+    "line": 843,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -71038,13 +71131,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 853,
+    "line": 854,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 854,
+    "line": 855,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -71174,7 +71267,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 854,
+    "line": 855,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -72572,7 +72665,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 812,
+    "line": 813,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -73420,7 +73513,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 843,
+    "line": 844,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -74250,7 +74343,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 792,
+    "line": 793,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -74509,13 +74602,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 844,
+    "line": 845,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 845,
+    "line": 846,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -75234,7 +75327,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 787,
+    "line": 788,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -75519,7 +75612,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 813,
+    "line": 814,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -76311,6 +76404,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 101,
+    "section": "2. 새 건축물의 취득세 > 2-3. 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 361,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/11-준공-입주.md",
     "line": 275,
     "section": "4. 조합의 세금 > 4-3. 과세표준: 넣는 비용과 빼는 비용",
@@ -76342,14 +76447,16 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 131,
@@ -76942,7 +77049,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 803,
+    "line": 804,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -77036,7 +77143,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 786,
+    "line": 787,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -77268,7 +77375,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 804,
+    "line": 805,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -77405,7 +77512,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 797,
+    "line": 798,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -78195,6 +78302,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 102,
+    "section": "2. 새 건축물의 취득세 > 2-3. 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 360,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/02-추진위원회.md",
     "line": 1202,
     "section": "10. 펼쳐보기",
@@ -78208,14 +78327,16 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -78418,6 +78539,59 @@
    "주택조합"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2024지0623",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2024지0623"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 86,
+    "section": "2. 새 건축물의 취득세 > 2-3. 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 125,
+    "section": "2. 새 건축물의 취득세 > 2-4. 조합의 몫과 경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 358,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 359,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 779,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/12-준공-입주.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "가로주택",
+   "공통"
+  ],
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -79472,7 +79646,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 821,
+    "line": 822,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -79531,7 +79705,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 788,
+    "line": 789,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -79594,7 +79768,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 815,
+    "line": 816,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -79872,13 +80046,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 797,
+    "line": 798,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 802,
+    "line": 803,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -80242,7 +80416,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 814,
+    "line": 815,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -80405,7 +80579,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 806,
+    "line": 807,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -82862,6 +83036,24 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 103,
+    "section": "2. 새 건축물의 취득세 > 2-3. 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 105,
+    "section": "2. 새 건축물의 취득세 > 2-3. 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 362,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/redev/05-사업시행계획인가.md",
     "line": 389,
     "section": "6. 세금 > 6-4. 새 기반시설이 될 땅의 취득세",
@@ -82971,6 +83163,7 @@
    }
   ],
   "pages": [
+   "docs/garo/12-준공-입주.md",
    "docs/housing/09-분담금-중도금.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
@@ -82978,11 +83171,12 @@
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재개발",
    "주택조합"
   ],
-  "count": 18,
+  "count": 21,
   "verification": {
    "status": "미대조"
   }
@@ -83554,6 +83748,30 @@
     "in_check_box": false
    },
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 53,
+    "section": "2. 새 건축물의 취득세 > 2-1. 신고할 사람과 기한",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 357,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/13-이전고시-청산금.md",
+    "line": 171,
+    "section": "4. 조합의 세금 > 4-2. 조합 몫 토지의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/13-이전고시-청산금.md",
+    "line": 191,
+    "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 776,
     "section": "3. 취득세·재산세·종합부동산세",
@@ -83564,13 +83782,15 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/08-매도청구-현금청산.md",
+   "docs/garo/12-준공-입주.md",
+   "docs/garo/13-이전고시-청산금.md",
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
    "가로주택",
    "공통"
   ],
-  "count": 7,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -83979,7 +84199,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 816,
+    "line": 817,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -84064,7 +84284,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 800,
+    "line": 801,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -84110,7 +84330,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 846,
+    "line": 847,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -84228,7 +84448,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 805,
+    "line": 806,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -85295,7 +85515,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 832,
+    "line": 833,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -85407,7 +85627,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 789,
+    "line": 790,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -85644,7 +85864,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 840,
+    "line": 841,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -86044,7 +86264,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 793,
+    "line": 794,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -86785,7 +87005,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 793,
+    "line": 794,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -88628,7 +88848,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 836,
+    "line": 837,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -88669,7 +88889,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 834,
+    "line": 835,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -88711,7 +88931,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 835,
+    "line": 836,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -88752,7 +88972,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 838,
+    "line": 839,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -88793,7 +89013,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 839,
+    "line": 840,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -90278,7 +90498,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 818,
+    "line": 819,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -90337,7 +90557,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 837,
+    "line": 838,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -91034,7 +91254,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 795,
+    "line": 796,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -91301,7 +91521,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 809,
+    "line": 810,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -91551,7 +91771,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 790,
+    "line": 791,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -92283,7 +92503,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 841,
+    "line": 842,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -93742,7 +93962,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 791,
+    "line": 792,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -94163,7 +94383,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 793,
+    "line": 794,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -94599,7 +94819,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 819,
+    "line": 820,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -95032,7 +95252,7 @@
   "occurrences": [
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 208,
+    "line": 201,
     "section": "5. 예규·판례",
     "in_check_box": false
    }
@@ -95232,7 +95452,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 808,
+    "line": 809,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -95328,7 +95548,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 807,
+    "line": 808,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -95388,7 +95608,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 831,
+    "line": 832,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -95472,39 +95692,6 @@
     "https://albup.co.kr/page/interpretation_detail.php?com_idx=5312",
     "https://www.taxcanvas.kr/core/case/000000000000137645"
    ]
-  }
- },
- {
-  "key": "서면-2022-법규재산-3353",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "서면-2022-법규재산-3353"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 181,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/garo/12-준공-입주.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "가로주택 대조에서 확인(열어 본 페이지)",
-   "conclusion": "세율(제104조 제1항, 현행):** 제94조 제1항 제2호 자산(부동산을 취득할 수 있는 권리)은 보유 2년 이상이면 기본세율(제55조 제1항). 1년 이상 2년 미만 40%, 1년 미만 50%. 조합원입주권·분양권은 1년 이상 2년 미만 60%, 1년 미만 70%이고 분양권은 2년 이상도 60%. → 2022 전 가로주택 권리는 단기 보유 세율이 조합원",
-   "sources": [
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4269"
-   ],
-   "checked": "2026-12-20",
-   "from": "가로주택 대조 B-조합원-세금.md"
   }
  },
  {
@@ -95728,7 +95915,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 828,
+    "line": 829,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -96633,7 +96820,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 796,
+    "line": 797,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -97042,7 +97229,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 851,
+    "line": 852,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -97205,7 +97392,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 850,
+    "line": 851,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -97530,7 +97717,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 849,
+    "line": 850,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -99318,7 +99505,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 852,
+    "line": 853,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -99472,7 +99659,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 830,
+    "line": 831,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -99735,7 +99922,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 817,
+    "line": 818,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -99925,7 +100112,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 827,
+    "line": 828,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -100995,37 +101182,6 @@
   }
  },
  {
-  "key": "재산세제과-1424",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "재산세제과-1424"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 180,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/garo/12-준공-입주.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "가로주택 대조 기록에 있음",
-   "conclusion": "1. **양도세에서 가로주택 입주권은 \"사업시행계획인가로 취득한 입주자 지위\"이고, 2022.1.1. 이후 취득분부터 조합원입주권입니다.** 소득세법 제88조 제9호(법률 제18578호, 2021.12.8. 공포, 2022.1.1. 시행)와 부칙 제7조 제1항이 근거입니다. 그 전에 취득한 지위는 \"부동산을 취득할 수 있는 권리\"이지 분양권도 조합원입주권도",
-   "sources": [],
-   "checked": "2026-12-20",
-   "from": "가로주택 대조 B-조합원-세금.md"
-  }
- },
- {
   "key": "재산세제과-1426",
   "type": "예규",
   "law": "",
@@ -101493,7 +101649,7 @@
   "occurrences": [
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 209,
+    "line": 202,
     "section": "5. 예규·판례",
     "in_check_box": false
    }
@@ -102531,7 +102687,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 820,
+    "line": 821,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -105244,7 +105400,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1007,
+    "line": 1008,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -105603,7 +105759,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1008,
+    "line": 1009,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -113498,45 +113654,6 @@
   }
  },
  {
-  "key": "지방세특례제도과-2884",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "지방세특례제도과-2884"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 135,
-    "section": "4. 조합의 세금 > 4-4. 지특법 감면이 없는 이유",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 170,
-    "section": "4. 조합의 세금 > 4-7. 준공 연도 법인세·부가세 정산",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 178,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/garo/12-준공-입주.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 3,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
   "key": "지방세특례제도과-347",
   "type": "예규",
   "law": "",
@@ -113641,7 +113758,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 833,
+    "line": 834,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -114202,7 +114319,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 939,
+    "line": 940,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114327,7 +114444,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1073,
+    "line": 1074,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114381,7 +114498,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 943,
+    "line": 944,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114435,7 +114552,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 879,
+    "line": 880,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114485,7 +114602,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 958,
+    "line": 959,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114533,7 +114650,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 941,
+    "line": 942,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -114588,7 +114705,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 920,
+    "line": 921,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114642,7 +114759,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 864,
+    "line": 865,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114691,7 +114808,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 883,
+    "line": 884,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114741,7 +114858,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 900,
+    "line": 901,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -114783,7 +114900,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 938,
+    "line": 939,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115033,7 +115150,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 865,
+    "line": 866,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115093,7 +115210,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 882,
+    "line": 883,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115145,7 +115262,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 863,
+    "line": 864,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115195,7 +115312,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 948,
+    "line": 949,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115237,7 +115354,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 925,
+    "line": 926,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115278,12 +115395,6 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 822,
-    "section": "4. 배당·청산·경정청구",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
     "line": 823,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
@@ -115291,6 +115402,12 @@
    {
     "file": "docs/reference/예규-판례.md",
     "line": 824,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 825,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -115356,7 +115473,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 928,
+    "line": 929,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115424,7 +115541,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 923,
+    "line": 924,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115473,7 +115590,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 957,
+    "line": 958,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115527,7 +115644,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 940,
+    "line": 941,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115569,7 +115686,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1026,
+    "line": 1027,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115666,7 +115783,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 877,
+    "line": 878,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115772,7 +115889,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 901,
+    "line": 902,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115814,7 +115931,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 823,
+    "line": 824,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -115910,7 +116027,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1013,
+    "line": 1014,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -115958,7 +116075,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1004,
+    "line": 1005,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116006,7 +116123,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1012,
+    "line": 1013,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116048,7 +116165,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 944,
+    "line": 945,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116090,7 +116207,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 934,
+    "line": 935,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116132,7 +116249,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 921,
+    "line": 922,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116174,7 +116291,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1005,
+    "line": 1006,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116216,7 +116333,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 894,
+    "line": 895,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116429,7 +116546,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 888,
+    "line": 889,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -116522,7 +116639,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 874,
+    "line": 875,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116638,7 +116755,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 951,
+    "line": 952,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116681,7 +116798,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1069,
+    "line": 1070,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116765,7 +116882,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 924,
+    "line": 925,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116807,7 +116924,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 902,
+    "line": 903,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -116873,7 +116990,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 922,
+    "line": 923,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117144,13 +117261,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 874,
+    "line": 875,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 875,
+    "line": 876,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117200,7 +117317,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 824,
+    "line": 825,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -117296,7 +117413,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 878,
+    "line": 879,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117347,7 +117464,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 932,
+    "line": 933,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117407,7 +117524,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1009,
+    "line": 1010,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117491,7 +117608,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1014,
+    "line": 1015,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117545,7 +117662,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 876,
+    "line": 877,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117608,7 +117725,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 942,
+    "line": 943,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117821,7 +117938,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 965,
+    "line": 966,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117875,7 +117992,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 884,
+    "line": 885,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117926,7 +118043,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 931,
+    "line": 932,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117968,7 +118085,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 953,
+    "line": 954,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118010,7 +118127,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 937,
+    "line": 938,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118094,7 +118211,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1072,
+    "line": 1073,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118534,7 +118651,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 881,
+    "line": 882,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118665,7 +118782,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 886,
+    "line": 887,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -118822,7 +118939,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 989,
+    "line": 990,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118864,7 +118981,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 990,
+    "line": 991,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118906,7 +119023,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 991,
+    "line": 992,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118954,13 +119071,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 959,
+    "line": 960,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 960,
+    "line": 961,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119106,7 +119223,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 993,
+    "line": 994,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119148,7 +119265,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 927,
+    "line": 928,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119204,7 +119321,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 961,
+    "line": 962,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119246,7 +119363,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1071,
+    "line": 1072,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119350,7 +119467,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1003,
+    "line": 1004,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119434,7 +119551,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 962,
+    "line": 963,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119718,7 +119835,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 895,
+    "line": 896,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119766,7 +119883,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1043,
+    "line": 1044,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119820,7 +119937,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 873,
+    "line": 874,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119883,13 +120000,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 929,
+    "line": 930,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 930,
+    "line": 931,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119946,7 +120063,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 950,
+    "line": 951,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119988,7 +120105,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 960,
+    "line": 961,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120030,7 +120147,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 908,
+    "line": 909,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120071,7 +120188,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 799,
+    "line": 800,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -120231,7 +120348,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 798,
+    "line": 799,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -120280,7 +120397,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1002,
+    "line": 1003,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120328,7 +120445,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 885,
+    "line": 886,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120558,7 +120675,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1006,
+    "line": 1007,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120738,7 +120855,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1000,
+    "line": 1001,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120965,7 +121082,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 994,
+    "line": 995,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120990,16 +121107,9 @@
   "article": "",
   "raw": [
    "2019누32001",
-   "서울고등법원 2019누32001",
-   "서울고법 2019누32001"
+   "서울고등법원 2019누32001"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/12-준공-입주.md",
-    "line": 179,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/redev/15-도시정비형-재개발.md",
     "line": 191,
@@ -121020,16 +121130,14 @@
    }
   ],
   "pages": [
-   "docs/garo/12-준공-입주.md",
    "docs/redev/15-도시정비형-재개발.md",
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
-   "가로주택",
    "공통",
    "재개발"
   ],
-  "count": 4,
+  "count": 3,
   "verification": {
    "status": "가로주택 대조에서 확인(열어 본 페이지)",
    "conclusion": "원문 요지:** 현행 제74조(법률 제21738호 2026.6.2. 타법개정본): 제1항·제2항 삭제. 제3항 도시개발사업 체비지·보류지 75%, 제4항 주거환경개선사업 관련, 제5항 재개발사업(대지조성 부동산 50%, 관리처분계획에 따른 주택 50%, 정비구역지정 고시일 현재 소유자 1가구 1주택 60㎡ 이하 75%·60~85㎡ 50%), 기한 모두 \"2",
@@ -121125,7 +121233,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 904,
+    "line": 905,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121179,7 +121287,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 995,
+    "line": 996,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121221,7 +121329,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1027,
+    "line": 1028,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121270,7 +121378,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 907,
+    "line": 908,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121312,7 +121420,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 998,
+    "line": 999,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121354,7 +121462,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 999,
+    "line": 1000,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121396,7 +121504,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 906,
+    "line": 907,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121483,7 +121591,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 992,
+    "line": 993,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121712,7 +121820,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 872,
+    "line": 873,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121754,7 +121862,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 897,
+    "line": 898,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121808,7 +121916,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 930,
+    "line": 931,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121851,7 +121959,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1033,
+    "line": 1034,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121893,7 +122001,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 956,
+    "line": 957,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121947,7 +122055,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 926,
+    "line": 927,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122033,13 +122141,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 963,
+    "line": 964,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 964,
+    "line": 965,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122175,7 +122283,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 867,
+    "line": 868,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122326,7 +122434,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 897,
+    "line": 898,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122374,7 +122482,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 997,
+    "line": 998,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122416,7 +122524,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1034,
+    "line": 1035,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122466,7 +122574,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1032,
+    "line": 1033,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122508,7 +122616,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 996,
+    "line": 997,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122562,7 +122670,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 905,
+    "line": 906,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122605,7 +122713,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 954,
+    "line": 955,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122773,7 +122881,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 898,
+    "line": 899,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122947,7 +123055,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 949,
+    "line": 950,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122989,7 +123097,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 936,
+    "line": 937,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123039,7 +123147,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1035,
+    "line": 1036,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123081,7 +123189,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 933,
+    "line": 934,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123123,7 +123231,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 867,
+    "line": 868,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123227,7 +123335,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 890,
+    "line": 891,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123269,7 +123377,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1070,
+    "line": 1071,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123311,7 +123419,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1001,
+    "line": 1002,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123345,6 +123453,18 @@
    "대법원 2022두45944"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 105,
+    "section": "2. 새 건축물의 취득세 > 2-3. 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 363,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
    {
     "file": "docs/stages/08-이주-철거-착공.md",
     "line": 376,
@@ -123402,17 +123522,19 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/garo/12-준공-입주.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축",
    "주택조합"
   ],
-  "count": 9,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -123465,7 +123587,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 887,
+    "line": 888,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123664,7 +123786,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 903,
+    "line": 904,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123727,7 +123849,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 801,
+    "line": 802,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -123784,7 +123906,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 946,
+    "line": 947,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123826,7 +123948,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 947,
+    "line": 948,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124098,7 +124220,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 794,
+    "line": 795,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -124149,7 +124271,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 845,
+    "line": 846,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -124289,7 +124411,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 880,
+    "line": 881,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124424,7 +124546,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 810,
+    "line": 811,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -124594,7 +124716,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 794,
+    "line": 795,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -124640,7 +124762,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1039,
+    "line": 1040,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124682,7 +124804,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1024,
+    "line": 1025,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124732,7 +124854,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 955,
+    "line": 956,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124782,7 +124904,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1063,
+    "line": 1064,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124899,7 +125021,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 909,
+    "line": 910,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125072,7 +125194,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 899,
+    "line": 900,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125258,7 +125380,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 964,
+    "line": 965,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125294,7 +125416,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 896,
+    "line": 897,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125579,7 +125701,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1023,
+    "line": 1024,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125621,7 +125743,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1037,
+    "line": 1038,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125671,7 +125793,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1036,
+    "line": 1037,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125713,7 +125835,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 866,
+    "line": 867,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125767,7 +125889,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1022,
+    "line": 1023,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125816,7 +125938,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1038,
+    "line": 1039,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125858,7 +125980,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 966,
+    "line": 967,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125936,12 +126058,6 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 786,
-    "section": "4. 배당·청산·경정청구",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
     "line": 787,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
@@ -125954,19 +126070,25 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 811,
+    "line": 789,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 814,
+    "line": 812,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
     "line": 815,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 816,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -126189,7 +126311,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 871,
+    "line": 872,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126299,7 +126421,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 825,
+    "line": 826,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -126552,7 +126674,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 945,
+    "line": 946,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126606,7 +126728,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1041,
+    "line": 1042,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126649,7 +126771,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1040,
+    "line": 1041,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126691,7 +126813,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1031,
+    "line": 1032,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126739,7 +126861,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 952,
+    "line": 953,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126945,6 +127067,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 105,
+    "section": "2. 새 건축물의 취득세 > 2-3. 과세표준",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/12-준공-입주.md",
+    "line": 363,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/02-추진위원회.md",
     "line": 918,
     "section": "7. 추진위원회의 세금 > 7-8. 준공 뒤 취득세에 미치는 영향",
@@ -127097,6 +127231,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/garo/12-준공-입주.md",
    "docs/housing/12-사용검사-입주.md",
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
@@ -127105,11 +127240,12 @@
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축",
    "주택조합"
   ],
-  "count": 25,
+  "count": 27,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 120,
@@ -127565,7 +127701,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 935,
+    "line": 936,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127617,7 +127753,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1025,
+    "line": 1026,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127696,7 +127832,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 889,
+    "line": 890,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127989,7 +128125,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 916,
+    "line": 917,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128030,7 +128166,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 912,
+    "line": 913,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128065,7 +128201,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 973,
+    "line": 974,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128100,7 +128236,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 972,
+    "line": 973,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128141,7 +128277,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 985,
+    "line": 986,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128182,7 +128318,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 917,
+    "line": 918,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128217,7 +128353,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 974,
+    "line": 975,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128258,7 +128394,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 982,
+    "line": 983,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128299,7 +128435,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1030,
+    "line": 1031,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128340,7 +128476,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1042,
+    "line": 1043,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128381,13 +128517,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1044,
+    "line": 1045,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1045,
+    "line": 1046,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128422,7 +128558,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1045,
+    "line": 1046,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128457,7 +128593,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 975,
+    "line": 976,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128498,7 +128634,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 986,
+    "line": 987,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128545,7 +128681,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 969,
+    "line": 970,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128587,7 +128723,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 987,
+    "line": 988,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128646,7 +128782,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 967,
+    "line": 968,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128689,7 +128825,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 868,
+    "line": 869,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128724,7 +128860,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 976,
+    "line": 977,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128765,7 +128901,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 869,
+    "line": 870,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128806,7 +128942,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 971,
+    "line": 972,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128847,7 +128983,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 914,
+    "line": 915,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128900,7 +129036,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 870,
+    "line": 871,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128936,7 +129072,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 891,
+    "line": 892,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128977,7 +129113,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1075,
+    "line": 1076,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129018,7 +129154,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1047,
+    "line": 1048,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129053,7 +129189,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 893,
+    "line": 894,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129088,7 +129224,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 919,
+    "line": 920,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129129,7 +129265,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 915,
+    "line": 916,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129170,7 +129306,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1029,
+    "line": 1030,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129211,7 +129347,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 984,
+    "line": 985,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129252,7 +129388,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1051,
+    "line": 1052,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129293,7 +129429,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1016,
+    "line": 1017,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129334,7 +129470,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1052,
+    "line": 1053,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129375,7 +129511,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 918,
+    "line": 919,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129450,7 +129586,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 979,
+    "line": 980,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129485,7 +129621,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 977,
+    "line": 978,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129526,7 +129662,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 983,
+    "line": 984,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129567,7 +129703,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1056,
+    "line": 1057,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129608,7 +129744,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 913,
+    "line": 914,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129643,7 +129779,7 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 207,
+    "line": 200,
     "section": "5. 예규·판례",
     "in_check_box": false
    }
@@ -129688,7 +129824,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 988,
+    "line": 989,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129729,7 +129865,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1015,
+    "line": 1016,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129770,7 +129906,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1017,
+    "line": 1018,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129805,7 +129941,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 892,
+    "line": 893,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129846,7 +129982,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1057,
+    "line": 1058,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129887,7 +130023,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1019,
+    "line": 1020,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129928,7 +130064,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1048,
+    "line": 1049,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129993,7 +130129,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1068,
+    "line": 1069,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130035,7 +130171,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 981,
+    "line": 982,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130076,7 +130212,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1059,
+    "line": 1060,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130117,7 +130253,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1065,
+    "line": 1066,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130182,7 +130318,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1066,
+    "line": 1067,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130225,7 +130361,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1060,
+    "line": 1061,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130266,7 +130402,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1053,
+    "line": 1054,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130307,7 +130443,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1049,
+    "line": 1050,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130348,7 +130484,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1058,
+    "line": 1059,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130389,7 +130525,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1020,
+    "line": 1021,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130430,7 +130566,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1074,
+    "line": 1075,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130471,7 +130607,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 980,
+    "line": 981,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130512,7 +130648,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1061,
+    "line": 1062,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130553,7 +130689,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1021,
+    "line": 1022,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130594,7 +130730,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1046,
+    "line": 1047,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130635,7 +130771,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1064,
+    "line": 1065,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130676,7 +130812,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 910,
+    "line": 911,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130741,13 +130877,13 @@
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 196,
+    "line": 190,
     "section": "4. 조합의 세금 > 4-4. 청산금과 조합의 세금",
     "in_check_box": false
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
-    "line": 206,
+    "line": 199,
     "section": "5. 예규·판례",
     "in_check_box": false
    },
@@ -130759,7 +130895,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1050,
+    "line": 1051,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130803,7 +130939,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 968,
+    "line": 969,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130844,7 +130980,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 970,
+    "line": 971,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130885,7 +131021,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 911,
+    "line": 912,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130926,7 +131062,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1054,
+    "line": 1055,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130967,7 +131103,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1028,
+    "line": 1029,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -131008,7 +131144,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1055,
+    "line": 1056,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -131049,7 +131185,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1067,
+    "line": 1068,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -131090,7 +131226,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1062,
+    "line": 1063,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -131143,7 +131279,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 978,
+    "line": 979,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -131193,7 +131329,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1018,
+    "line": 1019,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
