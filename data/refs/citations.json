@@ -4035,9 +4035,23 @@
   "law": "건축법",
   "article": "제11조",
   "raw": [
-   "건축법 제11조"
+   "건축법 제11조",
+   "제11조"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 36,
+    "section": "1. 인가의 효과 > 1-2. 의제되는 인·허가(법§55①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 356,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/remodel/03-조합설립.md",
     "line": 39,
@@ -4046,12 +4060,14 @@
    }
   ],
   "pages": [
+   "docs/garo/07-사업시행계획인가.md",
    "docs/remodel/03-조합설립.md"
   ],
   "tracks": [
+   "가로주택",
    "리모델링"
   ],
-  "count": 1,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -4090,9 +4106,17 @@
   "law": "건축법",
   "article": "제20조",
   "raw": [
+   "제20조",
    "제20조 제1항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 356,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/housing/15-리모델링주택조합.md",
     "line": 35,
@@ -4102,12 +4126,14 @@
    }
   ],
   "pages": [
+   "docs/garo/07-사업시행계획인가.md",
    "docs/housing/15-리모델링주택조합.md"
   ],
   "tracks": [
+   "가로주택",
    "주택조합"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -4222,6 +4248,34 @@
   ],
   "pages": [
    "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "건축법 제29조",
+  "type": "법령",
+  "law": "건축법",
+  "article": "제29조",
+  "raw": [
+   "제29조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 356,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택"
@@ -4444,6 +4498,34 @@
   }
  },
  {
+  "key": "건축법 제77조",
+  "type": "법령",
+  "law": "건축법",
+  "article": "제77조",
+  "raw": [
+   "제77조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 280,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "건축법 제77조의2",
   "type": "법령",
   "law": "건축법",
@@ -4490,6 +4572,34 @@
   ],
   "pages": [
    "docs/garo/05-건축심의-통합심의.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "건축법 제77조의6",
+  "type": "법령",
+  "law": "건축법",
+  "article": "제77조의6",
+  "raw": [
+   "제77조의6"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 356,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택"
@@ -5528,17 +5638,9 @@
   "raw": [
    "제35조의2",
    "제35조의2 제1항",
-   "제35조의2 제2항",
-   "제35조의2 제3항"
+   "제35조의2 제2항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 140,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
    {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 101,
@@ -5562,14 +5664,13 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 4,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -9962,12 +10063,25 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제42조",
   "raw": [
+   "도시 및 주거환경정비법 시행령 제42조",
    "도정법 시행령 제42조",
    "제42조",
    "제42조 제1항",
    "제42조 제3항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 343,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 370,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
    {
     "file": "docs/stages/03-조합설립.md",
     "line": 150,
@@ -10039,6 +10153,7 @@
    }
   ],
   "pages": [
+   "docs/garo/07-사업시행계획인가.md",
    "docs/reference/용어-풀이.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md",
@@ -10047,10 +10162,11 @@
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 10,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -10151,9 +10267,17 @@
   "law": "도시 및 주거환경정비법 시행령",
   "article": "제45조",
   "raw": [
-   "제45조"
+   "제45조",
+   "제45조제1항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 370,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/redev/01-정비구역-지정.md",
     "line": 194,
@@ -10163,12 +10287,14 @@
    }
   ],
   "pages": [
+   "docs/garo/07-사업시행계획인가.md",
    "docs/redev/01-정비구역-지정.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -14107,13 +14233,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 60,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -14168,7 +14287,6 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/redev/04-시공자-선정.md",
    "docs/stages/02-추진위원회.md",
@@ -14179,7 +14297,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 9,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -14392,26 +14510,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 165,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 294,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 34,
     "section": "1. 쉽게 이해하기",
@@ -14513,7 +14611,6 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/reference/예규-판례.md",
    "docs/stages/02-추진위원회.md",
@@ -14526,7 +14623,7 @@
    "공통",
    "재건축"
   ],
-  "count": 20,
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -18486,6 +18583,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 384,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/01-정비구역-지정.md",
     "line": 583,
     "section": "2. 정비구역 지정까지의 절차와 해제 > 2-6. 정비구역의 해제(도정법§20~§22)",
@@ -18818,6 +18922,7 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/redev/01-정비구역-지정.md",
    "docs/redev/02-추진위원회.md",
@@ -18844,7 +18949,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 54,
+  "count": 55,
   "verification": {
    "status": "미대조"
   }
@@ -19165,6 +19270,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 362,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 55,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -19329,6 +19441,7 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/guide/이-책을-보는-법.md",
@@ -19348,7 +19461,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 28,
+  "count": 29,
   "verification": {
    "status": "미대조"
   }
@@ -19800,6 +19913,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 362,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 55,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -19866,6 +19986,7 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/redev/03-조합설립.md",
@@ -19880,7 +20001,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 11,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -20085,6 +20206,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 362,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 55,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -20137,6 +20265,7 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/redev/09-일반분양.md",
    "docs/stages/02-추진위원회.md",
@@ -20147,7 +20276,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 9,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -20176,6 +20305,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 362,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 55,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -20186,12 +20322,13 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -20218,6 +20355,13 @@
     "file": "docs/garo/04-시공자-선정.md",
     "line": 234,
     "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 362,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
@@ -20280,6 +20424,7 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/redev/07-관리처분계획인가.md",
@@ -20294,7 +20439,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 10,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -20323,6 +20468,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 362,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 55,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -20347,6 +20499,7 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/04-시공자-선정.md"
@@ -20355,7 +20508,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 5,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -20366,6 +20519,7 @@
   "law": "도시 및 주거환경정비법",
   "article": "제45조",
   "raw": [
+   "도시 및 주거환경정비법 제45조",
    "도정법 제45조",
    "도정법 제45조 제10항",
    "도정법 제45조 제1항",
@@ -20458,6 +20612,25 @@
     "file": "docs/garo/04-시공자-선정.md",
     "line": 262,
     "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 343,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 362,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 368,
+    "section": "8. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -20793,6 +20966,7 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/14-해산-청산.md",
    "docs/redev/03-조합설립.md",
@@ -20814,7 +20988,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 61,
+  "count": 64,
   "verification": {
    "status": "미대조"
   }
@@ -20851,6 +21025,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 362,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 55,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -20876,6 +21057,7 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/redev/07-관리처분계획인가.md"
   ],
@@ -20883,7 +21065,7 @@
    "가로주택",
    "재개발"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -23910,26 +24092,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 100,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 사업시행계획서와 관리처분계획의 내용(소규모주택정비법§30①, §33①)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 119,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 165,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
     "file": "docs/garo/12-준공-입주.md",
     "line": 137,
     "section": "4. 조합의 세금 > 4-4. 지특법 감면이 없는 이유",
@@ -24393,7 +24555,6 @@
    "docs/articles/074-관리처분계획의-인가.md",
    "docs/garo/04-시공자-선정.md",
    "docs/garo/06-분양신청-종전자산평가.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/12-준공-입주.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/guide/이-책을-보는-법.md",
@@ -24420,7 +24581,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 75,
+  "count": 72,
   "verification": {
    "status": "미대조"
   }
@@ -25226,6 +25387,34 @@
   }
  },
  {
+  "key": "도시 및 주거환경정비법 제80조의4",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제80조의4",
+  "raw": [
+   "제80조의4제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 396,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시 및 주거환경정비법 제81조",
   "type": "법령",
   "law": "도시 및 주거환경정비법",
@@ -25238,12 +25427,6 @@
    "제81조 제2항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 127,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/07-관리처분계획인가.md",
     "line": 28,
@@ -25342,19 +25525,17 @@
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/redev/07-관리처분계획인가.md",
    "docs/redev/08-이주-철거-착공.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/08-이주-철거-착공.md"
   ],
   "tracks": [
-   "가로주택",
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 15,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -25488,6 +25669,34 @@
    "재건축"
   ],
   "count": 15,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시 및 주거환경정비법 제82조의4",
+  "type": "법령",
+  "law": "도시 및 주거환경정비법",
+  "article": "제82조의4",
+  "raw": [
+   "제82조의4제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 396,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -25806,15 +26015,8 @@
   "occurrences": [
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 122,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 165,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 358,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "range"
    },
@@ -26049,7 +26251,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 33,
+  "count": 32,
   "verification": {
    "status": "미대조"
   }
@@ -26068,20 +26270,6 @@
    "제86조의2 제2항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 123,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 165,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
     "line": 41,
@@ -26184,7 +26372,6 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/14-해산-청산.md",
    "docs/redev/14-해산-청산.md",
@@ -26196,7 +26383,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 18,
+  "count": 16,
   "verification": {
    "status": "미대조"
   }
@@ -26228,20 +26415,6 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 120,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 165,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false,
-    "law_inferred": "range"
    },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
@@ -26409,7 +26582,6 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/redev/06-분양신청-종전자산평가.md",
@@ -26426,7 +26598,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 29,
+  "count": 27,
   "verification": {
    "status": "미대조"
   }
@@ -26443,6 +26615,13 @@
    "제88조 제3항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 358,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
+   },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
     "line": 38,
@@ -26521,6 +26700,7 @@
    }
   ],
   "pages": [
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/redev/10-공사기간-조합운영.md",
@@ -26533,7 +26713,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 11,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -26552,20 +26732,6 @@
    "제89조제3항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 46,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 288,
-    "section": "5. 예규·판례",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
    {
     "file": "docs/garo/13-이전고시-청산금.md",
     "line": 28,
@@ -26716,7 +26882,6 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/13-청산금-현금청산.md",
@@ -26731,7 +26896,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 25,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -26863,20 +27028,6 @@
     "law_inferred": "line"
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 121,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 165,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
     "file": "docs/garo/13-이전고시-청산금.md",
     "line": 28,
     "section": "1. 쉽게 이해하기",
@@ -26980,7 +27131,6 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
@@ -26989,7 +27139,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 19,
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -27211,17 +27361,9 @@
   "article": "제95조",
   "raw": [
    "도정법 제95조",
-   "제95조 제2항",
    "제95조 제8항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 47,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
    {
     "file": "docs/stages/13-청산금-재건축부담금.md",
     "line": 36,
@@ -27243,18 +27385,16 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/owner/04-팔-때.md",
    "docs/redev/13-청산금-현금청산.md",
    "docs/stages/13-청산금-재건축부담금.md"
   ],
   "tracks": [
-   "가로주택",
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 4,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -27373,6 +27513,7 @@
   "law": "도시 및 주거환경정비법",
   "article": "제98조",
   "raw": [
+   "도시 및 주거환경정비법 제98조",
    "제98조",
    "제98조 제1항",
    "제98조 제4항",
@@ -27380,6 +27521,26 @@
    "제98조 제6항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 343,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 366,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "range"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 376,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
    {
     "file": "docs/stages/05-사업시행계획인가.md",
     "line": 26,
@@ -27445,14 +27606,16 @@
    }
   ],
   "pages": [
+   "docs/garo/07-사업시행계획인가.md",
    "docs/redev/05-사업시행계획인가.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "재개발",
    "재건축"
   ],
-  "count": 9,
+  "count": 12,
   "verification": {
    "status": "미대조"
   }
@@ -29829,6 +29992,34 @@
   }
  },
  {
+  "key": "법인세법 시행령 제41조",
+  "type": "법령",
+  "law": "법인세법 시행령",
+  "article": "제41조",
+  "raw": [
+   "제41조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 392,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "법인세법 시행령 제43조",
   "type": "법령",
   "law": "법인세법 시행령",
@@ -29945,9 +30136,17 @@
   "law": "법인세법 시행령",
   "article": "제52조",
   "raw": [
-   "법인세법 시행령 제52조 제1항"
+   "법인세법 시행령 제52조 제1항",
+   "제52조제2항"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 400,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/stages/10-공사기간-조합운영.md",
     "line": 258,
@@ -29956,12 +30155,14 @@
    }
   ],
   "pages": [
+   "docs/garo/07-사업시행계획인가.md",
    "docs/stages/10-공사기간-조합운영.md"
   ],
   "tracks": [
+   "가로주택",
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -30281,20 +30482,21 @@
   "law": "법인세법 시행령",
   "article": "제72조",
   "raw": [
+   "법인세법 시행령 제72조",
    "법인세법 시행령 제72조 제2항",
    "제72조 제2항"
   ],
   "occurrences": [
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 230,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 381,
+    "section": "8. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 275,
-    "section": "4. 조합의 세금 > 4-5. 수익 분배와 원천세",
+    "line": 392,
+    "section": "8. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -30461,15 +30663,22 @@
   "law": "법인세법 시행령",
   "article": "제89조",
   "raw": [
+   "법인세법 시행령 제89조",
    "제89조"
   ],
   "occurrences": [
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 230,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 381,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 400,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
    },
    {
     "file": "docs/accounting/회계처리-기준.md",
@@ -30487,7 +30696,7 @@
    "가로주택",
    "공통"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -33080,6 +33289,25 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 381,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 404,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 412,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/02-추진위원회.md",
     "line": 817,
     "section": "7. 추진위원회의 세금 > 7-4. 매입세액의 구분",
@@ -33241,6 +33469,7 @@
    "docs/accounting/회계처리-기준.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/04-시공자-선정.md",
@@ -33255,7 +33484,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 29,
+  "count": 32,
   "verification": {
    "status": "미대조"
   }
@@ -33274,6 +33503,19 @@
    {
     "file": "docs/garo/06-분양신청-종전자산평가.md",
     "line": 406,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 381,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 412,
     "section": "8. 펼쳐보기",
     "in_check_box": false
    },
@@ -33332,6 +33574,7 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/12-준공-입주.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/issues/핵심-쟁점.md",
@@ -33345,7 +33588,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 9,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -33499,6 +33742,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 388,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 730,
     "section": "9. 펼쳐보기",
@@ -33539,6 +33789,7 @@
    "docs/garo/04-시공자-선정.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/housing/14-해산-청산.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/14-해산-청산.md"
@@ -33548,7 +33799,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 10,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -33829,6 +34080,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 208,
+    "section": "5. 조합의 세금 > 5-3. 부가가치세(조특법§104의7③, 부가령§81④, §82)",
+    "in_check_box": false
+   },
+   {
     "file": "docs/garo/10-일반분양.md",
     "line": 198,
     "section": "4. 조합의 세금 > 4-3. 부가가치세",
@@ -33929,6 +34186,7 @@
   "pages": [
    "docs/accounting/회계처리-기준.md",
    "docs/garo/05-건축심의-통합심의.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
    "docs/housing/07-사업계획승인.md",
    "docs/housing/10-일반분양.md",
@@ -33947,7 +34205,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 17,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -34269,12 +34527,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 262,
-    "section": "4. 조합의 세금 > 4-4. 국민주택 면세와 매입세액",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/09-이주-철거-착공.md",
     "line": 208,
     "section": "4. 조합의 세금 > 4-3. 철거비·공사비와 부가세·법인세",
@@ -34388,7 +34640,6 @@
    "docs/accounting/회계처리-기준.md",
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/06-분양신청-종전자산평가.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/10-일반분양.md",
    "docs/housing/01-사업구상-모집주체.md",
@@ -34404,7 +34655,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 23,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -35059,6 +35310,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 388,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 730,
     "section": "9. 펼쳐보기",
@@ -35072,13 +35330,14 @@
    "docs/garo/04-시공자-선정.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/stages/03-조합설립.md"
   ],
   "tracks": [
    "가로주택",
    "재건축"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -35387,20 +35646,6 @@
     "law_inferred": "default"
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 143,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 308,
-    "section": "6. 쟁점 문답 > Q7-11. 인가 신청이 늦어지면 어떤 일이 생기나요?",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 342,
     "section": "6. 쟁점 문답 > Q8-13. 투기과열지구에서 조합설립인가 뒤에 집을 샀습니다. 분양받을 수 있나요?",
@@ -35473,7 +35718,6 @@
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/11-공사기간-조합운영.md"
@@ -35481,7 +35725,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 13,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -35652,6 +35896,48 @@
   }
  },
  {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제26조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
+  "article": "제26조",
+  "raw": [
+   "제26조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 240,
+    "section": "7. 체크리스트",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 253,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 332,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 시행령 제28조의2",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법 시행령",
@@ -35694,15 +35980,23 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 63,
+    "section": "2. 계획의 내용 > 2-1. 사업시행계획서와 관리처분계획(법§30①, §33①)",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/garo/06-분양신청-종전자산평가.md"
+   "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -36406,6 +36700,42 @@
   }
  },
  {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제12조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제12조",
+  "raw": [
+   "제12조",
+   "제12조제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 352,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 352,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 제13조",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
@@ -36743,29 +37073,8 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 78,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 140,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 167,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 308,
-    "section": "6. 쟁점 문답 > Q7-11. 인가 신청이 늦어지면 어떤 일이 생기나요?",
+    "line": 348,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -36818,7 +37127,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 23,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -36920,13 +37229,6 @@
     "law_inferred": "default"
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 225,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②, 조특령§104의4)",
-    "in_check_box": true,
-    "law_inferred": "default"
-   },
-   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 59,
     "section": "2. 실무: 조합이 할 일 > 2-1. 매도청구(소규모주택정비법§35)",
@@ -36968,7 +37270,6 @@
    "docs/garo/04-시공자-선정.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/housing/04-조합설립인가.md",
@@ -36980,7 +37281,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 18,
+  "count": 17,
   "verification": {
    "status": "미대조"
   }
@@ -37136,6 +37437,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 350,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/09-이주-철거-착공.md",
     "line": 103,
     "section": "2. 실무: 조합이 할 일 > 2-4. 철거",
@@ -37167,12 +37475,13 @@
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 18,
+  "count": 19,
   "verification": {
    "status": "미대조"
   }
@@ -37317,6 +37626,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 350,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/14-해산-청산.md",
     "line": 32,
     "section": "1. 쉽게 이해하기 > 1-1. 해산 기한이 없다는 뜻",
@@ -37338,12 +37654,13 @@
    "docs/garo/04-시공자-선정.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 13,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -37575,6 +37892,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 386,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 59,
     "section": "2. 실무: 조합이 할 일 > 2-1. 매도청구(소규모주택정비법§35)",
@@ -37655,6 +37979,7 @@
    "docs/garo/04-시공자-선정.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/11-공사기간-조합운영.md",
@@ -37669,7 +37994,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 41,
+  "count": 42,
   "verification": {
    "status": "미대조"
   }
@@ -38006,8 +38331,8 @@
   "raw": [
    "소규모주택정비법 제26조",
    "제26조",
-   "제26조 제2항",
-   "제26조제1항"
+   "제26조제1항",
+   "제26조제2항"
   ],
   "occurrences": [
    {
@@ -38123,22 +38448,35 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 72,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
+    "line": 258,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 94,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 사업시행계획서와 관리처분계획의 내용(소규모주택정비법§30①, §33①)",
+    "line": 308,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 162,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 308,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 343,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 344,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -38167,7 +38505,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 21,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -38267,10 +38605,11 @@
    "제28조",
    "제28조 제1항",
    "제28조 제2항",
-   "제28조 제4항",
    "제28조 제5항",
    "제28조제1항",
-   "제28조제3항"
+   "제28조제3항",
+   "제28조제4항",
+   "제28조제5항"
   ],
   "occurrences": [
    {
@@ -38386,8 +38725,22 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 150,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 292,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 332,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 336,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -38422,7 +38775,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 20,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -38484,7 +38837,10 @@
   "raw": [
    "소규모주택정비법 제29조",
    "제29조",
-   "제29조제1항"
+   "제29조 제3항",
+   "제29조제1항",
+   "제29조제3항",
+   "제29조제5항"
   ],
   "occurrences": [
    {
@@ -38545,77 +38901,63 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 65,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
+    "line": 107,
+    "section": "3. 의결에서 고시까지 > 3-2. 변경인가와 신고(법§29①·③, 시행령§26)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 72,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 73,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 74,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 75,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 76,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 147,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 161,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 253,
+    "section": "8. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 162,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 254,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 163,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 318,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 311,
-    "section": "6. 쟁점 문답 > Q7-12. 관리처분 내용(분담금·평형)을 바꾸려면 무엇을 하나요?",
+    "line": 326,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 332,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 352,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 352,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 366,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -38668,7 +39010,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 24,
+  "count": 22,
   "verification": {
    "status": "미대조"
   }
@@ -38763,6 +39105,13 @@
     "law_inferred": "default"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 358,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
     "file": "docs/garo/08-매도청구-현금청산.md",
     "line": 262,
     "section": "4. 조합의 세금 > 4-2. 취득세(지방세법§13의2, 지방령§28의2)",
@@ -38816,6 +39165,7 @@
    "docs/garo/03-조합설립인가.md",
    "docs/garo/04-시공자-선정.md",
    "docs/garo/05-건축심의-통합심의.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/13-이전고시-청산금.md",
    "docs/garo/index.md",
@@ -38825,7 +39175,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 14,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -38902,62 +39252,64 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 28,
-    "section": "1. 쉽게 이해하기 > 인가 한 번에 두 가지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
     "line": 37,
-    "section": "1. 쉽게 이해하기 > 인가 한 번에 두 가지",
+    "section": "1. 인가의 효과 > 1-2. 의제되는 인·허가(법§55①)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 57,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false
+    "line": 253,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 71,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
+    "line": 254,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 82,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 사업시행계획서와 관리처분계획의 내용(소규모주택정비법§30①, §33①)",
+    "line": 262,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 164,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 266,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 252,
-    "section": "4. 조합의 세금 > 4-3. 조합원분 부가가치세(조특법§104의7③)",
+    "line": 292,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 299,
-    "section": "6. 쟁점 문답 > Q7-1. 가로주택에는 관리처분계획인가가 따로 없나요?",
+    "line": 350,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 318,
-    "section": "7. 체크리스트",
+    "line": 358,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 366,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -39087,7 +39439,6 @@
    "소규모주택정비법 제33조 제3항",
    "제33조",
    "제33조 제1항",
-   "제33조 제2항",
    "제33조 제3항",
    "제33조제1항"
   ],
@@ -39171,43 +39522,22 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 71,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
+    "line": 230,
+    "section": "7. 체크리스트",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 88,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 사업시행계획서와 관리처분계획의 내용(소규모주택정비법§30①, §33①)",
+    "line": 253,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
-    "law_inferred": "default"
+    "law_inferred": "line"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 105,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 사업시행계획서와 관리처분계획의 내용(소규모주택정비법§30①, §33①)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 107,
-    "section": "2. 실무: 조합이 할 일 > 2-2. 사업시행계획서와 관리처분계획의 내용(소규모주택정비법§30①, §33①)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 164,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 314,
-    "section": "6. 쟁점 문답 > Q7-14. 재건축처럼 관리처분계획에 세입자 손실보상 명세를 넣어야 하나요?",
+    "line": 292,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -39292,7 +39622,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 27,
+  "count": 24,
   "verification": {
    "status": "미대조"
   }
@@ -39371,6 +39701,13 @@
     "file": "docs/garo/05-건축심의-통합심의.md",
     "line": 274,
     "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 338,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -39549,6 +39886,7 @@
   "pages": [
    "docs/garo/02-조합설립-준비.md",
    "docs/garo/05-건축심의-통합심의.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/08-매도청구-현금청산.md",
    "docs/garo/14-해산-청산.md",
    "docs/garo/index.md"
@@ -39556,7 +39894,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 29,
+  "count": 30,
   "verification": {
    "status": "미대조"
   }
@@ -39582,15 +39920,22 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 51,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
+    "line": 288,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 343,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 166,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 348,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -39701,7 +40046,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 17,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -39712,8 +40057,6 @@
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제36조",
   "raw": [
-   "소규모주택정비법 제36조",
-   "소규모주택정비법 제36조 제1항",
    "소규모주택정비법 제36조 제3항",
    "제36조",
    "제36조 제1항",
@@ -39780,34 +40123,15 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 49,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 58,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 72,
-    "section": "2. 실무: 조합이 할 일 > 2-1. 인가 절차(소규모주택정비법§29)",
+    "line": 95,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(법§29, §33②)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 141,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
-    "in_check_box": false,
-    "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 166,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 346,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -40045,7 +40369,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 45,
+  "count": 42,
   "verification": {
    "status": "미대조"
   }
@@ -40058,6 +40382,8 @@
   "raw": [
    "소규모주택정비법 제37조 제1항",
    "제37조",
+   "제37조 제1항",
+   "제37조 제2항",
    "제37조제3항"
   ],
   "occurrences": [
@@ -40098,16 +40424,37 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 127,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
+    "line": 23,
+    "section": "1. 인가의 효과 > 1-1. 인가일에 정해지는 것",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 24,
+    "section": "1. 인가의 효과 > 1-1. 인가일에 정해지는 것",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 253,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 245,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": true,
+    "line": 308,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 320,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
     "law_inferred": "default"
    },
    {
@@ -40126,7 +40473,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 8,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -40290,17 +40637,25 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 348,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
-   "docs/garo/05-건축심의-통합심의.md"
+   "docs/garo/05-건축심의-통합심의.md",
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -40332,9 +40687,24 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 122,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false
+    "line": 320,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 328,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 330,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    },
    {
     "file": "docs/garo/12-준공-입주.md",
@@ -40547,7 +40917,7 @@
    "가로주택",
    "재건축"
   ],
-  "count": 31,
+  "count": 33,
   "verification": {
    "status": "미대조"
   }
@@ -40559,6 +40929,7 @@
   "article": "제41조",
   "raw": [
    "제41조",
+   "제41조 제2항",
    "제41조 제3항"
   ],
   "occurrences": [
@@ -40571,15 +40942,22 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 142,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
+    "line": 25,
+    "section": "1. 인가의 효과 > 1-1. 인가일에 정해지는 것",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 166,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 253,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 328,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -40662,7 +41040,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 13,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -41486,12 +41864,41 @@
   }
  },
  {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제50조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제50조",
+  "raw": [
+   "제50조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 366,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 제51조",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
   "article": "제51조",
   "raw": [
-   "제51조"
+   "제51조",
+   "제51조제1항"
   ],
   "occurrences": [
    {
@@ -41507,16 +41914,52 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 358,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
    }
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
-   "docs/garo/05-건축심의-통합심의.md"
+   "docs/garo/05-건축심의-통합심의.md",
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 2,
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "빈집 및 소규모주택 정비에 관한 특례법 제52조",
+  "type": "법령",
+  "law": "빈집 및 소규모주택 정비에 관한 특례법",
+  "article": "제52조",
+  "raw": [
+   "제52조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 366,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -41563,12 +42006,6 @@
     "law_inferred": "default"
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 70,
     "section": "2. 실무: 조합이 할 일 > 2-1. 도정법 조문 중 끌어다 쓰는 것과 빼는 것",
@@ -41605,13 +42042,12 @@
   "pages": [
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 10,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -41629,20 +42065,22 @@
   "occurrences": [
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 51,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false
+    "line": 38,
+    "section": "1. 인가의 효과 > 1-2. 의제되는 인·허가(법§55①)",
+    "in_check_box": false,
+    "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 139,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
-    "in_check_box": false
+    "line": 343,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 166,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 352,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -41701,7 +42139,6 @@
    "소규모주택정비법 제56조 제1항",
    "제56조",
    "제56조 제1항",
-   "제56조 제2항",
    "제56조제1항"
   ],
   "occurrences": [
@@ -41791,28 +42228,29 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 112,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 118,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
+    "line": 37,
+    "section": "1. 인가의 효과 > 1-2. 의제되는 인·허가(법§55①)",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 119,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
+    "line": 343,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 358,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 165,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
+    "line": 362,
+    "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
    },
@@ -41986,34 +42424,6 @@
   }
  },
  {
-  "key": "빈집 및 소규모주택 정비에 관한 특례법 제58조",
-  "type": "법령",
-  "law": "빈집 및 소규모주택 정비에 관한 특례법",
-  "article": "제58조",
-  "raw": [
-   "제58조"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 118,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "default"
-   }
-  ],
-  "pages": [
-   "docs/garo/07-사업시행계획인가.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "미대조"
-  }
- },
- {
   "key": "빈집 및 소규모주택 정비에 관한 특례법 제59조",
   "type": "법령",
   "law": "빈집 및 소규모주택 정비에 관한 특례법",
@@ -42036,13 +42446,6 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "default"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "line"
    },
    {
     "file": "docs/garo/11-공사기간-조합운영.md",
@@ -42100,13 +42503,12 @@
   ],
   "pages": [
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 11,
+  "count": 10,
   "verification": {
    "status": "미대조"
   }
@@ -42230,13 +42632,6 @@
     "law_inferred": "default"
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
     "file": "docs/garo/09-이주-철거-착공.md",
     "line": 113,
     "section": "2. 실무: 조합이 할 일 > 2-5. 착공",
@@ -42319,14 +42714,13 @@
   ],
   "pages": [
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/11-공사기간-조합운영.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 15,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -43333,13 +43727,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 48,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
     "file": "docs/garo/09-이주-철거-착공.md",
     "line": 47,
     "section": "1. 쉽게 이해하기",
@@ -43387,7 +43774,6 @@
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/guide/사업-한눈에.md",
    "docs/owner/05-물려줄-때.md",
@@ -43399,7 +43785,7 @@
    "공통",
    "리모델링"
   ],
-  "count": 8,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -43559,37 +43945,9 @@
   "law": "소득세법 시행령",
   "article": "제166조",
   "raw": [
-   "소득세법 시행령 제166조 제4항",
-   "제166조",
    "제166조 제1항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 47,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 149,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 168,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 289,
-    "section": "5. 예규·판례",
-    "in_check_box": false,
-    "law_inferred": "range"
-   },
    {
     "file": "docs/garo/10-일반분양.md",
     "line": 237,
@@ -43606,14 +43964,13 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
    "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 6,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -46702,18 +47059,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 45,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 58,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/07-관리처분계획인가.md",
     "line": 33,
     "section": "1. 관리처분계획인가의 효과 > 1-2. 인가 고시일이 기준이 되는 것",
@@ -46770,7 +47115,6 @@
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/housing/index.md",
    "docs/owner/03-입주권이-될-때.md",
    "docs/owner/04-팔-때.md",
@@ -46781,14 +47125,13 @@
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
-   "가로주택",
    "공통",
    "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 11,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -46801,19 +47144,11 @@
   "raw": [
    "소득세법 제89조 제1항",
    "소득세법 제89조 제2항",
-   "제89조",
    "제89조 제1항",
    "제89조제1항",
    "제89조제2항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 58,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
    {
     "file": "docs/garo/09-이주-철거-착공.md",
     "line": 47,
@@ -46874,7 +47209,6 @@
   ],
   "pages": [
    "docs/articles/074-관리처분계획의-인가.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/owner/03-입주권이-될-때.md",
    "docs/owner/04-팔-때.md",
@@ -46886,7 +47220,7 @@
    "공통",
    "재개발"
   ],
-  "count": 10,
+  "count": 9,
   "verification": {
    "status": "미대조"
   }
@@ -46936,17 +47270,9 @@
   "raw": [
    "소득세법 제95조",
    "소득세법 제95조 제2항",
-   "소득세법 제95조 제8항",
-   "제95조"
+   "소득세법 제95조 제8항"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 58,
-    "section": "1. 쉽게 이해하기 > 인가일에 달라지는 일곱 가지",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
    {
     "file": "docs/reference/용어-풀이.md",
     "line": 140,
@@ -46967,15 +47293,13 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/owner/04-팔-때.md",
    "docs/reference/용어-풀이.md"
   ],
   "tracks": [
-   "가로주택",
    "공통"
   ],
-  "count": 4,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -48193,14 +48517,15 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 220,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②, 조특령§104의4)",
-    "in_check_box": false
+    "line": 381,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 274,
-    "section": "4. 조합의 세금 > 4-5. 수익 분배와 원천세",
+    "line": 390,
+    "section": "8. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -48445,6 +48770,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 390,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 734,
     "section": "9. 펼쳐보기",
@@ -48477,6 +48809,7 @@
    "docs/garo/03-조합설립인가.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/redev/09-일반분양.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -48487,7 +48820,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -48777,6 +49110,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 390,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 734,
     "section": "9. 펼쳐보기",
@@ -48809,6 +49149,7 @@
    "docs/garo/03-조합설립인가.md",
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/redev/09-일반분양.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/06-분양신청-종전자산평가.md",
@@ -48819,7 +49160,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -49175,38 +49516,26 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 220,
-    "section": "4. 조합의 세금 > 4-1. 법인세 수익사업의 범위(조특법§104의7②, 조특령§104의4)",
+    "line": 162,
+    "section": "5. 조합의 세금",
     "in_check_box": false
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 250,
-    "section": "4. 조합의 세금 > 4-3. 조합원분 부가가치세(조특법§104의7③)",
+    "line": 206,
+    "section": "5. 조합의 세금 > 5-3. 부가가치세(조특법§104의7③, 부가령§81④, §82)",
     "in_check_box": false
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 257,
-    "section": "4. 조합의 세금 > 4-3. 조합원분 부가가치세(조특법§104의7③)",
-    "in_check_box": true
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 274,
-    "section": "4. 조합의 세금 > 4-5. 수익 분배와 원천세",
+    "line": 381,
+    "section": "8. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 277,
-    "section": "4. 조합의 세금 > 4-5. 수익 분배와 원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 305,
-    "section": "6. 쟁점 문답 > Q7-10. 조합원이 85㎡ 넘는 집이나 상가를 받으면 부가세가 붙나요?",
+    "line": 382,
+    "section": "8. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -49699,7 +50028,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 97,
+  "count": 95,
   "verification": {
    "status": "미대조"
   }
@@ -49765,14 +50094,8 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 262,
-    "section": "4. 조합의 세금 > 4-4. 국민주택 면세와 매입세액",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 278,
-    "section": "4. 조합의 세금 > 4-5. 수익 분배와 원천세",
+    "line": 207,
+    "section": "5. 조합의 세금 > 5-3. 부가가치세(조특법§104의7③, 부가령§81④, §82)",
     "in_check_box": false
    },
    {
@@ -49923,7 +50246,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 29,
+  "count": 28,
   "verification": {
    "status": "미대조"
   }
@@ -49959,6 +50282,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 382,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 724,
     "section": "9. 펼쳐보기",
@@ -49984,6 +50314,7 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/14-해산-청산.md"
@@ -49993,7 +50324,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -50036,6 +50367,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 382,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 724,
     "section": "9. 펼쳐보기",
@@ -50061,6 +50399,7 @@
    "docs/garo/01-사업대상-확인.md",
    "docs/garo/03-조합설립인가.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/housing/01-사업구상-모집주체.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/14-해산-청산.md"
@@ -50070,7 +50409,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -55559,9 +55898,16 @@
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 139,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
+    "line": 35,
+    "section": "1. 인가의 효과 > 1-2. 의제되는 인·허가(법§55①)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 354,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/stages/09-일반분양.md",
@@ -55808,7 +56154,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 34,
+  "count": 35,
   "verification": {
    "status": "미대조"
   }
@@ -69282,6 +69628,18 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 210,
+    "section": "5. 조합의 세금 > 5-3. 부가가치세(조특법§104의7③, 부가령§81④, §82)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 424,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/02-추진위원회.md",
     "line": 822,
     "section": "7. 추진위원회의 세금 > 7-4. 매입세액의 구분",
@@ -69374,6 +69732,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
@@ -69384,10 +69743,11 @@
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 15,
+  "count": 17,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 122,
@@ -71912,12 +72272,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 154,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": true
-   },
-   {
     "file": "docs/guide/사업-한눈에.md",
     "line": 105,
     "section": "2. 기준일 달력: 세금을 바꾸는 여섯 날 > 2-2. 기준일별 내용",
@@ -71925,14 +72279,12 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/guide/사업-한눈에.md"
   ],
   "tracks": [
-   "가로주택",
    "공통"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -72846,24 +73198,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 238,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 245,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": true
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 291,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/stages/03-조합설립.md",
     "line": 604,
     "section": "6. 조합의 세금 > 6-6. 신탁등기와 취득세·보유세·취득시기",
@@ -72968,7 +73302,6 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/07-관리처분계획인가.md",
    "docs/reference/예규-판례.md",
@@ -72977,12 +73310,11 @@
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
-   "가로주택",
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 20,
+  "count": 17,
   "verification": {
    "status": "고칠 것",
    "verified_number": "조심2021부2860",
@@ -84799,15 +85131,28 @@
     "line": 402,
     "section": "7. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 101,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(법§29, §33②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 433,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
-   "docs/garo/05-건축심의-통합심의.md"
+   "docs/garo/05-건축심의-통합심의.md",
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -90609,24 +90954,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 268,
-    "section": "4. 조합의 세금 > 4-5. 수익 분배와 원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 279,
-    "section": "4. 조합의 세금 > 4-5. 수익 분배와 원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 292,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/14-해산-청산.md",
     "line": 223,
     "section": "4. 조합의 세금 > 4-4. 원천징수와 지급명세서",
@@ -90694,7 +91021,6 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/14-해산-청산.md",
    "docs/redev/13-청산금-현금청산.md",
    "docs/reference/예규-판례.md",
@@ -90708,7 +91034,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 14,
+  "count": 11,
   "verification": {
    "status": "맞음",
    "verified_number": "사전-2021-법규소득-0002 [법규과-85]",
@@ -91270,12 +91596,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 149,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": false
-   },
-   {
     "file": "docs/owner/03-입주권이-될-때.md",
     "line": 67,
     "section": "3. 권리가액 > 3-1. 양도세에 쓰는 평가액(소득세법 시행령§166④)",
@@ -91283,14 +91603,12 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/owner/03-입주권이-될-때.md"
   ],
   "tracks": [
-   "가로주택",
    "공통"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "맞음",
    "verified_number": "사전-2023-법규재산-0864 [법규과-768]",
@@ -93879,12 +94197,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 288,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 289,
     "section": "5. 예규·판례",
@@ -93892,13 +94204,12 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "가로주택 대조에서 확인(열어 본 페이지)",
    "conclusion": "개정 전: 소규모재건축사업은 이미 들어 있었고(서면-2019-법령해석재산-0898에 인용된 구 제89조 제2항 \"재건축·재개발 또는 소규모재건축\"), 가로주택·자율주택·소규모재개발이 2022.1.1.에 추가됨. 소규모재건축이 언제 들어갔는지는 이번에 확인하지 못함(2차 자료는 2022년 전부터 포함이라고만 함).",
@@ -94842,40 +95153,6 @@
   }
  },
  {
-  "key": "서면-2021-법규재산-5050",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "서면-2021-법규재산-5050"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 287,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   }
-  ],
-  "pages": [
-   "docs/garo/07-사업시행계획인가.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "가로주택 대조에서 확인(열어 본 페이지)",
-   "conclusion": "그 전 해석: 서면-2019-법령해석재산-0898(2019.9.3.) — 가로주택 조합원의 입주자 지위는 (구) 제89조 제2항의 조합원입주권 아님. 서면-2021-법규재산-5050(2022.6.13.) — 2019.11. 가로주택 사업시행계획인가로 상가가 2주택·1상가 분양권리로 바뀐 경우 개정 전 제89조 제2항의 조합원입주권 아님. 국세청 해석 사례집",
-   "sources": [
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=5422",
-    "https://taxly.kr/post/1112-%EA%B0%80%EB%A1%9C%EC%A3%BC%ED%83%9D%EC%A0%95%EB%B9%84%EC%82%AC%EC%97%85%EC%9C%BC%EB%A1%9C-%EC%B7%A8%EB%93%9D%ED%95%9C-%EC%A1%B0%ED%95%A9%EC%9B%90-%EC%A7%80%EC%9C%84%EA%B0%80-%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%EC%83%81-%EC%A1%B0%ED%95%A9%EC%9B%90%EC%9E%85%EC%A3%BC%EA%B6%8C%EC%97%90-%ED%95%B4%EB%8B%B9%ED%95%98%EB%8A%94%EC%A7%80-%EB%93%B1"
-   ],
-   "checked": "2026-12-20",
-   "from": "가로주택 대조 B-조합원-세금.md"
-  }
- },
- {
   "key": "서면-2021-법규재산-5143",
   "type": "예규",
   "law": "",
@@ -94885,12 +95162,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 286,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/11-공사기간-조합운영.md",
     "line": 288,
     "section": "5. 예규·판례",
@@ -94898,13 +95169,12 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/11-공사기간-조합운영.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 2,
+  "count": 1,
   "verification": {
    "status": "가로주택 대조에서 확인(열어 본 페이지)",
    "conclusion": "부칙(서면-2021-법규재산-5143 등에 인용된 원문): 제1조 \"이 법은 2022년 1월 1일부터 시행한다.\" 제7조 제1항 \"제88조제9호 후단 및 제89조제2항 단서의 개정규정은 이 법 시행 이후 취득하는 조합원입주권부터 적용한다.\" 제2항 시행 전 취득 조합원입주권의 비과세 요건은 종전 규정. 제3항 개정 제89조 제1항 제4호 가목·나목의 분양권",
@@ -95270,12 +95540,6 @@
   ],
   "occurrences": [
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 289,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/10-일반분양.md",
     "line": 237,
     "section": "5. 예규·판례",
@@ -95289,14 +95553,13 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
    "docs/garo/12-준공-입주.md"
   ],
   "tracks": [
    "가로주택"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "가로주택 대조에서 확인(열어 본 페이지)",
    "conclusion": "세율(제104조 제1항, 현행):** 제94조 제1항 제2호 자산(부동산을 취득할 수 있는 권리)은 보유 2년 이상이면 기본세율(제55조 제1항). 1년 이상 2년 미만 40%, 1년 미만 50%. 조합원입주권·분양권은 1년 이상 2년 미만 60%, 1년 미만 70%이고 분양권은 2년 이상도 60%. → 2022 전 가로주택 권리는 단기 보유 세율이 조합원",
@@ -97120,6 +97383,12 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 423,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/accounting/회계처리-기준.md",
     "line": 232,
     "section": "3. 확정 규칙 10개 > 규칙 3. 종전자산의 계상 시기와 금액(총액 원가주의)",
@@ -97140,12 +97409,14 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
+   "가로주택",
    "공통"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -97221,6 +97492,12 @@
   ],
   "occurrences": [
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 422,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/07-관리처분계획인가.md",
     "line": 696,
     "section": "10. 펼쳐보기",
@@ -97241,14 +97518,16 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/reference/예규-판례.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재건축"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "못 찾음",
    "verified_number": "",
@@ -100534,20 +100813,14 @@
   "occurrences": [
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 232,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
+    "line": 183,
+    "section": "5. 조합의 세금 > 5-2. 출자받은 토지의 취득가액(법인령§72②3호, §89)",
     "in_check_box": false
    },
    {
     "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 276,
-    "section": "4. 조합의 세금 > 4-5. 수익 분배와 원천세",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 290,
-    "section": "5. 예규·판례",
+    "line": 420,
+    "section": "8. 펼쳐보기",
     "in_check_box": false
    },
    {
@@ -100670,7 +100943,7 @@
    "공통",
    "재건축"
   ],
-  "count": 20,
+  "count": 19,
   "verification": {
    "status": "고칠 것",
    "verified_number": "기획재정부 재산세제과-1024",
@@ -100721,40 +100994,6 @@
   }
  },
  {
-  "key": "재산세제과-131",
-  "type": "예규",
-  "law": "",
-  "article": "",
-  "raw": [
-   "재산세제과-131"
-  ],
-  "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 154,
-    "section": "2. 실무: 조합이 할 일 > 2-5. 변경인가",
-    "in_check_box": true
-   }
-  ],
-  "pages": [
-   "docs/garo/07-사업시행계획인가.md"
-  ],
-  "tracks": [
-   "가로주택"
-  ],
-  "count": 1,
-  "verification": {
-   "status": "재개발 대조에서 확인(열어 본 페이지)",
-   "conclusion": "재개발 사업시행인가 취소 후 재인가 시 대체주택 특례 기준은 당초 인가일",
-   "sources": [
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=9950",
-    "https://albup.co.kr/page/interpretation_detail.php?com_idx=4433"
-   ],
-   "checked": "2026-12-20",
-   "from": "재개발 대조 B-조합원-세입자-세금.md"
-  }
- },
- {
   "key": "재산세제과-1424",
   "type": "예규",
   "law": "",
@@ -100763,12 +101002,6 @@
    "재산세제과-1424"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 285,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
    {
     "file": "docs/garo/10-일반분양.md",
     "line": 236,
@@ -100795,7 +101028,6 @@
    }
   ],
   "pages": [
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/10-일반분양.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/12-준공-입주.md"
@@ -100803,7 +101035,7 @@
   "tracks": [
    "가로주택"
   ],
-  "count": 5,
+  "count": 4,
   "verification": {
    "status": "가로주택 대조 기록에 있음",
    "conclusion": "1. **양도세에서 가로주택 입주권은 \"사업시행계획인가로 취득한 입주자 지위\"이고, 2022.1.1. 이후 취득분부터 조합원입주권입니다.** 소득세법 제88조 제9호(법률 제18578호, 2021.12.8. 공포, 2022.1.1. 시행)와 부칙 제7조 제1항이 근거입니다. 그 전에 취득한 지위는 \"부동산을 취득할 수 있는 권리\"이지 분양권도 조합원입주권도",
@@ -100821,6 +101053,18 @@
    "재산세제과-1426"
   ],
   "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 183,
+    "section": "5. 조합의 세금 > 5-2. 출자받은 토지의 취득가액(법인령§72②3호, §89)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 421,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
    {
     "file": "docs/stages/03-조합설립.md",
     "line": 604,
@@ -100896,6 +101140,7 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/03-조합설립.md",
    "docs/redev/07-관리처분계획인가.md",
@@ -100904,11 +101149,12 @@
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
+   "가로주택",
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 12,
+  "count": 14,
   "verification": {
    "status": "미대조"
   }
@@ -100922,12 +101168,6 @@
    "재산세제과-177"
   ],
   "occurrences": [
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 232,
-    "section": "4. 조합의 세금 > 4-2. 출자 토지의 취득시기와 취득가액(법인령§72②)",
-    "in_check_box": false
-   },
    {
     "file": "docs/stages/03-조합설립.md",
     "line": 603,
@@ -101027,7 +101267,6 @@
   ],
   "pages": [
    "docs/accounting/회계처리-기준.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/issues/핵심-쟁점.md",
    "docs/redev/07-관리처분계획인가.md",
    "docs/reference/예규-판례.md",
@@ -101035,12 +101274,11 @@
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
-   "가로주택",
    "공통",
    "재개발",
    "재건축"
   ],
-  "count": 17,
+  "count": 16,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 0,
@@ -101539,6 +101777,39 @@
   }
  },
  {
+  "key": "전략주택공급과-13749",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-13749"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 82,
+    "section": "2. 계획의 내용 > 2-3. 보류지와 국유지·공유지",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 436,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "전략주택공급과-2123",
   "type": "예규",
   "law": "",
@@ -101661,6 +101932,39 @@
   ],
   "pages": [
    "docs/garo/04-시공자-선정.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "전략주택공급과-3871",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-3871"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 81,
+    "section": "2. 계획의 내용 > 2-3. 보류지와 국유지·공유지",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 435,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택"
@@ -101875,6 +102179,39 @@
   }
  },
  {
+  "key": "전략주택공급과-6613",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-6613"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 103,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(법§29, §33②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 432,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "전략주택공급과-6855",
   "type": "예규",
   "law": "",
@@ -101898,6 +102235,39 @@
   ],
   "pages": [
    "docs/garo/06-분양신청-종전자산평가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "전략주택공급과-7067",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-7067"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 80,
+    "section": "2. 계획의 내용 > 2-3. 보류지와 국유지·공유지",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 434,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
   ],
   "tracks": [
    "가로주택"
@@ -101942,6 +102312,39 @@
    "가로주택"
   ],
   "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "전략주택공급과-766",
+  "type": "예규",
+  "law": "",
+  "article": "",
+  "raw": [
+   "전략주택공급과-766"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 86,
+    "section": "2. 계획의 내용 > 2-3. 보류지와 국유지·공유지",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 437,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md"
+  ],
+  "tracks": [
+   "가로주택"
+  ],
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -124026,18 +124429,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 124,
-    "section": "2. 실무: 조합이 할 일 > 2-3. 도정법을 어디까지 빌려 쓰나(소규모주택정비법§56)",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 294,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/09-이주-철거-착공.md",
     "line": 113,
     "section": "2. 실무: 조합이 할 일 > 2-5. 착공",
@@ -124100,7 +124491,6 @@
   ],
   "pages": [
    "docs/garo/04-시공자-선정.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/11-공사기간-조합운영.md",
    "docs/reference/예규-판례.md"
@@ -124109,7 +124499,7 @@
    "가로주택",
    "공통"
   ],
-  "count": 14,
+  "count": 12,
   "verification": {
    "status": "상자 대조에서 확인: 일부 확인",
    "box_id": 106,
@@ -129416,6 +129806,18 @@
     "in_check_box": false
    },
    {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 103,
+    "section": "3. 의결에서 고시까지 > 3-1. 순서(법§29, §33②)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 431,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/reference/예규-판례.md",
     "line": 1062,
     "section": "5. 도정법·민사·행정",
@@ -129425,13 +129827,14 @@
   "pages": [
    "docs/garo/05-건축심의-통합심의.md",
    "docs/garo/06-분양신청-종전자산평가.md",
+   "docs/garo/07-사업시행계획인가.md",
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
    "가로주택",
    "공통"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -129909,18 +130312,6 @@
     "in_check_box": false
    },
    {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 139,
-    "section": "2. 실무: 조합이 할 일 > 2-4. 인가로 생기는 다른 효과",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/garo/07-사업시행계획인가.md",
-    "line": 293,
-    "section": "5. 예규·판례",
-    "in_check_box": false
-   },
-   {
     "file": "docs/garo/09-이주-철거-착공.md",
     "line": 235,
     "section": "5. 예규·판례",
@@ -130019,7 +130410,6 @@
   ],
   "pages": [
    "docs/garo/01-사업대상-확인.md",
-   "docs/garo/07-사업시행계획인가.md",
    "docs/garo/09-이주-철거-착공.md",
    "docs/garo/10-일반분양.md",
    "docs/garo/11-공사기간-조합운영.md",
@@ -130031,7 +130421,7 @@
    "가로주택",
    "공통"
   ],
-  "count": 20,
+  "count": 18,
   "verification": {
    "status": "가로주택 대조에서 확인(열어 본 페이지)",
    "conclusion": "법제처 26-0112(2026.3.30.) | 가로주택정비사업은 개발이익환수법상 개발부담금 부과 대상(주택법 사업계획승인 의제) | law.go.kr 해석례",
@@ -130271,6 +130661,47 @@
   ],
   "pages": [
    "docs/garo/02-조합설립-준비.md",
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "가로주택",
+   "공통"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처26-0643",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 26-0643"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 40,
+    "section": "1. 인가의 효과 > 1-2. 의제되는 인·허가(법§55①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/garo/07-사업시행계획인가.md",
+    "line": 430,
+    "section": "8. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1063,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/garo/07-사업시행계획인가.md",
    "docs/reference/예규-판례.md"
   ],
   "tracks": [
