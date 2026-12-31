@@ -1,5 +1,8 @@
 -- 전 주기 검토 2차~5차 고치기를 한 번에 적용하는 파일입니다. 하나라도 어긋나면 아무것도 바뀌지 않습니다.
 begin;
+do $chk$ begin
+  if to_regclass('public.vat_settle_items') is not null then raise exception '이미 적용되어 있습니다. 다시 실행하지 않아도 됩니다.'; end if;
+end $chk$;
 -- v51 전 주기 검토 2차 고치기 (2026-12-30)
 set local check_function_bodies = off;
 -- 1) TP-03·TP-06·TP-10 전표를 지우거나 취소하면 대장도 되돌린다  2) RC-03·RC-04 이주비 대출이 닫힌 날까지만 이자
@@ -29,8 +32,10 @@ grant select on vat_settle_items to authenticated;
 
 -- 아래는 함수의 바뀐 줄만 갈아 끼웁니다. 옛 줄이 정확히 한 번 있을 때만 바꾸고, 아니면 전체를 멈춥니다.
 create or replace function pg_temp.fx(f text, o text, n text) returns void language plpgsql as $fx$
-declare d text := pg_get_functiondef(f::regprocedure); c int := (length(d) - length(replace(d, o, ''))) / length(o);
+declare d text := replace(pg_get_functiondef(f::regprocedure), chr(13), ''); c int;
 begin
+  o := replace(o, chr(13), ''); n := replace(n, chr(13), '');  -- 윈도우에서 복사하면 줄 끝에 붙는 글자를 뺀다
+  c := (length(d) - length(replace(d, o, ''))) / length(o);
   if c <> 1 then raise exception '% 에서 바꿀 줄이 %번 나옵니다', f, c; end if;
   execute replace(d, o, n);
 end $fx$;
@@ -317,8 +322,10 @@ set local check_function_bodies = off;
 
 -- 아래는 함수의 바뀐 줄만 갈아 끼웁니다. 옛 줄이 정확히 한 번 있을 때만 바꾸고, 아니면 전체를 멈춥니다.
 create or replace function pg_temp.fx(f text, o text, n text) returns void language plpgsql as $fx$
-declare d text := pg_get_functiondef(f::regprocedure); c int := (length(d) - length(replace(d, o, ''))) / length(o);
+declare d text := replace(pg_get_functiondef(f::regprocedure), chr(13), ''); c int;
 begin
+  o := replace(o, chr(13), ''); n := replace(n, chr(13), '');  -- 윈도우에서 복사하면 줄 끝에 붙는 글자를 뺀다
+  c := (length(d) - length(replace(d, o, ''))) / length(o);
   if c <> 1 then raise exception '% 에서 바꿀 줄이 %번 나옵니다', f, c; end if;
   execute replace(d, o, n);
 end $fx$;
@@ -374,8 +381,10 @@ grant select on vat_alloc_items to authenticated;
 
 -- 아래는 함수의 바뀐 줄만 갈아 끼웁니다. 옛 줄이 정확히 한 번 있을 때만 바꾸고, 아니면 전체를 멈춥니다.
 create or replace function pg_temp.fx(f text, o text, n text) returns void language plpgsql as $fx$
-declare d text := pg_get_functiondef(f::regprocedure); c int := (length(d) - length(replace(d, o, ''))) / length(o);
+declare d text := replace(pg_get_functiondef(f::regprocedure), chr(13), ''); c int;
 begin
+  o := replace(o, chr(13), ''); n := replace(n, chr(13), '');  -- 윈도우에서 복사하면 줄 끝에 붙는 글자를 뺀다
+  c := (length(d) - length(replace(d, o, ''))) / length(o);
   if c <> 1 then raise exception '% 에서 바꿀 줄이 %번 나옵니다', f, c; end if;
   execute replace(d, o, n);
 end $fx$;
@@ -506,8 +515,10 @@ set local check_function_bodies = off;
 
 -- 아래는 함수의 바뀐 줄만 갈아 끼웁니다. 옛 줄이 정확히 한 번 있을 때만 바꾸고, 아니면 전체를 멈춥니다.
 create or replace function pg_temp.fx(f text, o text, n text) returns void language plpgsql as $fx$
-declare d text := pg_get_functiondef(f::regprocedure); c int := (length(d) - length(replace(d, o, ''))) / length(o);
+declare d text := replace(pg_get_functiondef(f::regprocedure), chr(13), ''); c int;
 begin
+  o := replace(o, chr(13), ''); n := replace(n, chr(13), '');  -- 윈도우에서 복사하면 줄 끝에 붙는 글자를 뺀다
+  c := (length(d) - length(replace(d, o, ''))) / length(o);
   if c <> 1 then raise exception '% 에서 바꿀 줄이 %번 나옵니다', f, c; end if;
   execute replace(d, o, n);
 end $fx$;
@@ -591,5 +602,11 @@ select pg_temp.fx('tag_default(text)', $o$    when p_code in ('268','404') then 
     when p_code = '268' then '{"t1":"member","t2":"none","t3":"na"}'$n$);
 -- 이미 만든 조합의 404 기본 꼬리표를 상가로 바꾼다(전표 줄에 남은 옛 꼬리표는 seg_split 이 상가로 읽는다)
 update public.accounts set tax_tags = tax_tags || '{"t1":"member_store"}' where code = '404' and tax_tags->>'t1' = 'member';
+-- 새로 만든 함수에 남은 윈도우 줄바꿈 글자를 지운다
+do $cr$ declare r record; begin
+  for r in select p.oid from pg_proc p where p.pronamespace = 'public'::regnamespace and p.prokind = 'f' and position(chr(13) in p.prosrc) > 0 loop
+    execute replace(pg_get_functiondef(r.oid), chr(13), '');
+  end loop;
+end $cr$;
 select '적용 끝: 함수 '||count(*)||'개(289개면 정상)' as 결과 from pg_proc where pronamespace='public'::regnamespace and prokind='f';
 commit;
