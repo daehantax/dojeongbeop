@@ -3059,7 +3059,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 893,
+    "line": 897,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "other"
@@ -4179,7 +4179,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 903,
+    "line": 907,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -6742,7 +6742,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1009,
+    "line": 1013,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -7528,7 +7528,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 856,
+    "line": 860,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -9214,7 +9214,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1074,
+    "line": 1078,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "line"
@@ -13429,7 +13429,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1011,
+    "line": 1015,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -14449,13 +14449,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 910,
+    "line": 914,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 929,
+    "line": 933,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "section"
@@ -15048,7 +15048,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1086,
+    "line": 1090,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -16571,7 +16571,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 919,
+    "line": 923,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "section"
@@ -19614,7 +19614,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1078,
+    "line": 1082,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -23589,7 +23589,8 @@
    "제66조",
    "제66조 제1항",
    "제66조 제2항",
-   "제66조 제4항"
+   "제66조 제4항",
+   "제66조제7항"
   ],
   "occurrences": [
    {
@@ -23638,17 +23639,26 @@
     "line": 472,
     "section": "9. 펼쳐보기",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/redev/05-사업시행계획인가.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/05-사업시행계획인가.md"
   ],
   "tracks": [
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -25167,20 +25177,6 @@
     "line": 202,
     "section": "5. 증여 시점별 세금",
     "in_check_box": false
-   },
-   {
-    "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 50,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": false,
-    "law_inferred": "line"
-   },
-   {
-    "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 83,
-    "section": "5. 쟁점 문답 > Q13-4. 리모델링에도 이전고시가 있나요?",
-    "in_check_box": false,
-    "law_inferred": "line"
    }
   ],
   "pages": [
@@ -25188,18 +25184,16 @@
    "docs/owner/02-갖고-있을-때.md",
    "docs/owner/05-물려줄-때.md",
    "docs/redev/06-분양신청-종전자산평가.md",
-   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md"
   ],
   "tracks": [
    "공통",
-   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 13,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -25704,6 +25698,13 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 295,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -25714,16 +25715,18 @@
    "docs/redev/07-관리처분계획인가.md",
    "docs/redev/09-일반분양.md",
    "docs/redev/15-도시정비형-재개발.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/09-일반분양.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 23,
+  "count": 24,
   "verification": {
    "status": "미대조"
   }
@@ -25736,7 +25739,8 @@
   "raw": [
    "제7조",
    "제7조 제16항",
-   "제7조 제1항"
+   "제7조 제1항",
+   "제7조 제2항"
   ],
   "occurrences": [
    {
@@ -25808,12 +25812,20 @@
     "section": "4. 준공 때 내는 취득세 > 4-1. 세율과 기한(지방세법§7⑯, §11①3.)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 62,
+    "section": "1. 권리의 확정과 등기 > 1-3. 이전고시와 등기(2027.3.9. 시행)",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
    "docs/housing/15-리모델링주택조합.md",
    "docs/owner/02-갖고-있을-때.md",
    "docs/redev/15-도시정비형-재개발.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/04-시공자-선정.md",
@@ -25821,11 +25833,12 @@
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 10,
+  "count": 11,
   "verification": {
    "status": "미대조"
   }
@@ -26305,6 +26318,20 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 287,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -26313,16 +26340,18 @@
    "docs/garo/11-공사기간-조합운영.md",
    "docs/garo/12-준공-입주.md",
    "docs/redev/10-공사기간-조합운영.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/02-추진위원회.md",
    "docs/stages/11-준공-입주.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 16,
+  "count": 18,
   "verification": {
    "status": "미대조"
   }
@@ -26730,6 +26759,53 @@
     "line": 72,
     "section": "2. 결의와 허가 > 2-3. 2027.3.9. 시행하는 개정",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 42,
+    "section": "1. 권리의 확정과 등기 > 1-3. 이전고시와 등기(2027.3.9. 시행)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 286,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 287,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 291,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 297,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 301,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -26739,6 +26815,7 @@
    "docs/redev/08-이주-철거-착공.md",
    "docs/redev/10-공사기간-조합운영.md",
    "docs/redev/12-이전고시.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/06-분양신청-종전자산평가.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/11-준공-입주.md",
@@ -26748,11 +26825,12 @@
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 31,
+  "count": 38,
   "verification": {
    "status": "미대조"
   }
@@ -26979,33 +27057,37 @@
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 22,
-    "section": "1. 쉽게 이해하기",
+    "line": 30,
+    "section": "1. 권리의 확정과 등기 > 1-2. 담보권과 임차권(법§76⑥)",
     "in_check_box": false
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 31,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
+    "line": 281,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 41,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": true
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 50,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": false
+    "line": 286,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 83,
-    "section": "5. 쟁점 문답 > Q13-4. 리모델링에도 이전고시가 있나요?",
-    "in_check_box": false
+    "line": 291,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -27119,6 +27201,34 @@
     "section": "2. 결의와 허가 > 2-3. 2027.3.9. 시행하는 개정",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 42,
+    "section": "1. 권리의 확정과 등기 > 1-3. 이전고시와 등기(2027.3.9. 시행)",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 286,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 297,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
@@ -27126,16 +27236,18 @@
    "docs/garo/13-이전고시-청산금.md",
    "docs/housing/15-리모델링주택조합.md",
    "docs/redev/10-공사기간-조합운영.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/12-이전고시.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 11,
+  "count": 15,
   "verification": {
    "status": "미대조"
   }
@@ -27292,8 +27404,14 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 818,
+    "line": 822,
     "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 128,
+    "section": "2. 분담금의 정산 > 2-3. 총회와 통지",
     "in_check_box": false
    }
   ],
@@ -27304,16 +27422,18 @@
    "docs/redev/13-청산금-현금청산.md",
    "docs/redev/14-해산-청산.md",
    "docs/reference/예규-판례.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 22,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -27587,19 +27707,28 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 128,
+    "section": "2. 분담금의 정산 > 2-3. 총회와 통지",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/redev/11-준공-입주.md",
    "docs/redev/13-청산금-현금청산.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
   ],
   "tracks": [
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 6,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -28345,20 +28474,29 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 295,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/garo/13-이전고시-청산금.md",
    "docs/redev/12-이전고시.md",
    "docs/redev/15-도시정비형-재개발.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축"
   ],
-  "count": 5,
+  "count": 6,
   "verification": {
    "status": "미대조"
   }
@@ -28427,17 +28565,26 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 293,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/garo/13-이전고시-청산금.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재건축"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -29004,7 +29151,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1033,
+    "line": 1037,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -29208,7 +29355,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 956,
+    "line": 960,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -29284,7 +29431,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1099,
+    "line": 1103,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -40861,13 +41008,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1091,
+    "line": 1095,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1091,
+    "line": 1095,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "line"
@@ -41164,14 +41311,14 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1091,
+    "line": 1095,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "line"
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1091,
+    "line": 1095,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false,
     "law_inferred": "line"
@@ -50972,31 +51119,31 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 857,
-    "section": "4. 배당·청산·경정청구",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
     "line": 861,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 862,
+    "line": 865,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 864,
+    "line": 866,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 864,
+    "line": 868,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 868,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false,
     "law_inferred": "line"
@@ -52275,6 +52422,34 @@
   }
  },
  {
+  "key": "주택법 시행규칙 제20조",
+  "type": "법령",
+  "law": "주택법 시행규칙",
+  "article": "제20조",
+  "raw": [
+   "제20조제3항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 305,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/remodel/13-권리확정-등기-정산.md"
+  ],
+  "tracks": [
+   "리모델링"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주택법 시행규칙 제29조",
   "type": "법령",
   "law": "주택법 시행규칙",
@@ -52378,7 +52553,8 @@
   "raw": [
    "제7조",
    "제7조 제6항",
-   "제7조 제9항"
+   "제7조 제9항",
+   "주택법 시행규칙 제7조"
   ],
   "occurrences": [
    {
@@ -52527,6 +52703,18 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 304,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 305,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -52536,13 +52724,14 @@
    "docs/housing/11-공사기간-조합운영.md",
    "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/housing/14-해산-청산.md",
-   "docs/remodel/02-추진위원회.md"
+   "docs/remodel/02-추진위원회.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
   ],
   "tracks": [
    "리모델링",
    "주택조합"
   ],
-  "count": 21,
+  "count": 23,
   "verification": {
    "status": "미대조"
   }
@@ -54792,8 +54981,7 @@
   "law": "주택법 시행령",
   "article": "제77조",
   "raw": [
-   "제77조",
-   "제77조 제1항"
+   "제77조"
   ],
   "occurrences": [
    {
@@ -54809,23 +54997,15 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
-   },
-   {
-    "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 35,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": false,
-    "law_inferred": "default"
    }
   ],
   "pages": [
-   "docs/remodel/07-권리변동계획-허가.md",
-   "docs/remodel/13-권리확정-등기-정산.md"
+   "docs/remodel/07-권리변동계획-허가.md"
   ],
   "tracks": [
    "리모델링"
   ],
-  "count": 3,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -58537,7 +58717,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1100,
+    "line": 1104,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -61034,13 +61214,11 @@
   "article": "제76조",
   "raw": [
    "제76조",
+   "제76조 제6항",
    "제76조 제7항",
    "주택법 제76조",
-   "주택법 제76조 제1항",
-   "주택법 제76조 제2항",
    "주택법 제76조 제4항",
-   "주택법 제76조 제5항",
-   "주택법 제76조 제6항"
+   "주택법 제76조 제5항"
   ],
   "occurrences": [
    {
@@ -61133,33 +61311,23 @@
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 22,
-    "section": "1. 쉽게 이해하기",
+    "line": 274,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 22,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
+    "line": 275,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 24,
-    "section": "1. 쉽게 이해하기",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 48,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 49,
-    "section": "2. 실무: 조합이 할 일",
-    "in_check_box": false
+    "line": 283,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    },
    {
     "file": "docs/remodel/14-해산-청산.md",
@@ -61200,7 +61368,7 @@
    "리모델링",
    "주택조합"
   ],
-  "count": 22,
+  "count": 20,
   "verification": {
    "status": "미대조"
   }
@@ -61666,17 +61834,26 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 291,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/garo/13-이전고시-청산금.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/12-이전고시.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재건축"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -66442,7 +66619,8 @@
   "law": "지방세법",
   "article": "제23조",
   "raw": [
-   "제23조"
+   "제23조",
+   "지방세법 제23조"
   ],
   "occurrences": [
    {
@@ -66479,6 +66657,18 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 304,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 309,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
    }
   ],
   "pages": [
@@ -66486,15 +66676,17 @@
    "docs/housing/06-토지확보-매도청구.md",
    "docs/housing/13-탈퇴-제명-분쟁.md",
    "docs/redev/03-조합설립.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/11-준공-입주.md"
   ],
   "tracks": [
    "가로주택",
+   "리모델링",
    "재개발",
    "재건축",
    "주택조합"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -69933,16 +70125,31 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 275,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 277,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/remodel/03-조합설립.md",
-   "docs/remodel/07-권리변동계획-허가.md"
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
   ],
   "tracks": [
    "리모델링"
   ],
-  "count": 2,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -69962,15 +70169,23 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 275,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
-   "docs/remodel/07-권리변동계획-허가.md"
+   "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
   ],
   "tracks": [
    "리모델링"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -70056,9 +70271,16 @@
    },
    {
     "file": "docs/remodel/13-권리확정-등기-정산.md",
-    "line": 30,
-    "section": "1. 쉽게 이해하기",
+    "line": 24,
+    "section": "1. 권리의 확정과 등기 > 1-1. 대지사용권과 공용부분(법§76①~③)",
     "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 279,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
@@ -70068,7 +70290,7 @@
   "tracks": [
    "리모델링"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -70102,10 +70324,25 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 275,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 277,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
    "docs/remodel/07-권리변동계획-허가.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/01-정비구역-지정.md",
    "docs/stages/03-조합설립.md"
   ],
@@ -70113,7 +70350,7 @@
    "리모델링",
    "재건축"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -70610,7 +70847,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 870,
+    "line": 874,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -73066,7 +73303,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 865,
+    "line": 869,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -73172,6 +73409,51 @@
   "count": 2,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2013지0586",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2013지0586"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 805,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 160,
+    "section": "3. 세금 > 3-2. 공사비를 정산한 때의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 322,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
+  ],
+  "tracks": [
+   "공통",
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
@@ -73308,6 +73590,51 @@
   "count": 5,
   "verification": {
    "status": "미대조"
+  }
+ },
+ {
+  "key": "조심2014지0550",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2014지0550"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 803,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 171,
+    "section": "3. 세금 > 3-2. 공사비를 정산한 때의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 320,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
+  ],
+  "tracks": [
+   "공통",
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
@@ -73765,6 +74092,51 @@
    ],
    "checked": "2026-12-20",
    "from": "리모델링 대조 C-지방세-회계.md 87줄"
+  }
+ },
+ {
+  "key": "조심2015지1089",
+  "type": "심판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "조심2015지1089"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 804,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 160,
+    "section": "3. 세금 > 3-2. 공사비를 정산한 때의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 321,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
+  ],
+  "tracks": [
+   "공통",
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
@@ -74244,13 +74616,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 876,
+    "line": 880,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 877,
+    "line": 881,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -74380,7 +74752,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 877,
+    "line": 881,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -75823,7 +76195,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 835,
+    "line": 839,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -76716,7 +77088,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 866,
+    "line": 870,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -77609,7 +77981,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 815,
+    "line": 819,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -77860,13 +78232,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 867,
+    "line": 871,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 868,
+    "line": 872,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -78549,7 +78921,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 810,
+    "line": 814,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -78834,7 +79206,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 836,
+    "line": 840,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -80316,7 +80688,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 826,
+    "line": 830,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -80410,7 +80782,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 809,
+    "line": 813,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -80642,7 +81014,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 827,
+    "line": 831,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -80791,7 +81163,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 820,
+    "line": 824,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -82889,7 +83261,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 844,
+    "line": 848,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -82948,7 +83320,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 811,
+    "line": 815,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -83011,7 +83383,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 838,
+    "line": 842,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -83289,13 +83661,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 820,
+    "line": 824,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 825,
+    "line": 829,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -83659,7 +84031,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 837,
+    "line": 841,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -83822,7 +84194,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 829,
+    "line": 833,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -87509,7 +87881,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 839,
+    "line": 843,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -87594,7 +87966,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 823,
+    "line": 827,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -87640,7 +88012,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 869,
+    "line": 873,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -87758,7 +88130,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 828,
+    "line": 832,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -88798,7 +89170,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 855,
+    "line": 859,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -88910,7 +89282,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 812,
+    "line": 816,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -89127,7 +89499,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 863,
+    "line": 867,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -89527,7 +89899,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 816,
+    "line": 820,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -90268,7 +90640,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 816,
+    "line": 820,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -92354,7 +92726,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 859,
+    "line": 863,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -92395,7 +92767,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 857,
+    "line": 861,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -92437,7 +92809,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 858,
+    "line": 862,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -92478,7 +92850,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 861,
+    "line": 865,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -92519,7 +92891,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 862,
+    "line": 866,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -93964,7 +94336,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 841,
+    "line": 845,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -94015,7 +94387,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 860,
+    "line": 864,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -94694,7 +95066,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 818,
+    "line": 822,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -94959,7 +95331,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 832,
+    "line": 836,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -95174,7 +95546,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 813,
+    "line": 817,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -95916,7 +96288,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 864,
+    "line": 868,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -97380,7 +97752,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 814,
+    "line": 818,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -97822,7 +98194,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 816,
+    "line": 820,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -98258,7 +98630,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 842,
+    "line": 846,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -98839,7 +99211,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 831,
+    "line": 835,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -98947,7 +99319,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 830,
+    "line": 834,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
@@ -98955,6 +99327,18 @@
     "file": "docs/reference/용어-풀이.md",
     "line": 192,
     "section": "ㅊ",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 141,
+    "section": "3. 세금 > 3-1. 돌려주는 돈의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 317,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    }
   ],
@@ -98964,6 +99348,7 @@
    "docs/issues/핵심-쟁점.md",
    "docs/reference/예규-판례.md",
    "docs/reference/용어-풀이.md",
+   "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/07-관리처분계획인가.md",
    "docs/stages/13-청산금-재건축부담금.md",
    "docs/stages/14-해산-청산.md"
@@ -98971,9 +99356,10 @@
   "tracks": [
    "가로주택",
    "공통",
+   "리모델링",
    "재건축"
   ],
-  "count": 15,
+  "count": 17,
   "verification": {
    "status": "상자 대조에서 확인: 고칠 것",
    "box_id": 160,
@@ -99009,7 +99395,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 854,
+    "line": 858,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -99353,7 +99739,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 851,
+    "line": 855,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -100354,7 +100740,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 819,
+    "line": 823,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -100808,7 +101194,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 874,
+    "line": 878,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -100971,7 +101357,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 873,
+    "line": 877,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -101296,7 +101682,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 872,
+    "line": 876,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -103128,20 +103514,34 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 875,
+    "line": 879,
     "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 150,
+    "section": "3. 세금 > 3-1. 돌려주는 돈의 원천징수",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 318,
+    "section": "7. 펼쳐보기",
     "in_check_box": false
    }
   ],
   "pages": [
    "docs/redev/14-해산-청산.md",
-   "docs/reference/예규-판례.md"
+   "docs/reference/예규-판례.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
   ],
   "tracks": [
    "공통",
+   "리모델링",
    "재개발"
   ],
-  "count": 3,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -103282,7 +103682,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 853,
+    "line": 857,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -103545,7 +103945,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 840,
+    "line": 844,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -103735,7 +104135,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 850,
+    "line": 854,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -106390,7 +106790,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 843,
+    "line": 847,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -109103,7 +109503,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1030,
+    "line": 1034,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -109462,7 +109862,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1031,
+    "line": 1035,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -117493,7 +117893,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 856,
+    "line": 860,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -117850,7 +118250,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1107,
+    "line": 1111,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -118100,7 +118500,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 962,
+    "line": 966,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118225,7 +118625,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1096,
+    "line": 1100,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118266,7 +118666,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1099,
+    "line": 1103,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118320,7 +118720,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 966,
+    "line": 970,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118374,7 +118774,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 902,
+    "line": 906,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118424,7 +118824,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 981,
+    "line": 985,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118472,7 +118872,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 964,
+    "line": 968,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -118527,7 +118927,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 943,
+    "line": 947,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118581,7 +118981,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 887,
+    "line": 891,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118630,7 +119030,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 906,
+    "line": 910,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118680,7 +119080,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 923,
+    "line": 927,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118722,7 +119122,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 961,
+    "line": 965,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118933,7 +119333,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 888,
+    "line": 892,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -118963,7 +119363,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1108,
+    "line": 1112,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -119039,7 +119439,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 905,
+    "line": 909,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119091,7 +119491,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 886,
+    "line": 890,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119141,7 +119541,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 971,
+    "line": 975,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119183,7 +119583,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 948,
+    "line": 952,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119224,19 +119624,19 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 845,
+    "line": 849,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 846,
+    "line": 850,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 847,
+    "line": 851,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -119302,7 +119702,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 951,
+    "line": 955,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119370,7 +119770,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 946,
+    "line": 950,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119419,7 +119819,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 980,
+    "line": 984,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119473,7 +119873,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 963,
+    "line": 967,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119515,7 +119915,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1049,
+    "line": 1053,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119612,7 +120012,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 900,
+    "line": 904,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119718,7 +120118,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 924,
+    "line": 928,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119760,7 +120160,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 846,
+    "line": 850,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -119856,7 +120256,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1036,
+    "line": 1040,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119904,7 +120304,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1027,
+    "line": 1031,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119952,7 +120352,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1035,
+    "line": 1039,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -119994,7 +120394,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 967,
+    "line": 971,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120036,7 +120436,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 957,
+    "line": 961,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120078,7 +120478,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 944,
+    "line": 948,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120120,7 +120520,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1028,
+    "line": 1032,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120162,7 +120562,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 917,
+    "line": 921,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120375,7 +120775,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 911,
+    "line": 915,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -120468,7 +120868,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 897,
+    "line": 901,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120584,7 +120984,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 974,
+    "line": 978,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120627,7 +121027,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1092,
+    "line": 1096,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120711,7 +121111,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 947,
+    "line": 951,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120753,7 +121153,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 925,
+    "line": 929,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -120819,7 +121219,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 945,
+    "line": 949,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121090,13 +121490,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 897,
+    "line": 901,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 898,
+    "line": 902,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121146,7 +121546,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 847,
+    "line": 851,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -121242,7 +121642,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 901,
+    "line": 905,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121293,7 +121693,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 955,
+    "line": 959,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121353,7 +121753,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1032,
+    "line": 1036,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121437,7 +121837,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1037,
+    "line": 1041,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121491,7 +121891,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 899,
+    "line": 903,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121554,7 +121954,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 965,
+    "line": 969,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121767,7 +122167,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 988,
+    "line": 992,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121821,7 +122221,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 907,
+    "line": 911,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121872,7 +122272,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 954,
+    "line": 958,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121914,7 +122314,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 976,
+    "line": 980,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -121956,7 +122356,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 960,
+    "line": 964,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122040,7 +122440,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1095,
+    "line": 1099,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122480,7 +122880,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 904,
+    "line": 908,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122611,7 +123011,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 909,
+    "line": 913,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -122768,7 +123168,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1012,
+    "line": 1016,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122810,7 +123210,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1013,
+    "line": 1017,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122852,7 +123252,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1014,
+    "line": 1018,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -122874,6 +123274,52 @@
    ],
    "checked": "2026-12-20",
    "from": "재개발 대조 A-도정법-절차.md"
+  }
+ },
+ {
+  "key": "2015두57345",
+  "type": "판례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "2015두57345",
+   "대법원 2015두57345"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 802,
+    "section": "3. 취득세·재산세·종합부동산세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 170,
+    "section": "3. 세금 > 3-2. 공사비를 정산한 때의 취득세",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/remodel/13-권리확정-등기-정산.md",
+    "line": 319,
+    "section": "7. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/remodel/13-권리확정-등기-정산.md"
+  ],
+  "tracks": [
+   "공통",
+   "리모델링"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "기록 없음",
+   "conclusion": "",
+   "sources": [],
+   "checked": "2026-12-20",
+   "from": "리모델링 대조 "
   }
  },
  {
@@ -122900,13 +123346,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 982,
+    "line": 986,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 983,
+    "line": 987,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123052,7 +123498,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1016,
+    "line": 1020,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123094,7 +123540,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 950,
+    "line": 954,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123150,7 +123596,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 984,
+    "line": 988,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123192,7 +123638,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1094,
+    "line": 1098,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123296,7 +123742,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1026,
+    "line": 1030,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123380,7 +123826,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 985,
+    "line": 989,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123664,7 +124110,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 918,
+    "line": 922,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123712,7 +124158,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1066,
+    "line": 1070,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123766,7 +124212,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 896,
+    "line": 900,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123829,13 +124275,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 952,
+    "line": 956,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 953,
+    "line": 957,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123892,7 +124338,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 973,
+    "line": 977,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123934,7 +124380,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 983,
+    "line": 987,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -123976,7 +124422,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 931,
+    "line": 935,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124017,7 +124463,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 822,
+    "line": 826,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -124177,7 +124623,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 821,
+    "line": 825,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -124226,7 +124672,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1025,
+    "line": 1029,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124274,7 +124720,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 908,
+    "line": 912,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124504,7 +124950,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1029,
+    "line": 1033,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124684,7 +125130,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1023,
+    "line": 1027,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -124911,7 +125357,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1017,
+    "line": 1021,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125062,7 +125508,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 927,
+    "line": 931,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125116,7 +125562,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1018,
+    "line": 1022,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125158,7 +125604,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1050,
+    "line": 1054,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125207,7 +125653,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 930,
+    "line": 934,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125249,7 +125695,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1021,
+    "line": 1025,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125291,7 +125737,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1022,
+    "line": 1026,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125333,7 +125779,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 929,
+    "line": 933,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125420,7 +125866,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1015,
+    "line": 1019,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125649,7 +126095,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 895,
+    "line": 899,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125691,7 +126137,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 920,
+    "line": 924,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125745,7 +126191,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 953,
+    "line": 957,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125788,7 +126234,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1056,
+    "line": 1060,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125830,7 +126276,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 979,
+    "line": 983,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125884,7 +126330,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 949,
+    "line": 953,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -125970,13 +126416,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 986,
+    "line": 990,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 987,
+    "line": 991,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126112,7 +126558,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 890,
+    "line": 894,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126263,7 +126709,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 920,
+    "line": 924,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126311,7 +126757,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1020,
+    "line": 1024,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126353,7 +126799,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1057,
+    "line": 1061,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126403,7 +126849,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1055,
+    "line": 1059,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126445,7 +126891,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1019,
+    "line": 1023,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126499,7 +126945,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 928,
+    "line": 932,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126542,7 +126988,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 977,
+    "line": 981,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126710,7 +127156,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 921,
+    "line": 925,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126884,7 +127330,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 972,
+    "line": 976,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126926,7 +127372,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 959,
+    "line": 963,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -126976,7 +127422,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1058,
+    "line": 1062,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127018,7 +127464,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 956,
+    "line": 960,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127060,7 +127506,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 890,
+    "line": 894,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127164,7 +127610,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 913,
+    "line": 917,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127206,7 +127652,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1093,
+    "line": 1097,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127248,7 +127694,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1024,
+    "line": 1028,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127416,7 +127862,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 910,
+    "line": 914,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127615,7 +128061,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 926,
+    "line": 930,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127678,7 +128124,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 824,
+    "line": 828,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -127735,7 +128181,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 969,
+    "line": 973,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -127777,7 +128223,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 970,
+    "line": 974,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128049,7 +128495,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 817,
+    "line": 821,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -128100,7 +128546,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 868,
+    "line": 872,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -128240,7 +128686,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 903,
+    "line": 907,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128375,7 +128821,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 833,
+    "line": 837,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -128545,7 +128991,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 817,
+    "line": 821,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -128591,7 +129037,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1062,
+    "line": 1066,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128633,7 +129079,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1047,
+    "line": 1051,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128683,7 +129129,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 978,
+    "line": 982,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128733,7 +129179,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1086,
+    "line": 1090,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -128771,7 +129217,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1102,
+    "line": 1106,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -128896,7 +129342,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 932,
+    "line": 936,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129069,7 +129515,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 922,
+    "line": 926,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129255,7 +129701,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 987,
+    "line": 991,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129291,7 +129737,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 919,
+    "line": 923,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129576,7 +130022,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1046,
+    "line": 1050,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129618,7 +130064,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1060,
+    "line": 1064,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129668,7 +130114,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1059,
+    "line": 1063,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129710,7 +130156,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 889,
+    "line": 893,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129764,7 +130210,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1045,
+    "line": 1049,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129813,7 +130259,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1061,
+    "line": 1065,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129855,7 +130301,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 989,
+    "line": 993,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -129933,37 +130379,37 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 809,
+    "line": 813,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 810,
+    "line": 814,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 811,
-    "section": "4. 배당·청산·경정청구",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 834,
-    "section": "4. 배당·청산·경정청구",
-    "in_check_box": false
-   },
-   {
-    "file": "docs/reference/예규-판례.md",
-    "line": 837,
+    "line": 815,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
     "line": 838,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 841,
+    "section": "4. 배당·청산·경정청구",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 842,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -130186,7 +130632,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 894,
+    "line": 898,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130296,7 +130742,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 848,
+    "line": 852,
     "section": "4. 배당·청산·경정청구",
     "in_check_box": false
    }
@@ -130549,7 +130995,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 968,
+    "line": 972,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130603,7 +131049,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1064,
+    "line": 1068,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130646,7 +131092,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1063,
+    "line": 1067,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130688,7 +131134,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1054,
+    "line": 1058,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -130736,7 +131182,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 975,
+    "line": 979,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -131617,7 +132063,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 958,
+    "line": 962,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -131669,7 +132115,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1048,
+    "line": 1052,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -131748,7 +132194,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 912,
+    "line": 916,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132041,7 +132487,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 939,
+    "line": 943,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132082,7 +132528,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 935,
+    "line": 939,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132117,7 +132563,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 996,
+    "line": 1000,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132146,7 +132592,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1105,
+    "line": 1109,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -132197,7 +132643,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 995,
+    "line": 999,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132238,7 +132684,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1008,
+    "line": 1012,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132279,7 +132725,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 940,
+    "line": 944,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132314,7 +132760,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 997,
+    "line": 1001,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132355,7 +132801,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1005,
+    "line": 1009,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132396,7 +132842,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1053,
+    "line": 1057,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132437,7 +132883,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1065,
+    "line": 1069,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132466,7 +132912,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1104,
+    "line": 1108,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -132523,13 +132969,13 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1067,
+    "line": 1071,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1068,
+    "line": 1072,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132564,7 +133010,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1068,
+    "line": 1072,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132599,7 +133045,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 998,
+    "line": 1002,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132640,7 +133086,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1009,
+    "line": 1013,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132687,7 +133133,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 992,
+    "line": 996,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132729,7 +133175,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1010,
+    "line": 1014,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132788,7 +133234,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 990,
+    "line": 994,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132831,7 +133277,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 891,
+    "line": 895,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132866,7 +133312,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 999,
+    "line": 1003,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132907,7 +133353,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 892,
+    "line": 896,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132948,7 +133394,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 994,
+    "line": 998,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -132989,7 +133435,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 937,
+    "line": 941,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133042,7 +133488,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 893,
+    "line": 897,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133078,7 +133524,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 914,
+    "line": 918,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133119,7 +133565,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1098,
+    "line": 1102,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133160,7 +133606,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1070,
+    "line": 1074,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133195,7 +133641,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 916,
+    "line": 920,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133230,7 +133676,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 942,
+    "line": 946,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133271,7 +133717,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 938,
+    "line": 942,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133312,7 +133758,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1052,
+    "line": 1056,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133353,7 +133799,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1007,
+    "line": 1011,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133382,7 +133828,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1101,
+    "line": 1105,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -133445,7 +133891,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1074,
+    "line": 1078,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133486,7 +133932,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1039,
+    "line": 1043,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133527,7 +133973,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1075,
+    "line": 1079,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133568,7 +134014,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 941,
+    "line": 945,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133597,7 +134043,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1103,
+    "line": 1107,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -133650,7 +134096,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1002,
+    "line": 1006,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133685,7 +134131,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1000,
+    "line": 1004,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133726,7 +134172,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1006,
+    "line": 1010,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133767,7 +134213,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1079,
+    "line": 1083,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133808,7 +134254,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 936,
+    "line": 940,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133849,7 +134295,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1011,
+    "line": 1015,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133890,7 +134336,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1038,
+    "line": 1042,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133931,7 +134377,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1040,
+    "line": 1044,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -133966,7 +134412,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 915,
+    "line": 919,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134007,7 +134453,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1080,
+    "line": 1084,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134048,7 +134494,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1042,
+    "line": 1046,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134089,7 +134535,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1071,
+    "line": 1075,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134142,7 +134588,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1091,
+    "line": 1095,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134171,7 +134617,7 @@
   "occurrences": [
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1100,
+    "line": 1104,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -134267,7 +134713,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1004,
+    "line": 1008,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134308,7 +134754,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1082,
+    "line": 1086,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134349,7 +134795,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1088,
+    "line": 1092,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134414,7 +134860,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1089,
+    "line": 1093,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134457,7 +134903,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1083,
+    "line": 1087,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134498,7 +134944,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1076,
+    "line": 1080,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134539,7 +134985,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1072,
+    "line": 1076,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134580,7 +135026,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1081,
+    "line": 1085,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134621,7 +135067,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1043,
+    "line": 1047,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134662,7 +135108,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1097,
+    "line": 1101,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134703,7 +135149,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1003,
+    "line": 1007,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134744,7 +135190,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1084,
+    "line": 1088,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134785,7 +135231,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1044,
+    "line": 1048,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134826,7 +135272,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1069,
+    "line": 1073,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134867,7 +135313,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1087,
+    "line": 1091,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134908,7 +135354,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 933,
+    "line": 937,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -134967,7 +135413,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1073,
+    "line": 1077,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135010,7 +135456,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 991,
+    "line": 995,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135051,7 +135497,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 993,
+    "line": 997,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135092,7 +135538,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 934,
+    "line": 938,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135133,7 +135579,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1077,
+    "line": 1081,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135174,7 +135620,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1051,
+    "line": 1055,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135215,7 +135661,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1078,
+    "line": 1082,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135256,7 +135702,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1090,
+    "line": 1094,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135297,7 +135743,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1085,
+    "line": 1089,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
@@ -135350,7 +135796,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1001,
+    "line": 1005,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    },
@@ -135400,7 +135846,7 @@
    },
    {
     "file": "docs/reference/예규-판례.md",
-    "line": 1041,
+    "line": 1045,
     "section": "5. 도정법·민사·행정",
     "in_check_box": false
    }
