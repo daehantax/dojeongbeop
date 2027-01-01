@@ -48,7 +48,7 @@ select pg_temp.t('보류지 상가', tags_from_answers('406',null,null,null,true
 select pg_temp.t('보류지 85 이하', tags_from_answers('406','general',null,null,true,'small'), 't1=general t3=na');
 select pg_temp.t('일반분양 수입 그대로', tags_from_answers('263','general',null,null,true), 't3=out_split');
 -- 정하실 것을 바꿈
-select pg_temp.ck('정하실 것 다섯', count(*), 5) from tax_decisions(:'u') where pick='rec';
+select pg_temp.ck('정하실 것 여덟', count(*), 8) from tax_decisions(:'u') where pick='rec';
 select set_rule_pick(:'u','progress','alt') \g /dev/null
 select pg_temp.t('넓은 진행률', rule_tags(:'u','183'), 't4=in'), pg_temp.t('소송비는 그대로 제외', rule_tags(:'u','186'), 't4=out');
 select pg_temp.ck('달라지는 계정 여덟', count(*), 8) from rule_diff(:'u') where new_tags ? 't4';
@@ -63,7 +63,7 @@ select pg_temp.j(:'u','2027-02-10','정비업체 용역비','183','103',5000000)
 select pg_temp.j(:'u','2027-02-11','종전자산 감정','182','103',3000000) o2 \gset
 update journal_lines set tax_tags='{"t1":"common","t2":"common","t3":"common","t4":"in","t5":"review","t6":"yes","t7":"none"}' where header_id=:'o2' and account_code='182';
 select pg_temp.t('반영 전에는 옛 기본값으로 들어감', tax_tags, 't4=in t5=review') from journal_lines where header_id=:'o1' and account_code='183';
-select pg_temp.ck('달라지는 줄 금액', sum(amount), 8000000), pg_temp.ck('달라지는 계정', count(*), 2) from rule_diff(:'u');
+select pg_temp.ck('달라지는 줄 금액', sum(amount), 8000000), pg_temp.ck('달라지는 계정', count(*), 2) from rule_diff(:'u') where code<>'166';  -- 166은 이주관리·명도 안을 바꾸면 함께 바뀐다
 select pg_temp.t('적요에 종전이 있는 옛 줄은 불공제', new_tags, 't3=nd_land q_use=before t4=out t5=building') from rule_diff_lines(:'u','182');
 select pg_temp.t('옛 기본값인 조합에서 용도를 답함', answer_tags('line',(select id from journal_lines where header_id=:'o2' and account_code='182'),null,null,null,'after'), 't4=in t3=common');
 select pg_temp.t('용도를 고른 줄도 그 용도의 답으로 맞춤', new_tags, 't4=out t5=building q_use=') from rule_diff_lines(:'u','182');
@@ -73,7 +73,7 @@ select pg_temp.t('계정 기본값은 바뀜', acct_tags(:'u','183'), 't4=out t5
 select pg_temp.ck('기본값을 먼저 바꿔도 옛 줄이 목록에 남음', n_lines, 1) from rule_diff(:'u') where code='183';
 select pg_temp.ck('전표까지', rule_apply(:'u',array['182','183'],true), 2);
 select pg_temp.t('옛 전표도 바뀜', tax_tags, 't4=out t5=building') from journal_lines where header_id=:'o1' and account_code='183';
-select pg_temp.ck('다 반영하면 목록이 비어 있음', count(*), 0) from rule_diff(:'u');
+select pg_temp.ck('다 반영하면 목록이 비어 있음', count(*), 0) from rule_diff(:'u') where code<>'166';
 -- 재무책임자가 따로 정한 줄은 건드리지 않음
 select set_account_t4(:'u','185','in',false) \g /dev/null
 select pg_temp.ck('진행률 표에서 고친 계정은 목록에 나옴', count(*), 1) from rule_diff(:'u') where code='185';
