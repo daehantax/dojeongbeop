@@ -92,6 +92,7 @@ const remodelStages = [
 
 const urbanStages = [
   ['01-구역지정-시행방식', '1. 구역 지정과 시행 방식'],
+  ['02-조합설립-준비-동의', '2. 조합설립 준비와 동의'],
 ]
 
 const ownerStages = [
