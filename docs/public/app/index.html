@@ -288,7 +288,7 @@ const ALIAS = { '103': '통장 예금', '114': '이주대여 이주비 대여', 
   '119': '이주이자대납 대납이자 이주비이자대납', '181': '이주이자 이주비대출이자', '182': '감정 감평', '183': '정비업체 PM', '185': '세무 회계 기장 결산', '186': '변호사 소송 법무', '191': '등기 채권', '193': '대출이자 PF', '194': 'HUG 보증',
   '253': '카드대금 미지급', '254': '원천세 4대보험 예수', '257': '가수금 모름', '259': '분담금 조합원', '263': '일반분양 계약금 중도금', '801': '조합장 급여', '802': '직원 급여 월급',
   '812': '교통 출장', '813': '업무추진 식대', '814': '전화 인터넷', '815': '전기 수도', '819': '임대료 월세 사무실', '821': '4대보험 국민연금 건강보험', '831': '수수료 이체수수료',
-  '834': '이사회 대의원회', '835': '감사', '840': '총회', '901': '예금이자', '904': '연체료' };
+  '834': '이사회 대의원회', '835': '감사', '165': '총회 대관 선거', '166': '강제집행 집행관 명도집행', '961': '손해배상 위약금 위자료', '901': '예금이자', '904': '연체료' };
 const CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
 const cho = t => [...t].map(c => { const n = c.charCodeAt(0) - 0xAC00; return n >= 0 && n < 11172 ? CHO[Math.floor(n / 588)] : c; }).join('');
 function pickItems(kind) {
@@ -658,7 +658,7 @@ function tagCode(t = {}) {
 function tagTitle(t = {}) { return TAGS.filter(([k]) => t[k]).map(([k, n, o]) => `${n}: ${o[t[k]] || t[k]}`).join('\n') + (t.manual ? '\n(사람이 고침)' : ''); }
 const WHO = { member: '조합원분(아파트·상가)', member_store: '조합원 상가(독립정산)', general: '일반분양 아파트', store: '일반분양 상가', all: '모두(공통)' };
 const WHAT = { land: '대지', building: '건물', both: '대지·건물 공통', ops: '조합 운영비' };
-const EVID = { tax: '세금계산서', exempt: '계산서(면세)', none: '영수증·없음' };
+const EVID = { tax: '세금계산서', exempt: '계산서(면세)', card: '카드·현금영수증', none: '간이영수증·없음' };
 function guess(t = {}) {
   return { who: t.q_who || ({ member: 'member', member_store: 'member_store', general: 'general', store: 'store' }[t.t1] || 'all'),
     what: t.q_what || ({ land: 'land', building: 'building', common: 'both', period: 'ops', selling: 'ops' }[t.t2] || null), evid: t.q_evid || null };
@@ -1169,7 +1169,7 @@ async function vRegForms(f, e, pr, repNav, bindNav) {
     cf: () => `<h2>자금수지계산서 <span class="mute">세칙 별지 제1호 · 현금주의</span></h2>${two(cfRows)}<ul class="foot"><li>사업비와 조합운영비는 거래처에 실제로 준 총액(부가가치세 포함)입니다.</li><li>미지급금으로 잡았다가 나중에 준 돈은 원래 과목에 붙였습니다. 거래처 없이 갚은 돈은 "과목 미상"으로 나옵니다.</li><li>원천징수한 세금과 4대보험은 기타수입(예수금)으로, 낸 돈은 기타지출(예수금납부)로 나옵니다.</li></ul>`,
     bs: () => `<h2>재무상태표 <span class="mute">세칙 별지 제2호</span></h2>${two(bsRows)}<ul class="foot"><li>사업비 누계는 건설용지와 미완성건물로 나눠 보여 줍니다. 분양선수금은 조합원과 일반으로 나눕니다.</li><li>조합원 권리가액은 관리처분계획인가 때 건설용지와 조합원 분양선수금에 함께 잡습니다(세칙 제14조⑤).</li><li>표시 과목은 계정코드로 정해지며, 재무책임자가 계정마다 바꿀 수 있습니다.</li></ul>`,
     op: () => `<h2>운영계산서 <span class="mute">세칙 별지 제3호</span></h2>${two(opRows)}<ul class="foot"><li>조합운영비는 발생한 회계연도의 비용으로 처리했습니다.</li><li>분양금수익은 전표로 인식한 금액입니다. 일반분양은 진행기준, 조합원분은 납입기일이 된 금액으로 잡습니다(세칙 제15조③).</li><li>완성건물재고액은 다 짓고 아직 팔지 않은 집(150 완성주택)입니다.</li>${ocBy ? `<li>분양원가를 계정으로 나누면 ${esc(ocBy)}입니다.</li>` : ''}</ul>`,
-    cost: () => `<h2>공사원가명세서 <span class="mute">세칙 별지 제4호</span></h2>${two(ctRows)}<ul class="foot"><li>사업비는 미완성건물로 쌓았다가, 분양원가나 완성주택(미분양)으로 옮긴 만큼이 당기공사원가가 됩니다.</li><li>조합운영비는 공사원가에 넣지 않고 운영계산서에 바로 비용으로 보여 줍니다. 규정 서식에는 경비 아래 조합운영비 줄이 있어 0으로 두었습니다(확인 필요).</li></ul>`,
+    cost: () => `<h2>공사원가명세서 <span class="mute">세칙 별지 제4호</span></h2>${two(ctRows)}<ul class="foot"><li>사업비는 미완성건물로 쌓았다가, 분양원가나 완성주택(미분양)으로 옮긴 만큼이 당기공사원가가 됩니다.</li><li>조합운영비는 공사원가에 넣지 않고 운영계산서에 바로 비용으로 보여 줍니다. 규정 서식에 조합운영비 줄이 있어 0으로 보여 줍니다(근거: 시행세칙 제14조·제15조, 일반기업회계기준 16.36).</li><li>총회비는 사업비라 위 사업비에 들어갑니다. 세무 > 세무 규칙에서 운영비로 바꿀 수 있습니다.</li></ul>`,
     ab: () => `<h2>자산부채명세서 <span class="mute">세칙 별지 제5호 · ${e} 현재</span></h2>${[['asset', '자산'], ['liability', '부채']].map(([k, l]) => `<h2 style="margin-top:14px">${l}명세서</h2>${table([{ h: '과목', f: r => r._t ? `<b>${esc(r.account)}</b>` : esc(r.account) }, { h: '내역(거래처)', k: 'partner' }, { h: '사업자번호', k: 'biz_no' }, { h: '금액', k: 'amount', n: 1 }], abRows(k), { rowClass: r => r._t ? 'tot' : '', empty: '잔액이 없습니다.' })}`).join('')}`,
     proj: () => `<h2>사업비명세서 <span class="mute">세칙 별지 제6호</span></h2>${table([{ h: '항', k: 'hang' }, { h: '과목', f: r => esc(r.item || r.code) + (r.is_land ? ' <span class="chip c-mute">건설용지</span>' : '') }, { h: '발생액', k: 'accrued', n: 1 }, { h: '기초 미지급(+)', k: 'ap_begin', n: 1 }, { h: '기말 미지급(-)', k: 'ap_end', n: 1 }, { h: '부가세·선급 등', k: 'adj', n: 1 }, { h: '집행액', k: 'executed', n: 1 }],
       [...pj, { hang: '', item: '합계', accrued: pjs('accrued'), ap_begin: pjs('ap_begin'), ap_end: pjs('ap_end'), adj: pjs('adj'), executed: pjs('executed'), _t: 1 }], { rowClass: r => r._t ? 'tot' : '', empty: '사업비가 없습니다.' })}
@@ -2258,13 +2258,13 @@ async function vInvoice() {
     <ul class="foot" style="margin:6px 0 0"><li>홈택스 > 전자세금계산서 > 목록조회에서 받은 엑셀이나, 위하고에서 [엑셀 다운]한 세금계산서·카드매출·현금영수증 파일을 그대로 올립니다.</li><li>홈택스 파일은 왼쪽에서 매입·매출을 고릅니다. 위하고 파일은 매입인지 매출인지 스스로 알아냅니다.</li><li>위하고 세금계산서 파일에는 연도가 없어 화면 위에서 고른 해(${S.month.slice(0, 4)}년)로 읽습니다.</li><li>같은 계산서를 홈택스와 위하고 파일로 두 번 올려도 한 건만 남습니다.</li></ul></div>` : ''}
   <div class="bar"><div class="sub-nav" style="margin:0">
     ${[['all', '전체'], ['ok', '짝 맞음'], ['nobook', '장부에 없음'], ['nopartner', '거래처 없음']].map(([k, t]) => `<button class="btn sm" data-v="${k}" aria-pressed="${invView === k}">${t} ${cnt(k)}</button>`).join('')}
-    <button class="btn sm" data-v="noinv" aria-pressed="${invView === 'noinv'}">계산서 없는 지출</button></div><span class="sp"></span>${W && cnt('nopartner') ? `<button class="btn" id="iptAll">거래처 모두 등록(${cnt('nopartner')})</button>` : ''}${W && cnt('nobook') ? '<button class="btn pri" id="ibkAll">계정 고른 것 모두 장부에 넣기</button>' : ''}</div>
+    <button class="btn sm" data-v="noinv" aria-pressed="${invView === 'noinv'}">증빙 없는 지출</button></div><span class="sp"></span>${W && cnt('nopartner') ? `<button class="btn" id="iptAll">거래처 모두 등록(${cnt('nopartner')})</button>` : ''}${W && cnt('nobook') ? '<button class="btn pri" id="ibkAll">계정 고른 것 모두 장부에 넣기</button>' : ''}</div>
   <div id="iv"></div>
-  <ul class="foot"><li>짝짓기는 사업자번호가 같은 거래처, 같은 금액(합계 또는 공급가액), 발행일 앞 45일~뒤 75일 안의 장부 줄을 찾습니다.</li><li>기성처럼 돈을 먼저 주고 계산서를 나중에 받아도 짝이 맞습니다.</li><li>"장부에 없음"은 아직 돈이 안 나간 것입니다.</li><li>계정을 고르고 [장부에 넣기]를 누르면 전표(결재 대기)가 생깁니다. 매입은 253 미지급금, 매출은 108 미수금으로 잡습니다.</li><li>매출 세액은 255 부가세예수금으로 넣습니다.</li><li>매입 세액은 공제되거나 나눌 것이면 135 부가세대급금으로 넣고, 공제되지 않으면(토지·면세·업무추진비) 비용이나 사업비에 더합니다. 어느 쪽인지는 계정으로 정해지고, 이 계산서만 다르면 옆 칸에서 바꿉니다.</li><li>"공통"은 135에 넣어 두었다가 세무 > 부가세에서 과세 비율만큼만 공제합니다.</li><li>"계산서 없는 지출"은 사업자에게 돈이 나갔는데 계산서가 없는 줄입니다.</li><li>받을 계산서를 챙기거나, 계산서가 필요 없는 거래인지 확인합니다.</li></ul>`;
+  <ul class="foot"><li>짝짓기는 사업자번호가 같은 거래처, 같은 금액(합계 또는 공급가액), 발행일 앞 45일~뒤 75일 안의 장부 줄을 찾습니다.</li><li>기성처럼 돈을 먼저 주고 계산서를 나중에 받아도 짝이 맞습니다.</li><li>"장부에 없음"은 아직 돈이 안 나간 것입니다.</li><li>계정을 고르고 [장부에 넣기]를 누르면 전표(결재 대기)가 생깁니다. 매입은 253 미지급금, 매출은 108 미수금으로 잡습니다.</li><li>매출 세액은 255 부가세예수금으로 넣습니다.</li><li>매입 세액은 공제되거나 나눌 것이면 135 부가세대급금으로 넣고, 공제되지 않으면(토지·면세·업무추진비) 비용이나 사업비에 더합니다. 어느 쪽인지는 계정으로 정해지고, 이 계산서만 다르면 옆 칸에서 바꿉니다.</li><li>"공통"은 135에 넣어 두었다가 세무 > 부가세에서 과세 비율만큼만 공제합니다.</li><li>"증빙 없는 지출"은 사업자에게 3만원 넘게 줬는데 세금계산서·계산서·카드·현금영수증이 없는 줄입니다.</li><li>받을 계산서를 챙기거나, 계산서가 필요 없는 거래인지 확인합니다.</li></ul>`;
   document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { invView = b.dataset.v; vInvoice(); });
   if (invView === 'noinv') {
-    const r = await call('lines_without_invoice', { p_union: S.U, p_from: s, p_to: e });
-    $('#iv').innerHTML = table([{ h: '일자', k: 'jdate' }, { h: '거래처', k: 'partner' }, { h: '사업자번호', k: 'biz_no' }, { h: '계정', k: 'account' }, { h: '금액', k: 'amount', n: 1 }, { h: '적요', k: 'memo' }], r, { empty: '계산서 없는 지출이 없습니다.' });
+    const r = await call('evid_missing', { p_union: S.U, p_from: s, p_to: e }), pn = r.reduce((a, x) => a + +(x.penalty || 0), 0);
+    $('#iv').innerHTML = (r.length ? footList([`증빙을 끝내 받지 못하면 가산세가 최대 ${fmt(pn)}원입니다(받지 못한 금액의 2%, 법인세법 제75조의5). 수익사업과 관련된 몫에만 매기므로 실제는 이보다 작을 수 있습니다.`, '업무추진비는 가산세 대신 전액이 손금에서 빠집니다(법인세법 제25조 제2항).', '원천징수한 지출, 건당 3만원 이하, 통신요금, 철도·택시·통행료는 뺐습니다. 거래처가 없는 전표는 업무추진비만 나옵니다.', '카드나 현금영수증으로 받았으면 전표의 [예외] 또는 [용도]에서 "받은 증빙"을 고릅니다.']) : '') + table([{ h: '일자', k: 'jdate' }, { h: '거래처', k: 'partner' }, { h: '사업자번호', k: 'biz_no' }, { h: '계정', k: 'account' }, { h: '금액', k: 'amount', n: 1 }, { h: '불이익', f: x => x.kind === 'ent' ? '전액 손금불산입' : `가산세 최대 ${fmt(x.penalty)}원` }, { h: '적요', k: 'memo' }], r, { empty: '증빙 없는 지출이 없습니다.' });
   } else {
     const list = invs.filter(i => invView === 'all' || (invView === 'ok' ? ['matched', 'booked'].includes(i.status) : i.status === invView));
     $('#iv').innerHTML = table([{ h: '작성일', k: 'issue_date' }, { h: '구분', f: i => (i.direction === 'buy' ? '매입' : '매출') + ' ' + ({ tax: '세금', exempt: '면세', card: '카드', cash: '현금영수증' })[i.kind] }, { h: '거래처', f: i => `${esc(i.name || '')}<br><span class="mute">${esc(i.biz_no || '')}</span>` }, { h: '품목', k: 'item' },
@@ -3378,7 +3378,7 @@ async function vTax() {
     const SU = { auto: '자동', ask: '용도를 물음', review: '재무책임자 확인' }, DN = Object.fromEntries(dc.map(x => [x.decision, x.question]));
     const chg = (o, n) => Object.keys(n).filter(k => /^t\d$/.test(k)).map(k => { const T0 = TAGS.find(x => x[0] === k); return `${T0[1].replace(/^T\d /, '').replace(/\(.*\)/, '')}: ${T0[2][o[k]] || '없음'} → <b>${T0[2][n[k]] || n[k]}</b>`; }).join('<br>');
     el.innerHTML = foot(['거래의 계정과 용도에 따라 부가세, 진행률, 취득세, 원천징수, 손금을 어떻게 처리할지 정한 표입니다.', '자동: 바로 처리합니다. 용도를 물음: 적요로 알 수 없으면 실무자에게 한 가지를 묻습니다. 재무책임자 확인: 자료가 갈려 "검토할 건"으로 보냅니다.', '근거 번호는 실제 신고에 쓰기 전에 원문을 한 번 더 확인합니다.'])
-      + `<h2>정하실 것</h2><p class="mute">근거가 갈리거나 신고 방침에 달린 다섯 가지입니다. 추천안으로 시작하며, ${T ? '다른 안을 고르면 아래 목록에 달라지는 계정이 나옵니다.' : '재무책임자만 바꿀 수 있습니다.'}</p>`
+      + `<h2>정하실 것</h2><p class="mute">근거가 갈리거나 방침에 달린 ${dc.length}가지입니다. 추천안으로 시작하며, ${T ? '다른 안을 고르면 아래 목록에 달라지는 계정이 나옵니다. 적는 계정을 정하는 세 가지는 통장 자동분류에 바로 쓰입니다.' : '재무책임자만 바꿀 수 있습니다.'}</p>`
       + dc.map(x => `<fieldset class="panel rdc" data-d="${x.decision}" style="margin:0 0 10px;padding:10px 14px"><legend style="font-weight:600;padding:0 4px">${esc(x.question)}</legend><div style="display:flex;gap:20px;flex-wrap:wrap">${[['rec', x.rec + ' (추천)'], ['alt', x.alt]].map(([k, l]) => `<label style="display:flex;gap:6px;align-items:center"><input type="radio" name="rd_${x.decision}" value="${k}" ${x.pick === k ? 'checked' : ''} ${T ? '' : 'disabled'}> ${esc(l)}</label>`).join('')}</div><div class="mute" style="margin-top:4px">${esc(x.why)}</div></fieldset>`).join('')
       + `<h2 style="margin-top:28px">규칙과 달라진 계정과 전표</h2>${foot(['지금 이 조합의 계정 기본값이나 이미 넣은 전표가 규칙표와 다른 것입니다. 반영하기 전에는 아무것도 바뀌지 않습니다.', '손으로 고친 줄은 바꾸지 않고, 용도를 이미 고른 줄은 그 용도의 답으로 맞춥니다. 마감한 달의 줄은 마감을 풀어야 바뀝니다.', '진행률을 바꾸면 이미 신고한 해와 차이가 날 수 있습니다. 결산이나 신고를 마친 조합은 영향을 먼저 계산합니다.'])}`
       + (T && df.length ? '<div class="bar"><button class="btn pri" id="ra1">고른 계정: 전표까지 반영</button><button class="btn" id="ra0">고른 계정: 앞으로 넣을 전표만</button></div>' : '')
