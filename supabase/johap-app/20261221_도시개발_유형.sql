@@ -26,6 +26,8 @@
 --   907은 재개발(폐지 기반시설 무상양수)과 같은 자산수증이익 계정이라 그대로 둠(재개발 조합에만 들어가므로 겹치지 않음).
 -- 2026-12-29 다시 대조: book_edits(12-28)·app_v44_housing_ledgers(12-29) 뒤 type_profile의 주택조합 경우만 바뀜(가입·환급·토지·신탁 기능). 그 정의를 옮김. 나머지 네 함수와 계정 번호는 그대로.
 -- 2026-12-31 다시 대조: 석제 님이 검토 2~13차를 적용한 뒤 init_union·set_project_type에 유형 잠금(_type_lock)과 주택조합 계정 줄이 생김. 그 정의를 옮기고 도시개발 줄만 더함. 다섯 함수 md5 일치.
+-- 2027-01-01 대조: 사업소득_세율2퍼센트.sql(v65)·세무규칙표.sql(v66, 미적용 파일)과 견줌. 세무규칙표가 refresh_chart의 기본 꼬리표 줄을 rule_tags로 바꾸므로,
+--   규칙표가 먼저 적용돼 있으면 같은 줄을 rule_tags로 맞추는 do 블록을 둠(아래). 다른 함수·계정 번호는 겹치지 않음.
 -- 모든 비율은 기본값입니다. 조합이 설정 화면에서 바꿀 수 있습니다(urban_land_pct, urban_owner_pct).
 
 begin;
@@ -127,6 +129,14 @@ begin
 end $function$;
 
 -- 사업 유형을 화면에서 바꿨을 때도 계정·기본값을 넣습니다(가로주택·리모델링 줄과 전표가 있으면 못 바꾸는 막음은 그대로).
+-- 세무규칙표.sql(v66)을 이미 적용한 데이터베이스라면, 그 파일이 refresh_chart에 바꿔 넣은 줄(rule_tags)을 그대로 살립니다.
+-- 아직 적용하지 않았다면 그대로 두고, 나중에 세무규칙표.sql이 이 줄을 바꿉니다. 어느 순서로 적용해도 서로 되돌리지 않습니다.
+do $rt$ begin
+  if to_regclass('public.tax_rules') is not null and to_regprocedure('public.rule_tags(uuid,text,text,date)') is not null then
+    execute replace(pg_get_functiondef('public.refresh_chart(uuid)'::regprocedure), 'set tax_tags = tag_default(a.code)', 'set tax_tags = rule_tags(p_union, a.code)');
+  end if;
+end $rt$;
+
 create or replace function public.set_project_type(p_union uuid, p_v text)
  returns void
  language plpgsql
