@@ -40,6 +40,8 @@ select pg_temp.n(:'u',:'p','2028-07-10','172',10000000,1000000,'253') n1 \gset
 update journal_lines set tax_tags=tax_tags||'{"t3":"common"}' where union_id=:'u' and account_code='172';
 select pg_temp.j(:'u','2028-07-25','부가세 환급','103','135',500000) r \gset
 select pg_temp.ck('환급 전표는 안분 목록에 없음',(select count(*) from vat_allocation(:'u','2028-07-01','2028-09-30')),1);
+select pg_temp.er('면적 표와 비율이 없으면 안분 보류',format('select vat_alloc_post(%L,''2028-07-01'',''2028-09-30'')',:'u'),'안분 보류');
+select set_rule_pick(:'u','early_vat','alt') \g /dev/null
 select vat_alloc_post(:'u','2028-07-01','2028-09-30') is not null;
 select pg_temp.j(:'u','2028-10-25','비용 없이 세액만','135','103',500000) \g /dev/null
 select pg_temp.ck('세액만 있는 매입은 여전히 검토',(select count(*) from vat_allocation(:'u','2028-10-01','2028-10-31') where bucket='review'),1);
