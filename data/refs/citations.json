@@ -19189,6 +19189,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 165,
+    "section": "6. 조합의 세금 > 6-2. 설립등기의 등록면허세(지방세법§28①6.)",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/01-정비구역-지정.md",
     "line": 583,
     "section": "2. 정비구역 지정까지의 절차와 해제 > 2-6. 정비구역의 해제(도정법§20~§22)",
@@ -19548,7 +19554,8 @@
    "docs/stages/08-이주-철거-착공.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/12-이전고시.md",
-   "docs/urban/01-구역지정-시행방식.md"
+   "docs/urban/01-구역지정-시행방식.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "가로주택",
@@ -19559,7 +19566,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 59,
+  "count": 60,
   "verification": {
    "status": "미대조"
   }
@@ -28574,6 +28581,34 @@
   }
  },
  {
+  "key": "도시개발법 제129조",
+  "type": "법령",
+  "law": "도시개발법",
+  "article": "제129조",
+  "raw": [
+   "제129조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 94,
+    "section": "3. 임원과 대의원회 > 3-1. 임원(법§14②~④, 시행령§33·§34)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시개발법 제12조",
   "type": "법령",
   "law": "도시개발법",
@@ -28592,6 +28627,34 @@
   ],
   "pages": [
    "docs/urban/01-구역지정-시행방식.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "도시개발법 제132조",
+  "type": "법령",
+  "law": "도시개발법",
+  "article": "제132조",
+  "raw": [
+   "제132조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 94,
+    "section": "3. 임원과 대의원회 > 3-1. 임원(법§14②~④, 시행령§33·§34)",
+    "in_check_box": false,
+    "law_inferred": "default"
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "도시개발"
@@ -28651,6 +28714,33 @@
   }
  },
  {
+  "key": "도시개발법 제14조",
+  "type": "법령",
+  "law": "도시개발법",
+  "article": "제14조",
+  "raw": [
+   "도시개발법 제14조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 263,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시개발법 제15조",
   "type": "법령",
   "law": "도시개발법",
@@ -28687,18 +28777,53 @@
   }
  },
  {
+  "key": "도시개발법 제16조",
+  "type": "법령",
+  "law": "도시개발법",
+  "article": "제16조",
+  "raw": [
+   "도시개발법 제16조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 269,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시개발법 제17조",
   "type": "법령",
   "law": "도시개발법",
   "article": "제17조",
   "raw": [
-   "제17조"
+   "제17조",
+   "제17조제1항"
   ],
   "occurrences": [
    {
     "file": "docs/urban/01-구역지정-시행방식.md",
     "line": 317,
     "section": "8. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 287,
+    "section": "9. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
    },
@@ -28720,13 +28845,14 @@
   "pages": [
    "docs/redev/11-준공-입주.md",
    "docs/redev/15-도시정비형-재개발.md",
-   "docs/urban/01-구역지정-시행방식.md"
+   "docs/urban/01-구역지정-시행방식.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "도시개발",
    "재개발"
   ],
-  "count": 3,
+  "count": 4,
   "verification": {
    "status": "미대조"
   }
@@ -28836,15 +28962,23 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 283,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/urban/01-구역지정-시행방식.md"
+   "docs/urban/01-구역지정-시행방식.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "도시개발"
   ],
-  "count": 2,
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -28952,6 +29086,7 @@
   "law": "도시개발법",
   "article": "제32조",
   "raw": [
+   "제32조",
    "제32조제3항"
   ],
   "occurrences": [
@@ -28961,15 +29096,23 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "section"
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 275,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
    }
   ],
   "pages": [
-   "docs/urban/02-조합설립-준비-동의.md"
+   "docs/urban/02-조합설립-준비-동의.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "도시개발"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -28981,7 +29124,8 @@
   "article": "제34조",
   "raw": [
    "도시개발법 제34조",
-   "제34조"
+   "제34조",
+   "제34조 제5항"
   ],
   "occurrences": [
    {
@@ -28996,6 +29140,13 @@
     "section": "7. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 92,
+    "section": "3. 임원과 대의원회 > 3-1. 임원(법§14②~④, 시행령§33·§34)",
+    "in_check_box": false,
+    "law_inferred": "default"
    },
    {
     "file": "docs/urban/index.md",
@@ -29038,6 +29189,7 @@
    "docs/redev/15-도시정비형-재개발.md",
    "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/12-이전고시.md",
+   "docs/urban/03-조합설립인가.md",
    "docs/urban/index.md"
   ],
   "tracks": [
@@ -29047,7 +29199,7 @@
    "재개발",
    "재건축"
   ],
-  "count": 7,
+  "count": 8,
   "verification": {
    "status": "미대조"
   }
@@ -29067,15 +29219,23 @@
     "section": "8. 펼쳐보기",
     "in_check_box": false,
     "law_inferred": "line"
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 287,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/urban/02-조합설립-준비-동의.md"
+   "docs/urban/02-조합설립-준비-동의.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "도시개발"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -29086,9 +29246,17 @@
   "law": "도시개발법",
   "article": "제36조",
   "raw": [
+   "제36조",
    "제36조제4항"
   ],
   "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 285,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
    {
     "file": "docs/redev/12-이전고시.md",
     "line": 279,
@@ -29098,12 +29266,14 @@
    }
   ],
   "pages": [
-   "docs/redev/12-이전고시.md"
+   "docs/redev/12-이전고시.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
+   "도시개발",
    "재개발"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -29296,6 +29466,34 @@
   }
  },
  {
+  "key": "도시개발법 제60조",
+  "type": "법령",
+  "law": "도시개발법",
+  "article": "제60조",
+  "raw": [
+   "제60조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 287,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "도시개발법 제6조",
   "type": "법령",
   "law": "도시개발법",
@@ -29347,15 +29545,23 @@
     "section": "1. 구역의 지정 요건과 동의 > 1-3. 환지 방식 개발계획의 동의(법§4④)",
     "in_check_box": false,
     "law_inferred": "default"
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 287,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
    }
   ],
   "pages": [
-   "docs/urban/01-구역지정-시행방식.md"
+   "docs/urban/01-구역지정-시행방식.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "도시개발"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -31413,6 +31619,62 @@
   }
  },
  {
+  "key": "법인세법 시행령 제29조",
+  "type": "법령",
+  "law": "법인세법 시행령",
+  "article": "제29조",
+  "raw": [
+   "제29조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 301,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법인세법 시행령 제34조",
+  "type": "법령",
+  "law": "법인세법 시행령",
+  "article": "제34조",
+  "raw": [
+   "제34조 제5항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 310,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "법인세법 시행령 제35조",
   "type": "법령",
   "law": "법인세법 시행령",
@@ -31434,6 +31696,34 @@
   ],
   "tracks": [
    "재건축"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법인세법 시행령 제3조",
+  "type": "법령",
+  "law": "법인세법 시행령",
+  "article": "제3조",
+  "raw": [
+   "제3조제1항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 301,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
   ],
   "count": 1,
   "verification": {
@@ -31666,6 +31956,33 @@
    "재건축"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법인세법 시행령 제56조",
+  "type": "법령",
+  "law": "법인세법 시행령",
+  "article": "제56조",
+  "raw": [
+   "법인세법 시행령 제56조"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 299,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
   "verification": {
    "status": "미대조"
   }
@@ -32322,6 +32639,12 @@
   ],
   "occurrences": [
    {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 295,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 496,
     "section": "6. 조합의 세금 > 6-2. 설립신고와 사업자등록",
@@ -32329,12 +32652,14 @@
    }
   ],
   "pages": [
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
+   "도시개발",
    "재건축"
   ],
-  "count": 1,
+  "count": 2,
   "verification": {
    "status": "미대조"
   }
@@ -32707,6 +33032,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 156,
+    "section": "6. 조합의 세금 > 6-1. 재건축·재개발조합과 다른 점",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 472,
     "section": "6. 조합의 세금 > 6-1. 세법상 지위와 수익사업(조특법§104의7)",
@@ -32729,14 +33060,16 @@
    "docs/articles/038-조합의-법인격.md",
    "docs/garo/03-조합설립인가.md",
    "docs/stages/03-조합설립.md",
-   "docs/stages/14-해산-청산.md"
+   "docs/stages/14-해산-청산.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "가로주택",
    "공통",
+   "도시개발",
    "재건축"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -32875,6 +33208,13 @@
     "law_inferred": "line"
    },
    {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 297,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "section"
+   },
+   {
     "file": "docs/stages/01-정비구역-지정.md",
     "line": 850,
     "section": "5. 준비위원회의 세금 > 5-3. 사업 무산 시의 세금",
@@ -32982,7 +33322,8 @@
    "docs/stages/03-조합설립.md",
    "docs/stages/10-공사기간-조합운영.md",
    "docs/stages/14-해산-청산.md",
-   "docs/urban/01-구역지정-시행방식.md"
+   "docs/urban/01-구역지정-시행방식.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "가로주택",
@@ -32992,7 +33333,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 18,
+  "count": 19,
   "verification": {
    "status": "미대조"
   }
@@ -40048,6 +40389,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 165,
+    "section": "6. 조합의 세금 > 6-2. 설립등기의 등록면허세(지방세법§28①6.)",
+    "in_check_box": false
+   },
+   {
     "file": "docs/stages/03-조합설립.md",
     "line": 728,
     "section": "9. 펼쳐보기",
@@ -40105,7 +40452,8 @@
    "docs/remodel/03-조합설립.md",
    "docs/stages/03-조합설립.md",
    "docs/stages/12-이전고시.md",
-   "docs/urban/01-구역지정-시행방식.md"
+   "docs/urban/01-구역지정-시행방식.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "가로주택",
@@ -40114,7 +40462,7 @@
    "재건축",
    "주택조합"
   ],
-  "count": 49,
+  "count": 50,
   "verification": {
    "status": "미대조"
   }
@@ -55567,6 +55915,34 @@
   }
  },
  {
+  "key": "주택법 시행령 제34조",
+  "type": "법령",
+  "law": "주택법 시행령",
+  "article": "제34조",
+  "raw": [
+   "제34조 제5항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1160,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false,
+    "law_inferred": "section"
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md"
+  ],
+  "tracks": [
+   "공통"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "주택법 시행령 제42조",
   "type": "법령",
   "law": "주택법 시행령",
@@ -68101,6 +68477,12 @@
     "in_check_box": false
    },
    {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 291,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
     "file": "docs/remodel/03-조합설립.md",
     "line": 117,
     "section": "3. 등기와 세금 > 3-1. 설립등기(법§76⑤, 도정법§38)",
@@ -68109,13 +68491,15 @@
   ],
   "pages": [
    "docs/garo/03-조합설립인가.md",
-   "docs/remodel/03-조합설립.md"
+   "docs/remodel/03-조합설립.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
    "가로주택",
+   "도시개발",
    "리모델링"
   ],
-  "count": 4,
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
@@ -71469,6 +71853,34 @@
   }
  },
  {
+  "key": "집합건물의 소유 및 관리에 관한 법률 제11조",
+  "type": "법령",
+  "law": "집합건물의 소유 및 관리에 관한 법률",
+  "article": "제11조",
+  "raw": [
+   "제11조제2항"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 281,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   }
+  ],
+  "pages": [
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "도시개발"
+  ],
+  "count": 1,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "집합건물의 소유 및 관리에 관한 법률 제12조",
   "type": "법령",
   "law": "집합건물의 소유 및 관리에 관한 법률",
@@ -71671,6 +72083,20 @@
   ],
   "occurrences": [
    {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 281,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 281,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false,
+    "law_inferred": "line"
+   },
+   {
     "file": "docs/stages/01-정비구역-지정.md",
     "line": 929,
     "section": "7. 펼쳐보기",
@@ -71710,13 +72136,15 @@
    "docs/remodel/07-권리변동계획-허가.md",
    "docs/remodel/13-권리확정-등기-정산.md",
    "docs/stages/01-정비구역-지정.md",
-   "docs/stages/03-조합설립.md"
+   "docs/stages/03-조합설립.md",
+   "docs/urban/03-조합설립인가.md"
   ],
   "tracks": [
+   "도시개발",
    "리모델링",
    "재건축"
   ],
-  "count": 5,
+  "count": 7,
   "verification": {
    "status": "미대조"
   }
@@ -135684,6 +136112,47 @@
   }
  },
  {
+  "key": "법제처16-0023",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 16-0023"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 92,
+    "section": "3. 임원과 대의원회 > 3-1. 임원(법§14②~④, 시행령§33·§34)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 310,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1160,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "도시개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "법제처16-0185",
   "type": "해석례",
   "law": "",
@@ -135941,6 +136410,47 @@
    "재개발"
   ],
   "count": 2,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처18-0006",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 18-0006"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 91,
+    "section": "3. 임원과 대의원회 > 3-1. 임원(법§14②~④, 시행령§33·§34)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 311,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1161,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "도시개발"
+  ],
+  "count": 3,
   "verification": {
    "status": "미대조"
   }
@@ -136908,6 +137418,47 @@
   "tracks": [
    "공통",
    "주택조합"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처21-0252",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 21-0252"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 116,
+    "section": "3. 임원과 대의원회 > 3-2. 대의원회(시행령§36)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 313,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1162,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "도시개발"
   ],
   "count": 3,
   "verification": {
@@ -138437,6 +138988,47 @@
   }
  },
  {
+  "key": "법제처25-0174",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 25-0174"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 114,
+    "section": "3. 임원과 대의원회 > 3-2. 대의원회(시행령§36)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 312,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1163,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "도시개발"
+  ],
+  "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
   "key": "법제처25-0495",
   "type": "해석례",
   "law": "",
@@ -138815,6 +139407,59 @@
    "공통"
   ],
   "count": 3,
+  "verification": {
+   "status": "미대조"
+  }
+ },
+ {
+  "key": "법제처26-0608",
+  "type": "해석례",
+  "law": "",
+  "article": "",
+  "raw": [
+   "법제처 26-0608"
+  ],
+  "occurrences": [
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 41,
+    "section": "2. 조합원과 의결권 > 2-1. 조합원(법§14①)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 52,
+    "section": "2. 조합원과 의결권 > 2-2. 의결권(시행령§32②·③)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 53,
+    "section": "2. 조합원과 의결권 > 2-2. 의결권(시행령§32②·③)",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/urban/03-조합설립인가.md",
+    "line": 309,
+    "section": "9. 펼쳐보기",
+    "in_check_box": false
+   },
+   {
+    "file": "docs/reference/예규-판례.md",
+    "line": 1164,
+    "section": "5. 도정법·민사·행정",
+    "in_check_box": false
+   }
+  ],
+  "pages": [
+   "docs/reference/예규-판례.md",
+   "docs/urban/03-조합설립인가.md"
+  ],
+  "tracks": [
+   "공통",
+   "도시개발"
+  ],
+  "count": 5,
   "verification": {
    "status": "미대조"
   }
