@@ -278,7 +278,7 @@ const budSel = (acct, cur, id) => { if (!BUDPICK[acct]) return ''; const L = (S.
   return `<select class="bsel" ${id ? `data-id="${id}"` : ''} aria-label="예산과목" style="max-width:240px"><option value="">${acct === '179' ? '보상 세목 고르기' : '예산과목 고르기'}</option>${L.map(i => `<option value="${esc(i.code)}" ${i.code === cur ? 'selected' : ''}>${esc(acct === '179' ? i.code.split('-').slice(3).join('-') : i.code)}</option>`).join('')}</select> `; };
 document.addEventListener('change', async e => { const s = e.target; if (!s.matches?.('.bsel[data-id]')) return;
   const acct = s.closest('.row')?.querySelector('select.acc, select.cacc')?.value; await q(sb.from('draft_rows').update({ budget_code: s.value || (S.accounts.find(a => a.code === acct) || {}).budget_code || null }).eq('id', s.dataset.id)); toast('예산과목을 바꿨습니다.'); });
-const loadMaster = async () => { S.budItems = await q(sb.from('budget_items').select('code,kind,sort,active').eq('union_id', S.U).order('sort')); S.budItems = S.budItems.filter(i => i.active !== false); S.accounts = await q(sb.from('accounts').select('*').eq('union_id', S.U).order('sort', { nullsFirst: false }).order('code')); S.partners = await q(sb.from('partners').select('*').eq('union_id', S.U).order('code'));
+const loadMaster = async () => { S.budItems = await q(sb.from('budget_items').select('code,kind,sort,active').eq('union_id', S.U).order('sort')); S.budItems = S.budItems.filter(i => i.active !== false); S.accounts = await q(sb.from('accounts').select('*').eq('union_id', S.U).order('sort', { nullsFirst: false }).order('code')); S.partners = await q(sb.from('partners').select('*').eq('union_id', S.U).order('code')); S.rules = await call('tax_rule_list', { p_union: S.U });
   S.use = { a: {}, p: {} }; try { (await call('pick_usage', { p_union: S.U })).forEach(x => S.use[x.kind][x.key] = +x.cnt); } catch (e) {} };
 const partnerOpts = sel => `<option value="">거래처 없음</option>` + S.partners.map(p => `<option value="${p.id}" ${p.id === sel ? 'selected' : ''}>${esc(p.code)} ${esc(p.name)}</option>`).join('');
 
@@ -526,7 +526,7 @@ const BOOKS = [['사업 한눈에 보기', 'guide/사업-한눈에'], ['회계�
 // 메뉴 안에 든 기능 낱말(찾기용)
 const MENU_KEYS = { close: '마감 점검 잠금 결산 분개 빨강 노랑', upload: '통장 은행 거래내역 엑셀 올리기 분류 꼬리표', card: '법인카드 카드 사용내역 업무추진비', invoice: '세금계산서 계산서 매입 매출 부가세 위하고 더존 홈택스 현금영수증 카드매출', pay: '급여 월급 사원 등록 사업소득 기타소득 원천세 2.2 3.3 8.8 강사료 자문료 더존 급여자료',
   journal: '전표 결의서 대체전표 분개 결재 취소전표 자주 쓰는 분개', books: '시산표 계정별원장 거래처원장 금전출납부 잔액', report: '재무상태표 운영계산서 자금수지계산서 공사원가명세서 사업비명세서 예산결산대비표 구분경리 주석',
-  brief: '조합장 총회 보고서 요약', tax: '부가세 안분 원천세 수익 원가 인식 진행기준 진행률 법정 기한 취득세 설정값 미분양 대체 완성주택 예정사용면적 공통매입세액 안분 정산 과세 비율', plan: '사업비 계획 예산 편성 전용 예비비 준예산 비례율', disclose: '정보공개 분기 자금수지보고서 업무추진비 공개',
+  brief: '조합장 총회 보고서 요약', tax: '세무 규칙 용도 부가세 안분 원천세 수익 원가 인식 진행기준 진행률 법정 기한 취득세 설정값 미분양 대체 완성주택 예정사용면적 공통매입세액 안분 정산 과세 비율', plan: '사업비 계획 예산 편성 전용 예비비 준예산 비례율', disclose: '정보공개 분기 자금수지보고서 업무추진비 공개',
   export: '더존 내보내기 신고 자료', roster: '명부 조합원 물건 지분 공유 대표조합원 엑셀', sale: '수납대장 분양대금 계약 중도금 잔금 미분양 해약 납부 확인서 미납 안내문', levy: '분담금 추가분담금 가상계좌 입금 충당 비례율 변경 차액 부과',
   late: '연체 연체료 미납', consent: '동의서 동의율', meeting: '총회 의결 정족수', transfer: '조합원 변동 승계 매매 상속 증여 명의변경', reloc: '이주 이주 현황 세입자', comp: '보상 세입자 주거이전비 이사비 영업손실보상 명도 합의금 현금청산 수용재결 공탁 지연가산금', remodel: '리모델링 전후 면적 분담금 배분 권리변동계획 공사원가 배부 증축 개수 공통 취득세 부가세 면세', sell: '매도청구 촉구 회답 공탁 반대 소유자 시가', join: '가입 계약 가입비 예치 청약 철회 신탁 조합원 모집 승계 자격', refund: '탈퇴 환급 제명 자격 상실 공제 지연손해금 원천세 보류', land: '토지 확보 필지 사용승낙 매매계약 소유권 확보율 잔금 계약금', trust: '신탁 인출 요청서 자금관리 대리사무 자금 집행', move: '이주비 대출 이자 대납 상계 정산 공유자 배분 은행 대조',
   contract: '계약 대장 용역 공사 견적 입찰', giseong: '기성 공사비', rental: '임대주택 임대', sim: '사업성 비례율 시뮬레이터 추정', rebuild: '부담금 청산금 재건축부담금 확정 비례율', wizard: '조합 개설 처음 준비', stage: '단계 기수 추진위 조합 청산 넘겨오기 기초 금액',
@@ -638,15 +638,17 @@ const TAGS = [
   ['t4', 'T4 진행률 원가', { in: '포함', out: '제외', review: '검토' }],
   ['t5', 'T5 취득세 과표', { building: '건물', land: '토지', out: '제외', review: '검토' }],
   ['t6', 'T6 재건축부담금 개발비', { yes: '인정', no: '불인정', review: '검토' }],
-  ['t7', 'T7 원천징수', { none: '없음', wage: '근로소득', biz33: '사업소득 2.2%(2026년까지 3.3%)', other88: '기타소득 8.8%', other22: '기타소득 22%(필요경비 없음)', interest: '이자소득 27.5%', div154: '배당소득 15.4%', review: '검토' }]];
+  ['t7', 'T7 원천징수', { none: '없음', wage: '근로소득', biz33: '사업소득 2.2%(2026년까지 3.3%)', other88: '기타소득 8.8%', other22: '기타소득 22%(필요경비 없음)', interest: '이자소득 27.5%', div154: '배당소득 15.4%', review: '검토' }],
+  ['t8', 'T8 손금(법인세 비용)', { no: '손금불산입', limit: '한도까지만', review: '검토' }]];
 const TAG_HELP = {
   t1: '누구 몫의 지출·수입인지 정합니다. ① 법인세: 조합원분은 수익사업이 아니고, 일반분양 아파트·상가에서 남긴 이익만 과세됩니다(조특법 제104조의7). 그래서 일반분양분 원가를 따로 계산해야 합니다. ② 부가세: 조합원분은 과세 대상이 아니고, 일반분양 85㎡ 이하는 면세, 85㎡ 초과와 상가는 과세입니다. ③ 취득세: 조합원분 건물은 조합원이, 일반분양분 건물은 조합이 원시취득합니다. "모두(공통)"는 결산 때 면적·분양가 비율로 나눕니다. "조합원 상가(독립정산)"는 상가를 따로 정산하기로 한 조합만 씁니다.',
   t2: '사업원가 안에서 어디에 들어간 돈인지 정합니다. 대지는 토지 원가, 건물은 공사 원가, 공통은 둘에 걸친 원가(감정평가·설계 등)입니다. 분양 판매비는 분양광고·분양보증수수료처럼 일반분양에만 드는 비용입니다. 조합 운영비는 사무실 임대료·급여·회의비처럼 사업원가(건설중인자산)가 아닌 그해 비용입니다. 이 값이 T4·T5의 기본값을 정합니다.',
   t3: '부가세 매입세액을 공제받는지 정합니다. 공제: 과세분(상가 등)에만 쓴 것. 불공제(토지): 토지 조성·취득 관련(부가세법 제39조 제1항 제7호). 불공제(면세 전용): 조합원분·85㎡ 이하처럼 면세·비과세에만 쓴 것(같은 항 제5호). 공통 안분: 과세·면세에 함께 쓴 것으로, 과세 공급가액 비율만큼만 공제합니다(시행령 제81조). 대상 아님: 계산서·영수증이나 부가세가 없는 거래. 매출 줄은 매출(안분)·매출(과세)로 표시합니다.',
-  t4: '일반분양 수익을 공사 진행률로 나눠 인식할 때(법인세법 시행령 제69조), 그 진행률 계산의 원가에 넣는지 정합니다. 공사·설계·감리처럼 공사 진행과 같이 늘어나는 원가는 포함, 토지비·철거비·기반시설·조합 운영비는 제외합니다. 소송·세무용역처럼 애매하면 검토로 둡니다.',
-  t5: '조합이 원시취득하는 일반분양분 건물의 취득세 과세표준에 넣는지 정합니다(지방세법 제10조의4·시행령 제18조 등, 범위 확인 필요). 건물: 건축에 직접 든 비용. 토지: 조합이 토지를 취득한 경우의 토지 과표. 제외: 이자·운영비 등. 감정·설계처럼 나눠야 하면 검토로 둡니다.',
+  t4: '일반분양 수익을 공사 진행률로 나눠 인식할 때(법인세법 시행령 제69조), 그 진행률 계산의 원가에 넣는지 정합니다. 공사·설계·감리·이설처럼 공사 진행과 같이 늘어나는 원가는 포함, 토지비·철거비·감정평가·소송·용역비·부담금·조합 운영비는 제외합니다. 범위는 세무 > 세무 규칙의 "작업진행률 원가의 범위"에서 바꿀 수 있습니다.',
+  t5: '조합이 원시취득하는 일반분양분 건물의 취득세 과세표준에 넣는지 정합니다(지방세법 제10조의4·시행령 제18조 등, 범위 확인 필요). 건물: 건축에 직접·간접으로 든 비용(조합이 부담한 이주비 이자, 의무 부담금, 총회·대의원회비 포함). 토지: 조합이 토지를 취득한 경우의 토지 과표. 제외: 운영비, 분양보증료, 재산세, 단지 밖 분담금 등. 자료가 갈리면 검토로 둡니다.',
   t6: '재건축초과이익 계산 때 빼 주는 개발비용(재건축이익환수법 제11조)으로 인정되는지 정합니다. 공사비·설계·감리·부대비용은 대체로 인정, 법인세 등은 불인정입니다. 애매하면 검토로 둡니다.',
-  t7: '돈을 줄 때 원천징수할 세금 종류입니다. 근로소득(급여), 사업소득 2.2%(개인 용역, 2026년까지 지급한 것은 3.3%), 기타소득 8.8%(감사수당·자문료 등), 이자소득(개인 차입 이자), 기타소득 22%(명도 합의금·지연손해금 등 필요경비를 빼지 않는 것), 배당소득 15.4%(조합원 이사비 등). 원천세 신고와 지급명세서에 연결됩니다.' };
+  t7: '돈을 줄 때 원천징수할 세금 종류입니다. 근로소득(급여), 사업소득 2.2%(개인 용역, 2026년까지 지급한 것은 3.3%), 기타소득 8.8%(일시적인 강의·자문료 등. 비상임감사의 직무수당은 근로소득), 이자소득(개인 차입 이자), 기타소득 22%(명도 합의금·지연손해금 등 필요경비를 빼지 않는 것), 배당소득 15.4%(조합원 이사비 등). 원천세 신고와 지급명세서에 연결됩니다.',
+  t8: '법인세를 계산할 때 비용(손금)으로 인정되는지 정합니다. 손금불산입: 벌금·과태료·가산세(법인세법 제21조), 조합원 대신 낸 이주비 이자. 한도까지만: 업무추진비(법인세법 제25조). 비워 두면 일반 비용입니다. 세무 > 법인세에 표시한 금액의 합계가 참고로 나옵니다.' };
 function tagCode(t = {}) {
   const a = { land: 'L', building: 'B', common: 'C', selling: 'S', period: 'P' }[t.t2] || 'N';
   const b = { member: 'M', general: 'G', store: 'S', rental: 'R' }[t.t1] || 'C';
@@ -666,32 +668,44 @@ function tagText(t = {}) {
   const parts = [WHO[g.who]]; if (g.what) parts.push(WHAT[g.what]); if (g.evid) parts.push(EVID[g.evid]); if (vat) parts.push(vat);
   return { txt: parts.join(' · '), rv: TAGS.some(([k]) => t[k] === 'review') };
 }
-function tagBtn(t, kind, id, edit) {
-  const { txt, rv } = tagText(t || {});
+const usesOf = code => (S.rules || []).filter(r => r.code === code && r.use_key), ruleOf = code => (S.rules || []).find(r => r.code === code && !r.use_key);
+const useAsk = (code, t = {}) => ruleOf(code)?.sure === 'ask' && !t.q_use && !t.manual;
+// 세금마다 답을 한 줄로 보여 준다
+function taxLine(t = {}) {
+  return [['t3', '부가세'], ['t4', '진행률'], ['t5', '취득세'], ['t7', '원천징수'], ['t8', '손금']].filter(([k]) => t[k] && !(k === 't7' && t[k] === 'none')).map(([k, n]) => `${n} ${TAGS.find(x => x[0] === k)[2][t[k]] || t[k]}`).join(' · ');
+}
+function tagBtn(t, kind, id, edit, code) {
+  const { txt, rv } = tagText(t || {}), us = code ? usesOf(code) : [], u = us.find(x => x.use_key === t?.q_use), ask = us.length && useAsk(code, t || {});
+  if (us.length) return `<span class="tagt" title="${esc(tagTitle(t))}">${u ? `<b>${esc(u.label)}</b> · ` : ''}${esc(txt)}</span>${ask ? '' : rv ? ' <span class="chip c-warn">검토할 건</span>' : ''}${ask ? ' <span class="chip c-warn">용도 고르기</span>' : ''}${edit ? ` <button class="btn xs" data-tk="${kind}" data-tid="${id}" title="${esc(ruleOf(code)?.label || '용도에 따라 세금이 달라집니다')}">용도</button>` : ''}`;
   return `<span class="tagt" title="${esc(tagTitle(t))}">${esc(txt)}</span>${rv ? ' <span class="chip c-warn">검토할 건</span>' : ''}${edit ? ` <button class="btn xs" data-tk="${kind}" data-tid="${id}" title="이 거래만 귀속·용도·증빙이 다를 때">예외</button>` : ''}`;
 }
 const HELP_WHO = `세금마다 과세되는 몫이 달라서입니다.<br>① <b>법인세</b> — 조합원에게 나눠 주는 분양은 수익사업이 아닙니다. 일반분양 아파트·상가에서 남긴 이익만 과세됩니다. 그래서 일반분양분 수입과 원가를 따로 모읍니다.<br>② <b>부가세</b> — 조합원분은 과세 대상이 아니다. 일반분양 85㎡ 이하는 면세, 85㎡ 초과와 상가는 과세입니다. 과세분에 쓴 매입세액만 공제됩니다.<br>③ <b>취득세</b> — 새 건물 중 조합원분은 조합원이, 일반분양분은 조합이 취득세를 냅니다.<br>대부분의 지출은 공사비·운영비처럼 "모두(공통)"입니다. 결산 때 프로그램이 비율로 나눕니다. 한쪽에만 쓴 돈만 바꿉니다(예: 상가 인테리어 → 일반분양 상가, 분양광고 → 일반분양 아파트).`;
-const HELP_WHAT = `이 답 하나로 세 가지가 함께 정해집니다.<br><table class="mini"><tr><th></th><th>법인세 진행률 원가</th><th>취득세 과표</th><th>부가세 매입세액</th></tr><tr><td>대지</td><td>제외</td><td>토지</td><td>불공제(토지 관련)</td></tr><tr><td>건물</td><td>포함</td><td>건물</td><td>대상에 따라</td></tr><tr><td>대지·건물 공통</td><td>포함</td><td>검토(나눔)</td><td>공통 안분</td></tr><tr><td>조합 운영비</td><td>제외</td><td>제외</td><td>공통 안분</td></tr></table>조합 운영비(사무실 임대료·급여·회의비)는 사업원가가 아니라 그해 비용입니다. 부가세는 공통과 같지만 법인세·취득세에서 결과가 달라서 따로 둡니다.`;
+const HELP_WHAT = `계정의 원래 성격과 다르게 고른 때에 세 가지가 함께 바뀝니다.<br><table class="mini"><tr><th></th><th>법인세 진행률 원가</th><th>취득세 과표</th><th>부가세 매입세액</th></tr><tr><td>대지</td><td>제외</td><td>토지</td><td>불공제(토지 관련)</td></tr><tr><td>건물</td><td>포함</td><td>건물</td><td>대상에 따라</td></tr><tr><td>대지·건물 공통</td><td>계정이 포함이면 포함, 아니면 검토</td><td>검토(나눔)</td><td>공통 안분</td></tr><tr><td>조합 운영비</td><td>제외</td><td>제외</td><td>공통 안분</td></tr></table>조합 운영비(사무실 임대료·급여·회의비)는 사업원가가 아니라 그해 비용입니다. 부가세는 공통과 같지만 법인세·취득세에서 결과가 달라서 따로 둡니다.`;
 function tagEditor(kind, id, cur, after, code, inc) {
-  const g = guess(cur || {});
+  const g = guess(cur || {}), us = usesOf(code), base = ruleOf(code), touched = new Set();
   const who = Object.fromEntries(Object.entries(WHO).filter(([k]) => k !== 'member_store' || S.storeSep));
   const Q = (k, title, opts, v, help) => `<div class="qq"><div class="qt">${title}</div>${help ? `<details class="hlp"><summary>왜 나누나요?</summary><div>${help}</div></details>` : ''}<div class="seg" data-q="${k}">${Object.entries(opts).map(([o, l]) => `<button type="button" class="btn sm" data-v="${o}" aria-pressed="${v === o}">${l}</button>`).join('')}</div></div>`;
   const d = document.createElement('div'); d.className = 'dlg';
-  d.innerHTML = `<div><h3 style="margin:0 0 4px">이 거래만 다르게</h3><p class="mute" style="margin:0">보통은 고칠 필요가 없습니다. 계정과 거래처로 이미 정해집니다. 다른 것만 눌러 바꿉니다. 세금 처리는 프로그램이 정하고, 애매한 것은 재무책임자가 봅니다.</p>
+  d.innerHTML = `<div><h3 style="margin:0 0 4px">${us.length ? '용도 고르기' : '이 거래만 다르게'}</h3><p class="mute" style="margin:0">${us.length ? '용도를 고르면 세금 처리가 함께 정해집니다. 나머지는 다른 것만 눌러 바꿉니다.' : '보통은 고칠 필요가 없습니다. 계정과 거래처로 이미 정해집니다. 다른 것만 눌러 바꿉니다.'} 세금 처리는 프로그램이 정하고, 애매한 것은 재무책임자가 봅니다.</p>
+   ${us.length ? Q('use', esc(base?.label || '무엇에 쓴 돈인가요?'), Object.fromEntries(us.map(u => [u.use_key, esc(u.label)])), cur?.q_use || null, `용도에 따라 세금 처리가 달라지는 계정입니다.<br>${us.map(u => `<b>${esc(u.label)}</b>: ${esc(taxLine(u.tags))}${u.basis ? `<br><span class="mute">${esc(u.basis)}</span>` : ''}`).join('<br>')}`) + '<label style="display:flex;gap:6px;align-items:center;margin:-4px 0 12px"><input type="checkbox" data-keep> 이 거래처는 다음에도 같은 용도로 봅니다</label>' : ''}
    ${Q('who', '지출·수입 대상', who, g.who, HELP_WHO)}${inc ? '<p class="mute" style="margin:0">수입 줄이라 대상만 고릅니다. 부가세(매출 과세·안분)는 대상으로 정해집니다.</p>' : Q('what', '어디에 쓴 돈인가요?', WHAT, g.what, HELP_WHAT) + Q('evid', '받은 증빙은?', EVID, g.evid)}
-   <div class="panel" style="margin:6px 0 14px;padding:10px 12px"><span class="mute">처리 결과: </span><b id="tgr" style="font-weight:600">${esc(tagText(cur || {}).txt)}</b></div>
+   <div class="panel" style="margin:6px 0 14px;padding:10px 12px"><span class="mute">처리 결과: </span><b id="tgr" style="font-weight:600">${esc(tagText(cur || {}).txt)}</b><div id="tgx" style="margin-top:4px">${esc(taxLine(cur || {}))}</div><div class="mute" id="tgb" style="margin-top:4px">${base?.basis ? '근거: ' + esc(base.basis) : ''}</div></div>
    <div class="bar" style="margin:0"><button class="btn" data-adv>${can.tax() ? '검토할 건(재무책임자)' : '검토할 건 보기'}</button><span class="sp"></span><button class="btn" data-x>닫기</button><button class="btn pri" data-s>저장</button></div></div>`;
   document.body.append(d);
   const val = k => d.querySelector(`.seg[data-q=${k}] [aria-pressed=true]`)?.dataset.v || null;
-  const preview = async () => { if (!code) return; const t = await call('tags_from_answers', { p_code: code, p_who: val('who'), p_what: val('what'), p_evid: val('evid'), p_inc: !!inc });
-    const x = tagText(t); $('#tgr', d).textContent = x.txt + (x.rv ? ' · 재무책임자 검토' : ''); };
-  d.querySelectorAll('.seg button').forEach(b => b.onclick = () => { b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b && b.getAttribute('aria-pressed') !== 'true')); preview(); });
+  // 용도를 고르면 나머지는 그 용도의 답을 따르고, 직접 누른 것만 덮어쓴다
+  const sent = k => touched.has(k) ? val(k) : val('use') ? cur?.['q_' + k] || null : val(k);
+  const ans = () => ({ p_who: sent('who'), p_what: sent('what'), p_evid: sent('evid'), p_use: val('use') });
+  const preview = async () => { if (!code) return; const t = await call('tags_from_answers', { p_code: code, ...ans(), p_inc: !!inc, p_union: S.U });
+    const x = tagText(t), u = us.find(y => y.use_key === val('use')); $('#tgx', d).textContent = taxLine(t); $('#tgb', d).textContent = [u?.basis, base?.basis].filter(Boolean).length ? '근거: ' + [u?.basis, base?.basis].filter(Boolean).join(' / ') : ''; $('#tgr', d).textContent = x.txt + (x.rv ? ' · 재무책임자 검토' : ''); };
+  d.querySelectorAll('.seg button').forEach(b => b.onclick = () => { touched.add(b.parentNode.dataset.q); b.parentNode.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b && b.getAttribute('aria-pressed') !== 'true')); preview(); });
   d.querySelector('[data-x]').onclick = () => d.remove();
   d.onclick = e => { if (e.target === d) d.remove(); };
   d.querySelector('[data-adv]').onclick = () => { d.remove(); tagEditorAdv(kind, id, cur, after); };
   d.querySelector('[data-s]').onclick = async () => {
-    const v = await call('answer_tags', { p_kind: kind, p_id: id, p_who: val('who'), p_what: val('what'), p_evid: val('evid') });
-    d.remove(); toast('이 거래만 바꿨습니다.'); after && after(v);
+    const keep = !!d.querySelector('[data-keep]')?.checked && !!val('use');
+    const v = await call('answer_tags', { p_kind: kind, p_id: id, ...ans(), p_keep: keep });
+    d.remove(); toast(keep ? '바꿨습니다. 이 거래처는 다음에도 같은 용도로 봅니다.' : '이 거래만 바꿨습니다.'); after && after(v);
   };
 }
 function tagEditorAdv(kind, id, cur, after) {
@@ -740,7 +754,7 @@ async function vUpload() {
      <div class="sep"></div>
      <div class="r">${W ? `<select class="ptn" data-id="${r.id}" aria-label="거래처">${partnerOpts(r.partner_id)}</select><select class="acc" data-id="${r.id}" aria-label="계정">${acctOpts(r.account_code)}</select>`
         : `<span>${esc(r.account_code || '')} ${esc(acctName(r.account_code))}</span><span></span>`}
-       <span class="why">${W ? budSel(r.account_code, r.budget_code, r.id) : ''}${r.account_code ? tagBtn(r.tax_tags, 'draft', r.id, W) + ' ' : ''}${r.color === 'green' ? '<span class="chip c-blue">제안</span> ' : '<span class="chip c-warn">계정 필요</span> '}${esc(r.flag || '')}</span></div>
+       <span class="why">${W ? budSel(r.account_code, r.budget_code, r.id) : ''}${r.account_code ? tagBtn(r.tax_tags, 'draft', r.id, W, r.account_code) + ' ' : ''}${r.color === 'green' ? '<span class="chip c-blue">제안</span> ' : '<span class="chip c-warn">계정 필요</span> '}${esc(r.flag || '')}</span></div>
      <div>${W ? `<button class="btn ok ok1" data-id="${r.id}" ${r.color === 'green' ? '' : 'disabled'}>확인</button>` : ''}</div></div>`).join('')}</div>`
     : `<div class="panel mute">${rows.length ? '이 조건에 맞는 줄이 없습니다.' : '확인할 통장 거래가 없습니다. 은행 거래내역을 올리면 여기에 한 줄씩 나옵니다.'}</div>`}
   <ul class="foot"><li>거래처 칸에 이름·코드·사업자번호를 치면 바로 찾습니다.</li><li>거래처를 고르면 그 거래처의 계정이 따라옵니다.</li><li>계정 칸은 코드·이름·초성(예: ㅇㅈㅂ)·별칭(예: 이주대여, 감정)으로 찾습니다.</li><li>↑↓로 고르고 Enter. 귀속·용도·증빙이 평소와 다른 거래만 [예외]를 누릅니다.</li><li>파랑 테두리는 프로그램이 계정을 제안한 줄이고, 노랑은 사람이 계정을 골라야 하는 줄입니다.</li><li>[확인]을 누르면 그 줄이 전표가 되고 조합장 결재를 기다립니다.</li><li>한 번 고른 거래처는 다음 달부터 같은 계정으로 제안됩니다.</li><li>카드 사용분은 '카드 확인', 세금계산서는 '세금계산서' 화면에서 넣습니다.</li><li>체크카드로 나간 통장 출금은 카드 내역과 자동으로 짝지어 두 번 잡지 않습니다.</li><li>그 밖에 통장에 없는 거래(미지급, 4대보험 나누기)는 전표 화면의 대체전표로 넣습니다.</li></ul>`;
@@ -769,11 +783,12 @@ async function vUpload() {
   enhancePicks($('#main'));
   if (rowEls[0]) rowEls[0].focus({ preventScroll: true });
   document.querySelectorAll('select.acc').forEach(s => s.onchange = async () => {
-    const a = S.accounts.find(x => x.code === s.value);
-    await q(sb.from('draft_rows').update({ account_code: s.value || null, budget_code: a?.budget_code || null, tax_tags: a?.tax_tags || {}, color: s.value ? 'green' : 'yellow', flag: s.value ? '직접 고름' : '계정을 정해 주세요' }).eq('id', s.dataset.id));
+    const a = S.accounts.find(x => x.code === s.value), rr = rows.find(x => x.id === s.dataset.id);
+    const t = a ? await call('tx_tags', { p_union: S.U, p_code: a.code, p_memo: rr?.description || null, p_partner: rr?.partner_id || null, p_date: rr?.tx_date || null }) : {};
+    await q(sb.from('draft_rows').update({ account_code: s.value || null, budget_code: a?.budget_code || null, tax_tags: t, color: s.value ? 'green' : 'yellow', flag: s.value ? '직접 고름' : '계정을 정해 주세요' }).eq('id', s.dataset.id));
     const row = s.closest('.row'); row.classList.toggle('need', !s.value); const b = $('.ok1', row); b.disabled = !s.value;
-    const rr = rows.find(x => x.id === s.dataset.id); if (rr) rr.tax_tags = a?.tax_tags || {};
-    $('.why', row).innerHTML = s.value ? budSel(s.value, null, s.dataset.id) + tagBtn(a?.tax_tags, 'draft', s.dataset.id, true) + ' <span class="chip c-blue">제안</span> 직접 고름' : '<span class="chip c-warn">계정 필요</span>';
+    if (rr) { rr.account_code = s.value; rr.tax_tags = t; }
+    $('.why', row).innerHTML = s.value ? budSel(s.value, null, s.dataset.id) + tagBtn(t, 'draft', s.dataset.id, true, s.value) + ' <span class="chip c-blue">제안</span> 직접 고름' : '<span class="chip c-warn">계정 필요</span>';
     bindTags(row, rows, () => vUpload());
     if (s.value) b.focus();
   });
@@ -825,7 +840,7 @@ async function vJournal() {
         <label class="f">현금으로 낸 사유<input class="jm" data-k="cash_reason" value="${esc(h.cash_reason || '')}" style="width:200px" ${can.write() ? '' : 'disabled'}></label>
         <label class="f">주된 상대방 소속·성명(업무추진비)<input class="jm" data-k="counterpart" value="${esc(h.counterpart || '')}" style="width:240px" ${can.write() ? '' : 'disabled'}></label>
         ${cons.length ? `<label class="f">계약<select class="jm" data-k="contract_id" ${can.write() ? '' : 'disabled'}><option value="">계약 없음</option>${cons.map(c => `<option value="${c.id}" ${h.contract_id === c.id ? 'selected' : ''}>${esc(c.title)}</option>`).join('')}</select></label>` : ''}</div>
-      <table><tbody>${h.journal_lines.sort((a, b) => a.line_no - b.line_no).map(l => `<tr><td>${l.account_code} ${esc(acctName(l.account_code))}</td><td>${esc((S.partners.find(p => p.id === l.partner_id) || {}).name || '')}</td><td class="mute">${esc(l.budget_code || '')}</td><td>${tagBtn(l.tax_tags, 'line', l.id, h.status === 'draft' ? can.write() : can.tax())}</td><td class="n">${l.debit > 0 ? fmt(l.debit) : ''}</td><td class="n">${l.credit > 0 ? fmt(l.credit) : ''}</td><td class="lmemo">${esc(l.memo || '')}</td></tr>`).join('')}</tbody></table></div>`;
+      <table><tbody>${h.journal_lines.sort((a, b) => a.line_no - b.line_no).map(l => `<tr><td>${l.account_code} ${esc(acctName(l.account_code))}</td><td>${esc((S.partners.find(p => p.id === l.partner_id) || {}).name || '')}</td><td class="mute">${esc(l.budget_code || '')}</td><td>${tagBtn(l.tax_tags, 'line', l.id, h.status === 'draft' ? can.write() : can.tax(), l.account_code)}</td><td class="n">${l.debit > 0 ? fmt(l.debit) : ''}</td><td class="n">${l.credit > 0 ? fmt(l.credit) : ''}</td><td class="lmemo">${esc(l.memo || '')}</td></tr>`).join('')}</tbody></table></div>`;
     }).join('') || '<p class="mute">이달 전표가 없습니다.</p>'}`;
   const done = m => { toast(m); go('journal'); };
   bindTags($('#main'), hs.flatMap(h => h.journal_lines), () => go('journal'));
@@ -2166,7 +2181,7 @@ async function vCard() {
      <div class="r">${W ? `<select class="cacc" data-id="${r.id}" aria-label="계정">${acctOpts(r.account_code)}</select><div class="purbox"><input class="pur" data-id="${r.id}" placeholder="사용 목적(선택)" value="${esc(r.purpose || '')}"><input class="att" data-id="${r.id}" placeholder="참석자(선택) 예: 이사 8명" value="${esc(r.attendees || '')}">
         <div class="purs">${PUR.map(v => `<button type="button" class="pchip" data-id="${r.id}">${esc(v)}</button>`).join('')}</div></div>`
         : `<span>${esc(r.account_code || '')} ${esc(acctName(r.account_code))}</span><span>${esc(r.purpose || '')}</span>`}
-       <span class="why">${r.account_code ? tagBtn(r.tax_tags, 'draft', r.id, W) + ' ' : ''}${r.warn ? r.warn.split(' · ').map(w => `<span class="chip c-bad">${esc(w)}</span>`).join(' ') + ' ' : ''}${soft(r) ? '<span class="chip c-warn sft">목적 적기 권장</span> ' : ''}${locked(r) ? `<span class="chip c-bad">마감된 달</span> ${W ? `<button class="btn xs mv" data-id="${r.id}">다음 달로 넣기</button> ` : ''}` : r.post_date ? `<span class="chip c-mute">${r.post_date}로 넣음(${r.tx_date.slice(5, 7)}월 사용분)</span> ` : ''}${r.color === 'green' ? '<span class="chip c-blue">제안</span> ' : '<span class="chip c-warn">계정 필요</span> '}${esc(r.flag || '')}</span></div>
+       <span class="why">${r.account_code ? tagBtn(r.tax_tags, 'draft', r.id, W, r.account_code) + ' ' : ''}${r.warn ? r.warn.split(' · ').map(w => `<span class="chip c-bad">${esc(w)}</span>`).join(' ') + ' ' : ''}${soft(r) ? '<span class="chip c-warn sft">목적 적기 권장</span> ' : ''}${locked(r) ? `<span class="chip c-bad">마감된 달</span> ${W ? `<button class="btn xs mv" data-id="${r.id}">다음 달로 넣기</button> ` : ''}` : r.post_date ? `<span class="chip c-mute">${r.post_date}로 넣음(${r.tx_date.slice(5, 7)}월 사용분)</span> ` : ''}${r.color === 'green' ? '<span class="chip c-blue">제안</span> ' : '<span class="chip c-warn">계정 필요</span> '}${esc(r.flag || '')}</span></div>
      <div>${W ? `<button class="btn ok ok1" data-id="${r.id}" ${r.color === 'green' && !locked(r) ? '' : 'disabled'}>확인</button>` : ''}</div></div>`; }).join('')}</div>`
     : `<div class="panel mute">확인할 카드 사용이 없습니다. 카드 사용내역 엑셀을 올리면 한 줄씩 나옵니다.</div>`}
   <ul class="foot"><li>카드는 쓴 날에 비용으로 잡고(대변: 카드사 미지급금), 결제일 통장 출금은 미지급금을 갚는 한 줄로 끝납니다.</li><li>체크카드는 바로 보통예금에서 나간 것으로 잡습니다.</li><li>사용 목적과 참석자는 선택입니다. 아래 단추를 누르면 바로 들어갑니다.</li><li>목적이 비어 있는 업무추진비와 휴일 사용은 '목적 적기 권장'이 붙고, 월 마감 점검표에 모입니다(서울시 표준 예산·회계규정은 휴일 사용 목적 증빙을 요구합니다).</li><li>마감된 달의 사용분은 [다음 달로 넣기]를 누르면 다음 달 1일로 넣고 적요에 'O월 O일 사용분'을 남깁니다.</li><li>빨간 표시(주말·심야·주의 업종·같은 날 여러 건)는 감사가 자주 묻는 것입니다.</li><li>확인 전에 사유를 목적 칸에 적어 둡니다.</li><li>부가세는 공제 가능한 것만 부가세대급금으로 나눕니다(간이·면세 가맹점, 업무추진비는 불공제).</li></ul>`;
@@ -2195,7 +2210,7 @@ async function vCard() {
   if (rowEls[0]) rowEls[0].focus({ preventScroll: true });
   document.querySelectorAll('select.cacc').forEach(s => s.onchange = async () => {
     const a = S.accounts.find(x => x.code === s.value), r = rows.find(x => x.id === s.dataset.id);
-    let t = a?.tax_tags || {}; if (r && (!r.vat || /불공제|간이|면세/.test(r.deduct_hint || '')) && ['deduct', 'common'].includes(t.t3)) t = { ...t, t3: 'na' };
+    let t = a ? await call('tx_tags', { p_union: S.U, p_code: a.code, p_memo: r?.description || null, p_partner: r?.partner_id || null, p_date: r?.tx_date || null }) : {}; if (r && (!r.vat || /불공제|간이|면세/.test(r.deduct_hint || '')) && ['deduct', 'common'].includes(t.t3)) t = { ...t, t3: 'na' };
     await q(sb.from('draft_rows').update({ account_code: s.value || null, budget_code: a?.budget_code || null, tax_tags: t, color: s.value ? 'green' : 'yellow', flag: s.value ? '직접 고름' : '계정을 정해 주세요' }).eq('id', s.dataset.id));
     if (r) { r.account_code = s.value; r.tax_tags = t; }
     const row = s.closest('.row'); row.classList.toggle('need', !s.value); const b = $('.ok1', row); b.disabled = !s.value;
@@ -3242,7 +3257,7 @@ const TPARAMS = [
   ['garo_other_land_pct', '가로주택 공동주택 외 건축물 토지면적 동의율(%)', '가로주택정비사업만 씁니다. 단독주택·상가 등 공동주택이 아닌 물건의 토지면적 기준입니다. 계산 방법은 확인 필요(가로주택 3장)라 기본값 50으로 둡니다.']];
 async function vTax() {
   const W = can.write(), T = can.tax(), Y = +S.month.slice(0, 4), [ms, me] = monthRange(S.month);
-  const NAMES = { vat: '부가세 안분', wh: '원천세', corp: '법인세(진행률)', prog: '수익·원가 인식(결산)', inv: '세금계산서 발급', acq: '취득세', param: '설정값' };
+  const NAMES = { vat: '부가세 안분', wh: '원천세', corp: '법인세(진행률)', prog: '수익·원가 인식(결산)', inv: '세금계산서 발급', acq: '취득세', rule: '세무 규칙', param: '설정값' };
   $('#main').innerHTML = `<div class="sub-nav">${Object.entries(NAMES).map(([k, l]) => `<button class="btn sm" data-v="${k}" aria-pressed="${taxView === k}">${l}</button>`).join('')}</div><div id="tv"></div>`;
   document.querySelectorAll('.sub-nav button').forEach(b => b.onclick = () => { taxView = b.dataset.v; vTax(); });
   const el = $('#tv'), q3 = Math.floor((+S.month.slice(5) - 1) / 3), qf = `${Y}-${String(q3 * 3 + 1).padStart(2, '0')}-01`, qt = monthRange(`${Y}-${String(q3 * 3 + 3).padStart(2, '0')}`)[1];
@@ -3356,6 +3371,31 @@ async function vTax() {
   if (taxView === 'acq') {
     const r = await call('acquisition_tax', { p_union: S.U });
     el.innerHTML = foot(['조합이 새 건물을 지으면 원시취득입니다. 조합원 몫 건축물은 조합원이 취득한 것으로 보고(지방세법 제7조 제8항, 재개발은 제16항), 조합은 일반분양분을 취득합니다.', '과세표준은 건축에 든 비용(꼬리표 T5 "건물") 중 일반분양 몫입니다. 비율은 구분경리의 면적 비율을 먼저 쓰고, 준공일이 있으면 그날의 비율로 계산합니다(추정값).', '"검토" 금액은 재무책임자가 넣을지 정합니다.', '사용승인일(준공)부터 60일 이내에 신고·납부합니다. 토지(체비지·보류지) 취득분은 따로 확인합니다.']) + kv(r);
+    return;
+  }
+  if (taxView === 'rule') {
+    const [dc, df] = await Promise.all([call('tax_decisions', { p_union: S.U }), call('rule_diff', { p_union: S.U })]), rl = S.rules = await call('tax_rule_list', { p_union: S.U });
+    const SU = { auto: '자동', ask: '용도를 물음', review: '재무책임자 확인' }, DN = Object.fromEntries(dc.map(x => [x.decision, x.question]));
+    const chg = (o, n) => Object.keys(n).filter(k => /^t\d$/.test(k)).map(k => { const T0 = TAGS.find(x => x[0] === k); return `${T0[1].replace(/^T\d /, '').replace(/\(.*\)/, '')}: ${T0[2][o[k]] || '없음'} → <b>${T0[2][n[k]] || n[k]}</b>`; }).join('<br>');
+    el.innerHTML = foot(['거래의 계정과 용도에 따라 부가세, 진행률, 취득세, 원천징수, 손금을 어떻게 처리할지 정한 표입니다.', '자동: 바로 처리합니다. 용도를 물음: 적요로 알 수 없으면 실무자에게 한 가지를 묻습니다. 재무책임자 확인: 자료가 갈려 "검토할 건"으로 보냅니다.', '근거 번호는 실제 신고에 쓰기 전에 원문을 한 번 더 확인합니다.'])
+      + `<h2>정하실 것</h2><p class="mute">근거가 갈리거나 신고 방침에 달린 다섯 가지입니다. 추천안으로 시작하며, ${T ? '다른 안을 고르면 아래 목록에 달라지는 계정이 나옵니다.' : '재무책임자만 바꿀 수 있습니다.'}</p>`
+      + dc.map(x => `<fieldset class="panel rdc" data-d="${x.decision}" style="margin:0 0 10px;padding:10px 14px"><legend style="font-weight:600;padding:0 4px">${esc(x.question)}</legend><div style="display:flex;gap:20px;flex-wrap:wrap">${[['rec', x.rec + ' (추천)'], ['alt', x.alt]].map(([k, l]) => `<label style="display:flex;gap:6px;align-items:center"><input type="radio" name="rd_${x.decision}" value="${k}" ${x.pick === k ? 'checked' : ''} ${T ? '' : 'disabled'}> ${esc(l)}</label>`).join('')}</div><div class="mute" style="margin-top:4px">${esc(x.why)}</div></fieldset>`).join('')
+      + `<h2 style="margin-top:28px">규칙과 달라진 계정과 전표</h2>${foot(['지금 이 조합의 계정 기본값이나 이미 넣은 전표가 규칙표와 다른 것입니다. 반영하기 전에는 아무것도 바뀌지 않습니다.', '손으로 고친 줄은 바꾸지 않고, 용도를 이미 고른 줄은 그 용도의 답으로 맞춥니다. 마감한 달의 줄은 마감을 풀어야 바뀝니다.', '진행률을 바꾸면 이미 신고한 해와 차이가 날 수 있습니다. 결산이나 신고를 마친 조합은 영향을 먼저 계산합니다.'])}`
+      + (T && df.length ? '<div class="bar"><button class="btn pri" id="ra1">고른 계정: 전표까지 반영</button><button class="btn" id="ra0">고른 계정: 앞으로 넣을 전표만</button></div>' : '')
+      + table([{ h: T && df.length ? '<input type="checkbox" id="rall" aria-label="모두 고르기">' : '', f: x => T ? `<input type="checkbox" class="rck" value="${x.code}" aria-label="${esc(x.name)}">` : '' }, { h: '계정', f: x => `${x.code} ${esc(x.name)}` }, { h: '계정 기본값이 바뀌는 것', f: x => chg(x.old_tags, x.new_tags) || '<span class="mute">기본값은 이미 같음</span>' }, { h: '바뀌는 전표 줄', f: x => +x.n_lines ? `<button class="btn xs rln" data-c="${x.code}">${fmt(x.n_lines)}줄 보기</button>${+x.n_locked ? ` <span class="chip c-bad">마감 ${x.n_locked}줄</span>` : ''}` : '없음' }, { h: '금액', k: 'amount', n: 1 }], df, { empty: '모두 규칙표와 같습니다.' }) + '<div id="rlb"></div>'
+      + `<h2 style="margin-top:28px">규칙표</h2><div class="bar"><input id="rq" type="search" placeholder="계정, 용도, 근거로 찾기" style="min-width:240px" aria-label="규칙 찾기"><span class="sp"></span><button class="btn sm" id="rxl">엑셀</button></div><div id="rtb"></div>`;
+    const draw = () => { const k = $('#rq').value.trim(); $('#rtb').innerHTML = table([{ h: '계정', f: x => x.use_key ? '' : `<b>${x.code} ${esc(x.name)}</b>` }, { h: '용도', f: x => x.use_key ? esc(x.label) : x.label ? `<span class="mute">${esc(x.label)}</span>` : '' }, { h: '귀속', f: x => esc(TAGS[0][2][x.tags.t1] || '') }, { h: '세금별 처리', f: x => esc(taxLine(x.tags)) }, { h: '확실도', f: x => `<span class="${x.sure === 'auto' ? '' : 'c-warn'}">${SU[x.sure]}</span>` }, { h: '근거', f: x => `${esc(x.basis)}${x.decision ? `<br><span class="mute">정하실 것: ${esc(DN[x.decision] || '')}</span>` : ''}` }],
+      rl.filter(x => !k || `${x.code} ${x.name} ${x.label} ${x.basis} ${taxLine(x.tags)}`.includes(k)), { empty: '찾는 규칙이 없습니다.' }); };
+    draw(); $('#rq').oninput = draw;
+    $('#rxl').onclick = () => xlsxDownload(`세무 규칙표_${S.uname}.xlsx`, { 규칙표: rl.map(x => ({ 코드: x.code, 계정: x.name, 용도: x.use_key ? x.label : '(기본)', ...Object.fromEntries(TAGS.map(([k, n, o]) => [n, o[x.tags[k]] || ''])), 확실도: SU[x.sure], 근거: x.basis, 시작일: x.start_on <= '1900-01-01' ? '' : x.start_on })) });
+    el.querySelectorAll('.rdc input').forEach(i => i.onchange = async () => { try { await call('set_rule_pick', { p_union: S.U, p_decision: i.closest('.rdc').dataset.d, p_pick: i.value }); toast('저장했습니다. 달라지는 계정을 아래에서 확인합니다.'); } finally { vTax(); } });
+    el.querySelectorAll('.rln').forEach(b => b.onclick = async () => { const ls = await call('rule_diff_lines', { p_union: S.U, p_code: b.dataset.c }); $('#rlb').innerHTML = `<h3>${b.dataset.c} ${esc(acctName(b.dataset.c))}: 바뀌는 전표 줄${ls.length >= 1000 ? '(앞의 1,000줄)' : ''}</h3>` + table([{ h: '날짜', f: x => `${x.jdate}${x.locked ? ' <span class="chip c-bad">마감</span>' : ''}` }, { h: '적요', k: 'memo' }, { h: '거래처', k: 'partner' }, { h: '금액', k: 'amount', n: 1 }, { h: '바뀌는 것', f: x => chg(x.old_tags, x.new_tags) }], ls); $('#rlb').scrollIntoView({ block: 'nearest' }); });
+    if ($('#rall')) $('#rall').onchange = e => el.querySelectorAll('.rck').forEach(c => c.checked = e.target.checked);
+    const ap = async lines => { const cs = [...el.querySelectorAll('.rck:checked')].map(c => c.value); if (!cs.length) return toast('반영할 계정을 고릅니다.', true);
+      const n = df.filter(x => cs.includes(x.code)).reduce((a, x) => a + +x.n_lines, 0);
+      if (!confirm(lines ? `계정 ${cs.length}개의 기본값과 이미 넣은 전표 ${n}줄의 세무 꼬리표를 바꿉니다. 금액과 계정은 바뀌지 않고, 바꾼 기록은 이력에 남습니다.` : `계정 ${cs.length}개의 기본값만 바꿉니다. 이미 넣은 전표는 그대로라 같은 계정에 옛 기준과 새 기준이 섞입니다.`)) return;
+      const k = await call('rule_apply', { p_union: S.U, p_codes: cs, p_lines: lines }); await loadMaster(); toast(`반영했습니다.${lines ? ` 전표 ${k}줄이 바뀌었습니다.` : ''}`); vTax(); };
+    if ($('#ra1')) { $('#ra1').onclick = () => ap(true); $('#ra0').onclick = () => ap(false); }
     return;
   }
   // 설정값
@@ -3848,7 +3888,7 @@ async function vSetup() {
     const dir = d => d === 'in' ? '입금' : d === 'out' ? '출금' : '모두';
     xlsxDownload(`계정표_자동분류규칙_${S.uname}.xlsx`, {
       계정표: S.accounts.map(a => ({ 묶음: a.grp || '', 코드: a.code, 계정: a.name, 서울예산과목: a.budget_code || '', 꼬리표: tagText(a.tax_tags || {}).txt,
-        매입세액: TAGS[2][2][a.tax_tags?.t3] || '', 진행률원가: TAGS[3][2][a.tax_tags?.t4] || '', 취득세과표: TAGS[4][2][a.tax_tags?.t5] || '', 부담금개발비: TAGS[5][2][a.tax_tags?.t6] || '', 원천징수: TAGS[6][2][a.tax_tags?.t7] || '' })),
+        매입세액: TAGS[2][2][a.tax_tags?.t3] || '', 진행률원가: TAGS[3][2][a.tax_tags?.t4] || '', 취득세과표: TAGS[4][2][a.tax_tags?.t5] || '', 부담금개발비: TAGS[5][2][a.tax_tags?.t6] || '', 원천징수: TAGS[6][2][a.tax_tags?.t7] || '', 손금: TAGS[7][2][a.tax_tags?.t8] || '' })),
       자동분류규칙: rules.filter(r => !r.partner_id).map(r => ({ 순서: r.priority, 적요키워드: r.match_text || '', 방향: dir(r.direction), 계정: `${r.account_code} ${acctName(r.account_code)}`, 메모: r.note || '', 구분: r.builtin ? '기본' : '추가' })),
       거래처에서배운규칙: rules.filter(r => r.partner_id).map(r => ({ 거래처: pn(r.partner_id), 방향: dir(r.direction), 계정: `${r.account_code} ${acctName(r.account_code)}` })) });
   };
