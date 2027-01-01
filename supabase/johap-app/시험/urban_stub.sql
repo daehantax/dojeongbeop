@@ -34,7 +34,9 @@ create function public.consent_people(p_union uuid, p_kind text) returns table(p
     case when grp then bool_and(y) over (partition by person) else bool_or(y) over (partition by person) end
   from b $function$;
 create function public.seed_accounts(p uuid) returns void language plpgsql as $$ begin
-  insert into accounts(union_id, code, name, kind, grp, sort) values (p,'118','청산금 미수금(조합원 징수)','asset','채권·대여금',25),(p,'170','토지(종전자산)','asset','사업비',19),(p,'197','앞 단계 승계 사업비','asset','사업비',45) on conflict do nothing; end $$;
+  insert into accounts(union_id, code, name, kind, grp, sort) values (p,'118','청산금 미수금(조합원 징수)','asset','채권·대여금',25),(p,'170','토지(종전자산)','asset','사업비',19),(p,'197','앞 단계 승계 사업비','asset','사업비',45),
+  -- 2027-01-02 johap-test처럼 표준 계정 165·166을 넣음: 도시개발 계정(167·168)과 겹치지 않는지 시험
+  (p,'165','총회비','asset','사업비',46),(p,'166','명도·강제집행비','asset','사업비',46) on conflict do nothing; end $$;
 create function public.seed_accounts_more(p uuid) returns void language plpgsql as $$ begin
   -- 2026-12-25 johap-test처럼 표준 계정 454(임대주택 매각원가)를 모든 조합에 넣음: 도시개발 체비지 매각원가가 454와 겹치지 않는지 시험
   insert into accounts(union_id, code, name, kind, grp, sort) values (p,'454','임대주택 매각원가','expense','분양원가',78) on conflict do nothing; end $$;
@@ -50,3 +52,5 @@ create or replace function public._type_lock(p uuid) returns text language plpgs
   if exists (select 1 from journal_headers where union_id = p) then return '전표가 생긴 뒤에는 사업 유형을 바꿀 수 없습니다. 유형마다 계정과 수익 인식 방법이 달라 장부가 어긋납니다.'; end if; return null; end $$;
 create or replace function public.seed_accounts_remodel(p uuid) returns void language plpgsql as $$ begin end $$;
 grant select, insert, update, delete on public.journal_headers to authenticated;
+-- 2027-01-02 johap-test처럼 세무규칙표의 rule_tags(시험에선 tag_default를 그대로 돌려줌)
+create or replace function public.rule_tags(p_union uuid, p_code text, p_use text default '', p_date date default current_date) returns jsonb language sql stable as $$ select tag_default(p_code) $$;

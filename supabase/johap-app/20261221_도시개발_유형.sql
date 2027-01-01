@@ -26,11 +26,17 @@
 --   907은 재개발(폐지 기반시설 무상양수)과 같은 자산수증이익 계정이라 그대로 둠(재개발 조합에만 들어가므로 겹치지 않음).
 -- 2026-12-29 다시 대조: book_edits(12-28)·app_v44_housing_ledgers(12-29) 뒤 type_profile의 주택조합 경우만 바뀜(가입·환급·토지·신탁 기능). 그 정의를 옮김. 나머지 네 함수와 계정 번호는 그대로.
 -- 2026-12-31 다시 대조: 석제 님이 검토 2~13차를 적용한 뒤 init_union·set_project_type에 유형 잠금(_type_lock)과 주택조합 계정 줄이 생김. 그 정의를 옮기고 도시개발 줄만 더함. 다섯 함수 md5 일치.
--- 2027-01-01 대조: 사업소득_세율2퍼센트.sql(v65)·세무규칙표.sql(v66, 미적용 파일)과 견줌. 세무규칙표가 refresh_chart의 기본 꼬리표 줄을 rule_tags로 바꾸므로,
---   규칙표가 먼저 적용돼 있으면 같은 줄을 rule_tags로 맞추는 do 블록을 둠(아래). 다른 함수·계정 번호는 겹치지 않음.
+-- 2027-01-02 다시 대조: 석제 님이 2%·세무규칙표·비용분류·증빙점검 파일을 적용(함수 326개). 표준 계정에 165 총회비·166 명도·강제집행비·961이 생겨
+--   도시개발 개발부담금을 166→168로 옮김. refresh_chart는 규칙표가 바꾼 rule_tags 줄을 그대로 옮기고 도시개발 줄만 더함(다섯 함수 md5 일치).
 -- 모든 비율은 기본값입니다. 조합이 설정 화면에서 바꿀 수 있습니다(urban_land_pct, urban_owner_pct).
 
 begin;
+
+-- 이 파일은 세무규칙표.sql(v66)을 적용한 데이터베이스에 맞췄습니다(refresh_chart가 rule_tags를 씀). 그 전이면 멈춥니다.
+do $chk$ begin
+  if to_regprocedure('public.rule_tags(uuid,text,text,date)') is null then raise exception '세무규칙표.sql을 먼저 적용해야 합니다.'; end if;
+  if to_regclass('public.urban_parcels') is not null then raise exception '이미 적용되어 있습니다. 다시 실행하지 않아도 됩니다.'; end if;
+end $chk$;
 
 alter table public.unions drop constraint if exists unions_project_type_check;
 alter table public.unions add constraint unions_project_type_check
@@ -49,7 +55,7 @@ begin
     ('145', '청산금 선급금(환지처분 전 지급)', 'asset', '', tag_default('118'), '채권·대여금', 17),
     ('146', '체비지 매각 미수금', 'asset', '', tag_default('146'), '채권·대여금', 17),
     ('143', '조합원 부과금 미수금', 'asset', '', tag_default('118'), '채권·대여금', 17),
-    ('166', '개발부담금', 'asset', '사업비-각종부담금-기타부담금', tag_default('190'), '사업비', 39),
+    ('168', '개발부담금', 'asset', '사업비-각종부담금-기타부담금', tag_default('190'), '사업비', 39),
     ('167', '부지조성·기반시설 공사비', 'asset', '사업비-공사비-정비기반시설공사비',
        '{"t1":"common","t2":"land","t3":"nd_land","t4":"in","t5":"out","t6":"no","t7":"none"}'::jsonb, '사업비', 24),
     ('275', '체비지 매각선수금', 'liability', '', tag_default('263'), '부채', 64),
@@ -104,7 +110,7 @@ begin
   if my_role(p_union) is distinct from 'tax' then raise exception '재무책임자만 할 수 있습니다.'; end if;
   perform seed_accounts(p_union);
   perform seed_accounts_more(p_union);
-  update accounts a set tax_tags = tag_default(a.code) where a.union_id = p_union
+  update accounts a set tax_tags = rule_tags(p_union, a.code) where a.union_id = p_union
     and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
   select project_type into v_type from unions where id = p_union;
   if v_type in ('housing', 'remodel') and to_regprocedure('public.seed_accounts_housing(uuid)') is not null then
@@ -119,8 +125,8 @@ begin
       where a.union_id = p_union and a.code = '167' and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
     update accounts a set tax_tags = '{"t1":"general","t2":"none","t3":"na"}'::jsonb
       where a.union_id = p_union and a.code in ('408', '455') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
-    update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '145' then '118' when '143' then '118' when '166' then '190' when '275' then '263' when '409' then '259' end)
-      where a.union_id = p_union and a.code in ('144', '145', '143', '166', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
+    update accounts a set tax_tags = tag_default(case a.code when '144' then '170' when '145' then '118' when '143' then '118' when '168' then '190' when '275' then '263' when '409' then '259' end)
+      where a.union_id = p_union and a.code in ('144', '145', '143', '168', '275', '409') and not exists (select 1 from journal_lines l where l.union_id = p_union and l.account_code = a.code);
   end if;
   perform seed_rules(p_union);
   perform seed_card_rules(p_union);
@@ -129,14 +135,6 @@ begin
 end $function$;
 
 -- 사업 유형을 화면에서 바꿨을 때도 계정·기본값을 넣습니다(가로주택·리모델링 줄과 전표가 있으면 못 바꾸는 막음은 그대로).
--- 세무규칙표.sql(v66)을 이미 적용한 데이터베이스라면, 그 파일이 refresh_chart에 바꿔 넣은 줄(rule_tags)을 그대로 살립니다.
--- 아직 적용하지 않았다면 그대로 두고, 나중에 세무규칙표.sql이 이 줄을 바꿉니다. 어느 순서로 적용해도 서로 되돌리지 않습니다.
-do $rt$ begin
-  if to_regclass('public.tax_rules') is not null and to_regprocedure('public.rule_tags(uuid,text,text,date)') is not null then
-    execute replace(pg_get_functiondef('public.refresh_chart(uuid)'::regprocedure), 'set tax_tags = tag_default(a.code)', 'set tax_tags = rule_tags(p_union, a.code)');
-  end if;
-end $rt$;
-
 create or replace function public.set_project_type(p_union uuid, p_v text)
  returns void
  language plpgsql
