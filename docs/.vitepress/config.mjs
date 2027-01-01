@@ -90,6 +90,10 @@ const remodelStages = [
   ['15-부록-입주자대표회의', '부록. 입주자대표회의 방식'],
 ]
 
+const urbanStages = [
+  ['01-구역지정-시행방식', '1. 구역 지정과 시행 방식'],
+]
+
 const ownerStages = [
   ['01-살-때', '1. 살 때'],
   ['02-갖고-있을-때', '2. 갖고 있을 때'],
@@ -151,6 +155,10 @@ export default defineConfig({
       { text: '리모델링 트랙(초안)', collapsed: true, items: [
         { text: '리모델링 트랙 보는 법', link: '/remodel/' },
         ...remodelStages.map(([f, t]) => ({ text: t, link: `/remodel/${f}` })),
+      ] },
+      { text: '도시개발 트랙(집필 중)', collapsed: true, items: [
+        { text: '도시개발 트랙 보는 법', link: '/urban/' },
+        ...urbanStages.map(([f, t]) => ({ text: t, link: `/urban/${f}` })),
       ] },
       { text: '조합원·투자자 세금 트랙(초안)', collapsed: true, items: [
         { text: '조합원·투자자 세금 보는 법', link: '/owner/' },

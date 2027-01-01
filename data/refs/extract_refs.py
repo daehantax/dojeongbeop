@@ -83,6 +83,7 @@ def track_of(rel):
     if rel.startswith('docs/housing/'): return '주택조합'
     if rel.startswith('docs/garo/'): return '가로주택'
     if rel.startswith('docs/remodel/'): return '리모델링'
+    if rel.startswith('docs/urban/'): return '도시개발'
     return '공통'
 
 def front(txt):
@@ -107,7 +108,7 @@ for dp, dn, fn in os.walk(os.path.join(repo, 'docs')):
         txt = open(p, encoding='utf-8').read(); fm = front(txt)
         pages.append({'file': rel, 'title': fm.get('title',''), 'stage': fm.get('stage',''), 'order': fm.get('order',''), 'track': track_of(rel)})
         h2 = h3 = ''; inbox = False; sec_law = None
-        default_law = '주택법' if rel.startswith(('docs/housing/', 'docs/remodel/')) else ('빈집 및 소규모주택 정비에 관한 특례법' if rel.startswith('docs/garo/') else '도시 및 주거환경정비법')
+        default_law = '주택법' if rel.startswith(('docs/housing/', 'docs/remodel/')) else ('빈집 및 소규모주택 정비에 관한 특례법' if rel.startswith('docs/garo/') else '도시개발법' if rel.startswith('docs/urban/') else '도시 및 주거환경정비법')
         fm_end = txt.find('\n---\n', 4) + 5 if txt.startswith('---') else 0
         fm_lines = txt[:fm_end].count('\n')
         for i, line in enumerate(txt.split('\n'), 1):
