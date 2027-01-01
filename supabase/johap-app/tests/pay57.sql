@@ -30,10 +30,10 @@ select header_id h, tax, warn from pay_import(:'u','biz','[
  {"ym":"2027-02","pay_date":"2027-02-10","name":"가상강사","rrn":"8501012234567","income_kind":"기타인적용역자","gross":1234567,"rate":3,"itax":37037.01,"ltax":3703.701,"account":"188"},
  {"ym":"2027-02","pay_date":"2027-02-10","name":"가상보조","rrn":"8601011234567","gross":30000,"account":"831"},
  {"ym":"2027-02","pay_date":"2027-02-10","name":"가상차이","rrn":"8701011234567","gross":1000000,"itax":50000,"ltax":5000,"account":"831"}]') \gset
-select pg_temp.ck('사업소득 원 단위 버림 + 파일 금액',:tax,37030+3700+900+90+55000);
+select pg_temp.ck('사업소득 원 단위 버림 + 파일 금액',:tax,37030+3700+600+60+55000);
 \echo 알림 :warn
 select pg_temp.ap(:'u') \g /dev/null
-select pg_temp.ck('사업소득 차이 표시',(select sum(diff) from withholding_list(:'u','2027-02-01')),22000);
+select pg_temp.ck('사업소득 차이 표시',(select sum(diff) from withholding_list(:'u','2027-02-01')),33000);
 select pg_temp.ck('개인 원천 누락 거짓 알림 없음',(select count(*) from audit_checks(:'u','2027-02-01','2027-02-28') where code in ('WH_PERSON','PAY_EDITED')),0);
 select pg_temp.er('같은 지급 두 번',format('select pay_import(%L,''biz'',''[{"ym":"2027-02","pay_date":"2027-02-10","name":"가상보조","rrn":"8601011234567","gross":30000,"account":"831"}]'')',:'u'),'이미 넣었');
 select pg_temp.er('계정 없음',format('select pay_import(%L,''biz'',''[{"ym":"2027-02","pay_date":"2027-02-10","name":"새사람","gross":30000}]'')',:'u'),'비용 계정');

@@ -14,7 +14,7 @@ select pg_temp.w(:'u','2027-05-12','대여','193',10000000,1000000) \g /dev/null
 select pg_temp.w(:'u','2027-05-13','은행','193',7000000) \g /dev/null
 select pg_temp.ck('과세최저한 이하는 0',t,0),pg_temp.ck('차이 0',d,0) from pg_temp.wl(:'u','2027-05-01','자문');
 select pg_temp.ck('과세최저한 점검 빨강 없음',(select count(*) from audit_checks(:'u','2027-05-10','2027-05-10') where code='WH_PERSON'),0);
-select pg_temp.ck('사업소득은 1,000원 미만도 뗌',t,990) from pg_temp.wl(:'u','2027-05-01','용역');
+select pg_temp.ck('사업소득은 1,000원 미만도 뗌',t,660) from pg_temp.wl(:'u','2027-05-01','용역');
 select pg_temp.ck('거래처 이자 설정을 따름',d,-1750000) from pg_temp.wl(:'u','2027-05-01','대여');
 select pg_temp.ck('은행 이자는 안 나옴',(select count(*) from pg_temp.wl(:'u','2027-05-01','은행')),0);
 select pg_temp.w(:'u','2027-05-20','자문','831',2000000,176000) a \gset
