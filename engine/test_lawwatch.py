@@ -94,7 +94,7 @@ class T(unittest.TestCase):
             r, path = lawwatch.run("20261214", "20261220", c, d)
             nums = [x["number"] for x in r["rulings"]]
             self.assertIn("서면-2099-법규재산-0007", nums)
-            self.assertNotIn("서면-2021-법규재산-5143", nums)
+            self.assertNotIn("서면-2017-법인-2387", nums)
             ids = [p["id"] for p in r["pending"]]
             self.assertIn("소규모주택정비법-제명변경", ids)
 
