@@ -12,7 +12,7 @@ export const norm = (s) => s.replace(/<br\s*\/?>/gi, '\n').replace(LINK, '$1').r
   .replace(/&(lt|gt|amp|nbsp|quot);/g, (m) => ENT[m]).replace(/\\([\\`*_{}[\]()#+\-.!|<>~])/g, '$1').replace(/__([^_]+)__/g, '**$1**')
   .replace(/[ \t]*\n[ \t]*/g, '\n').replace(/[ \t\u00a0]+/g, ' ').trim()
 const flat = (s) => norm(s).replace(/\s+/g, ' ')
-const PREFIX = { h1: /^(?:(?:재개발|주택조합|리모델링)\s*)?\d+단계\.\s*/, h2: /^\d+\.\s*/, h3: /^(?:Q\d+(?:-\d+)*|\d+-\d+)\.\s*/ }
+const PREFIX = { h1: /^(?:(?:재개발|주택조합|리모델링|도시개발)\s*)?\d+단계\.\s*/, h2: /^\d+\.\s*/, h3: /^(?:Q\d+(?:-\d+)*|\d+-\d+)\.\s*/ }
 
 let md
 export async function init() { md = await createMarkdownRenderer('docs', { config: (m) => m.use(editMarks) }, '/dojeongbeop/') }

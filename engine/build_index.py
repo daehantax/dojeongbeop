@@ -26,6 +26,7 @@ def track_of(rel):
     if rel.startswith("docs/housing/"): return "주택조합"
     if rel.startswith("docs/garo/"): return "가로주택"
     if rel.startswith("docs/remodel/"): return "리모델링"
+    if rel.startswith("docs/urban/"): return "도시개발"
     return "공통"
 
 def plain(md):

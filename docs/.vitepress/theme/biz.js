@@ -64,7 +64,7 @@ export const BIZ = [
     key: 'urban',
     name: '도시개발',
     law: '도시개발법',
-    line: '환지 방식으로 새 시가지를 만드는 도시개발조합',
+    line: '환지 방식과 수용 방식으로 새 시가지를 만드는 도시개발사업',
     prefix: '/urban/',
     guide: { text: '도시개발 트랙 보는 법', link: '/urban/' },
     draft: true,

@@ -27,7 +27,7 @@ RULING_DAYS = 180   # 판례·해석: 선고 뒤 늦게 올라오므로 180일 �
 
 # 사업 종류: 먼저 맞는 것 하나를 쓴다. 아무것도 맞지 않으면 재건축(stages)으로 본다.
 TRACKS = [("housing", r"주택조합|업무대행|조합원\s*모집|가입비"), ("remodel", r"리모델링|수직증축|권리변동계획"),
-          ("garo", r"가로주택|소규모주택"), ("redev", r"재개발|주거이전비|영업손실|수용재결")]
+          ("garo", r"가로주택|소규모주택"), ("urban", r"도시개발|환지\s*(방식|계획|처분|예정지)"), ("redev", r"재개발|주거이전비|영업손실|수용재결")]
 # 재건축·재개발 장을 정하는 낱말. 여러 개가 맞으면 모두 붙인다.
 STAGE_RULES = [
     ("01", r"정비구역|정비계획|재건축진단|안전진단"), ("02", r"추진위"),
@@ -52,7 +52,7 @@ def page_of(f):
 def page_urls():
     """책에 있는 장을 {트랙: {번호: 주소}}로 모은다."""
     out = {}
-    for t in ("stages", "redev", "housing", "remodel", "garo", "owner"):
+    for t in ("stages", "redev", "housing", "remodel", "garo", "urban", "owner"):
         d = os.path.join(ROOT, "docs", t)
         for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
             m = re.match(r"(\d\d)-.+\.md$", f)
